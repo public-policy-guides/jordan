@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+type: software
+title: "Jordan — tax and benefit guide"
+abstract: "An open, sourced guide to the tax and social benefit legislation of Jordan, part of Public Policy Guides."
+authors:
+  - family-names: Ben Jelloul
+    given-names: Mahdi
+license:
+  - AGPL-3.0-or-later
+  - CC-BY-SA-4.0
+url: "https://public-policy-guides.github.io/jordan/"
+repository-code: "https://github.com/public-policy-guides/jordan"
+keywords:
+  - tax
+  - social benefits
+  - legislation
+  - public policy
+  - Jordan
