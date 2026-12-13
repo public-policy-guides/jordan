@@ -65,7 +65,7 @@
     },
     "container-title": "الجريدة الرسمية",
     "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_25_%D9%84%D8%B3%D9%86%D8%A9_1964-1.pdf",
-    "note": "entrée en vigueur 1er avril 1964 (année brouillée) ; numéro 25 lu seulement dans la consolidée anglaise (istd-loi-34-2014-impot-revenu-en.pdf p. 43) ; numéro et date du JO non lus : « JO non vu » ; statut annonce ; fichier istd-loi-25-1964-ir-ar.pdf ; sha256 2d0dbc3978a284ef39c297ce2419d94ea5a86f7750be30d1057b0f9a402ce44f ; 696 131 o"
+    "note": "entrée en vigueur 1er avril 1964 (année brouillée) ; numéro 25 lu seulement dans la consolidée anglaise (istd-loi-34-2014-modifiee-38-2018-en.pdf p. 43, clé istd-income-tax-law-34-2014-consolidated-en ; vérifié le 2026-12-11) ; numéro et date du JO non lus : « JO non vu » ; statut annonce ; fichier istd-loi-25-1964-ir-ar.pdf ; sha256 2d0dbc3978a284ef39c297ce2419d94ea5a86f7750be30d1057b0f9a402ce44f ; 696 131 o"
   },
   {
     "id": "jo-income-tax-law-57-1985",
@@ -118,7 +118,7 @@
     "container-title": "الجريدة الرسمية",
     "page": "7390",
     "URL": "https://www.istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A_%D8%B1%D9%82%D9%85_34_%D9%84%D8%B3%D9%86%D8%A9_2014-0.pdf",
-    "note": "texte original scanné ; entrée en vigueur 1er janvier 2015 (art. 1) ; JO p. 7390 lu en image ; numéro et date du JO non lus : « JO non vu » ; chiffres arabes p. 13-14 à relire ; statut verifie ; fichier istd-loi-34-2014-originale-ar.pdf ; sha256 ba0e2ad4ea3d8ed0affd79b11cecbeb2c3e2b19d9219560772898b7858416a06 ; 4 592 688 o"
+    "note": "texte original scanné ; entrée en vigueur 1er janvier 2015 (art. 1) ; JO p. 7390 lu en image ; numéro et date du JO non lus : « JO non vu » ; art. 9 et 11 relus à l'image (JO p. 7402-7403, p. 13-14 du fichier) le 2026-12-11 ; statut verifie ; fichier istd-loi-34-2014-originale-ar.pdf ; sha256 ba0e2ad4ea3d8ed0affd79b11cecbeb2c3e2b19d9219560772898b7858416a06 ; 4 592 688 o"
   },
   {
     "id": "jo-income-tax-law-38-2018",
@@ -169,6 +169,22 @@
     },
     "URL": "https://www.istd.gov.jo/ebv4.0/root_storage/en/eb_list_page/income_tax_law_no_34_of_2014_amended_by_law_no_38_of_2018.pdf",
     "note": "traduction anglaise non officielle de l'ISTD, non datée (2018 : d'après l'intitulé du fichier ; à confirmer) ; art. 2 p. 1-3, art. 9 p. 11-12, art. 11 p. 13-14 ; cite la loi temporaire 34/1982 p. 43 ; fichier istd-loi-34-2014-modifiee-38-2018-en.pdf ; sha256 01cb1687f4c920d29dcf398676845128e55e334edc2b6ea771b063714851c40c ; 717 915 o"
+  },
+  {
+    "id": "istd-income-tax-law-34-2014-en",
+    "type": "legislation",
+    "title": "Income Tax Law, Act No. 34 of 2014 and the regulations and instructions issued thereunder",
+    "title-short": "Income Tax Law 34/2014, original text (English translation, ISTD, 2015)",
+    "authority": "Income and Sales Tax Department",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://www.istd.gov.jo/En/List/Laws",
+    "note": "traduction anglaise non officielle de l'ISTD du texte d'origine (avant la loi 38/2018) ; année 2015 lue sur la couverture ; art. 9 p. 16-17, art. 11 p. 17-18 (pages imprimées = pages du fichier) ; fichier istd-loi-34-2014-impot-revenu-en.pdf ; sha256 cff262966ea8c675a70a66f9a13d99e45c700b6145bbf7d17d0c7b8010804b5a ; 1 847 735 o ; URL = page de liste, lien direct non relevé ; JO non applicable"
   },
   {
     "id": "jo-budget-law-2009",

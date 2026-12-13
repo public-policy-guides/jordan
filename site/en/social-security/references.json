@@ -14,7 +14,23 @@
   },
   "container-title": "الجريدة الرسمية",
   "URL": "https://www.ssc.gov.jo/",
-  "note": "signée le 13/1/2014 (art. 107-108 lus, p. 96) ; numéro, date et page du JO non lus (JO non vu) : statut annonce ; version SSC de 2021 (intègre la loi 24/2019, pas la loi 11/2023) : ssc-loi-1-2014-ar.pdf, sha256 8ea6891a8936d156a43c83e067ffc80bae77b9e9c2308ff1dc259226f3f6b49c ; 1 097 903 o ; page https://www.ssc.gov.jo/"
+  "note": "signée le 13/1/2014 (lu dans la version SSC de 2021, p. 95 imprimée : clé ssc-ss-law-1-2014-consolidated-2021-ar) ; numéro, date et page du JO non lus (JO non vu) : statut annonce ; version SSC de 2021 (intègre la loi 24/2019, pas la loi 11/2023) : ssc-loi-1-2014-ar.pdf, sha256 8ea6891a8936d156a43c83e067ffc80bae77b9e9c2308ff1dc259226f3f6b49c ; 1 097 903 o ; page https://www.ssc.gov.jo/"
+ },
+ {
+  "id": "ssc-ss-law-1-2014-consolidated-2021-ar",
+  "type": "legislation",
+  "title": "قانون الضمان الاجتماعي: قانون رقم (1) لسنة 2014 وتعديلاته",
+  "title-short": "Social Security Law 1/2014, consolidated text to Law 24/2019 (SSC, 2021)",
+  "authority": "المؤسسة العامة للضمان الاجتماعي",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www.ssc.gov.jo/",
+  "note": "texte consolidé non officiel de la SSC (intègre la loi 24/2019, pas la loi 11/2023) ; année 2021 = métadonnées du PDF (créé le 28/3/2021), aucune date sur la couverture ; pages citées = pages imprimées (page du fichier moins 1) ; fichier ssc-loi-1-2014-ar.pdf, sha256 8ea6891a8936d156a43c83e067ffc80bae77b9e9c2308ff1dc259226f3f6b49c ; 1 097 903 o ; URL = page d'accueil, lien direct non relevé ; JO non applicable"
  },
  {
   "id": "ssc-ss-law-1-2014-consolidated-2023-ar",
@@ -66,7 +82,7 @@
    ]
   },
   "container-title": "الجريدة الرسمية",
-  "note": "JO p. 5554-5557 lues sur le PDF (en-tête « الجريدة الرسمية », p. 5554) ; n° 5599 du 1/10/2019 tiré d'une note du texte SSC 2021 : statut annonce, non vu au JO ; art. 2 (art. 4 د) et art. 64 ح ; sha256 10047a9d72117005311184c1ea3e97b1dcaa5c13f5bd3f589d256a5cbe5bdc17 ; 544 635 o ; URL du fichier non consignée"
+  "note": "JO p. 5554-5568 (art. 1-15) lues sur le PDF (en-tête « الجريدة الرسمية », p. 5554) ; n° 5599 du 1/10/2019 tiré d'une note du texte SSC 2021 : statut annonce, non vu au JO ; art. 2 (art. 4 د) et art. 64 ح ; sha256 10047a9d72117005311184c1ea3e97b1dcaa5c13f5bd3f589d256a5cbe5bdc17 ; 544 635 o ; URL du fichier non consignée"
  },
  {
   "id": "jo-ss-law-11-2023",

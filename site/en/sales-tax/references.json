@@ -388,5 +388,23 @@
     "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/1.pdf",
     "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2020-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2020-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/2.pdf",
     "title-short": "General Budget Law 2020"
+  },
+  {
+    "id": "istd-gst-schedules-2020-ar",
+    "type": "legislation",
+    "title": "جداول قانون الضريبة العامة على المبيعات رقم (6) لسنة 1994: الجدول رقم (2) والجدول رقم (3) وجداول السلع الخاضعة للضريبة بنسبة 2% و4% و5% و10%",
+    "title-short": "General Sales Tax Law 6/1994, schedules (ISTD, 2020)",
+    "authority": "دائرة ضريبة الدخل والمبيعات",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          1,
+          27
+        ]
+      ]
+    },
+    "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
+    "note": "titre forgé : le fichier n'a pas de page de titre (intitulés des tableaux) ; version non officielle de l'ISTD ; date 27-1-2020 imprimée p. 16 (et métadonnées du PDF) ; tableau 2 pp. 1-4, tableau 3 pp. 5-8 (biens) et 7-8 (services), 2 % pp. 9-10, 4 % pp. 11-13, 5 % p. 14, 10 % pp. 15-16 ; base légale des taux réduits non citée ; fichier istd-gst-tableaux-modifies-ar.pdf ; sha256 df6833c1b26ff3b463cb03bf58f69f6eadc478f8cb44dd44599e52be813be317 ; 1 241 158 o ; URL = page de liste, lien direct non relevé ; JO non applicable"
   }
 ]

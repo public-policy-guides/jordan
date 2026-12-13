@@ -53,7 +53,8 @@ etapes:
   - id: loi-2019
     periode: 2019 onwards
     nature: >
-      Law No. 24 of 2019 amends art. 4, 45, 55, 64 and 66. It exempts young workers (28 or under)
+      Law No. 24 of 2019 amends art. 4, 42, 45, 52, 64, 66, 71, 72, 76, 77, 78, 90 and 92 and adds an
+      art. 85 bis (art. 2 to 15). It exempts young workers (28 or under)
       in firms of 25 employees or fewer from old-age insurance for at most five years, the employer
       paying 1 per cent for disability and death, and raises the conditions of early retirement for
       new entrants: 55 years and 252 months for men, 52 years and 228 months for women.
@@ -61,8 +62,8 @@ etapes:
     statut: verifie
     textes:
       - titre: Law No. 24 of 2019 amending the Social Security Law
-        article: art. 2 (art. 4 d), art. 64 (h)
-        jo: Official Gazette, p. 5554-5557
+        article: art. 2 (art. 4 d), art. 6 (art. 64 h)
+        jo: Official Gazette, p. 5554-5568
 
   # Texte lu le 2026-12-07 dans la reproduction du centre Adaleh (adaleh.info, Art.aspx?Typ=2&Id=1382 ;
   # sources-mena corpus/jordanie/adaleh-ssc-loi-11-2023-ar.html), pas dans le JO lui-même.

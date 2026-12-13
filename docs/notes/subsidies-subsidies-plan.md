@@ -17,7 +17,7 @@ textes arrivent et que le chapitre dépasse ~25 000 mots, deux chapitres : denr�
   programme du pain 2018-2020 (phase 3 par le NAF comprise), électricité et eau hors budget.
 - **Cash-transfers** garde la loi du NAF, Takaful, l'UCT et l'aide récurrente. Il reçoit une phrase et
   un lien vers `sec-sub-cash-compensation` (sa phrase actuelle « separate chapter » suffit, lien à ajouter).
-- **Sales-tax** garde le taux zéro du pain et la taxe spéciale sur les produits pétroliers. Ici, une
+- **Sales-tax** garde l'exonération du pain (tableau 3) et la taxe spéciale sur les produits pétroliers. Ici, une
   phrase et un lien.
 - **Framework** (`sec-fw-subsidies`) : voir le registre de destination.
 

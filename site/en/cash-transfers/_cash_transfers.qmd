@@ -1,3 +1,9 @@
+---
+# Lois de budget 2018-2024 : citées en forme abrégée dans le texte, gardées dans la bibliographie.
+nocite: |
+  @jo-budget-law-2018, @jo-budget-law-2019, @jo-budget-law-2020, @jo-budget-law-2021, @jo-budget-law-2022, @jo-budget-law-2023, @jo-budget-law-2024
+---
+
 # Cash transfers {#sec-cash-transfers}
 
 This chapter covers the cash transfers that the [National Aid Fund](#g-national-aid-fund) pays to poor households. The National Aid Fund Law No. 36 of 1986 creates the Fund, financed mainly by appropriations of the budget law [@jo-naf-law-36-1986, art. 6], and leaves its board of directors to set by instructions the categories entitled to aid, their conditions and the amount or nature of the aid [@jo-naf-law-36-1986, art. 8].
@@ -16,9 +22,9 @@ The Fund pays monthly transfers to households without sufficient income: its [mo
 : The founding law and the main steps of the cash transfers, 1986-2026 {#tbl-ct-breaks}
 
 - **The Fund sets its aid by instructions, not by law.** The law of 1986 fixes no amount; every scale of this chapter comes from instructions of the board [@naf-instructions-uct-2022; @naf-instructions-financial-aid-2023; @naf-instructions-special-cases-2026].
-- **Two programmes pay each month.** At the end of 2022, the monthly financial aid reaches 99,049 households and the Unified Cash Transfer, formerly Takaful-1, 120,266 households; the Unified Cash Transfer reaches 194,137 households in May 2025.
-- **In dinars of 2025, the monthly financial aid of 2022 is below that of 2017**: 8.3 million JD a month against 9.0 million, with the GDP deflator (@fig-ct-monthly-aid); the consumer price index gives the same direction.
-- **The emergency transfers of the Covid-19 crisis were temporary.** Takaful-2 (2020) and Takaful-3 (2021) closed in December 2021.
+- **Two programmes pay each month.** At the end of 2022, the monthly financial aid reaches 99,049 households [@naf-annual-report-2022, p. 17] and the Unified Cash Transfer, formerly Takaful-1, 120,266 households [@naf-annual-report-2022, p. 22]; the Unified Cash Transfer reaches more than 194,137 households in May 2025 [@wb-aide-memoire-p173974-2025, p. 3].
+- **In dinars of 2025, the monthly financial aid of 2022 is below that of 2017**: 8.3 million JD a month against 9.0 million, with the GDP deflator (@fig-ct-monthly-aid), calculated from the reports of the Fund [@naf-annual-report-2017, pp. 17 and 19; @naf-annual-report-2022, p. 17] and the national accounts [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025]; the consumer price index gives the same direction.
+- **The emergency transfers of the Covid-19 crisis were temporary.** Takaful-2 (2020) and Takaful-3 (2021) closed in December 2021 [@wb-aide-memoire-p173974-2025, p. 2].
 
 The budget of the Fund is 259.2 million JD in 2024, the actual figure of chapter 2802 of the budget law, and about 284 million JD a year in the budget laws for 2025 to 2028 (@tbl-ct-cost).
 
@@ -209,7 +215,7 @@ Source: [@naf-instructions-special-cases-2026, art. 17, p. 1366] (Official Gazet
 
 ## What the Fund costs {#sec-ct-cost}
 
-**The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures (@tbl-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
+**The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures [@jo-budget-law-2017; @jo-budget-law-2026, table 6, and the intervening laws] (@tbl-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
 
 {{< include _gen/ct-cost-rendement.md >}}
 

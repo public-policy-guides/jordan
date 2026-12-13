@@ -73,7 +73,7 @@ Calcul à partir du tableau p. 40 (mon calcul, non écrit tel quel dans le rappo
 - Le sort du programme après 2020 : intégration au NAF ou suppression. Les tableaux budgétaires 2021-2026 ne répondent pas ; il faut la loi de budget et les rapports du NAF 2021-2024. Le rapport NAF 2021 est dans le corpus mais ne contient pas « دعم الخبز » dans l'index.
 - Les textes de fixation du prix du pain et de la farine (ministère de l'Industrie, du Commerce et de l'Approvisionnement, MITS) : pistes de mémoire, non vérifiées : loi sur l'industrie et le commerce 18/1998 ; loi de défense 13/1992. À vérifier à la source avant tout usage.
 
-**GST, pain (verifie).** Le pain (position 1905, hors « pain croustillant » et pain d'épices) figure au Schedule 2 de la loi 6/1994, qui regroupe les biens soumis au taux zéro. Source : `istd-gst-tableaux-modifies-ar.pdf`, p. 5. Le numéro d'ordre exact de la ligne n'est pas lisible.
+**GST, pain (verifie).** Le pain (position 1905, hors « pain croustillant » et pain d'épices) figure au tableau 3 de la loi 6/1994 (biens exonérés, « جدول رقم (3) الخاص بالسلع والخدمات المعفاة من الضريبة »), n° 14 (corrigé le 2026-12-11 à l'image : la note disait « Schedule 2, taux zéro » à tort). Source : `istd-gst-tableaux-modifies-ar.pdf`, p. 5 (clé istd-gst-schedules-2020-ar).
 
 ## 2. Carburants
 
