@@ -32,7 +32,7 @@
       </else>
     </choose>
   </macro>
-  <citation disambiguate-add-year-suffix="false" disambiguate-add-names="false">
+  <citation disambiguate-add-year-suffix="true" disambiguate-add-names="false">
     <layout prefix="(" suffix=")" delimiter="&#160;; ">
       <group delimiter=", ">
         <text macro="designation"/>
