@@ -24,7 +24,7 @@ Je ne les additionne jamais entre familles.
 
 ## 1. Corpus local utilisé et vérifié
 
-| Fichier (`../sources-mena/corpus/jordanie/`) | Contenu utile | Famille |
+| Fichier (`../../sources-mena/corpus/jordanie/`) | Contenu utile | Famille |
 |---|---|---|
 | `gbd-loi-budget-2009-articles-ar.pdf` (images du Journal officiel, pages 6530 et suivantes) | Loi n° 1 de 2009, budget FY2009 ; art. 12 sur le programme « شبكة الأمان الاجتماعي ودعم السلع » | budgétaire |
 | `gbd-loi-budget-{2009…2026}-tableaux-ar.pdf` | Tableau 6 (récapitulatif) et classification économique par article (groupe 25) | budgétaire |

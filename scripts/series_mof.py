@@ -24,7 +24,7 @@ Controls (tolerance: the rounding of the publication, 0.05 per printed value inv
   article 253), when its snapshot exists.
 A failed control is printed and the script exits with code 1.
 
-Usage: ``uv run python scripts/series_mof.py [--corpus ../sources-mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_mof.py [--corpus ../../sources-mena/corpus/jordanie]``
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = RACINE.parent / "sources-mena" / "corpus" / "jordanie"
+CORPUS = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie"
 SORTIE = RACINE / "data" / "seriescache"
 BULLETIN = "mof-bulletin-mensuel-2026-10-ar.pdf"
 SERIE = "mof-subv-produits-mensuel"

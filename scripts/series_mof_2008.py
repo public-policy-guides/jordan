@@ -20,7 +20,7 @@ Controls (tolerance: the rounding of the publication, 0.05 per printed value inv
 - the year header reads 2008, 2007, 2006, 2005, 2004, 2003 after « Budget ».
 A failed control is printed and the script exits with code 1.
 
-Usage: ``uv run python scripts/series_mof_2008.py [--corpus ../sources-mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_mof_2008.py [--corpus ../../sources-mena/corpus/jordanie]``
 """
 from __future__ import annotations
 

@@ -1,7 +1,7 @@
 # Note documentaire — sécurité sociale (SSC, Jordanie)
 
 Établie le 2026-12-06 par l'agent `sources-jordanie` (haiku), en lecture seule sur
-`../sources-mena/corpus/jordanie/ssc-*.pdf`. Pages = pages du PDF. Quand l'OCR et l'image
+`../../sources-mena/corpus/jordanie/ssc-*.pdf`. Pages = pages du PDF. Quand l'OCR et l'image
 divergent, l'image est retenue.
 
 ## 1. Lignée

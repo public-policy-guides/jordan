@@ -8,7 +8,7 @@ donc faible, mais vérifié).
 
 ## 1. #tbl-sub-mof-2003-2008 — Bulletin du ministère des Finances, décembre 2008, tableau 4, p. 18
 
-Fichier : `../sources-mena/corpus/jordanie/mof-bulletin-mensuel-2008-12-en.pdf`. Table repérée par
+Fichier : `../../sources-mena/corpus/jordanie/mof-bulletin-mensuel-2008-12-en.pdf`. Table repérée par
 son titre « TABLE (4): BUDGETARY CENTRAL GOVERNMENT EXPENDITURES » sur la page 18 du fichier PDF
 (`pdftoppm -f 18 -l 18`), rendue en image à 200 dpi.
 
@@ -84,7 +84,7 @@ l'estimation) + 8 pages citées, toutes conformes. Aucun écart chiffré. Une nu
 
 ## 3. #tbl-sub-imf — FMI, Country Report 13/130, tableau 2a
 
-PDF non présent localement (recherché dans `../sources-mena/corpus/jordanie` et par
+PDF non présent localement (recherché dans `../../sources-mena/corpus/jordanie` et par
 `find ~ -iname` sur plusieurs motifs : aucun résultat). Téléchargé directement depuis
 `https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf` (1 tentative web, réussie) pour la
 seule durée de cette vérification ; **non conservé dans le dépôt** (conformément à l'invariant

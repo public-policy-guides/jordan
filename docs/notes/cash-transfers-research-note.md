@@ -1,6 +1,6 @@
 # Note documentaire — transferts monétaires et subventions (Jordanie)
 
-Établie le 2026-12-06 (agent `sources-jordanie` et relecture), corpus `../sources-mena/corpus/jordanie/`.
+Établie le 2026-12-06 (agent `sources-jordanie` et relecture), corpus `../../sources-mena/corpus/jordanie/`.
 Montants en dinars jordaniens (JD) courants.
 
 ## 1. Fonds national d'aide (NAF, صندوق المعونة الوطنية)

@@ -2,12 +2,12 @@
 # Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md. Ne jamais éditer les fichiers
 # générés (.pi/agents/<hérité>.md, .claude/agents/, opencode.json).
 [agents]
-socles = ["../socle-socio-fiscal"]
+socles = ["../../socle-socio-fiscal"]
 # Pas de modèle OpenFisca de la Jordanie.
 ecartes = ["modeliste", "analyste-openfisca"]
 
 [session]
-voisins = ["../sources-mena", "../socle-socio-fiscal", "../reperes-socio-fiscaux-tunisie"]
+voisins = ["../../sources-mena", "../../socle-socio-fiscal", "../tunisia"]
 relais = "docs/notes/backlog-*.md"
 nb_relais = 3
 nb_fichiers = 10
@@ -19,7 +19,7 @@ langue = "en"
 # Index du corpus (sources-mena) pour `socle-besoins` et le contrôle « besoins » de
 # socle-verifier-tout (non bloquant ; sauté si l'index est absent).
 [besoins]
-index = "../sources-mena/corpus/index.db"
+index = "../../sources-mena/corpus/index.db"
 pays = "jordanie"
 
 # Contrôles éditoriaux bloquants depuis le 2026-12-10 (0 écart : références, jargon, modèle,

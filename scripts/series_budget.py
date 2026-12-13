@@ -57,7 +57,7 @@ Before the law of 2017 the table « ... للنفقات العامة المقدر
 Break: the actual of 2018 (law of 2020) excludes the 29 public units moved into the general
 budget in 2019 (note of the law of 2020): the series are not linked across 2018-2019.
 
-Usage: ``uv run python scripts/series_budget.py [--corpus ../sources-mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_budget.py [--corpus ../../sources-mena/corpus/jordanie]``
 """
 from __future__ import annotations
 
@@ -70,7 +70,7 @@ import unicodedata
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = RACINE.parent / "sources-mena" / "corpus" / "jordanie"
+CORPUS = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie"
 SORTIE = RACINE / "data" / "seriescache"
 LOIS = set(range(2009, 2027))
 # Main tables of the law: 2.pdf on the GBD site, except 2010-2013 and 2015 where 2.pdf holds the

@@ -12,7 +12,7 @@ import pytest
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
-CORPUS = RACINE.parent / "sources-mena" / "corpus" / "jordanie"
+CORPUS = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie"
 sys.path.insert(0, str(RACINE / "scripts"))
 
 SCRIPTS = {

@@ -1,6 +1,6 @@
 # Pistes « non suivies » du chapitre Price subsidies — lecture du corpus local (2026-12-11)
 
-Périmètre : corpus `../sources-mena/corpus/jordanie/` uniquement (sites .gov.jo injoignables, web coupé).
+Périmètre : corpus `../../sources-mena/corpus/jordanie/` uniquement (sites .gov.jo injoignables, web coupé).
 Méthode : couche texte (`pdftotext`, normalisation NFKC des formes de présentation arabes) pour localiser, puis
 **relecture à l'image** (`pdftoppm -r 80–170` + lecture) pour toute valeur citée. « Page PDF » = rang dans le PDF
 (la pagination imprimée est donnée entre parenthèses quand elle diffère).

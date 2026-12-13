@@ -13,7 +13,7 @@ from pathlib import Path
 import openpyxl
 
 RACINE = Path(__file__).resolve().parent.parent
-CLASSEUR = RACINE.parent / "sources-mena" / "corpus" / "jordanie" / "cbj-bulletin-statistique-annuel-en-ar.xlsx"
+CLASSEUR = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie" / "cbj-bulletin-statistique-annuel-en-ar.xlsx"
 SORTIE = RACINE / "data" / "seriescache"
 DIAG = RACINE / "data" / "diagnostics"
 SOURCE = "CBJ annual statistical bulletin, table 17"

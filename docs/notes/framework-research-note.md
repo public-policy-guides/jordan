@@ -1,7 +1,7 @@
 # Note documentaire — cadre (Jordanie)
 
 Établie le 2026-12-06 (agent `sources-jordanie`, chiffres contrôlés sur le PDF), corpus
-`../sources-mena/corpus/jordanie/`. Source principale : Department of Statistics, *Statistical
+`../../sources-mena/corpus/jordanie/`. Source principale : Department of Statistics, *Statistical
 Yearbook of Jordan 2025* (dos-annuaire-statistique-2025-en.pdf). Statut : verifie sauf mention.
 
 ## Population (fin d'année, tableau 2.1, p.22)
