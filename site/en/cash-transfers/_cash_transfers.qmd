@@ -47,7 +47,7 @@ The National Aid Fund Law of 1986 is the text on which the transfers rest. It cr
 
 ## The programmes and the households covered {#sec-ct-programmes}
 
-Three programmes, all paid through the Fund, appear in @tbl-ct-programmes. Takaful-2 and Takaful-3 are temporary emergency transfers; the Unified Cash Transfer is the name taken in 2022 by Takaful-1, the complementary support programme that the Fund created in its expansion of 2019 to 2021.
+Three programmes, all paid through the Fund, appear in @tbl-ct-programmes. Takaful-2 and Takaful-3 are temporary emergency transfers; the Unified Cash Transfer is the name taken in 2022 by Takaful-1, the complementary support programme that the Fund created in its expansion of 2019 to 2021. A World Bank aide-mémoire of 2025 says that the Government “rebranded Takaful as the UCT in 2024”, while the same page counts beneficiaries of the Unified Cash Transfer in 2022 [@wb-aide-memoire-p173974-2025, p. 3]; the amended instructions No. 3 of April 2022 already bear the name in their title [@naf-instructions-uct-2022].
 
 | Programme | Period | Households covered |
 |---|---|---|
