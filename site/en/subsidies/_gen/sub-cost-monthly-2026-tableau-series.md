@@ -24,5 +24,5 @@ Monthly columns of table 29 of the bulletin for October 2026 (thirteen months, f
 
 Sources:
 
-- Ministry of Finance, General Government Finance Bulletin, October 2026, table 29, line « Goods Subsidies, of which: » (« اعانات دعم السلع »), PDF p. 41 (double printed page 36-37), monthly columns (years 2025-09, 2025-10, 2025-11, 2025-12, 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09)
+- [@mof-ggf-bulletin-2026-10, table 29, pp. 36-37] (years 2025-09, 2025-10, 2025-11, 2025-12, 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09)
 

@@ -16,7 +16,5 @@ Actual for 2003, 2006 and 2007; preliminary actual for 2004 and 2005. According 
 
 Sources:
 
-- Ministry of Finance, General Government Finance Bulletin, December 2008, table 4 « Budgetary central government expenditures », line « Goods Subsidies » (« اعانات دعم السلع »), p. 16 of the printed bulletin (PDF p. 18), annual columns (2003-2007) (years 2003-2007)
-- Ministry of Finance, General Government Finance Bulletin, December 2008, table 4 « Budgetary central government expenditures », line « Foods Subsidies » (« دعم المواد التموينية »), p. 16 of the printed bulletin (PDF p. 18), annual columns (2003-2007) (years 2003-2007)
-- Ministry of Finance, General Government Finance Bulletin, December 2008, table 4 « Budgetary central government expenditures », line « Oil Subsidies » (« دعم المحروقات »), p. 16 of the printed bulletin (PDF p. 18), annual columns (2003-2007) (years 2003-2007)
+- [@mof-ggf-bulletin-2008-12, table 4, p. 16] (years 2003-2007)
 

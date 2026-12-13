@@ -145,7 +145,7 @@ On 1 January 2026, the subsidy on goods is article 253 of the budget law for 202
 
 No current figure gives the population covered by the subsidies. The last measured figure concerns the bread support programme: in 2020 its third phase reached 1,096,821 households and 4,369,469 persons [@naf-annual-report-2020, pp. 38-39 of the printed report].
 
-<!-- TODO (socle) bloc etat_du_droit (date 2026-01-01, groupes food/fuel/electricity) : non posé, etapes_en_vigueur cumule les étapes closes (2021-2023, transfert 2012-2014) faute de fin de période -->
+<!-- TODO (architecte) bloc etat_du_droit (2026-01-01) : non posé ; le socle lit désormais fin (food-2020, food-2021 closes), mais fuel-2012 (transfert 2012-2014 dans apres) et food-2018 (estimations 2018 dans apres) décrivent un événement, non un état : le tableau dirait le transfert en vigueur en 2026 -->
 
 <!-- TODO (documentaliste) mécanisme de prix des carburants en vigueur en 2026 et prix de la bouteille de GPL -->
 

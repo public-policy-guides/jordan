@@ -169,6 +169,7 @@
 - id: mof-subv-produits-mensuel
   titre: "Goods subsidies paid by month, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletin"
   unite: millions de JD courants
+  cle: "mof-ggf-bulletin-2026-10, table 29, pp. 36-37"
   frequence: M
   sources:
     - nom: "Ministry of Finance, General Government Finance Bulletin, October 2026, table 29 « General expenditures of central government / general budget », line « Goods Subsidies, of which: »"
@@ -181,6 +182,7 @@
 - id: mof-subv-produits-2003-2007
   titre: "Goods subsidies, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletin, 2003-2007"
   unite: millions de JD courants
+  cle: "mof-ggf-bulletin-2008-12, table 4, p. 16"
   frequence: A
   sources:
     - nom: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4 « Budgetary central government expenditures », line « Goods Subsidies »"
@@ -191,6 +193,7 @@
 - id: mof-subv-denrees-2003-2007
   titre: "Foodstuffs subsidies, Foods Subsidies (دعم المواد التموينية), Ministry of Finance bulletin, 2003-2007"
   unite: millions de JD courants
+  cle: "mof-ggf-bulletin-2008-12, table 4, p. 16"
   frequence: A
   sources:
     - nom: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4, line « Foods Subsidies »"
@@ -200,6 +203,7 @@
 - id: mof-subv-petrole-2003-2007
   titre: "Oil subsidies, Oil Subsidies (دعم المحروقات), Ministry of Finance bulletin, 2003-2007"
   unite: millions de JD courants
+  cle: "mof-ggf-bulletin-2008-12, table 4, p. 16"
   frequence: A
   sources:
     - nom: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4, line « Oil Subsidies »"

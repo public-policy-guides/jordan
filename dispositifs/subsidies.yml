@@ -94,6 +94,9 @@ etapes:
     date_effet: "2020"
     portee: etape
     rupture_de: food-2018
+    # fin : paiements comptés dans le rapport du NAF pour 2020 ; le rapport 2021 ne mentionne plus
+    # le programme du pain (silence, pas un texte de clôture : à confirmer par un texte).
+    fin: "2020-12-31"
     nature: >
       The government decides the third phase of the bread support programme through the National
       Aid Fund (registration opened at the start of 2020, targeting system of the Fund, unified
@@ -111,6 +114,8 @@ etapes:
     regime: food
     periode: 2021-2023
     date_effet: "2021"
+    # fin : la loi de budget 2024 rebaptise l'article 253 (« دعم السلع الغذائية الاستراتيجية », food-2024).
+    fin: "2023-12-31"
     portee: ajustement
     nature: >
       Article 253 is headed « دعم القمح والأعلاف » (wheat and fodder subsidy) in the budget laws
