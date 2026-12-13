@@ -632,5 +632,24 @@
   },
   "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
   "note": "texte consolidé non officiel (ISTD) ; liste les modifications jusqu'à la loi 26/2012 ; fichier istd-gst-loi-6-1994-modifiee-2022-ar.pdf ; sha256 9b62971a74c90dbb63544e7700690aa4ed07d8705fc4a52fff7acd8578b8317a ; 1 199 142 o ; URL = page de liste, lien direct du PDF non relevé ; JO non applicable"
+ },
+ {
+  "id": "naf-annual-report-2021",
+  "type": "report",
+  "title": "التقرير السنوي 2021 — صندوق المعونة الوطنية",
+  "title-short": "NAF annual report 2021",
+  "author": [
+   {
+    "literal": "صندوق المعونة الوطنية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "note": "naf-rapport-annuel-2021-ar.pdf ; 26 p. ; sha256 b90eab7f7aac431d3be952ca2301beb7d4741db9ab92af05698ad4d8cda2e122 ; 6 129 416 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive, URL d'origine non relevée au registre"
  }
 ]

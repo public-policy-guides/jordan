@@ -184,7 +184,9 @@ The annual report of the National Aid Fund for 2020 describes the third phase of
 
 Source: [@naf-annual-report-2020, table « توزيع المستفيدين من دعم الخبز حسب الشرائح », p. 38 of the printed report, p. 40 of the PDF file]; group names are our translation. Values transcribed from the report for this table; the groups add up to the printed total. The amount column is headed « المبلغ المصروف/د » (amount paid, JD); the period it covers is not stated.
 
-<!-- TODO (documentaliste) période couverte par les 102,2 M JD ; graphiques sexe et mode de paiement (NAF 2020, p. 41 du PDF : 85 / 15 %, banque 56 % / portefeuille 44 % selon docs/notes/subsidies-pistes-corpus-2026-12-11.md, non relus) -->
+Two charts on the next page of the report split the beneficiaries by sex, 85 % men and 15 % women, and by means of payment, 56 % to a bank account and 44 % to an electronic wallet; the report does not say whether households or heads of household are counted [@naf-annual-report-2020, p. 39 of the printed report]. The report of the Fund for 2021 no longer mentions the programme, and states neither its end nor a later phase [@naf-annual-report-2021].
+
+<!-- TODO (documentaliste) période couverte par les 102,2 M JD (non indiquée par NAF 2020 ; NAF 2019 absent du corpus) ; graphiques relus à l'image le 2026-12-14 (docs/notes/subsidies-pistes-corpus-2026-12-14.md) -->
 
 <!-- TODO (documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2 -->
 
@@ -198,7 +200,7 @@ The public accounts show the weight of the two utilities. The medium-term fiscal
 
 <!-- TODO (documentaliste) recettes totales négatives de NEPCO, tableau 53 du bulletin MoF d'octobre 2026 (−101,5 en 2022 … −125,2 en 2025 ; « autres recettes » −126,3) : à publier seulement si la lecture « résultat net » est confirmée -->
 
-Water is subsidised through the budget in another way: the budget finances projects of the Water Authority of Jordan as capital expenditure. No tariff of water, and no implicit subsidy on its price, is documented in the sources of this chapter.
+Water is subsidised through the budget in another way. Among the programmes of the Ministry of Water and Irrigation (chapter 2301), the general budget carries one headed « دعم مشاريع سلطة المياه » (support to the projects of the Water Authority), programme 4115. Its actual spending was 43.1 million JD in 2014 and 41.8 million in 2015, then 9.1 million in 2016 [@mof-half-year-report-2018, p. 24 of the PDF file]; from 2022 to 2025 it ranged between 4.2 and 13.7 million JD a year, while the estimate for 2026 is 7.6 million [@mof-half-year-report-2026, p. 19 of the PDF file]. The heading does not say whether these are current or capital transfers. No tariff of water, and no implicit subsidy on its price, is documented in the sources of this chapter.
 
 {{< include _gen/sub-electricity-water-registre.md >}}
 
