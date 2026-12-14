@@ -1,6 +1,6 @@
 ---
-title: Jordan Tax-Benefit Guide
-subtitle: Taxation and social protection, from the law
+title: Public Policy Guide — Jordan
+subtitle: History, texts, data and analysis of public policy
 format:
   html:
     include-in-header: _socle_accueil.html
@@ -23,10 +23,6 @@ The aggregates against which the other volumes are read: population, national ac
 - [Framework](./framework/)
 
   Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express amounts in dinars of 2025.
-
-### Production account {.compte-vide}
-
-[forthcoming]{.a-venir}
 
 ### III. Generation and allocation of primary income {#partie-2}
 
@@ -59,25 +55,5 @@ Current taxes on income and social contributions: what households and firms pay,
 - [Cash transfers](./cash-transfers/)
 
   The cash transfers of the National Aid Fund: the law of 1986, the emergency transfers of 2020-2021, the Unified Cash Transfer, the households covered and the budget of the Fund.
-
-### Redistribution of income in kind account {.compte-vide}
-
-[forthcoming]{.a-venir}
-
-### Use of income account {.compte-vide}
-
-[forthcoming]{.a-venir}
-
-### Accumulation accounts (capital and financial) {.compte-vide}
-
-[forthcoming]{.a-venir}
-
-### Rest of the world account {.compte-vide}
-
-[forthcoming]{.a-venir}
-
-### Overview {.compte-vide}
-
-[forthcoming]{.a-venir}
 
 :::

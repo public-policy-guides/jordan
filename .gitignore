@@ -23,9 +23,7 @@ site/_fig/
 site/.figcache/
 
 # script des infobulles injecté par socle-assembler
-**/_socle_infobulles.html
-**/_socle_fil.html
-**/_socle_accueil.html
+**/_socle_*
 
 # artefacts à la racine de site/ (régénérés ; les volumes ont les leurs)
 /site/_glossaire.qmd

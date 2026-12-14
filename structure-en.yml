@@ -1,31 +1,20 @@
 # Manifeste multi-book (schéma socle.structure) — Jordanie, édition anglaise.
 # Engendre les _quarto.yml des volumes + l'accueil :
 #   uv run socle-structurer --manifeste structure-en.yml --racine site
-# Plan : séquence des comptes nationaux (gabarit du socle) ; les comptes sans volume sont
-# annoncés « forthcoming ». Libellés de navigation du socle (français par défaut) surchargés ici.
+# Plan : séquence des comptes nationaux (gabarit du socle) ; les comptes sans volume sont masqués.
 site:
-  titre: Jordan Tax-Benefit Guide
-  sous_titre: Taxation and social protection, from the law
+  titre: Public Policy Guide — Jordan
+  sous_titre: History, texts, data and analysis of public policy
   auteur: Mahdi Ben Jelloul
   langue: en
   langues:
   - en
   langue_defaut: en
-  csl: precis-en.csl  # style anglais du socle (assets/csl/precis-en.csl), copié dans chaque volume
-  theme:
-  - cosmo
-  crossref:
-    fig: Figure
-    tbl: Table
-  pied_de_page: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)'
+  # CSL, thème, renvois, libellés, licence et portail : défauts anglais du socle (socle.langues_site)
+  couleur_principale: '#1b6b4f'
   libelle_accueil: Home
-  titre_parties: Parts
-  titre_pages: Other pages
-  libelle_vues: Views
-  libelle_a_venir: forthcoming
-  mention_autre_edition: ({langue})
   gabarit_parties: sequence-comptes
-  comptes_vides: a_venir
+  comptes_vides: masquer
   # Annexe glossaire engendrée depuis glossaire.yml (socle.glossaire), notions ancrées par volume.
   glossaire: ../glossaire.yml
   glossaire_annexe: par_volume

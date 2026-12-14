@@ -7,7 +7,8 @@ book:
   title: General sales tax
   author: Mahdi Ben Jelloul
   page-footer:
-    center: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)'
+    center: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+      · [All countries](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
   - _sales_tax.qmd
@@ -15,11 +16,12 @@ book:
   - _glossaire.qmd
 bibliography:
 - references.json
-csl: precis-en.csl
+csl: _socle_guide-en.csl
 format:
   html:
     theme:
     - cosmo
+    - _socle_theme.scss
     include-after-body:
     - _socle_infobulles.html
     include-before-body:
