@@ -82,10 +82,15 @@ etapes:
       citation: شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه
       texte: General budget law for 2018, rubric of article 255
     avant: "article 253: 177.5 million JD (2017 budget)"
-    apres: "article 253: 20 million JD; article 255: 171 million JD (2018 estimates)"
+    apres: >-
+      cash support to those entitled paid from a budget article separate from the subsidy on
+      goods (article 253): article 255 in the law for 2018, then article 256 « شبكة الأمان
+      الاجتماعي ودعم السلع » from 2019; its budget line after 2020 not recorded
     textes:
       - titre: General budget law for 2018, economic classification of expenditure
         article: art. 253 and 255
+      - titre: General budget laws for 2020 to 2022, economic classification of expenditure
+        article: art. 256
       - titre: Government decision on bread (text not seen; reference forthcoming)
 
   - id: food-2020
@@ -135,6 +140,9 @@ etapes:
       budget law 2024, then « دعم السلع » (subsidy on goods) in the laws 2025 and 2026: actual
       157.0 million JD in 2023 and 217.6 million JD in 2024; 251 million JD estimated for 2026.
       Content of the line not recorded.
+    apres: >-
+      article 253 headed « دعم السلع » (subsidy on goods) in the budget law 2026, 251 million JD
+      estimated for 2026; content of the line not recorded
     statut: verifie
     textes:
       - titre: General budget laws for 2024 to 2026, economic classification of expenditure
@@ -188,9 +196,7 @@ etapes:
     portee: rupture
     nature: >
       The general fuel subsidy is removed on 14 November 2012: all products return to cost
-      recovery except liquefied petroleum gas, which keeps a small subsidy; a cash transfer
-      compensates families with an annual income below 10,000 JD. The budget carries a fuel
-      compensation line from 2012.
+      recovery except liquefied petroleum gas, which keeps a small subsidy.
     statut: annonce
     ce_que_cherche:
       citation: تقديم الدعم لمستحقيه من المواطنين بدلاً من تقديم الدعم للسلع
@@ -199,10 +205,35 @@ etapes:
       Stand-By Arrangement with the IMF approved on 3 August 2012; failed attempt to raise fuel
       prices in September 2012 (IMF).
     avant: "fuel prices frozen since January 2011"
-    apres: "prices at cost recovery except LPG; cash transfer to families below 10,000 JD a year"
+    apres: >-
+      fuel prices at cost recovery, except liquefied petroleum gas (a small subsidy kept in
+      2012; its level after 2012 not recorded)
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: Budget speech for 2013
+        article: p. 11
+      - titre: IMF, Country Report 13/130
+        article: Box 2; MEFP ¶ 8-9
+
+  - id: fuel-2012-transfer
+    regime: fuel
+    periode: November 2012 - 2014
+    date_effet: "2012-11-14"
+    # fin : ligne « تعويض دعم المحروقات » réalisée 176,6 M JD en 2014, nulle dès 2015 (loi de budget
+    # 2016, tableau 6) ; silence budgétaire, pas un texte de clôture (texte de fin non vu).
+    fin: "2014-12-31"
+    portee: etape
+    rupture_de: fuel-2012
+    nature: >
+      A cash transfer compensates families with an annual income below 10,000 JD. The budget
+      carries it on the fuel compensation line from 2012; the line is zero from 2015 (actual
+      176.6 million JD in 2014). The text ending the transfer is not seen.
+    statut: annonce
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: General budget law for 2014, table 6
+        article: line « تعويض دعم المحروقات »
+      - titre: General budget law for 2016, table 6
         article: line « تعويض دعم المحروقات »
       - titre: IMF, Country Report 13/130
         article: Box 2; MEFP ¶ 8-9
@@ -214,25 +245,14 @@ etapes:
     portee: etape
     rupture_de: fuel-2012
     nature: The monthly fuel price adjustment suspended in early 2011 resumes on 1 January 2013.
+    apres: >-
+      monthly adjustment of fuel prices (last regime documented, by the IMF in 2013; its
+      application in 2026 not verified)
     statut: annonce
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF, Country Report 13/130
         article: ¶ 9
-
-  - id: fuel-2015
-    regime: fuel
-    periode: "2015"
-    date_effet: "2015"
-    portee: etape
-    rupture_de: fuel-2012
-    nature: >
-      The fuel compensation line of the budget is zero from 2015 (actual 176.6 million JD in
-      2014). The text ending the transfer is not seen.
-    statut: verifie
-    textes:
-      - titre: General budget law for 2016, table 6
-        article: line « تعويض دعم المحروقات »
 
   # --- Électricité (hors budget général) -----------------------------------------------------
   - id: electricity-2015

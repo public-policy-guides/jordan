@@ -282,8 +282,16 @@ sections:
         Population covered: no current figure. The last measured is the bread programme of 2020
         (1,096,821 households, 4,369,469 persons); give it with its date, without per-person
         quotient.
+    blocs:
+      - type: etat_du_droit
+        id: in-force-food
+        regime: food
+        legende: "Foodstuffs and bread: budget rules in force on 1 January 2026, by the step that set them"
+      - type: etat_du_droit
+        id: in-force-fuel
+        regime: fuel
+        legende: "Fuels: pricing rules in force on 1 January 2026, as last documented"
     todo:
-      - "(architecte) bloc etat_du_droit (2026-01-01) : non posé ; le socle lit désormais fin (food-2020, food-2021 closes), mais fuel-2012 (transfert 2012-2014 dans apres) et food-2018 (estimations 2018 dans apres) décrivent un événement, non un état : le tableau dirait le transfert en vigueur en 2026"
       - "(documentaliste) mécanisme de prix des carburants en vigueur en 2026 et prix de la bouteille de GPL"
 
   - id: cash-compensation

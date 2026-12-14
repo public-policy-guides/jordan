@@ -119,11 +119,11 @@ The reform came within an arrangement with the IMF. On 3 August 2012 the IMF's E
 
 On [14 November 2012]{.insecable}, the IMF writes, “the authorities removed the general fuel subsidy” ([November 2012](#r-fuel-2012)). Before, fuel prices were frozen at their level of January 2011; after, all fuels returned to cost recovery except liquefied petroleum gas, which kept a small subsidy. Retail prices rose by 14 % for gasoline of 90 octane, by 33 % for diesel and kerosene and by 54 % for liquefied petroleum gas [@imf-cr-13-130-2013, Box 2]. The monthly adjustment, suspended in early 2011, resumed on 1 January 2013 ([January 2013](#r-fuel-2013)). The IMF expected a gross saving of about 2½ % of GDP at an oil price of 100 dollars a barrel, and the authorities' Memorandum of Economic and Financial Policies, annexed to the IMF report, a saving of 800 million JD on expenditure in 2013, or 3.5 % of GDP [@imf-cr-13-130-2013, MEFP ¶ 8]; the subsidy of 2012, the IMF adds, “absorbed 2.4 percent of GDP” [@imf-cr-13-130-2013, ¶ 13]. In April 2013 the IMF called “the 2012 removal of fuel subsidies accompanied by a cash transfer to compensate lower and middle income groups” “an important step toward a stronger fiscal position and improved social equity” [@imf-pr-13-113-2013].
 
-The fuel compensation was born of this reform. It is a cash transfer to families with an annual income below 10,000 JD, paid while the oil price stayed above 100 dollars a barrel, and the budget carries it on its own line, « تعويض دعم المحروقات » (compensation for the fuel subsidy), from 2012 to 2014. Its threshold, amount and beneficiaries are set out with the other compensations (@sec-sub-fuel-transfer).
+The fuel compensation was born of this reform. It is a cash transfer to families with an annual income below 10,000 JD, paid while the oil price stayed above 100 dollars a barrel, and the budget carries it on its own line, « تعويض دعم المحروقات » (compensation for the fuel subsidy), from 2012 to 2014 ([November 2012 - 2014](#r-fuel-2012-transfer)). Its threshold, amount and beneficiaries are set out with the other compensations (@sec-sub-fuel-transfer).
 
 <!-- TODO (documentaliste) décision du 14 novembre 2012 et instructions du transfert (texte, JO) : non vues -->
 
-**Between 2013 and 2018**, only foodstuffs remained in the subsidy on goods, and the line shrank. The staple foodstuffs heading of table 6 fell from 260.2 million JD in 2013 to 119.2 million JD in 2017 (@tbl-sub-goods). The fuel compensation line was paid until 2014, with 176.6 million JD that year, and is zero from 2015 ([2015](#r-fuel-2015); @tbl-sub-compensation).
+**Between 2013 and 2018**, only foodstuffs remained in the subsidy on goods, and the line shrank. The staple foodstuffs heading of table 6 fell from 260.2 million JD in 2013 to 119.2 million JD in 2017 (@tbl-sub-goods). The fuel compensation line was paid until 2014, with 176.6 million JD that year, and is zero from 2015 ([November 2012 - 2014](#r-fuel-2012-transfer); @tbl-sub-compensation).
 
 ### 2018: the goods article cut and a cash support line created {#sec-sub-reform-2018}
 
@@ -143,9 +143,11 @@ Two sources speak of a bread support programme in the following years. The annua
 
 On 1 January 2026, the subsidy on goods is article 253 of the budget law for 2026, under the heading « دعم السلع » (goods), with 251 million JD estimated for the year [@jo-budget-law-2026, economic classification, p. 29]. Payments come in lumps rather than month by month: the bulletin of the Ministry of Finance records 99.9 million JD of goods subsidies, “of which: strategic food subsidies”, paid from January to September 2026 [@mof-ggf-bulletin-2026-10, table 29] (@sec-sub-cost-monthly-2026). For fuels, the last documented regime is the monthly adjustment of prices restored on 1 January 2013, as the IMF describes it in 2013 [@imf-cr-13-130-2013, ¶ 9]; whether it still applies in 2026 is not established by the texts identified. For bread, no document after 2020 describes either the regulated price or the cash compensation.
 
-No current figure gives the population covered by the subsidies. The last measured figure concerns the bread support programme: in 2020 its third phase reached 1,096,821 households and 4,369,469 persons [@naf-annual-report-2020, pp. 38-39 of the printed report].
+{{< include _gen/sub-in-force-food.md >}}
 
-<!-- TODO (architecte) bloc etat_du_droit (2026-01-01) : non posé ; le socle lit désormais fin (food-2020, food-2021 closes), mais fuel-2012 (transfert 2012-2014 dans apres) et food-2018 (estimations 2018 dans apres) décrivent un événement, non un état : le tableau dirait le transfert en vigueur en 2026 -->
+{{< include _gen/sub-in-force-fuel.md >}}
+
+No current figure gives the population covered by the subsidies. The last measured figure concerns the bread support programme: in 2020 its third phase reached 1,096,821 households and 4,369,469 persons [@naf-annual-report-2020, pp. 38-39 of the printed report].
 
 <!-- TODO (documentaliste) mécanisme de prix des carburants en vigueur en 2026 et prix de la bouteille de GPL -->
 
@@ -275,7 +277,9 @@ The question of who benefits from a subsidy on a product is the question of its 
 
 On that basis the IMF finds that energy accounts for about 10 % of household consumption, gasoline weighing the most, then electricity and liquefied petroleum gas [@imf-cr-12-120-2012, ¶ 3]. It calls the subsidies “pro-rich” [@imf-cr-12-120-2012, ¶ 4]: the richest fifth of households receives more than 25 % more in subsidies than the poorest fifth, about 6½ times as much for gasoline and about 2½ times as much for diesel. The bottom two quintiles receive about 20 % of the gasoline subsidy, so that, in the IMF's words, “every dinar transferred to the bottom two income quintiles through gasoline subsidies costs the budget about JD 5” [@imf-cr-12-120-2012, ¶ 5]. This is what is meant by [leakage](#g-leakage): the share of a subsidy that goes to households it is not meant for. The same chapter projects that, if world prices kept rising while domestic prices stayed frozen, the subsidies would reach 18 % of GDP in 2014 [@imf-cr-12-120-2012, ¶ 2]; this is a projection made in 2012, not an outcome. These findings are those of the IMF; the chapter cites no other incidence study for Jordan, for fuels, bread or electricity. The IMF's consultation report of the same year refers to this chapter for its recommendation of targeted cash transfers to low-income households (@sec-sub-reform-2012).
 
-<!-- TODO (documentaliste) étude d'incidence pour le pain ou l'électricité (Banque mondiale, HEIS 2010-2017) : non consultée -->
+For bread, no incidence study has been consulted. The household expenditure and income surveys of the Department of Statistics give only the weight of bread in what households spend. In the survey of 2010, white flour bread accounts for 1.29 % of the total expenditure of households in the Kingdom, 1.77 % in rural areas and 1.21 % in urban areas; cereals and cereal products, the group to which bread belongs, for 4.24 % [@dos-heis-report-2010, table 5.1, p. 227 of the printed report]. The survey of 2013/2014 gives 1.29 % for white flour bread, 1.72 % in rural areas and 1.21 % in urban areas, and 3.67 % for cereals and cereal products [@dos-heis-report-2013-2014, table 5.1, p. 198 of the printed report]. These are shares of the aggregate spending of all households, not an allocation of the subsidy among them.
+
+<!-- TODO (documentaliste) étude d'incidence pour le pain ou l'électricité (Banque mondiale) : non consultée ; HEIS 2017 sans rapport PDF -->
 
 ## In the national accounts {#sec-sub-accounts}
 

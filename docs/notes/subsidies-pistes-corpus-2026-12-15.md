@@ -78,3 +78,12 @@ Seul le tableau 5.1 (agrégats, 2b) ventile urbain/rural. **Moyenne par ménage 
 - Libellé exact de la ligne : lu comme « Other Revenues / الإيرادات الأخرى » sous « Domestic Revenues » ; les en-têtes arabes n'ont été lus qu'à une résolution de 110 dpi (suffisante pour les libellés, pas pour de fines notes).
 - **Piste 2** : pain par ménage (moyenne) non publié dans les tableaux vus ; seule l'estimation (hypothèse) ci-dessus. Moyennes urbain/rural par ménage absentes ; pas de ventilation par décile (classes de dépense seulement, effectifs non vus). Tableau 7.1 (quantités consommées, kg par personne, pain/farine) **non ouvert** : piste utile pour des volumes (kg) et non des JD. Tableau 6.1 (autoconsommation) non ouvert. Méthodologies (`dos-heis-methodologie-*`) non consultées : il faudrait y vérifier la définition de « household expenditure group » et le nombre de ménages (pour convertir les agrégats 5.1 en moyennes). Gouvernorats : tableaux 4.28/4.24 seulement en couche texte (Royaume recoupé à l'image par 4.42/4.38). Images 2010 des tableaux 4.28/4.30 et 2013-14 4.24/4.26 non rendues. Les classes de dépense 2013-14 basses ne sont lues qu'en couche texte.
 - Non vérifié : concordance exacte des enquêtes (2010 vs 2013-14, même nomenclature ? les lignes « Wheat, packets », « Borghol » apparaissent en 2013-14) ; prix constants non fournis, donc pas de comparaison réelle 2010 → 2013-14.
+
+## Références candidates
+
+```json
+[
+  {"id": "dos-heis-report-2010", "type": "report", "title": "مسح نفقات ودخل الأسرة 2010", "title-short": "Household Expenditure and Income Survey 2010", "author": [{"literal": "Department of Statistics, Jordan"}], "issued": {"date-parts": [[2012, 3]]}, "URL": "https://dosweb.dos.gov.jo/wp-content/uploads/2017/08/Household2010.pdf", "note": "dos-heis-rapport-2010-en.pdf (314 p., bilingue, couverture « آذار 2012 ») ; sha256 65e8c186398179d9bc95dc80cc5c49693a03962e60f60f89fdba2e9ceaf9e209 ; tab. 5.1 p. PDF 239 (impr. 227)"},
+  {"id": "dos-heis-report-2013-2014", "type": "report", "title": "مسح نفقات ودخل الأسرة 2014/2013", "title-short": "Household Expenditure and Income Survey 2013/2014", "author": [{"literal": "Department of Statistics, Jordan"}], "issued": {"date-parts": [[2015, 10]]}, "URL": "https://dosweb.dos.gov.jo/wp-content/uploads/2017/08/Household2013-2014.pdf", "note": "dos-heis-rapport-2013-2014-en.pdf (282 p., bilingue, couverture « تشرين أول 2015 ») ; sha256 5cf365f8dd38216ec4626d4a2650f8832690106fdd373a87864cfe04f71824d5 ; tab. 5.1 p. PDF 208 (impr. 198)"}
+]
+```

@@ -651,5 +651,47 @@
    ]
   },
   "note": "naf-rapport-annuel-2021-ar.pdf ; 26 p. ; sha256 b90eab7f7aac431d3be952ca2301beb7d4741db9ab92af05698ad4d8cda2e122 ; 6 129 416 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive, URL d'origine non relevée au registre"
+ },
+ {
+  "id": "dos-heis-report-2010",
+  "type": "report",
+  "title": "مسح نفقات ودخل الأسرة 2010",
+  "title-short": "Household Expenditure and Income Survey 2010",
+  "author": [
+   {
+    "literal": "Department of Statistics, Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     3
+    ]
+   ]
+  },
+  "URL": "https://dosweb.dos.gov.jo/wp-content/uploads/2017/08/Household2010.pdf",
+  "note": "dos-heis-rapport-2010-en.pdf (314 p., bilingue, couverture « آذار 2012 ») ; sha256 65e8c186398179d9bc95dc80cc5c49693a03962e60f60f89fdba2e9ceaf9e209 ; tab. 5.1 p. PDF 239 (impr. 227)"
+ },
+ {
+  "id": "dos-heis-report-2013-2014",
+  "type": "report",
+  "title": "مسح نفقات ودخل الأسرة 2014/2013",
+  "title-short": "Household Expenditure and Income Survey 2013/2014",
+  "author": [
+   {
+    "literal": "Department of Statistics, Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     10
+    ]
+   ]
+  },
+  "URL": "https://dosweb.dos.gov.jo/wp-content/uploads/2017/08/Household2013-2014.pdf",
+  "note": "dos-heis-rapport-2013-2014-en.pdf (282 p., bilingue, couverture « تشرين أول 2015 ») ; sha256 5cf365f8dd38216ec4626d4a2650f8832690106fdd373a87864cfe04f71824d5 ; tab. 5.1 p. PDF 208 (impr. 198)"
  }
 ]
