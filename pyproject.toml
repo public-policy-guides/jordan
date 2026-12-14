@@ -1,7 +1,7 @@
 [project]
 name = "jordan-tax-benefit-guide"
 version = "0.1.0"
-description = "Jordan tax-benefit guide (English edition): sources, taxation, social security. Built on socle-socio-fiscal."
+description = "Public Policy Guide — Jordan: history, texts, data and analysis of public policy. Built on socle-socio-fiscal."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "AGPL-3.0-or-later" }

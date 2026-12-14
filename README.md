@@ -1,4 +1,4 @@
-# Jordan — tax and benefit guide
+# Public Policy Guide — Jordan
 
 **Site: <https://public-policy-guides.github.io/jordan/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
 
