@@ -1,7 +1,7 @@
 # Note documentaire — impôt sur le revenu des personnes physiques (Jordanie)
 
 Établie le 2026-12-06 par l'agent `sources-jordanie` (haiku), en lecture seule sur le corpus
-`../../sources-mena/corpus/jordanie/` (fichiers ci-dessous relatifs à ce dossier ; textes OCR dans
+`${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/` (fichiers ci-dessous relatifs à ce dossier ; textes OCR dans
 `ocr/`). « image » = page rendue et lue visuellement ; « texte » = couche texte. Montants en dinars
 jordaniens (JD), pages du PDF. À relire avant rédaction : les points marqués ⚠ ne sont pas tranchés.
 

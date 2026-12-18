@@ -38,5 +38,5 @@ al-Rasmiya*), barèmes et séries. Bâti sur le cœur `socle-socio-fiscal`, sur 
 du Sénégal, de la Côte d'Ivoire, du Mali et de la Tunisie.
 
 - Plan : `structure-en.yml` (séquence des comptes nationaux, gabarit du socle).
-- Sources : `../../sources-mena` (registre, corpus, index).
+- Sources : `${POLICY_GUIDES_SOURCES}/mena` (registre, corpus, index).
 - Rendu : `uv run ppg-assemble --manifest structure-en.yml --root site`.

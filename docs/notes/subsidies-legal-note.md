@@ -10,7 +10,7 @@
 | gbd.gov.jo (discours du budget) | injoignable |
 | Moteur de recherche web | crédit épuisé (402) ; DuckDuckGo et Bing bloquent les robots |
 
-Ce qui suit repose donc sur ce que contient `../../sources-mena/corpus/jordanie/` : lois de budget 2009-2026, rapport annuel 2020 du Fonds national d'aide (NAF), annexe 9 du rapport 2005 du Bureau d'évaluation indépendant du FMI (IEO), bulletin mensuel du ministère des Finances de décembre 2008, loi 6/1994 sur la taxe générale sur les ventes (GST) et ses tableaux, dépenses fiscales du ministère des Finances.
+Ce qui suit repose donc sur ce que contient `${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/` : lois de budget 2009-2026, rapport annuel 2020 du Fonds national d'aide (NAF), annexe 9 du rapport 2005 du Bureau d'évaluation indépendant du FMI (IEO), bulletin mensuel du ministère des Finances de décembre 2008, loi 6/1994 sur la taxe générale sur les ventes (GST) et ses tableaux, dépenses fiscales du ministère des Finances.
 
 Aucun texte fondateur (décision du Conseil des ministres, décision de la commission de régulation de l'énergie et des minéraux (EMRC), loi d'approvisionnement) n'a pu être lu. Aucun numéro de Journal officiel (JO) n'a été vu. Tout ce qui n'est pas dans le corpus est marqué **a_reconstituer**, sans chiffre ni numéro inventé.
 
@@ -125,7 +125,7 @@ Les étapes dont le statut est `a_reconstituer` n'ont ni numéro de texte ni JO 
 
 ```yaml
 # Dispositif « subventions aux prix » (Jordanie) : pain, carburants, électricité.
-# Source unique : docs/notes/subsidies-legal-note.md (corpus ../../sources-mena).
+# Source unique : docs/notes/subsidies-legal-note.md (corpus ${POLICY_GUIDES_SOURCES}/mena).
 # Les étapes a_reconstituer n'ont ni numéro ni JO : à compléter par les JO.
 
 id: subsidies

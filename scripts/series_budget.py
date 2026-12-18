@@ -57,7 +57,7 @@ Before the law of 2017 the table « ... للنفقات العامة المقدر
 Break: the actual of 2018 (law of 2020) excludes the 29 public units moved into the general
 budget in 2019 (note of the law of 2020): the series are not linked across 2018-2019.
 
-Usage: ``uv run python scripts/series_budget.py [--corpus ../../sources-mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_budget.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
 """
 from __future__ import annotations
 

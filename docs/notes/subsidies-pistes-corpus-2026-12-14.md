@@ -1,6 +1,6 @@
 # Pistes corpus du volume Price subsidies (2026-12-14) : programme du pain et ligne 4115 (WAJ)
 
-Suite de `subsidies-pistes-corpus-2026-12-11.md`. Lecture hors ligne du corpus `../../sources-mena/corpus/jordanie/`.
+Suite de `subsidies-pistes-corpus-2026-12-11.md`. Lecture hors ligne du corpus `${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/`.
 Aucun document ajouté. « p. PDF » = rang dans le fichier ; « impr. » = folio imprimé.
 Statuts : **vérifié à l'image** (page rendue avec `pdftoppm` et lue) ; **couche texte seulement**.
 

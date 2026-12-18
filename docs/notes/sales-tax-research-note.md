@@ -1,7 +1,7 @@
 # Note documentaire — taxe générale sur les ventes (GST, Jordanie)
 
 Établie le 2026-12-06 par l'agent `sources-jordanie` (haiku), en lecture seule sur le corpus
-`../../sources-mena/corpus/jordanie/`. Chiffres contrôlés sur l'image des pages quand la couche texte
+`${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/`. Chiffres contrôlés sur l'image des pages quand la couche texte
 arabe est illisible (statut `verifie`). Montants en dinars jordaniens (JD).
 
 ## 1. Lignée

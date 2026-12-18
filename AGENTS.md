@@ -4,9 +4,9 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
 
 - **Démarrer une session** : `uv run --project ../../socle-socio-fiscal ppg-session start .`
 - **Backlog** : `docs/notes/backlog-2026-12-06.md`. Tout report y va, jamais seulement dans la conversation.
-- **Sources** : le registre et le corpus sont dans `../../sources-mena` (section `jordanie` de
+- **Sources** : le registre et le corpus sont dans `${POLICY_GUIDES_SOURCES}/mena` (section `jordanie` de
   `sources/registre.yml`, PDF dans `corpus/jordanie/`, index plein texte :
-  `../../sources-mena/scripts/session.sh index chercher '<mot>' --pays jordanie`). Rien n'est copié ici.
+  `${POLICY_GUIDES_SOURCES}/mena/scripts/session.sh index chercher '<mot>' --pays jordanie`). Rien n'est copié ici.
 - **Langue** : le site est en **anglais** (`structure-en.yml`, `site/en/`). Les textes de loi font
   foi en **arabe** ; les traductions anglaises de l'ISTD sont non officielles : citer l'arabe,
   donner l'anglais comme aide.

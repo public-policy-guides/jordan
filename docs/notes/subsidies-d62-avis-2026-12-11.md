@@ -2,7 +2,7 @@
 
 Date : 2026-12-11. Auteur : comptable national (sous-agent). Statut : **avis, rien n'est appliqué**.
 `plan-macro.yml`, `site/**` et le backlog n'ont pas été modifiés. Le web n'a pas été utilisé.
-Tout vient du corpus local `../../sources-mena/corpus/jordanie/` (abrégé `corpus/`). Les pages citées
+Tout vient du corpus local `${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/` (abrégé `corpus/`). Les pages citées
 sont des **pages PDF**, sauf mention « imprimée ».
 
 Question posée (backlog, l. 465) : faut-il rattacher à D.62 les compensations en espèces versées aux

@@ -24,7 +24,7 @@ Controls (tolerance: the rounding of the publication, 0.05 per printed value inv
   article 253), when its snapshot exists.
 A failed control is printed and the script exits with code 1.
 
-Usage: ``uv run python scripts/series_mof.py [--corpus ../../sources-mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_mof.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
 """
 from __future__ import annotations
 
