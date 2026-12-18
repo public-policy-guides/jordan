@@ -67,10 +67,12 @@ import re
 import subprocess
 import sys
 import unicodedata
+import os
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie"
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
+CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
 SORTIE = RACINE / "data" / "seriescache"
 LOIS = set(range(2009, 2027))
 # Main tables of the law: 2.pdf on the GBD site, except 2010-2013 and 2015 where 2.pdf holds the

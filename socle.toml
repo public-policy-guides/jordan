@@ -7,7 +7,7 @@ socles = ["../../socle-socio-fiscal"]
 ecartes = ["modeliste", "analyste-openfisca"]
 
 [session]
-voisins = ["../../sources-mena", "../../socle-socio-fiscal", "../tunisia"]
+voisins = ["${POLICY_GUIDES_SOURCES}/mena", "../../socle-socio-fiscal", "../tunisia"]
 relais = "docs/notes/backlog-*.md"
 nb_relais = 3
 nb_fichiers = 10
@@ -19,7 +19,7 @@ langue = "en"
 # Index du corpus (sources-mena) pour `socle-besoins` et le contrôle « besoins » de
 # socle-verifier-tout (non bloquant ; sauté si l'index est absent).
 [besoins]
-index = "../../sources-mena/corpus/index.db"
+index = "${POLICY_GUIDES_SOURCES}/mena/corpus/index.db"
 pays = "jordanie"
 
 # Contrôles éditoriaux bloquants depuis le 2026-12-10 (0 écart : références, jargon, modèle,

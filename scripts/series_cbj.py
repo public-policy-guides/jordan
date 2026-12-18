@@ -8,12 +8,14 @@ Cross-check against the budget-law series is reported, never corrected (exit cod
 import csv
 import re
 import sys
+import os
 from pathlib import Path
 
 import openpyxl
 
 RACINE = Path(__file__).resolve().parent.parent
-CLASSEUR = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie" / "cbj-bulletin-statistique-annuel-en-ar.xlsx"
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
+CLASSEUR = SOURCES / "mena" / "corpus" / "jordanie" / "cbj-bulletin-statistique-annuel-en-ar.xlsx"
 SORTIE = RACINE / "data" / "seriescache"
 DIAG = RACINE / "data" / "diagnostics"
 SOURCE = "CBJ annual statistical bulletin, table 17"

@@ -1,6 +1,6 @@
 # Volume « subsidies » — pistes corpus hors ligne (2026-12-15)
 
-Corpus local seulement (`/home/benjello/projets/sources-mena/corpus/jordanie/`), pas de web. Aucun fichier ajouté au corpus.
+Corpus local seulement (`${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/`), pas de web. Aucun fichier ajouté au corpus.
 Statuts : `verifie` = page rendue en image et lue ; `texte` = couche texte seule (chiffres latins, recoupés avec une image voisine quand c'est dit) ; `calcul` = calcul de ma part à partir de valeurs vérifiées. Les constats sont séparés des hypothèses.
 
 ## Piste 1 — Bulletin MoF octobre 2026, tableaux 53–58 (NEPCO, WAJ)

@@ -6,13 +6,15 @@ from __future__ import annotations
 import csv
 import importlib
 import sys
+import os
 from pathlib import Path
 
 import pytest
 
 RACINE = Path(__file__).resolve().parent.parent
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
 CACHE = RACINE / "data" / "seriescache"
-CORPUS = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie"
+CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
 sys.path.insert(0, str(RACINE / "scripts"))
 
 SCRIPTS = {

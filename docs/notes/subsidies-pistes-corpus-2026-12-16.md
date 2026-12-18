@@ -1,6 +1,6 @@
 # Volume « subsidies » : pistes du corpus hors ligne (2026-12-16)
 
-Suite de `subsidies-pistes-corpus-2026-12-15.md`, que je ne refais pas. Corpus local seulement (`/home/benjello/projets/sources-mena/corpus/jordanie/`), sans web. Aucun fichier ajouté au corpus.
+Suite de `subsidies-pistes-corpus-2026-12-15.md`, que je ne refais pas. Corpus local seulement (`${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie/`), sans web. Aucun fichier ajouté au corpus.
 Statuts : `verifie` = valeur lue sur la page rendue en image (200 dpi) ; `texte` = couche texte seule ; `calcul` = calcul de ma part, **jamais une valeur lue**. Les hypothèses sont signalées comme telles.
 Pagination : HEIS 2010 impr. = PDF −12 ; HEIS 2013-14 impr. = PDF −10 (contrôlé sur chaque page vue). Bulletin MoF : impr. = PDF +3.
 

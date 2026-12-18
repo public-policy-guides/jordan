@@ -33,10 +33,12 @@ import csv
 import re
 import subprocess
 import sys
+import os
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = RACINE.parent.parent / "sources-mena" / "corpus" / "jordanie"
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
+CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
 SORTIE = RACINE / "data" / "seriescache"
 BULLETIN = "mof-bulletin-mensuel-2026-10-ar.pdf"
 SERIE = "mof-subv-produits-mensuel"
