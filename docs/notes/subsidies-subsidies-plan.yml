@@ -430,6 +430,9 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-sub-goods
+            riche: true
+            pib: jo-pib-courant
+            prix: jo-ipc
             legende: Subsidies on goods, table 6 of the budget laws, actual
             unite: million JD
             series:
@@ -445,6 +448,9 @@ sections:
               that the heading is not printed, or printed as zero, in the law for that year.
           - type: tableau_series
             label: tbl-sub-compensation
+            riche: true
+            pib: jo-pib-courant
+            prix: jo-ipc
             legende: Cash compensation and safety net lines, table 6 of the budget laws, actual
             unite: million JD
             series:
@@ -471,6 +477,8 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-sub-mof-2003-2008
+            riche: true
+            pib: jo-pib-courant-base1994
             legende: >-
               Goods subsidies, foodstuffs and oil, central government, 2003-2007
             unite: million JD
@@ -500,6 +508,9 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-sub-article-253
+            riche: true
+            pib: jo-pib-courant
+            prix: jo-ipc
             legende: >-
               Article 253, subsidies in support of goods, in the economic classification of the
               budget laws: estimate in the law of the year and actual, 2015-2026
@@ -527,6 +538,7 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-sub-monthly-2026
+            riche: true
             legende: >-
               Goods subsidies, of which strategic food subsidies, paid by month, September 2025 to
               September 2026

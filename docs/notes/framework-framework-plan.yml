@@ -63,6 +63,7 @@ sections:
     blocs:
       - type: tableau_series
         label: tbl-fw-gdp
+        riche: true
         legende: GDP at current and constant prices and implicit GDP deflator, 2008-2025
         unite: million JD; deflator 2023 = 100
         series:
@@ -77,6 +78,7 @@ sections:
       - type: tableau_series
         id: gdp-base1994
         label: tbl-fw-gdp-base1994
+        riche: true
         legende: GDP at current market prices, former base 1994, 1976-2009
         unite: million JD
         series:
@@ -110,6 +112,7 @@ sections:
     blocs:
       - type: tableau_series
         label: tbl-fw-cpi
+        riche: true
         legende: Consumer price index, all items, 2006-2025
         unite: 2018 = 100
         series:
@@ -153,6 +156,8 @@ sections:
       - type: tableau_series
         id: budget-revenue
         label: tbl-fw-budget-revenue
+        riche: true
+        pib: jo-pib-courant
         legende: General budget revenue, budget laws, actual, 2007-2024
         unite: million JD
         series:
@@ -168,6 +173,8 @@ sections:
       - type: tableau_series
         id: cbjdb-revenue
         label: tbl-fw-cbjdb-revenue
+        riche: true
+        pib: jo-pib-courant
         legende: Tax revenue by tax, Central Bank statistical database, 2009-2025
         unite: million JD
         series:
@@ -187,6 +194,8 @@ sections:
       - type: tableau_series
         id: cbj-budget
         label: tbl-fw-cbj-budget
+        riche: true
+        pib: jo-pib-courant-base1994
         legende: Central government budget, final accounts, 1967-2020
         unite: million JD
         series:
@@ -230,6 +239,9 @@ sections:
     blocs:
       - type: tableau_series
         label: tbl-fw-subsidies-support
+        riche: true
+        pib: jo-pib-courant
+        prix: jo-ipc
         legende: Safety net and support lines, table 6 of the budget laws, actual
         unite: million JD
         series:
