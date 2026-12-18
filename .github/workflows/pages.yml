@@ -1,4 +1,4 @@
-# Généré par socle-deployer (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
+# Généré par ppg-deploy (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
 name: Déployer le site (GitHub Pages)
 
 on:
@@ -39,14 +39,22 @@ jobs:
         run: uv sync --extra site
 
       - name: Assembler le multi-book
-        run: uv run socle-assembler --manifeste structure-en.yml --racine site --sortie site/_site --optimiser
+        run: uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
       - name: Garde-fou golden (non-régression du contenu)
         run: |
           if [ -f golden/contenu.json ]; then
-            uv run socle-golden verifier --site site/_site --golden golden/contenu.json
+            uv run ppg-golden verify --site site/_site --golden golden/contenu.json
           else echo 'pas de golden — garde-fou ignoré'; fi
       - name: Recette de qualité (code visible, mentions, tiers, actifs, budget)
-        run: uv run socle-recette --site site/_site --max-page-ko 1800
+        run: uv run ppg-acceptance --site site/_site --max-page-kb 1800
+      - name: Pages HTML en artefact (diagnostic d'un échec)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-html-diagnostic
+          path: site/_site/**/*.html
+          retention-days: 3
+          if-no-files-found: ignore
 
       - name: Assembler le site public
         run: |

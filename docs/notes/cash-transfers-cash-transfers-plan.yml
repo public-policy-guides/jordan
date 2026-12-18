@@ -12,7 +12,7 @@ sections:
   - id: overview
     type: en_bref
     titre: Overview
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"صندوق المعونة الوطنية" AND "الموازنة"'
       - '"إجمالي النفقات"'
       - '"النفقات العامة"'
@@ -44,11 +44,11 @@ sections:
     todo:
       - "(donnees) part du budget du Fonds dans les dépenses de l'État (périmètre à dire, r. 11a) : dépenses totales 2024 (réalisation) non relevées"
       - "(figures) frise des textes du Fonds, 1986-2026"
-      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
   - id: fund-and-law
     type: mise_en_place
     titre: The National Aid Fund and its law
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"قانون صندوق المعونة الوطنية"'
       - '"تعليمات" AND "الدعم النقدي"'
     etablit: >-
@@ -66,7 +66,7 @@ sections:
   - id: programmes
     type: calcul
     titre: The programmes and the households covered
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"تعليمات" AND "الدعم النقدي"'
       - '"التقرير السنوي" AND "صندوق المعونة"'
       - '"الدعم التكميلي"'
@@ -92,7 +92,7 @@ sections:
   - id: amounts
     type: calcul
     titre: Amounts
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الدعم النقدي" AND "خط الفقر"'
       - '"المعونة الشهرية"'
       - '"تعليمات" AND "الدعم النقدي"'
@@ -117,7 +117,7 @@ sections:
   - id: cost
     type: rendement
     titre: What the Fund costs
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"صندوق المعونة الوطنية" AND "الموازنة"'
       - '"National Aid Fund"'
       - '"الدعم التكميلي"'

@@ -99,6 +99,20 @@
       },
       "prompt": "{file:../../socle-socio-fiscal/.pi/agents/controleur-tableaux.md}"
     },
+    "correcteur-openfisca": {
+      "description": "Corrige dans un worktree un constat de santé d'un modèle OpenFisca pays (fiche de tbs-explorer : localisation, extrait, correction suggérée, test YAML de reproduction). Critère d'arrêt : le test passe avec une valeur attendue justifiée par la législation. Ne commite pas, ne publie rien. Générique, surchargeable par le dépôt-pays (`.pi/agents/correcteur-openfisca.md`).",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/correcteur-openfisca.md}"
+    },
     "developpeur-socle": {
       "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
       "mode": "subagent",

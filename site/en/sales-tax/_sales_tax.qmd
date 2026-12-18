@@ -25,7 +25,7 @@ The chapter first explains how the tax works (@sec-gst-how-it-works), then its r
 
 <!-- TODO (figures) frise des taux, 1994-2015 (taux général et taux réduit) -->
 
-<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres -->
+<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres -->
 
 ## How the tax works {#sec-gst-how-it-works}
 

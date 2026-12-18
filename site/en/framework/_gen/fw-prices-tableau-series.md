@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
+Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Consumer price index (2018 = 100) |

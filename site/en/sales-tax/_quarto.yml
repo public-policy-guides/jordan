@@ -1,4 +1,4 @@
-# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
 project:
   type: book
   output-dir: _site

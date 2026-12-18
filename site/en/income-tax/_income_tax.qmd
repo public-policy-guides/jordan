@@ -33,7 +33,7 @@ The chapter first traces the origins of the tax (@sec-it-origins) and how it is 
 
 <!-- TODO (figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché) -->
 
-<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres -->
+<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres -->
 
 ## Origins of the tax {#sec-it-origins}
 

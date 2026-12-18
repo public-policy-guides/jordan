@@ -24,7 +24,7 @@ sections:
   - id: population
     type: autre
     titre: Population
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"عدد السكان"'
       - '"population"'
     etablit: Year-end population, 1995-2025.
@@ -40,7 +40,7 @@ sections:
   - id: national-accounts
     type: autre
     titre: National accounts
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الناتج المحلي الإجمالي"'
       - '"constant prices"'
       - 'deflator'
@@ -88,7 +88,7 @@ sections:
   - id: prices
     type: autre
     titre: Consumer prices
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الرقم القياسي"'
       - '"consumer price index"'
       - '"التضخم"'
@@ -121,7 +121,7 @@ sections:
   - id: public-revenue
     type: autre
     titre: Public revenue
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الإيرادات الضريبية"'
       - '"الحد الأدنى للأجور"'
       - '"minimum wage"'
@@ -207,7 +207,7 @@ sections:
   - id: subsidies
     type: autre
     titre: Subsidies and transfers in the budget
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"دعم السلع"'
       - '"دعم المواد التموينية"'
       - '"دعم الوحدات"'

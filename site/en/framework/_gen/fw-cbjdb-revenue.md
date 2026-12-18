@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
+Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Tax revenue | Income tax on individuals | Income tax on companies | National contribution account | Real estate sales tax | Taxes on goods and services | Taxes on international trade |

@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
+Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Social safety net | Safety net, cash support | Support incl. cash and fodder | National Aid Fund recurrent aid | Government institutions | Government units |

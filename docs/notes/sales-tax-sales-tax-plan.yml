@@ -36,11 +36,11 @@ sections:
         provisional GDP, 41,619 million JD). Then the plan of the chapter with its @sec- references.
     todo:
       - "(figures) frise des taux, 1994-2015 (taux général et taux réduit)"
-      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
   - id: how-it-works
     type: calcul
     titre: How the tax works
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الضريبة الخاصة"'
       - '"special tax"'
     etablit: >-
@@ -65,7 +65,7 @@ sections:
   - id: reforms
     type: reformes
     titre: The major reforms
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"قانون معدل" AND "المبيعات"'
       - '"قانون مؤقت"'
       - '"الجريدة الرسمية" AND "الضريبة العامة على المبيعات"'
@@ -96,7 +96,7 @@ sections:
   - id: law-in-force
     type: etat_du_droit
     titre: The law in force
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - 'registered AND "sales tax"'
       - '"الضريبة العامة على المبيعات"'
     etablit: >-
@@ -116,7 +116,7 @@ sections:
   - id: yield
     type: rendement
     titre: What the tax yields
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الضرائب على السلع والخدمات"'
       - '"ضريبة المبيعات"'
       - '"النفقات الضريبية"'

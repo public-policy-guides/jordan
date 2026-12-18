@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
+Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Yield, current prices (million JD) | % of tax revenue | % of general revenue | % of GDP | Net taxes on products, national accounts (million JD) |

@@ -48,7 +48,7 @@ Objet de chaque loi : « non relevé » au-delà de l'intitulé ; contexte : auc
 ## Lacunes et questions au documentaliste
 - `dispositifs/income-tax.yml` n'existe pas : étapes datées et classement (`portee`,
   `rupture_de`, `ce_que_cherche`, `avant`/`apres`) à y créer ; les blocs `registre`, `reformes`,
-  `etat_du_droit` du plan en dépendent (`socle-squelette` exige `--dispositif`). À renseigner dans
+  `etat_du_droit` du plan en dépendent (`ppg-scaffold` exige `--dispositif`). À renseigner dans
   `plan.dispositif` ensuite.
 - Articles de la chaîne de liquidation hors art. 9 et 11 ; population couverte ; contexte des
   réformes ; modifications de 57/1985 entre 1985 et 2009.

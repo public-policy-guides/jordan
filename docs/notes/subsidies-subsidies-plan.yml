@@ -6,8 +6,8 @@
 # Fiche : docs/notes/subsidies-subsidies-plan.md.
 #
 # Dispositif : Créé : dispositifs/subsidies.yml.
-# Décommenter la ligne suivante quand dispositifs/subsidies.yml existe (sinon socle-engendrer,
-# lancé par socle-verifier-tout, chercherait un fichier absent) :
+# Décommenter la ligne suivante quand dispositifs/subsidies.yml existe (sinon ppg-generate,
+# lancé par ppg-verify-all, chercherait un fichier absent) :
 dispositif: dispositifs/subsidies.yml
 chapitre:
   titre: Price subsidies
@@ -19,7 +19,7 @@ sections:
   - id: overview
     type: en_bref
     titre: Overview
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"إعانات لدعم السلع"'
       - '"دعم السلع"'
       - '"دعم المواد التموينية"'
@@ -74,7 +74,7 @@ sections:
         the chapter with its @sec- references.
     todo:
       - "(donnees) part de l'article 253 dans les dépenses générales 2024 (217,6 / 11 537,5 M JD) et en % du PIB base 2023 : calcul par le module du dépôt, à écrire après relecture"
-      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
 
   - id: open-food-subsidies
     type: mise_en_place

@@ -34,7 +34,7 @@ The chapter first presents the law of the Fund (@sec-ct-fund-and-law), then its 
 
 <!-- TODO (figures) frise des textes du Fonds, 1986-2026 -->
 
-<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres -->
+<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres -->
 
 ## The National Aid Fund and its law {#sec-ct-fund-and-law}
 

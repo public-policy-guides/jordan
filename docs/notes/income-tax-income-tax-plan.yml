@@ -41,11 +41,11 @@ sections:
         prose with its @sec- cross-references.
     todo:
       - "(figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché)"
-      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
   - id: origins
     type: mise_en_place
     titre: Origins of the tax
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"قانون ضريبة الدخل" AND 1964'
       - '"قانون مؤقت" AND "ضريبة الدخل"'
       - '"المكلفين"'
@@ -73,7 +73,7 @@ sections:
   - id: calculation
     type: calcul
     titre: How the tax is computed
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الدخل الخاضع للضريبة"'
       - '"الشخص الطبيعي" AND "الإعفاء"'
     etablit: >-
@@ -94,7 +94,7 @@ sections:
   - id: reforms
     type: reformes
     titre: The major reforms
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"قانون معدل" AND "ضريبة الدخل"'
       - '"قانون مؤقت" AND "ضريبة الدخل"'
     etablit: >-
@@ -130,7 +130,7 @@ sections:
           - "(juriste) art. 17 B (45 %) contre tranches 50 % et 55 % : trancher avant toute phrase sur le taux maximal"
       - id: reform-2009
         titre: "Temporary law 28/2009: two rates"
-        recherche:            # socle-besoins : index du corpus sources-mena
+        recherche:            # ppg-needs : index du corpus sources-mena
           - '"قانون مؤقت" AND "ضريبة الدخل"'
           - '"income tax" AND 2009'
         etablit: "From 1 January 2010, 7 % up to 12,000 JD and 14 % above; 12,000 JD exemptions."
@@ -142,7 +142,7 @@ sections:
           - "(documentaliste) loi 28/2009 : seconde source ; réduction annuelle art. 11 C"
       - id: reform-2014
         titre: "Law 34/2014: three rates"
-        recherche:            # socle-besoins : index du corpus sources-mena
+        recherche:            # ppg-needs : index du corpus sources-mena
           - '"الدخل الخاضع للضريبة"'
           - '"income tax" AND 2014'
         etablit: "From 1 January 2015, 7 %, 14 % and 20 %; exemptions of 12,000 JD, 4,000 JD for expenses, ceiling 28,000 JD."
@@ -164,7 +164,7 @@ sections:
   - id: state-of-law
     type: etat_du_droit
     titre: The law on 1 January 2020
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"المكلفين"'
       - 'taxpayers'
     etablit: >-
@@ -188,7 +188,7 @@ sections:
   - id: solidarity
     type: secondaire
     titre: National solidarity account contribution
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"المساهمة الوطنية"'
       - '"national contribution"'
     etablit: >-
@@ -206,7 +206,7 @@ sections:
   - id: yield
     type: rendement
     titre: What the tax yields
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الضرائب على الدخل والأرباح"'
       - '"ضريبة الدخل"'
     etablit: >-

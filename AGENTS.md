@@ -2,7 +2,7 @@
 
 Renvois seulement : le contenu vit dans le README, les notes et le socle.
 
-- **Démarrer une session** : `uv run --project ../../socle-socio-fiscal socle-session demarrer .`
+- **Démarrer une session** : `uv run --project ../../socle-socio-fiscal ppg-session start .`
 - **Backlog** : `docs/notes/backlog-2026-12-06.md`. Tout report y va, jamais seulement dans la conversation.
 - **Sources** : le registre et le corpus sont dans `../../sources-mena` (section `jordanie` de
   `sources/registre.yml`, PDF dans `corpus/jordanie/`, index plein texte :
@@ -10,7 +10,7 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
 - **Langue** : le site est en **anglais** (`structure-en.yml`, `site/en/`). Les textes de loi font
   foi en **arabe** ; les traductions anglaises de l'ISTD sont non officielles : citer l'arabe,
   donner l'anglais comme aide.
-- **Agents** : génériques du socle, câblés par `socle.toml` (`socle-agents --configurer .`) ;
+- **Agents** : génériques du socle, câblés par `socle.toml` (`ppg-agents --configure .`) ;
   ne jamais éditer les fichiers générés. Modèles les moins coûteux d'abord ; pas d'agent opus
   (architecte, rédacteur) sans accord de l'humain.
 

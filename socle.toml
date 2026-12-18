@@ -1,4 +1,4 @@
-# Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
+# Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
 # Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md. Ne jamais éditer les fichiers
 # générés (.pi/agents/<hérité>.md, .claude/agents/, opencode.json).
 [agents]
@@ -12,12 +12,12 @@ relais = "docs/notes/backlog-*.md"
 nb_relais = 3
 nb_fichiers = 10
 
-# Langue de l'édition principale (lue par `socle-rendre`) : guide anglophone.
+# Langue de l'édition principale (lue par `ppg-render`) : guide anglophone.
 [rendu]
 langue = "en"
 
-# Index du corpus (sources-mena) pour `socle-besoins` et le contrôle « besoins » de
-# socle-verifier-tout (non bloquant ; sauté si l'index est absent).
+# Index du corpus (sources-mena) pour `ppg-needs` et le contrôle « besoins » de
+# ppg-verify-all (non bloquant ; sauté si l'index est absent).
 [besoins]
 index = "${POLICY_GUIDES_SOURCES}/mena/corpus/index.db"
 pays = "jordanie"

@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
+Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | GDP at current prices | GDP at constant 2023 prices | Implicit GDP deflator (2023 = 100) |

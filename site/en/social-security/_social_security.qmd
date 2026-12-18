@@ -27,7 +27,7 @@ The chapter first sets out how contributions are computed (@sec-ss-calculation),
 
 <!-- TODO (figures) frise des textes de la sécurité sociale, 1978-2024 -->
 
-<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres -->
+<!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres -->
 
 ## How contributions are computed {#sec-ss-calculation}
 

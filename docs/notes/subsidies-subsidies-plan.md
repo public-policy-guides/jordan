@@ -4,7 +4,7 @@ Plan structuré : `subsidies-subsidies-plan.yml`. Cible : `site/en/subsidies/_su
 Matériau : `subsidies-research-note.md`, `subsidies-legal-note.md`, section `sec-fw-subsidies` du
 framework, séries `jo-budget-subv-*`, `jo-budget-compensation-carburants`, `jo-budget-filet-social-*`.
 Aucun fait ajouté. Projet de dispositif : `subsidies-dispositif-draft.yml` (validé par le schéma).
-Contrôle : `uv run socle-squelette --plan docs/notes/subsidies-subsidies-plan.yml --dispositif
+Contrôle : `uv run ppg-scaffold --plan docs/notes/subsidies-subsidies-plan.yml --measure
 docs/notes/subsidies-dispositif-draft.yml --sortie /tmp/y/_subsidies.qmd` passe sans avertissement
 (45 emplacements de prose, 5 blocs). Sans `--dispositif`, échec attendu (registres).
 
@@ -127,10 +127,10 @@ Réformes à marquer sur toute figure : 1996, 2008, 2011, nov. 2012, 2018.
 - Ces changements du framework se font dans un **second temps**, après la revue humaine de ce plan.
 
 ## Dispositif : créer maintenant, forme minimale
-Le dispositif est à créer **au démarrage du volume**, avant `socle-squelette` :
+Le dispositif est à créer **au démarrage du volume**, avant `ppg-scaffold` :
 - le plan a des registres, donc le squelette exige un dispositif ;
 - en revanche, une clé `dispositif` pointée vers un fichier absent ferait échouer
-  `socle-engendrer`, que lance `socle-verifier-tout`.
+  `ppg-generate`, que lance `ppg-verify-all`.
 
 Marche à suivre :
 1. Copier `subsidies-dispositif-draft.yml` en `dispositifs/subsidies.yml`. Le projet compte 16

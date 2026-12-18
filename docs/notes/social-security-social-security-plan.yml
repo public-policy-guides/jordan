@@ -11,7 +11,7 @@ sections:
   - id: overview
     type: en_bref
     titre: Overview
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"المؤمن عليهم" AND "الاشتراكات"'
       - '"الضمان الاجتماعي" AND "إيرادات"'
     etablit: >-
@@ -38,11 +38,11 @@ sections:
     todo:
       - "(donnees) poids : recettes de cotisations et nombre d'assurés cotisants de la Social Security Corporation (rapport annuel) ; part du PIB"
       - "(figures) frise des textes de la sécurité sociale, 1978-2024"
-      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
   - id: calculation
     type: calcul
     titre: How contributions are computed
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"تأمين الأمومة"'
       - '"تأمين التعطل"'
       - '"إصابات العمل" AND "نسبة"'
@@ -72,7 +72,7 @@ sections:
   - id: reforms
     type: reformes
     titre: The major reforms
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"قانون معدل لقانون الضمان الاجتماعي"'
       - '"الجريدة الرسمية" AND "الضمان الاجتماعي"'
     etablit: >-
@@ -109,7 +109,7 @@ sections:
             ancres: true
       - id: reforms-2019-2024
         titre: "Amendments of 2019, 2023 and 2024"
-        recherche:            # socle-besoins : index du corpus sources-mena
+        recherche:            # ppg-needs : index du corpus sources-mena
           - '"قانون معدل لقانون الضمان الاجتماعي"'
           - 'تخفيض AND "تأمين الشيخوخة"'
         etablit: "Law 24/2019, Law 11/2023 and the regulations of 2024."
@@ -124,7 +124,7 @@ sections:
   - id: state-of-law
     type: etat_du_droit
     titre: The law on 1 September 2024
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"المؤمن عليهم"'
       - '"أصحاب العمل"'
       - '"المنشآت"'
@@ -144,7 +144,7 @@ sections:
   - id: young-workers
     type: secondaire
     titre: Reductions for young workers
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - 'تخفيض AND "تأمين الشيخوخة"'
       - '"الثلاثين"'
     etablit: >-
@@ -163,7 +163,7 @@ sections:
   - id: pensions
     type: secondaire
     titre: Old-age and early pensions
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"التقاعد المبكر"'
       - '"early retirement"'
     etablit: >-
@@ -186,7 +186,7 @@ sections:
     type: rendement
     titre: What contributions yield
     etablit: Receipts and benefits of the Corporation over time.
-    recherche:            # socle-besoins : index du corpus sources-mena
+    recherche:            # ppg-needs : index du corpus sources-mena
       - '"الاشتراكات" AND "الضمان الاجتماعي"'
       - '"contributions" AND "Social Security Corporation"'
       - '"annual report" AND "Social Security"'

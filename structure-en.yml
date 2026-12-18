@@ -1,6 +1,6 @@
 # Manifeste multi-book (schéma socle.structure) — Jordanie, édition anglaise.
 # Engendre les _quarto.yml des volumes + l'accueil :
-#   uv run socle-structurer --manifeste structure-en.yml --racine site
+#   uv run ppg-structure --manifest structure-en.yml --root site
 # Plan : séquence des comptes nationaux (gabarit du socle) ; les comptes sans volume sont masqués.
 site:
   titre: Public Policy Guide — Jordan
