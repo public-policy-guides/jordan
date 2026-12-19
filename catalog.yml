@@ -13,7 +13,7 @@
   unite: millions de JD courants
   perimetre: budget général (central government)
   sources: &lois
-    - nom: General Budget Department, budget laws 2009-2026, tables 6 to 8 (column « actual »)
+    - nom: General Budget Department, budget laws 2009-2026, tables 6 to 8 (column “actual”)
       url: https://www.gbd.gov.jo
   caveats: &rupture
     - "Rupture 2018-2019 : le réalisé 2018 exclut les 29 unités publiques passées au budget général en 2019."
@@ -522,3 +522,11 @@
     - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
     - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
     - "Composante des impôts sur le commerce international. Aucun recoupement avec les lois de budget."
+- id: jo-population
+  titre: Population at the end of the year
+  unite: persons
+  sources:
+    - nom: Department of Statistics, Statistical Yearbook of Jordan 2025, table 2.1
+      url: https://dosweb.dos.gov.jo
+  caveats:
+    - "Années de l'annuaire seules (1995, 2000, 2005, 2010, 2014-2016, 2020, 2023-2025), lues dans le tableau 2.1 (fin d'année). Ruptures en 2004 et 2015 (notes 5 et 7 du tableau, non lues). 2015 : résultat du recensement (9 531 700) ; population réestimée à 9 559 000."

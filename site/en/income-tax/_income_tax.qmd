@@ -27,7 +27,7 @@ The tax is due by individuals on their income from employment, from a business a
 
 Taxes on income and profits, which also include the tax on companies, brought in 1,470.0 million JD of the 5,122.0 million JD of tax revenue in January-September 2025, or 29 % (calculated) [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35] (see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)).
 
-The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @tbl-it-yield) [@jo-budget-law-2026, tables 6 and 8; @dos-national-accounts-databank-2024, table 1].
+The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @fig-it-yield) [@jo-budget-law-2026, tables 6 and 8; @dos-national-accounts-databank-2024, table 1].
 
 The chapter first traces the origins of the tax (@sec-it-origins) and how it is computed (@sec-it-calculation). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law), and ends with the [national solidarity contribution](#g-national-solidarity-contribution) (@sec-it-solidarity) and what the tax yields (@sec-it-yield).
 
@@ -136,7 +136,7 @@ On 1 January 2020, the tax on the income of an individual follows the schedule o
 | 20,000 to 1,000,000 | 25 |
 | Above 1,000,000 | 30 |
 
-: Schedule of the personal income tax, 2019 onwards {#tbl-it-schedule-2020}
+: Schedule of the personal income tax, 2019 onwards {#tbl-it-schedule-2020 .tableau-prose}
 
 Art. 9 sets the exemptions from 2020 [@istd-income-tax-law-34-2014-consolidated-ar, art. 9, pp. 14-15; @istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12]. The personal exemption is 9,000 JD, and so is the exemption for dependants, without limit on their number. Expenses (care, schooling, rent, housing interest, *murabaha*) are deductible up to 1,000 JD for the taxpayer, 1,000 JD for the spouse, and 1,000 JD per child within 3,000 JD. The total of exemptions is capped at 23,000 JD, whether spouses file jointly or separately (art. 9 B.1), and at 23,000 JD for each taxpayer or spouse (art. 9 C). A non-resident Jordanian may claim exemptions for dependants resident in Jordan whom they support (art. 9 D).
 
@@ -158,7 +158,7 @@ Law No. 38 of 2018 creates a national solidarity account. It is fed by a contrib
 
 ## What the tax yields {#sec-it-yield}
 
-The budget laws record the income tax paid by natural persons under article 1111 of their revenue tables [table 8, column “actual”, in @jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]: individuals (sub-line 001) and employees (002); from 2007 to 2011 the article also holds the social services tax (003), between 4.7 million JD (2011) and 15.3 million JD (2009) [@jo-budget-law-2011, table 8; @jo-budget-law-2013, table 8]. The tax on companies (article 1112) and the national contribution account (1113) are left out. Only actual receipts are kept here: 99 million JD in 2007 and 396 million JD in 2024, in current dinars (@tbl-it-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
+The budget laws record the income tax paid by natural persons under article 1111 of their revenue tables [table 8, column “actual”, in @jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]: individuals (sub-line 001) and employees (002); from 2007 to 2011 the article also holds the social services tax (003), between 4.7 million JD (2011) and 15.3 million JD (2009) [@jo-budget-law-2011, table 8; @jo-budget-law-2013, table 8]. The tax on companies (article 1112) and the national contribution account (1113) are left out. Only actual receipts are kept here: 99 million JD in 2007 and 396 million JD in 2024, in current dinars (@fig-it-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
 
 The Central Bank's statistical database [@cbj-statistical-database-node-103], which gives tax revenue by tax from 2009 (monthly cash data, summed here by calendar year), shows what this series leaves out. In 2024 the tax on companies brought in 1,229.7 million JD, against 396.2 million JD for natural persons (the figure of the budget law) and 173.9 million JD for the national contribution; in 2025, 1,227.6, 408.7 and 148.5 million JD, figures of the database that no budget law yet reports as actual (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)). Companies thus pay about three times as much income tax as natural persons (calculated).
 

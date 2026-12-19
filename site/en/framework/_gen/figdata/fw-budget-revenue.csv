@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-18
-# séries : jo-budget-recettes-fiscales, jo-budget-impots-revenu, jo-budget-impots-biens-services, jo-budget-recettes-non-fiscales, jo-budget-dons, jo-budget-recettes-publiques, jo-pib-courant
+# Figure data — generated on 2026-12-19
+# series : jo-budget-recettes-fiscales, jo-budget-impots-revenu, jo-budget-impots-biens-services, jo-budget-recettes-non-fiscales, jo-budget-dons, jo-budget-recettes-publiques, jo-pib-courant
 # sources (citation) : Budget law …, table 6, column “actual” (…); Budget law …, table 7, chapter 111, column “actual” (…); Budget law …, table 7, chapter 114, column “actual” (…); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : General budget revenue, budget laws, actual, 2007-2024 (million JD)
 Year,Tax revenue,Taxes on income and profits,Taxes on goods and services,Non-tax revenue,Foreign grants,General revenue,Tax revenue — % of GDP,Taxes on income and profits — % of GDP,Taxes on goods and services — % of GDP,Non-tax revenue — % of GDP,Foreign grants — % of GDP,General revenue — % of GDP
 2007,2472.131,494.946,1479.712,1155.957,343.394,3971.482,,,,,,

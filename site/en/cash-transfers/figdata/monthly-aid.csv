@@ -1,8 +1,8 @@
 # Figure data, generated on 2026-12-19
 # series : naf-monthly-aid
 # sources (citation) : 
-# fiches : 
-# méthode/hypothèses : Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, table 13, 2008-2024; 2025 calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; 2024, 2025 provisional). The GDP deflator is not the consumer price index. No conversion before 2008. Calculated values, not observed.
+# source notes : 
+# method/assumptions : Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, table 13, 2008-2024; 2025 calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; 2024, 2025 provisional). The GDP deflator is not the consumer price index. No conversion before 2008. Calculated values, not observed.
 # note : Monthly financial aid of the National Aid Fund, paid in December, 2015-2022: total in million current JD a month and average per household in JD a month (current and of 2025)
 year,households,jd_current,jd_household_current,jd_household_2025,source
 2015,88879.0,7026927.0,79.1,92.3,"National Aid Fund, annual report 2015, p. 15 and 21"

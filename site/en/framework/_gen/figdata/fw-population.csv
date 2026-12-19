@@ -1,0 +1,18 @@
+# Figure data — generated on 2026-12-19
+# series : jo-population
+# sources (citation) : Department of Statistics, Statistical Yearbook of Jordan 2025, table 2.1 (year-end population)
+# source notes : 
+# method/assumptions : 
+# note : Population at the end of the year, 1995-2025 (persons)
+Year,Population
+1995,4264000.0
+2000,4857000.0
+2005,5758000.0
+2010,6698000.0
+2014,8804000.0
+2015,9531700.0
+2016,9798000.0
+2020,10806000.0
+2023,11516000.0
+2024,11734000.0
+2025,11937000.0

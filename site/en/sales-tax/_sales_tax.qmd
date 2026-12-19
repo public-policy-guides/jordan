@@ -17,9 +17,9 @@ The tax is levied on the supply and import of goods and services in the tax zone
 
 - **The general rate is 16 %**: the consolidated law gives it [@istd-gst-law-6-1994-consolidated-2023-en, art. 6 a]. The database of the Legislation and Opinion Bureau attributes the increase from 13 % to Law No. 5 of 2004 [@lob-gst-law-6-1994-amendments-2007]; the IMF dates it to April 2003 [@imf-ieo-2005-annex9, box A9.1].
 - **Departures from the general rate go by schedule**: a special tax on Schedule 1, a zero rate on Schedule 2 and exports, an exemption for Schedule 3, rates of 2, 4, 5 and 10 % in other schedules.
-- **Receipts grow more slowly than GDP after 2021**: 4.04 billion JD in 2021 and 4.24 billion in 2024, while their share of GDP falls from 11.2 % to 10.2 % (@tbl-gst-yield).
+- **Receipts grow more slowly than GDP after 2021**: 4.04 billion JD in 2021 and 4.24 billion in 2024, while their share of GDP falls from 11.2 % to 10.2 % (@fig-gst-yield).
 
-The tax yielded 4.24 billion JD in 2024, the actual figure of line 1141 of the revenue tables of the budget law [@jo-budget-law-2026, table 8, p. 10], or about 10.2 % of GDP (calculated on the provisional GDP of 41,619 million JD [@dos-national-accounts-databank-2024]; @tbl-gst-yield).
+The tax yielded 4.24 billion JD in 2024, the actual figure of line 1141 of the revenue tables of the budget law [@jo-budget-law-2026, table 8, p. 10], or about 10.2 % of GDP (calculated on the provisional GDP of 41,619 million JD [@dos-national-accounts-databank-2024]; @fig-gst-yield).
 
 The chapter first explains how the tax works (@sec-gst-how-it-works), then its reforms (@sec-gst-reforms) and the law in force (@sec-gst-law-in-force), and ends with what the tax yields (@sec-gst-yield).
 
@@ -78,7 +78,7 @@ The law in force is that of the consolidated texts, published in Arabic in 2022 
 
 ## What the tax yields {#sec-gst-yield}
 
-The budget laws record the receipts of the general sales tax under article 1141 of their revenue tables [@jo-budget-law-2021, table 8, p. 10; @jo-budget-law-2024, table 8, p. 11; @jo-budget-law-2026, table 8, p. 10], as the sum of four sub-lines (imported goods, local goods, services, commercial sector); the special sales tax is included. Only actual receipts are kept here: 1.46 billion JD in 2007 and 4.24 billion JD in 2024, in current dinars (@tbl-gst-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
+The budget laws record the receipts of the general sales tax under article 1141 of their revenue tables [@jo-budget-law-2021, table 8, p. 10; @jo-budget-law-2024, table 8, p. 11; @jo-budget-law-2026, table 8, p. 10], as the sum of four sub-lines (imported goods, local goods, services, commercial sector); the special sales tax is included. Only actual receipts are kept here: 1.46 billion JD in 2007 and 4.24 billion JD in 2024, in current dinars (@fig-gst-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
 
 The Central Bank's statistical database [@cbj-statistical-database-node-103] (monthly cash data, summed here by calendar year) gives the taxes on goods and services, a heading that matches article 1141 within 0.7 million JD from 2009 to 2024, except in 2011 (2,033.2 against 2,026.5 million JD, the database then giving the whole chapter 114). It records 4,238.2 million JD in 2024 and 4,657.2 million JD in 2025, a year that no budget law yet reports as actual: the 2025 figure is that of the database and may be revised (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)).
 

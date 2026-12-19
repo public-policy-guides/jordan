@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-18
-# séries : jo-cbj-recettes-interieures, jo-cbj-dons, jo-cbj-depenses-courantes, jo-cbj-depenses-capital, jo-cbj-solde, jo-pib-courant-base1994
+# Figure data — generated on 2026-12-19
+# series : jo-cbj-recettes-interieures, jo-cbj-dons, jo-cbj-depenses-courantes, jo-cbj-depenses-capital, jo-cbj-solde, jo-pib-courant-base1994
 # sources (citation) : CBJ annual statistical bulletin, table 17; DoS national accounts, former series base 1994 (ISIC 3), table 1, Gross Domestic Product at Market Prices
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : Central government budget, final accounts, 1967-2020 (million JD)
 Year,Domestic revenue,Foreign grants,Current expenditure,Capital expenditure,Overall balance (grants included),Domestic revenue — % of GDP,Foreign grants — % of GDP,Current expenditure — % of GDP,Capital expenditure — % of GDP,Overall balance (grants included) — % of GDP
 1967,25.5,19.3,44.7,21.5,-21.3,,,,,

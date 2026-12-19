@@ -265,7 +265,7 @@ The actual of 2015 equals the staple foodstuffs heading of table 6 of the law fo
 | Fuel subsidies | 567 | 626 | 674 | 166 | 0 | 0 | 0 | 0 |
 | Food subsidy | 217 | 185 | 210 | 225 | 225 | 227 | 223 | 203 |
 
-: Fuel and food subsidies in the IMF's table of central government operations, 2011-2016 (million JD) {#tbl-sub-imf}
+: Fuel and food subsidies in the IMF's table of central government operations, 2011-2016 (million JD) {#tbl-sub-imf .tableau-prose}
 
 Source: [@imf-cr-13-130-2013, table 2a, “Jordanian Central Government: Summary of Fiscal Operations, 2011–18”, p. 37 of the PDF file]; values transcribed from the report for this table. Programme, revised and projection columns are forecasts made in early 2013, not outcomes.
 

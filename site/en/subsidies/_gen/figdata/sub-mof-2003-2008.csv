@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-18
-# séries : mof-subv-produits-2003-2007, mof-subv-denrees-2003-2007, mof-subv-petrole-2003-2007, jo-pib-courant-base1994
+# Figure data — generated on 2026-12-19
+# series : mof-subv-produits-2003-2007, mof-subv-denrees-2003-2007, mof-subv-petrole-2003-2007, jo-pib-courant-base1994
 # sources (citation) : [@mof-ggf-bulletin-2008-12, table 4, p. 16]; DoS national accounts, former series base 1994 (ISIC 3), table 1, Gross Domestic Product at Market Prices
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : Goods subsidies, foodstuffs and oil, central government, 2003-2007 (million JD)
 Year,Goods subsidies,of which foodstuffs,of which oil,Goods subsidies — % of GDP,of which foodstuffs — % of GDP,of which oil — % of GDP
 2003,88.7,0.0,88.7,1.227,0.0,1.227

@@ -70,7 +70,7 @@ The annual reports of the Fund describe the two emergency programmes. Takaful-2,
 
 The annual reports of the Fund give, each year, the households, persons and monthly cost of its monthly financial aid (@tbl-ct-series-monthly). Up to 2018 the reports split it into recurring aid, for households whose situation lasts (elderly persons, persons with a permanent total disability, orphans, divorced women, women without a provider), and temporary aid, for households in an exceptional situation (prisoners' families, humanitarian cases, temporary disability); both pay 50 to 200 JD a month. From 2020 the reports give one total for the monthly financial aid. The report for 2019 is not available.
 
-**The monthly financial aid grows until 2020, then falls back.** In current dinars it rises from 7.0 million JD a month in December 2015 to 8.7 million in December 2020, then falls to 7.9 million in December 2022, while the households paid rise from 88,879 to 108,443 in 2021 and fall to 99,049 in 2022. The total is an aggregate: it is read in current dinars, its weight in expenditure being given by the budget lines of @tbl-ct-yield. What a household receives is read on the average aid per household paid, the total divided by the households of the same reports. In current dinars it moves between 78 and 86 JD a month; in dinars of 2025, the average of December 2022, 84.1 JD a month, is 14 % below that of December 2017, 97.8 JD, and 8 % below that of December 2020, 91.1 JD (@fig-ct-monthly-aid). These constant amounts use the GDP deflator, the index of the whole guide. Measured with the consumer price index, which follows the prices paid by households, the average of December 2022 is 17 % below that of December 2017 and 8 % below that of December 2020 (calculated from the framework volume): the loss of purchasing power is of the same order.
+**The monthly financial aid grows until 2020, then falls back.** In current dinars it rises from 7.0 million JD a month in December 2015 to 8.7 million in December 2020, then falls to 7.9 million in December 2022, while the households paid rise from 88,879 to 108,443 in 2021 and fall to 99,049 in 2022. The total is an aggregate: it is read in current dinars, its weight in expenditure being given by the budget lines of @fig-ct-yield. What a household receives is read on the average aid per household paid, the total divided by the households of the same reports. In current dinars it moves between 78 and 86 JD a month; in dinars of 2025, the average of December 2022, 84.1 JD a month, is 14 % below that of December 2017, 97.8 JD, and 8 % below that of December 2020, 91.1 JD (@fig-ct-monthly-aid). These constant amounts use the GDP deflator, the index of the whole guide. Measured with the consumer price index, which follows the prices paid by households, the average of December 2022 is 17 % below that of December 2017 and 8 % below that of December 2020 (calculated from the framework volume): the loss of purchasing power is of the same order.
 
 ```{python}
 #| label: fig-ct-monthly-aid
@@ -92,23 +92,21 @@ Reading note: the amount is the monthly financial aid paid in December of each y
 | 2021 | 108,443 | 362,890 | 8,465,944 | | |
 | 2022 | 99,049 | 317,907 | 7,867,394 | | |
 
-: Monthly financial aid of the National Aid Fund, end of year, 2015-2022 {#tbl-ct-series-monthly}
+: Monthly financial aid of the National Aid Fund, end of year, 2015-2022 {#tbl-ct-series-monthly .controle-source}
 
 Source: [@naf-annual-report-2015, pp. 15 and 21; @naf-annual-report-2016, pp. 9 and 15; @naf-annual-report-2017, pp. 17 and 19; @naf-annual-report-2018, pp. 13 and 16 of the PDF file; @naf-annual-report-2020, p. 15; @naf-annual-report-2021, p. 14; @naf-annual-report-2022, pp. 17 and 22]. From 2020 the reports give the monthly financial aid as one programme. For 2015 and 2016 the temporary aid is the total of recurring and temporary aid given by the report (88,879 households and 7,026,927 JD a month in 2015, 89,651 households and 6,999,181 JD in 2016) less the recurring aid; it equals the figures of the temporary aid tables. In 2017 the table of temporary aid by governorate gives 13,045,702 JD under the heading of a monthly amount, a yearly amount on the evidence of the text (1,107,237 JD a month).
 
-The complementary support programme, Takaful-1, appears in the tables of the reports from 2020 (@tbl-ct-series-takaful). The report for 2018 announced it for 25,000 households and 30 million JD in 2019, 55,000 households and 65 million JD in 2020, and 85,000 households and 100 million JD in 2021 [@naf-annual-report-2018, p. 10 of the PDF file]. Takaful-1 was computed for a year and paid in four quarterly instalments until 2021, then monthly from 2022 as the Unified Cash Transfer. In their summary pages the reports give a yearly cost of 101 million JD for the monthly financial aid in 2020 and 2021, and of 60 million JD in 2020 and 100 million JD in 2021 for Takaful-1 [@naf-annual-report-2020, p. 15; @naf-annual-report-2021, p. 12]. The winter aid is paid each December to the households of the Fund; in 2022 it also goes to the households of the Unified Cash Transfer.
+The complementary support programme, Takaful-1, appears in the tables of the reports from 2020 (@fig-ct-takaful). The report for 2018 announced it for 25,000 households and 30 million JD in 2019, 55,000 households and 65 million JD in 2020, and 85,000 households and 100 million JD in 2021 [@naf-annual-report-2018, p. 10 of the PDF file]. Takaful-1 was computed for a year and paid in four quarterly instalments until 2021, then monthly from 2022 as the Unified Cash Transfer. In their summary pages the reports give a yearly cost of 101 million JD for the monthly financial aid in 2020 and 2021, and of 60 million JD in 2020 and 100 million JD in 2021 for Takaful-1 [@naf-annual-report-2020, p. 15; @naf-annual-report-2021, p. 12]. The winter aid is paid each December to the households of the Fund; in 2022 it also goes to the households of the Unified Cash Transfer.
 
-| Year | Takaful-1 / UCT:<br>households | Takaful-1 / UCT:<br>persons | Takaful-1 / UCT:<br>paid an instalment (JD) | Instalment | Winter aid:<br>households | Winter aid:<br>paid (JD) |
-|---|---:|---:|---:|---|---:|---:|
-| 2017 | | | | | about 90,000 | 2,309,910 |
-| 2018 | | | | | 95,853 | 2,936,731 |
-| 2020 | 55,217 | 333,600 | 12,060,558 | Quarterly | 101,496 | 3,007,595 |
-| 2021 | 88,438 | 504,894 | 17,892,711 | Quarterly | 104,169 | 3,055,365 |
-| 2022 | 120,266 | 711,915 | 11,629,145 | Monthly | 219,473 | 3,290,521 |
+```{python}
+#| label: fig-ct-takaful
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from figures import naf_aids
+naf_aids.takaful()
+```
 
-: Takaful-1, then Unified Cash Transfer, and winter aid of the National Aid Fund, 2017-2022 {#tbl-ct-series-takaful}
-
-Source: [@naf-annual-report-2017, p. 29; @naf-annual-report-2018, p. 28 of the PDF file; @naf-annual-report-2020, pp. 22 and 28; @naf-annual-report-2021, pp. 16 and 20; @naf-annual-report-2022, pp. 22 and 31]. The reports for 2015 and 2016 give no figure for the winter aid; the report for 2016 says that the Fund paid it to all households of its monthly aid at the end of 2016 [@naf-annual-report-2016, p. 6].
+Sources of @fig-ct-takaful: [@naf-annual-report-2017, p. 29; @naf-annual-report-2018, p. 28 of the PDF file; @naf-annual-report-2020, pp. 22 and 28; @naf-annual-report-2021, pp. 16 and 20; @naf-annual-report-2022, pp. 22 and 31]. The reports for 2015 and 2016 give no figure for the winter aid; the report for 2016 says that the Fund paid it to all households of its monthly aid at the end of 2016 [@naf-annual-report-2016, p. 6].
 
 ### Eligibility and targeting of the Unified Cash Transfer {#sec-ct-uct-targeting}
 
@@ -118,7 +116,7 @@ The amended instructions No. 3 of 2022 of the Unified Cash Transfer programme fo
 |---|---|---|---|---|---|---|---|---|---|---|
 | Absolute poverty line<br>(JD a month) | 100 | 200 | 300 | 400 | 500 | 550 | 600 | 650 | 700 | 750 |
 
-: Monthly absolute poverty line of the Unified Cash Transfer, by household size, 2022 {#tbl-ct-uct-poverty-line}
+: Monthly absolute poverty line of the Unified Cash Transfer, by household size, 2022 {#tbl-ct-uct-poverty-line .tableau-prose}
 
 Source: [@naf-instructions-uct-2022, art. 14 and 15, p. 3] (copy of the Internet Archive, 14 April 2025).
 
@@ -130,21 +128,15 @@ The income of the household is estimated by a model of consumption built on the 
 
 Besides its two monthly programmes, the Fund pays targeted aid. Emergency aid goes to households hit by an exceptional event: in 2022 it reached 5,444 households for 1,100,400 JD, 79 % of them headed by a woman; the death of a member of the household (44 % of cases), the imprisonment of the head (26 %) and the death of the head (22 %) were the main events. Immediate aid, granted by the managers of the branches for urgent needs such as arrears of bills, treatment or school needs, reached 6,066 households for 110,800 JD. Physical rehabilitation aid pays for medical devices, at most 600 JD a person a year; it reached 733 persons for 311,263 JD. A quarterly additional aid, paid every three months on top of the monthly financial aid to large households and households with several sick or disabled members, reached 24,794 households for 2,269,950 JD [@naf-annual-report-2022, pp. 26-30].
 
-The annual reports give the same four aids for earlier years (@tbl-ct-targeted-series). The amounts are paid over the year. The quarterly additional aid, whose instructions date from 2016, first appears with figures in 2017.
+The annual reports give the same four aids for earlier years (@fig-ct-targeted). The amounts are paid over the year. The quarterly additional aid, whose instructions date from 2016, first appears with figures in 2017.
 
-| Year | Emergency aid:<br>households | Emergency aid:<br>JD | Immediate aid:<br>households | Immediate aid:<br>JD | Physical rehabilitation:<br>persons | Physical rehabilitation:<br>JD | Quarterly additional aid:<br>households | Quarterly additional aid:<br>JD |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2015 | 3,934 | 787,420 | 6,033 | 109,820 | 497 | 152,270 | | |
-| 2016 | 3,721 | 805,440 | 6,080 | 110,130 | 571 | 175,658 | | |
-| 2017 | 4,322 | 930,000 | 4,954 | 74,095 | 710 | 250,984 | about 10,000 | 964,578 |
-| 2018 | 5,008 | 1,036,020 | 5,381 | 96,421 | 638 | 198,675 | 30,694 | 2,899,862 |
-| 2020 | 5,740 | 1,188,305 | 4,377 | 112,204 | 668 | 211,588 | 9,943 | 2,292,420 |
-| 2021 | 5,056 | 1,047,875 | 4,603 | 88,325 | 720 | 264,376 | 11,236 | 1,083,000 |
-| 2022 | 5,444 | 1,100,400 | 6,066 | 110,800 | 733 | 311,263 | 24,794 | 2,269,950 |
+```{python}
+#| label: fig-ct-targeted
+#| output: asis
+naf_aids.targeted()
+```
 
-: Targeted aid of the National Aid Fund, households or persons and amounts paid in the year, 2015-2022 {#tbl-ct-targeted-series}
-
-Source (pages of the PDF file): [@naf-annual-report-2015, pp. 26, 27 and 29; @naf-annual-report-2016, pp. 26, 27 and 29; @naf-annual-report-2017, pp. 23, 24, 26 and 29; @naf-annual-report-2018, pp. 20-24 and 27; @naf-annual-report-2020, pp. 26-29; @naf-annual-report-2021, pp. 18-19; @naf-annual-report-2022, pp. 26-30]. The report for 2019 is not available. The report for 2018 gives other figures for 2017 (emergency aid 4,343 households, immediate aid 5,180, physical rehabilitation 723 persons). In 2021 the governorates of the emergency aid table do not add up to the printed total (4,978 households and 1,048,075 JD against 5,056 and 1,047,875). In 2018 the ceiling of the quarterly additional aid rose to 110 JD a quarter.
+Sources of @fig-ct-targeted (pages of the PDF file): [@naf-annual-report-2015, pp. 26, 27 and 29; @naf-annual-report-2016, pp. 26, 27 and 29; @naf-annual-report-2017, pp. 23, 24, 26 and 29; @naf-annual-report-2018, pp. 20-24 and 27; @naf-annual-report-2020, pp. 26-29; @naf-annual-report-2021, pp. 18-19; @naf-annual-report-2022, pp. 26-30]. The report for 2019 is not available. The report for 2018 gives other figures for 2017 (emergency aid 4,343 households, immediate aid 5,180, physical rehabilitation 723 persons). In 2021 the governorates of the emergency aid table do not add up to the printed total (4,978 households and 1,048,075 JD against 5,056 and 1,047,875). In 2018 the ceiling of the quarterly additional aid rose to 110 JD a quarter.
 
 Each December the Fund pays a winter aid to all households of the monthly financial aid and of the Unified Cash Transfer, and in 2022 the government added a fuel support paid to the same households for six months, from July 2022 to January 2023; both depend on the size of the household (@tbl-ct-winter). The cash compensations that replaced the subsidies on fuel in 2012 and on bread in 2018 are described in the volume on price subsidies ([cash compensation for the removal of subsidies](../subsidies/_subsidies.html#sec-sub-cash-compensation)).
 
@@ -207,7 +199,7 @@ The instructions of 2026 on the monthly cash aid to households and persons in sp
 | 501-750 | 40 | 60 | 75 |
 | 751-970 | 40 | 50 | 65 |
 
-: Monthly aid to persons with disabilities and humanitarian cases, by household income and number of persons concerned, 2026 {#tbl-ct-special-cases}
+: Monthly aid to persons with disabilities and humanitarian cases, by household income and number of persons concerned, 2026 {#tbl-ct-special-cases .tableau-prose}
 
 Source: [@naf-instructions-special-cases-2026, art. 17, p. 1366] (Official Gazette No. 6043).
 
@@ -215,11 +207,11 @@ Source: [@naf-instructions-special-cases-2026, art. 17, p. 1366] (Official Gazet
 
 ## What the Fund costs {#sec-ct-cost}
 
-**The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures [@jo-budget-law-2017; @jo-budget-law-2026, table 6, and the intervening laws] (@tbl-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
+**The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures [@jo-budget-law-2017; @jo-budget-law-2026, table 6, and the intervening laws] (@fig-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
 
 {{< include _gen/ct-cost-rendement.md >}}
 
-The budget of the Fund is chapter 2802 of the budget laws, in current expenditure. @tbl-ct-cost gives the actual figure of 2024, the budget and the revised figure of 2025, the budget of 2026 and the indicative figures of 2027 and 2028. The budget stays close to 284 million JD from 2025 to 2028. Its weight is read on the recurrent cash aid, 255.6 of its 259.2 million JD in 2024: 2.2 % of general expenditure and 0.6 % of GDP (@tbl-ct-yield).
+The budget of the Fund is chapter 2802 of the budget laws, in current expenditure. @tbl-ct-cost gives the actual figure of 2024, the budget and the revised figure of 2025, the budget of 2026 and the indicative figures of 2027 and 2028. The budget stays close to 284 million JD from 2025 to 2028. Its weight is read on the recurrent cash aid, 255.6 of its 259.2 million JD in 2024: 2.2 % of general expenditure and 0.6 % of GDP (@fig-ct-yield).
 
 | Year | Status of the figure | Budget of the Fund<br>(JD, current) |
 |---|---|---|
@@ -230,7 +222,7 @@ The budget of the Fund is chapter 2802 of the budget laws, in current expenditur
 | 2027 | Indicative | 284,702,000 |
 | 2028 | Indicative | 284,765,000 |
 
-: Budget of the National Aid Fund, chapter 2802, 2024-2028 {#tbl-ct-cost}
+: Budget of the National Aid Fund, chapter 2802, 2024-2028 {#tbl-ct-cost .tableau-prose}
 
 Source: [@jo-budget-law-2025, table, p. 3; @jo-budget-law-2026, tables, pp. 3 and 14]; the 2026 total of 285,189,000 JD includes 551,000 JD of capital expenditure. The budget of the Fund, an aggregate, is not converted into constant dinars.
 

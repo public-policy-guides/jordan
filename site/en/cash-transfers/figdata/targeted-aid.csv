@@ -1,0 +1,33 @@
+# Figure data, generated on 2026-12-19
+# series : naf-targeted-aid
+# sources (citation) : 
+# source notes : 
+# method/assumptions : Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, table 13, 2008-2024; 2025 calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; 2024, 2025 provisional). The GDP deflator is not the consumer price index. No conversion before 2008. Calculated values, not observed.
+# note : Targeted aid of the National Aid Fund, 2015-2022: households or persons paid, and amount paid per beneficiary in the year, in JD of 2025
+aid,year,beneficiaries,approximate,paid_jd,per_beneficiary_jd,per_beneficiary_jd_2025
+Emergency aid,2015,3934,False,787420,200.2,233.7
+Emergency aid,2016,3721,False,805440,216.5,250.5
+Emergency aid,2017,4322,False,930000,215.2,244.9
+Emergency aid,2018,5008,False,1036020,206.9,230.2
+Emergency aid,2020,5740,False,1188305,207.0,229.5
+Emergency aid,2021,5056,False,1047875,207.3,225.4
+Emergency aid,2022,5444,False,1100400,202.1,214.0
+Immediate aid,2015,6033,False,109820,18.2,21.3
+Immediate aid,2016,6080,False,110130,18.1,21.0
+Immediate aid,2017,4954,False,74095,15.0,17.0
+Immediate aid,2018,5381,False,96421,17.9,19.9
+Immediate aid,2020,4377,False,112204,25.6,28.4
+Immediate aid,2021,4603,False,88325,19.2,20.9
+Immediate aid,2022,6066,False,110800,18.3,19.3
+Physical rehabilitation (persons),2015,497,False,152270,306.4,357.8
+Physical rehabilitation (persons),2016,571,False,175658,307.6,356.0
+Physical rehabilitation (persons),2017,710,False,250984,353.5,402.3
+Physical rehabilitation (persons),2018,638,False,198675,311.4,346.5
+Physical rehabilitation (persons),2020,668,False,211588,316.7,351.2
+Physical rehabilitation (persons),2021,720,False,264376,367.2,399.3
+Physical rehabilitation (persons),2022,733,False,311263,424.6,449.5
+Quarterly additional aid,2017,10000,True,964578,96.5,109.8
+Quarterly additional aid,2018,30694,False,2899862,94.5,105.1
+Quarterly additional aid,2020,9943,False,2292420,230.6,255.6
+Quarterly additional aid,2021,11236,False,1083000,96.4,104.8
+Quarterly additional aid,2022,24794,False,2269950,91.6,96.9

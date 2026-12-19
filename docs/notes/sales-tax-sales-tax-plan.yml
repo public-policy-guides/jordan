@@ -137,7 +137,8 @@ sections:
     blocs:
       - type: rendement
         ref: sales-tax
-        label: tbl-gst-yield
+        label: fig-gst-yield
+        riche: true
         legende: Receipts of the general sales tax, article 1141 of the budget laws, 2007-2024
     todo:
       - "(donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation"

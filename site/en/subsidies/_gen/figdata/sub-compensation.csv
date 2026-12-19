@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-19
-# séries : jo-budget-compensation-carburants, jo-budget-filet-social, jo-budget-filet-social-nominatif, jo-budget-filet-social-global, jo-pib-courant, jo-budget-depenses-publiques
+# Figure data — generated on 2026-12-19
+# series : jo-budget-compensation-carburants, jo-budget-filet-social, jo-budget-filet-social-nominatif, jo-budget-filet-social-global, jo-pib-courant, jo-budget-depenses-publiques
 # sources (citation) : Budget law …, table 6, line « تعويض دعم المحروقات », column “actual” (…); Budget law …, table 6, line « شبكة الأمان الاجتماعي », column “actual” (…); Budget law 2020, table 6, line « شبكة الأمان الاجتماعي/الدعم النقدي لمستحقيه », column “actual” (2018); Budget law …, table 6, line « الدعم بما فيه الدعم النقدي ودعم الاعلاف », column “actual” (…); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Budget law …, table 6, column “actual” (…)
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : Cash compensation and safety net lines, table 6 of the budget laws, actual (million JD)
 Year,Fuel compensation,Social safety net,"Safety net, cash support",Support incl. cash and fodder,Fuel compensation — % of GDP,Social safety net — % of GDP,"Safety net, cash support — % of GDP",Support incl. cash and fodder — % of GDP,Fuel compensation — % of general expenditure,Social safety net — % of general expenditure,"Safety net, cash support — % of general expenditure",Support incl. cash and fodder — % of general expenditure
 2007,,71.05,,,,,,,,1.5491,,

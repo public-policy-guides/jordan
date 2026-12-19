@@ -37,7 +37,7 @@ sections:
         Weight: taxes on income and profits (companies included) 1,470.0 of 5,122.0 million JD of
         tax revenue in January-September 2025, 29 % (calculated), relative link to the Framework
         volume (sec-fw-public-revenue). Personal tax alone (article 1111): 396 million JD in
-        2024, 6.2 % of tax revenue, 1.0 % of GDP (tbl-it-yield). Then the plan of the chapter in
+        2024, 6.2 % of tax revenue, 1.0 % of GDP (fig-it-yield). Then the plan of the chapter in
         prose with its @sec- cross-references.
     todo:
       - "(figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché)"
@@ -226,6 +226,7 @@ sections:
     blocs:
       - type: rendement
         ref: income-tax
-        label: tbl-it-yield
+        label: fig-it-yield
+        riche: true
         legende: Receipts of the personal income tax, article 1111 of the budget laws, 2007-2024
 base_legislative: false

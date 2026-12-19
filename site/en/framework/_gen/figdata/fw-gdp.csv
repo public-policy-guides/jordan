@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-18
-# séries : jo-pib-courant, jo-pib-constant, jo-deflateur-pib
+# Figure data — generated on 2026-12-19
+# series : jo-pib-courant, jo-pib-constant, jo-deflateur-pib
 # sources (citation) : DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); DoS national accounts databank (PX-Web), annual table 6 (base 2023); Statistical Yearbook of Jordan 2025, table 23.4 (p. 287); DoS national accounts databank (PX-Web), annual table 13 (base 2023); calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4 (GDP at current over constant 2023 prices)
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : GDP at current and constant prices and implicit GDP deflator, 2008-2025 (million JD; deflator 2023 = 100)
 Year,GDP at current prices,GDP at constant 2023 prices,Implicit GDP deflator (2023 = 100)
 2008,18204.11,27293.9,66.7

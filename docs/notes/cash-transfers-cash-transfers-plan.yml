@@ -129,7 +129,7 @@ sections:
       - >-
         Table: year, status (2024 actual; 2025 budget and revised; 2026 budget; 2027 and 2028
         indicative), amount in JD current (259,190,669; 284,204,000; 283,690,000; 284,638,000;
-        284,702,000; 284,765,000); no constant dinars (aggregate; weight read on tbl-ct-yield).
+        284,702,000; 284,765,000); no constant dinars (aggregate; weight read on fig-ct-yield).
         Budget figures, current expenditure of chapter 2802;
         the 2026 total of 285,189,000 JD includes 551,000 JD of capital expenditure.
       - >-
@@ -139,7 +139,8 @@ sections:
     blocs:
       - type: rendement
         ref: national-aid-fund
-        label: tbl-ct-yield
+        label: fig-ct-yield
+        riche: true
         legende: Recurrent cash aid of the National Aid Fund, table 6 of the budget laws, 2015-2024
     todo:
       - "(donnees) série 2019-2023 du budget du Fonds en JD courants et constants (lois de budget antérieures non relevées) ; déflateur 2025-2028 non réalisé"

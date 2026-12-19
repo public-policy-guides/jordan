@@ -20,21 +20,7 @@ Three points frame the chapter.
 
 @tbl-fw-population gives the population at the end of the year, from the Department of Statistics [@dos-statistical-yearbook-2025, table 2.1]. The series has breaks in 2004 and 2015. The figure for 2015 is the census result; the population of that year has been re-estimated at 9,559,000.
 
-| Year | Population |
-|---|---|
-| 1995 | 4,264,000 |
-| 2000 | 4,857,000 |
-| 2005 | 5,758,000 |
-| 2010 | 6,698,000 |
-| 2014 | 8,804,000 |
-| 2015 | 9,531,700 |
-| 2016 | 9,798,000 |
-| 2020 | 10,806,000 |
-| 2023 | 11,516,000 |
-| 2024 | 11,734,000 |
-| 2025 | 11,937,000 |
-
-: Population at the end of the year, 1995-2025 {#tbl-fw-population}
+{{< include _gen/fw-population-tableau-series.md >}}
 
 <!-- TODO (documentaliste) notes 5 et 7 du tableau 2.1 (ruptures de 2004 et 2015) : non lues -->
 
@@ -58,17 +44,17 @@ The consumer price index and the GDP deflator measure different prices. Their ba
 
 ## Public revenue {#sec-fw-public-revenue}
 
-@tbl-fw-revenue gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35], in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series.
+@tbl-fw-revenue gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35], in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series, nor related to annual GDP. Only their composition is compared: taxes on goods and services bring in 66.1 % of the total in 2025 and 64.7 % in 2026 (calculated).
 
-| Category | January-September 2025 | January-September 2026 |
-|---|---|---|
-| Total tax revenue | 5,122.0 | 5,158.3 |
-| Taxes on income and profits | 1,470.0 | 1,521.6 |
-| Taxes on goods and services | 3,383.9 | 3,338.2 |
-| Taxes on international trade | 186.6 | 212.8 |
-| Taxes on financial transactions | 81.5 | 85.7 |
+| Category | January-September 2025<br>(million JD) | Share of total<br>(%) | January-September 2026<br>(million JD) | Share of total<br>(%) |
+|---|---:|---:|---:|---:|
+| Total tax revenue | 5,122.0 | 100.0 | 5,158.3 | 100.0 |
+| Taxes on income and profits | 1,470.0 | 28.7 | 1,521.6 | 29.5 |
+| Taxes on goods and services | 3,383.9 | 66.1 | 3,338.2 | 64.7 |
+| Taxes on international trade | 186.6 | 3.6 | 212.8 | 4.1 |
+| Taxes on financial transactions | 81.5 | 1.6 | 85.7 | 1.7 |
 
-: Tax revenue, January-September 2025 and 2026, millions of JD {#tbl-fw-revenue}
+: Tax revenue, January-September 2025 and 2026, millions of JD and share of total tax revenue (calculated) {#tbl-fw-revenue}
 
 @tbl-fw-budget-revenue gives annual revenue of the general budget for 2007-2024, from the actual column of the budget laws, tables 6 and 7 [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws], in millions of JD. Tax revenue rises from 2,472 million JD in 2007 to 6,405 million JD in 2024. Taxes on goods and services bring in between 59 % and 72 % of it; taxes on income and profits rise from a fifth of it in 2007 to 28 % in 2024. Grants vary widely from year to year: 1,215 million JD in 2011, 333 million JD in 2009. From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
 

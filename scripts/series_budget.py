@@ -482,6 +482,15 @@ def ipc(corpus: Path) -> tuple[dict[int, float], dict[int, float], dict[int, flo
     return cbj, annuaire_, inflation
 
 
+# Statistical Yearbook of Jordan 2025, tableau 2.1, population de fin d'année (valeurs
+# reprises du chapitre « framework » ; ruptures en 2004 et 2015, notes 5 et 7 non lues).
+POPULATION_ANNUAIRE_21 = {
+    1995: 4_264_000, 2000: 4_857_000, 2005: 5_758_000, 2010: 6_698_000, 2014: 8_804_000,
+    2015: 9_531_700, 2016: 9_798_000, 2020: 10_806_000, 2023: 11_516_000, 2024: 11_734_000,
+    2025: 11_937_000,
+}
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--corpus", type=Path, default=CORPUS)
@@ -607,6 +616,13 @@ def main(argv: list[str] | None = None) -> int:
         + [{"periode": y, "valeur": v, "base": "2018",
             "source": "Statistical Yearbook of Jordan 2025, table 22.1.4 (p. 267)"}
            for y, v in sorted(an_ipc.items())])
+    # Population de fin d'année : relevé à la main du tableau 2.1 de l'annuaire 2025 (années
+    # imprimées seules ; pas de couche texte exploitée ici). 2015 : résultat du recensement.
+    series["jo-population"] = [
+        {"periode": y, "valeur": v, "base": "",
+         "source": ("Department of Statistics, Statistical Yearbook of Jordan 2025, table 2.1 "
+                    "(year-end population)")}
+        for y, v in POPULATION_ANNUAIRE_21.items()]
     if erreurs:
         print("[series_budget] ÉCHEC des contrôles :")
         for e in erreurs:

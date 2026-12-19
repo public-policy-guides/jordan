@@ -37,6 +37,18 @@ sections:
         2015 beyond saying that the series has breaks at those dates.
     todo:
       - "(documentaliste) notes 5 et 7 du tableau 2.1 (ruptures de 2004 et 2015) : non lues"
+    blocs:
+      - type: tableau_series
+        label: tbl-fw-population
+        riche: true
+        legende: Population at the end of the year, 1995-2025
+        unite: persons
+        series:
+          - {serie: jo-population, libelle: Population}
+        note: >-
+          Department of Statistics, Statistical Yearbook of Jordan 2025, table 2.1, year-end; only
+          the years printed in the table. The series has breaks in 2004 and 2015; the 2015 figure
+          is the census result (population re-estimated at 9,559,000).
   - id: national-accounts
     type: autre
     titre: National accounts

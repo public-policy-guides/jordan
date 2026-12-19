@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-19
-# séries : jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-budget-depenses-publiques
+# Figure data — generated on 2026-12-19
+# series : jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-budget-depenses-publiques
 # sources (citation) : Budget law …, table 6, line « دعم المواد التموينية », column “actual” (…); Budget law …, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (…); Budget law 2020, table 6, line « دعم الأعلاف », column “actual” (2018); Budget law …, table 6, line « دعم القمح والأعلاف », column “actual” (…); Budget law …, table 6, line « دعم السلع », column “actual” (…); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Budget law …, table 6, column “actual” (…)
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : Subsidies on goods, table 6 of the budget laws, actual (million JD)
 Year,Staple foodstuffs,Foodstuffs and fuels,Fodder,Wheat and fodder,Goods,Staple foodstuffs — % of GDP,Foodstuffs and fuels — % of GDP,Fodder — % of GDP,Wheat and fodder — % of GDP,Goods — % of GDP,Staple foodstuffs — % of general expenditure,Foodstuffs and fuels — % of general expenditure,Fodder — % of general expenditure,Wheat and fodder — % of general expenditure,Goods — % of general expenditure
 2007,200.357,,,,,,,,,,4.3683,,,,

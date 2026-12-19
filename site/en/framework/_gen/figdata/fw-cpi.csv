@@ -1,8 +1,8 @@
-# Figure-data — généré le 2026-12-18
-# séries : jo-ipc
+# Figure data — generated on 2026-12-19
+# series : jo-ipc
 # sources (citation) : Central Bank of Jordan, annual statistical bulletin, table 45 (2018 = 100); Statistical Yearbook of Jordan 2025, table 22.1.4 (p. 267)
-# fiches : 
-# méthode/hypothèses : 
+# source notes : 
+# method/assumptions : 
 # note : Consumer price index, all items, 2006-2025 (2018 = 100)
 Year,Consumer price index (2018 = 100)
 2006,64.57
