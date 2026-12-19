@@ -65,3 +65,4 @@ site/*/index_files/
 # Diagnostics et état local (non versionnés)
 data/diagnostics/
 .pi/ghost-autocomplete/
+**/.render-times.json

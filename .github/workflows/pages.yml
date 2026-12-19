@@ -19,10 +19,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Clé de lecture du socle (dépôt privé)
-        uses: webfactory/ssh-agent@v0.9.0
+        uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.SOCLE_DEPLOY_KEY }}
 
@@ -33,7 +33,7 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Installer uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v10.4.2  # plus d'étiquette majeure depuis v8 : version exacte
 
       - name: Synchroniser l'environnement
         run: uv sync --extra site
@@ -49,7 +49,7 @@ jobs:
         run: uv run ppg-acceptance --site site/_site --max-page-kb 1800
       - name: Pages HTML en artefact (diagnostic d'un échec)
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pages-html-diagnostic
           path: site/_site/**/*.html
@@ -81,7 +81,7 @@ jobs:
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
       - name: Préparer l'artefact Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _public
 
@@ -94,4 +94,4 @@ jobs:
     steps:
       - name: Déployer sur Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
