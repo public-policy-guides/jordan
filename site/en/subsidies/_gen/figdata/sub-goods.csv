@@ -1,23 +1,23 @@
-# Figure-data — généré le 2026-12-18
-# séries : jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-ipc
-# sources (citation) : Budget law …, table 6, line « دعم المواد التموينية », column “actual” (…); Budget law …, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (…); Budget law 2020, table 6, line « دعم الأعلاف », column “actual” (2018); Budget law …, table 6, line « دعم القمح والأعلاف », column “actual” (…); Budget law …, table 6, line « دعم السلع », column “actual” (…); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Central Bank of Jordan, annual statistical bulletin, table 45 (2018 = 100); Statistical Yearbook of Jordan 2025, table 22.1.4 (p. 267)
+# Figure-data — généré le 2026-12-19
+# séries : jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-budget-depenses-publiques
+# sources (citation) : Budget law …, table 6, line « دعم المواد التموينية », column “actual” (…); Budget law …, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (…); Budget law 2020, table 6, line « دعم الأعلاف », column “actual” (2018); Budget law …, table 6, line « دعم القمح والأعلاف », column “actual” (…); Budget law …, table 6, line « دعم السلع », column “actual” (…); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Budget law …, table 6, column “actual” (…)
 # fiches : 
 # méthode/hypothèses : 
 # note : Subsidies on goods, table 6 of the budget laws, actual (million JD)
-Year,Staple foodstuffs,Foodstuffs and fuels,Fodder,Wheat and fodder,Goods,Staple foodstuffs — % of GDP,Foodstuffs and fuels — % of GDP,Fodder — % of GDP,Wheat and fodder — % of GDP,Goods — % of GDP,Staple foodstuffs (2025 prices),Foodstuffs and fuels (2025 prices),Fodder (2025 prices),Wheat and fodder (2025 prices),Goods (2025 prices)
-2007,200.357,,,,,,,,,,333.7901,,,,
-2008,220.983,,,,,1.2139,,,,,323.0171,,,,
-2009,,186.056,,,,,0.9542,,,,,273.9894,,,
-2010,,192.659,,,,,0.8984,,,,,270.592,,,
-2011,,778.2,,,,,3.358,,,,,1049.3034,,,
-2012,,889.349,,,,,3.5939,,,,,1147.4058,,,
-2013,260.235,,,,,0.9678,,,,,320.2696,,,,
-2014,218.367,,,,,0.7587,,,,,261.1827,,,,
-2015,195.402,,,,,0.6492,,,,,235.7672,,,,
-2016,131.336,,,,,0.4234,,,,,159.7153,,,,
-2017,119.199,,,,,0.3687,,,,,140.292,,,,
-2018,,,55.693611,,,,,0.1654,,,,,62.75,,
-2021,,,,55.0,,,,,0.1528,,,,,60.4807,
-2022,,,,60.0,,,,,0.1579,,,,,63.3037,
-2023,,,,,157.0,,,,,0.394,,,,,162.2564
-2024,,,,,217.6,,,,,0.5228,,,,,221.4524
+Year,Staple foodstuffs,Foodstuffs and fuels,Fodder,Wheat and fodder,Goods,Staple foodstuffs — % of GDP,Foodstuffs and fuels — % of GDP,Fodder — % of GDP,Wheat and fodder — % of GDP,Goods — % of GDP,Staple foodstuffs — % of general expenditure,Foodstuffs and fuels — % of general expenditure,Fodder — % of general expenditure,Wheat and fodder — % of general expenditure,Goods — % of general expenditure
+2007,200.357,,,,,,,,,,4.3683,,,,
+2008,220.983,,,,,1.2139,,,,,4.0682,,,,
+2009,,186.056,,,,,0.9542,,,,,3.0852,,,
+2010,,192.659,,,,,0.8984,,,,,3.3752,,,
+2011,,778.2,,,,,3.358,,,,,11.4497,,,
+2012,,889.349,,,,,3.5939,,,,,12.9298,,,
+2013,260.235,,,,,0.9678,,,,,3.6771,,,,
+2014,218.367,,,,,0.7587,,,,,2.7813,,,,
+2015,195.402,,,,,0.6492,,,,,2.5302,,,,
+2016,131.336,,,,,0.4234,,,,,1.6523,,,,
+2017,119.199,,,,,0.3687,,,,,1.4584,,,,
+2018,,,55.693611,,,,,0.1654,,,,,0.6501,,
+2021,,,,55.0,,,,,0.1528,,,,,0.5579,
+2022,,,,60.0,,,,,0.1579,,,,,0.5733,
+2023,,,,,157.0,,,,,0.394,,,,,1.4267
+2024,,,,,217.6,,,,,0.5228,,,,,1.886

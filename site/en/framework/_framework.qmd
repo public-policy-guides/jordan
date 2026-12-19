@@ -98,7 +98,7 @@ A safety net line for cash support appears in 2018 (161.1 million JD) [@jo-budge
 
 ## How to read the other volumes {#sec-fw-reading-other-volumes}
 
-The volumes express amounts in current dinars. The volume on cash transfers also gives some amounts in dinars of 2025, the last year of the deflator: the monthly financial aid followed over time and the budget of the Fund. The conversion uses the implicit GDP deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
+The volumes express amounts in current dinars. A budget aggregate (a revenue, a line of expenditure, a subsidy) is never converted into constant dinars: its weight is read as a share of GDP or of general expenditure. Only individual amounts (an aid per household, a benefit, a threshold) are also given in dinars of 2025, the last year of the deflator: the volume on cash transfers does so for the monthly financial aid per household. The conversion uses the implicit GDP deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
 
 $$X_t^{2025} = X_t \times \frac{P_{2025}}{P_t}$$
 

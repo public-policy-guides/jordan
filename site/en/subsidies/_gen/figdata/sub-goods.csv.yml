@@ -1,5 +1,5 @@
-series: [jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-ipc]
+series: [jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-budget-depenses-publiques]
 sources: []
 fiches: []
 caveats: []
-generated: 2026-12-18
+generated: 2026-12-19

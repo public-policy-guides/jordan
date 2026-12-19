@@ -30,7 +30,7 @@ sections:
       - >-
         Three points in bold: general rate 16 % (consolidated law; IMF dates the increase to April
         2003); departures by schedule (special tax, zero rate, exemption, 2, 4, 5 and 10 %);
-        receipts in dinars of 2025 lower in 2024 than in 2022 (4.33 against 4.41 billion).
+        receipts as a share of GDP lower in 2024 than in 2021 (10.2 % against 11.2 %).
       - >-
         Weight: 4.24 billion JD in 2024 (actual, line 1141), about 10.2 % of GDP (calculated on
         provisional GDP, 41,619 million JD). Then the plan of the chapter with its @sec- references.
@@ -121,8 +121,8 @@ sections:
       - '"ضريبة المبيعات"'
       - '"النفقات الضريبية"'
     etablit: >-
-      Actual receipts of the general sales tax in the budget laws, 2007-2024, in current and
-      constant dinars, as a share of tax revenue, general revenue and GDP.
+      Actual receipts of the general sales tax in the budget laws, 2007-2024, in current
+      dinars, as a share of tax revenue, general revenue and GDP (aggregate: no constant dinars).
     prose:
       - >-
         Article 1141 of the revenue tables of the budget laws (actual column, sum of sub-lines
@@ -130,8 +130,7 @@ sections:
         budget figures, actual only. The
         2018-2019 break (29 public units moved into the general budget) is said in words.
       - >-
-        In 2025 dinars (2017-2024 only, the deflator stops there): 3.41 billion in 2017, 4.41
-        in 2022, 4.33 in 2024. About two thirds of tax revenue throughout; 9.3 % of GDP in
+        No constant dinars (aggregate). About two thirds of tax revenue throughout; 9.3 % of GDP in
         2017, 11.2 % in 2021, 10.2 % in 2024. Net taxes on products of the national accounts
         as a comparator, not the same aggregate (customs and excises included, subsidies
         deducted).

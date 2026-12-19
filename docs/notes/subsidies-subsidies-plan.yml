@@ -412,8 +412,8 @@ sections:
     prose:
       - >-
         One sentence: budget figures first; headings are never linked or summed; IMF figures in
-        their own subsection; constant dinars only from 2008 (deflator 2008-2025, calculated
-        values).
+        their own subsection; shares of GDP and of general expenditure only from 2008 (GDP base
+        2023, calculated values); no constant dinars (aggregates).
     sous_sections:
       - id: cost-budget-headings
         titre: "Subsidies on goods and cash compensation in the budget laws, 2007-2024"
@@ -426,13 +426,14 @@ sections:
             What the tables show: combined heading 778.2 (2011) and 889.3 million JD (2012);
             foodstuffs 218.4 (2014) to 119.2 (2017), no heading in 2018; goods 157.0 (2023) and
             217.6 (2024). Then the share of general expenditure and of GDP (base 2023) for
-            2008-2024 once computed (TODO), and the amounts in JD of 2025.
+            2008-2024 (fig-sub-goods-headings); no amounts in JD of 2025 (aggregates).
         blocs:
           - type: tableau_series
             label: tbl-sub-goods
             riche: true
             pib: jo-pib-courant
-            prix: jo-ipc
+            total: jo-budget-depenses-publiques
+            total_libelle: general expenditure
             legende: Subsidies on goods, table 6 of the budget laws, actual
             unite: million JD
             series:
@@ -450,7 +451,8 @@ sections:
             label: tbl-sub-compensation
             riche: true
             pib: jo-pib-courant
-            prix: jo-ipc
+            total: jo-budget-depenses-publiques
+            total_libelle: general expenditure
             legende: Cash compensation and safety net lines, table 6 of the budget laws, actual
             unite: million JD
             series:
@@ -510,7 +512,8 @@ sections:
             label: tbl-sub-article-253
             riche: true
             pib: jo-pib-courant
-            prix: jo-ipc
+            total: jo-budget-depenses-publiques
+            total_libelle: general expenditure
             legende: >-
               Article 253, subsidies in support of goods, in the economic classification of the
               budget laws: estimate in the law of the year and actual, 2015-2026

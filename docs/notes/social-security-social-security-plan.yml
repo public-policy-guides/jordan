@@ -192,8 +192,8 @@ sections:
       - '"annual report" AND "Social Security"'
     prose:
       - >-
-        Not documented in the note: do not write. Placeholder until a series exists (current and
-        constant dinars).
+        Not documented in the note: do not write. Placeholder until a series exists (current dinars,
+        share of GDP; aggregates: no constant dinars).
     todo:
-      - "(donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants et constants)"
+      - "(donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants, part du PIB ; agrégats : pas de monnaie constante)"
 base_legislative: false

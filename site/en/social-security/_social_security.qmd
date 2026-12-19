@@ -140,4 +140,4 @@ Early retirement is governed by art. 64 of the law [@jo-ss-law-1-2014]. Under th
 ## What contributions yield {#sec-ss-yield}
 
 
-<!-- TODO (donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants et constants) -->
+<!-- TODO (donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants, part du PIB ; agrégats : pas de monnaie constante) -->

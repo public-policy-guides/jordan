@@ -35,7 +35,7 @@ sections:
       - >-
         Four points in bold: aid set by instructions, not by law; two programmes pay each month
         (99,049 and 120,266 households at the end of 2022; 194,137 UCT households in May 2025);
-        monthly financial aid of 2022 below that of 2017 in dinars of 2025 (fig-ct-monthly-aid);
+        monthly financial aid per household of 2022 below that of 2017 in dinars of 2025 (fig-ct-monthly-aid);
         Takaful-2 and Takaful-3 temporary (closed December 2021).
       - >-
         Weight: budget of the Fund 259.2 million JD in 2024 (actual, chapter 2802), about 284
@@ -123,18 +123,14 @@ sections:
       - '"الدعم التكميلي"'
     etablit: >-
       The recurrent cash aid of the Fund (table 6 of the budget laws, actual 2015-2024) in current
-      and constant dinars, as a share of general expenditure and GDP (bloc rendement); then the
-      budget of the Fund (chapter 2802), 2024-2028, in current dinars, and the 2024 figure in
-      dinars of 2025 (module scripts/constant_dinars.py).
+      dinars, as a share of general expenditure and GDP (bloc rendement); then the budget of the
+      Fund (chapter 2802), 2024-2028, in current dinars (an aggregate: no constant dinars).
     prose:
       - >-
         Table: year, status (2024 actual; 2025 budget and revised; 2026 budget; 2027 and 2028
         indicative), amount in JD current (259,190,669; 284,204,000; 283,690,000; 284,638,000;
-        284,702,000; 284,765,000), and for 2024 and 2025 the amount in million JD of 2025 (264.9),
-        obtained with the implicit GDP deflators of 2024 and 2025 (101.8 and 104.1, 2023 = 100). Note under the table:
-        the deflator is computed, not published (current over constant GDP, Statistical Yearbook
-        2025) and the 2024 national accounts are provisional, so the constant figure is a
-        calculation on provisional accounts. Budget figures, current expenditure of chapter 2802;
+        284,702,000; 284,765,000); no constant dinars (aggregate; weight read on tbl-ct-yield).
+        Budget figures, current expenditure of chapter 2802;
         the 2026 total of 285,189,000 JD includes 551,000 JD of capital expenditure.
       - >-
         A sentence only if useful: the budget law of 2022 attributes 87,000,000 JD to the Fund among

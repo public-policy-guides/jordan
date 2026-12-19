@@ -1,5 +1,5 @@
 series: [jo-subv-produits-intitules]
 sources: []
 fiches: []
-caveats: ["Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, table 13, 2008-2024; 2025 calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; 2024, 2025 provisional). The GDP deflator is not the consumer price index. No conversion before 2008. Calculated values, not observed. Shares and constant amounts are calculated, not observed. Headings are not linked; none is printed for 2019-2020."]
-generated: 2026-12-11
+caveats: ["Shares are calculated, not observed. Headings are not linked; none is printed for 2019-2020."]
+generated: 2026-12-19

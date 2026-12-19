@@ -8,10 +8,10 @@ foodstuffs (2008, 2013-2017), foodstuffs and fuels (2009-2012), fodder (2018), w
 (2021-2022), goods (2023-2024). Headings are not linked: each one is drawn apart. None is printed
 for 2019-2020 (the cash support of articles 255-256 is not a subsidy on goods).
 
-Calculated here, not observed: amounts in JD of the reference year (`scripts/constant_dinars.py`,
-implicit GDP deflator, not the consumer price index); shares of general expenditure (actual of the
-budget laws, `jo-budget-depenses-publiques`) and of GDP at current prices (base 2023,
-`jo-pib-courant`; 2024 provisional). The deflator and the GDP base 2023 start in 2008.
+Calculated here, not observed: shares of general expenditure (actual of the budget laws,
+`jo-budget-depenses-publiques`) and of GDP at current prices (base 2023, `jo-pib-courant`; 2024
+provisional). The GDP base 2023 starts in 2008. A budget aggregate is never put in constant dinars
+(rule « nature → enrichissement » of the socle): it is read as a share of GDP and of expenditure.
 
     from figures import goods_headings
     goods_headings.onglets()    # rich component (Chart / Data / Sources), chunk `output: asis`
@@ -33,8 +33,6 @@ import pandas as pd  # noqa: E402
 ICI = Path(__file__).resolve().parent
 RACINE = ICI.parents[3]
 CACHE = RACINE / "data" / "seriescache"
-sys.path.insert(0, str(RACINE / "scripts"))
-import constant_dinars as cd  # noqa: E402
 
 PREMIERE, DERNIERE = 2008, 2024
 # series id: (label, colour), in the order of the headings
@@ -63,7 +61,6 @@ def series() -> pd.DataFrame:
                 continue
             lignes.append({
                 "year": annee, "heading": libelle, "jd_current": round(v, 1),
-                f"jd_{cd.ANNEE_BASE}": round(cd.en_dinars_constants(v, annee), 1),
                 "pct_expenditure": round(100 * v / dep[annee], 2),
                 "pct_gdp": round(100 * v / pib[annee], 2),
             })
@@ -84,38 +81,35 @@ def onglets(fig_id: str | None = None) -> None:
         source_ligne=("Budget laws (General Budget Department), table 6, actual printed two years "
                       "later; general expenditure, actual of the same laws; GDP at current "
                       "prices, Department of Statistics (base 2023)."),
-        caveats=(cd.note_methode() + " Shares and constant amounts are calculated, not "
-                 "observed. Headings are not linked; none is printed for 2019-2020."),
+        caveats=("Shares are calculated, not observed. Headings are not linked; none is "
+                 "printed for 2019-2020."),
         sources_detail=[{"nom": f"{lib}: budget laws, table 6, actual"}
                         for lib, _c in INTITULES.values()]
         + [{"nom": "General expenditure: budget laws, actual"},
            {"nom": "GDP at current prices: Department of Statistics, national accounts databank "
                    "(base 2023)"}],
-        unite=f"million JD of {cd.ANNEE_BASE}; % of general expenditure; % of GDP",
+        unite="% of general expenditure; % of GDP; million JD, current (data)",
         perimetre=("Subsidy on goods only: excludes the fuel cash compensation (2012-2014), the "
                    "cash support of articles 255-256 (2018-2020) and electricity and water."))
     df = series()
-    col = f"jd_{cd.ANNEE_BASE}"
     fr.figure_tabs(
         _tracer(df), df, SERIE, slug="goods-headings", nominal=False, fig_id=fig_id,
-        caption=(f"Subsidies on goods by heading of the budget laws, actual, 2008-2024: million "
-                 f"JD of {cd.ANNEE_BASE} and % of GDP"),
+        caption=("Subsidies on goods by heading of the budget laws, actual, 2008-2024: % of "
+                 "general expenditure and % of GDP"),
         colonnes_table={"year": "Year", "heading": "Heading", "jd_current": "Million JD, current",
-                        col: f"Million JD of {cd.ANNEE_BASE}",
                         "pct_expenditure": "% of general expenditure", "pct_gdp": "% of GDP"},
         generated="{{< meta date >}}")
 
 
 def _tracer(df: pd.DataFrame):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9, 4.2))
-    col = f"jd_{cd.ANNEE_BASE}"
     for libelle, couleur in INTITULES.values():
         # one row per year, empty where the heading is not printed: no line across a gap
         d = (df[df["heading"] == libelle].set_index("year")
              .reindex(range(PREMIERE, DERNIERE + 1)).reset_index())
-        for ax, y in ((ax1, col), (ax2, "pct_gdp")):
+        for ax, y in ((ax1, "pct_expenditure"), (ax2, "pct_gdp")):
             ax.plot(d["year"], d[y], marker="o", color=couleur, label=libelle)
-    ax1.set_ylabel(cd.unite().replace("JD", "Million JD"))
+    ax1.set_ylabel("% of general expenditure")
     ax2.set_ylabel("% of GDP")
     for ax in (ax1, ax2):
         ax.set_ylim(0, None)

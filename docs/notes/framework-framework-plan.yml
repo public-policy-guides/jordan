@@ -241,7 +241,8 @@ sections:
         label: tbl-fw-subsidies-support
         riche: true
         pib: jo-pib-courant
-        prix: jo-ipc
+        total: jo-budget-depenses-publiques
+        total_libelle: general expenditure
         legende: Safety net and support lines, table 6 of the budget laws, actual
         unite: million JD
         series:

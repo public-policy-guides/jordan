@@ -7,8 +7,11 @@ National Aid Fund, the same figures as table tbl-ct-series-monthly of the chapte
 page images, 2026-12-07). Up to 2018 the reports split the aid into recurring and temporary aid:
 the figure adds the two. From 2020 the reports give one total. No report for 2019.
 
-Constant dinars: `scripts/constant_dinars.py` (implicit GDP deflator, not the consumer price
-index; reference year of the guide); the deflator starts in 2008.
+The total is an aggregate: it stays in current dinars (rule « nature → enrichissement » of the
+socle: an aggregate is never put in constant dinars). The average aid per household paid (total
+divided by the households of the same reports) is an individual amount: it is given in current
+dinars and in dinars of the reference year (`scripts/constant_dinars.py`, implicit GDP deflator,
+not the consumer price index); the deflator starts in 2008.
 
     from figures import monthly_aid
     monthly_aid.onglets()       # rich component (Chart / Data / Sources), chunk `output: asis`
@@ -44,11 +47,12 @@ RAPPORTS = {
 
 # Steps named in the prose of the section (rule 27c), with their registry anchors.
 MARQUES = [
-    (2019, "Takaful-1 created"),
+    (2019, "Takaful-1\ncreated"),
     (2022, "Takaful-1 becomes the UCT,\npaid monthly"),
 ]
 
 FIGDATA = ICI.parent / "figdata" / "monthly-aid.csv"
+COL_CONSTANT = f"jd_household_{cd.ANNEE_BASE}"
 
 
 def series() -> pd.DataFrame:
@@ -56,13 +60,16 @@ def series() -> pd.DataFrame:
     for annee in range(2015, 2023):
         if annee not in RAPPORTS:
             lignes.append({"year": annee, "households": None, "jd_current": None,
-                           f"jd_{cd.ANNEE_BASE}": None, "source": "no annual report for 2019"})
+                           "jd_household_current": None, COL_CONSTANT: None,
+                           "source": "no annual report for 2019"})
             continue
         recurrent, temporaire, menages, source = RAPPORTS[annee]
         courant = recurrent + (temporaire or 0)
-        constant = cd.en_dinars_constants(courant, annee)
+        par_menage = courant / menages
+        constant = cd.en_dinars_constants(par_menage, annee)
         lignes.append({"year": annee, "households": menages, "jd_current": courant,
-                       f"jd_{cd.ANNEE_BASE}": None if constant is None else round(constant),
+                       "jd_household_current": round(par_menage, 1),
+                       COL_CONSTANT: None if constant is None else round(constant, 1),
                        "source": f"National Aid Fund, {source}"})
     return pd.DataFrame(lignes)
 
@@ -106,41 +113,49 @@ def onglets(fig_id: str | None = None) -> None:
                       "for 2019)."),
         caveats=cd.note_methode(),
         sources_detail=[{"nom": n} for n in RAPPORTS_SOURCES],
-        unite="JD a month, current and of " + str(cd.ANNEE_BASE),
+        unite=("JD a month, current (total); JD a month per household, current and of "
+               + str(cd.ANNEE_BASE)),
         perimetre=("Recurring plus temporary monthly aid up to 2018, one total from 2020; "
                    "excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and "
                    "the winter aid."))
     df = series()
     fig = _tracer(df)
-    col = f"jd_{cd.ANNEE_BASE}"
     fr.figure_tabs(
         fig, df, SERIE, slug="monthly-aid", nominal=False, fig_id=fig_id,
-        caption=("Monthly financial aid of the National Aid Fund, paid in December, "
-                 "2015-2022, million JD a month (current and of 2025)"),
+        caption=("Monthly financial aid of the National Aid Fund, paid in December, 2015-2022: "
+                 f"total in million current JD a month and average per household in JD a month "
+                 f"(current and of {cd.ANNEE_BASE})"),
         colonnes_table={"year": "Year", "households": "Households paid",
-                        "jd_current": "JD a month, current", col: f"JD a month, of {cd.ANNEE_BASE}"},
+                        "jd_current": "Total, JD a month, current",
+                        "jd_household_current": "Per household, JD a month, current",
+                        COL_CONSTANT: f"Per household, JD a month, of {cd.ANNEE_BASE}"},
         generated="{{< meta date >}}")
 
 
 def _tracer(df: pd.DataFrame):
     m = 1e6
-    fig, ax = plt.subplots(figsize=(7.5, 4.2))
-    ax.plot(df["year"], df["jd_current"] / m, marker="o", color="#1f4e79",
-            label="Current JD")
-    col = f"jd_{cd.ANNEE_BASE}"
-    ax.plot(df["year"], df[col] / m, marker="s", linestyle="--", color="#c55a11",
-            label=cd.unite())
-    for annee, texte in MARQUES:
-        ax.axvline(annee, color="grey", linewidth=0.8, linestyle=":")
-        droite = annee == max(a for a, _ in MARQUES)
-        ax.text(annee - 0.08 if droite else annee + 0.08, 0.3, texte, fontsize=8,
-                color="dimgrey", va="bottom", ha="right" if droite else "left")
-    ax.set_ylim(0, 10.5)
-    ax.set_xlim(2014.6, 2022.6)
-    ax.set_xticks(range(2015, 2023))
-    ax.set_ylabel("Million JD a month")
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(frameon=False, loc="lower left", bbox_to_anchor=(0, 0.12))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9, 4.2))
+    ax1.plot(df["year"], df["jd_current"] / m, marker="o", color="#1f4e79", label="Current JD")
+    ax1.set_ylim(0, 10.5)
+    ax1.set_ylabel("Total, million JD a month (current)")
+    ax2.plot(df["year"], df["jd_household_current"], marker="o", color="#1f4e79",
+             label="Current JD")
+    ax2.plot(df["year"], df[COL_CONSTANT], marker="s", linestyle="--", color="#c55a11",
+             label=cd.unite())
+    ax2.set_ylim(0, 110)
+    ax2.set_ylabel("Per household, JD a month")
+    for ax in (ax1, ax2):
+        for annee, texte in MARQUES:
+            ax.axvline(annee, color="grey", linewidth=0.8, linestyle=":")
+            # the two marks are three years apart: the first at the top, the second at the bottom
+            haut = annee == min(a for a, _ in MARQUES)
+            ax.text(annee - 0.08, ax.get_ylim()[1] * (0.97 if haut else 0.03), texte,
+                    fontsize=7, color="dimgrey", va="top" if haut else "bottom", ha="right")
+        ax.set_xlim(2014.6, 2022.6)
+        ax.set_xticks(range(2015, 2023, 1))
+        ax.tick_params(axis="x", labelsize=8)
+        ax.spines[["top", "right"]].set_visible(False)
+    ax2.legend(frameon=False, loc="lower left", bbox_to_anchor=(0, 0.14), fontsize=8)
     fig.tight_layout()
     return fig
 

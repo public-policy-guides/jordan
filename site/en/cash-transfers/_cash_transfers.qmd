@@ -23,7 +23,7 @@ The Fund pays monthly transfers to households without sufficient income: its [mo
 
 - **The Fund sets its aid by instructions, not by law.** The law of 1986 fixes no amount; every scale of this chapter comes from instructions of the board [@naf-instructions-uct-2022; @naf-instructions-financial-aid-2023; @naf-instructions-special-cases-2026].
 - **Two programmes pay each month.** At the end of 2022, the monthly financial aid reaches 99,049 households [@naf-annual-report-2022, p. 17] and the Unified Cash Transfer, formerly Takaful-1, 120,266 households [@naf-annual-report-2022, p. 22]; the Unified Cash Transfer reaches more than 194,137 households in May 2025 [@wb-aide-memoire-p173974-2025, p. 3].
-- **In dinars of 2025, the monthly financial aid of 2022 is below that of 2017**: 8.3 million JD a month against 9.0 million, with the GDP deflator (@fig-ct-monthly-aid), calculated from the reports of the Fund [@naf-annual-report-2017, pp. 17 and 19; @naf-annual-report-2022, p. 17] and the national accounts [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025]; the consumer price index gives the same direction.
+- **In dinars of 2025, the monthly financial aid per household of 2022 is below that of 2017**: 84 JD a month on average against 98, with the GDP deflator (@fig-ct-monthly-aid), calculated from the reports of the Fund [@naf-annual-report-2017, pp. 17 and 19; @naf-annual-report-2022, p. 17] and the national accounts [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025]; the consumer price index gives the same direction.
 - **The emergency transfers of the Covid-19 crisis were temporary.** Takaful-2 (2020) and Takaful-3 (2021) closed in December 2021 [@wb-aide-memoire-p173974-2025, p. 2].
 
 The budget of the Fund is 259.2 million JD in 2024, the actual figure of chapter 2802 of the budget law, and about 284 million JD a year in the budget laws for 2025 to 2028 (@tbl-ct-cost).
@@ -70,7 +70,7 @@ The annual reports of the Fund describe the two emergency programmes. Takaful-2,
 
 The annual reports of the Fund give, each year, the households, persons and monthly cost of its monthly financial aid (@tbl-ct-series-monthly). Up to 2018 the reports split it into recurring aid, for households whose situation lasts (elderly persons, persons with a permanent total disability, orphans, divorced women, women without a provider), and temporary aid, for households in an exceptional situation (prisoners' families, humanitarian cases, temporary disability); both pay 50 to 200 JD a month. From 2020 the reports give one total for the monthly financial aid. The report for 2019 is not available.
 
-**The monthly financial aid grows until 2020, then falls back.** In current dinars it rises from 7.0 million JD a month in December 2015 to 8.7 million in December 2020, then falls to 7.9 million in December 2022, while the households paid rise from 88,879 to 108,443 in 2021 and fall to 99,049 in 2022. In dinars of 2025, the aid of December 2022, 8.3 million JD, is 8 % below that of December 2017, 9.0 million, and 13 % below that of December 2020, 9.6 million (@fig-ct-monthly-aid). These constant amounts use the GDP deflator, the index of the whole guide. Measured with the consumer price index, which follows the prices paid by households, the aid of December 2022 is 11 % below that of December 2017 and 14 % below that of December 2020 (calculated from the framework volume): the loss of purchasing power is of the same order.
+**The monthly financial aid grows until 2020, then falls back.** In current dinars it rises from 7.0 million JD a month in December 2015 to 8.7 million in December 2020, then falls to 7.9 million in December 2022, while the households paid rise from 88,879 to 108,443 in 2021 and fall to 99,049 in 2022. The total is an aggregate: it is read in current dinars, its weight in expenditure being given by the budget lines of @tbl-ct-yield. What a household receives is read on the average aid per household paid, the total divided by the households of the same reports. In current dinars it moves between 78 and 86 JD a month; in dinars of 2025, the average of December 2022, 84.1 JD a month, is 14 % below that of December 2017, 97.8 JD, and 8 % below that of December 2020, 91.1 JD (@fig-ct-monthly-aid). These constant amounts use the GDP deflator, the index of the whole guide. Measured with the consumer price index, which follows the prices paid by households, the average of December 2022 is 17 % below that of December 2017 and 8 % below that of December 2020 (calculated from the framework volume): the loss of purchasing power is of the same order.
 
 ```{python}
 #| label: fig-ct-monthly-aid
@@ -80,7 +80,7 @@ from figures import monthly_aid
 monthly_aid.onglets()
 ```
 
-Reading note: the amount is the monthly financial aid paid in December of each year, as given by the annual reports of the Fund (@tbl-ct-series-monthly); up to 2018 it is the sum of the recurring and the temporary aid, from 2020 the one total of the reports. It excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and the winter aid. The report for 2019 is not available, hence the gap. Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025, for 2025]; 2024 and 2025 provisional; see the framework volume). The GDP deflator is not the consumer price index: it measures the prices of all domestic production, not those of household consumption. Calculated values, not observed. The dotted vertical lines mark the creation of Takaful-1 (2019) and its change into the monthly Unified Cash Transfer (2022). The vertical axis starts at zero.
+Reading note: the amount is the monthly financial aid paid in December of each year, as given by the annual reports of the Fund (@tbl-ct-series-monthly); up to 2018 it is the sum of the recurring and the temporary aid, from 2020 the one total of the reports. It excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and the winter aid. The report for 2019 is not available, hence the gap. Left: the total, in current dinars. Right: the average per household paid, the total divided by the households paid in December (both from the same reports), in current dinars and in dinars of 2025. Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025, for 2025]; 2024 and 2025 provisional; see the framework volume). The GDP deflator is not the consumer price index: it measures the prices of all domestic production, not those of household consumption. Calculated values, not observed. The dotted vertical lines mark the creation of Takaful-1 (2019) and its change into the monthly Unified Cash Transfer (2022). The vertical axes start at zero.
 
 | Year | Recurring aid:<br>households | Recurring aid:<br>persons | Recurring aid:<br>paid a month (JD) | Temporary aid:<br>households | Temporary aid:<br>paid a month (JD) |
 |---|---:|---:|---:|---:|---:|
@@ -219,23 +219,23 @@ Source: [@naf-instructions-special-cases-2026, art. 17, p. 1366] (Official Gazet
 
 {{< include _gen/ct-cost-rendement.md >}}
 
-The budget of the Fund is chapter 2802 of the budget laws, in current expenditure. @tbl-ct-cost gives the actual figure of 2024, the budget and the revised figure of 2025, the budget of 2026 and the indicative figures of 2027 and 2028. The budget stays close to 284 million JD from 2025 to 2028. For 2024, the only year with an actual figure, the amount in dinars of 2025 is 264.9 million JD.
+The budget of the Fund is chapter 2802 of the budget laws, in current expenditure. @tbl-ct-cost gives the actual figure of 2024, the budget and the revised figure of 2025, the budget of 2026 and the indicative figures of 2027 and 2028. The budget stays close to 284 million JD from 2025 to 2028. Its weight is read on the recurrent cash aid, 255.6 of its 259.2 million JD in 2024: 2.2 % of general expenditure and 0.6 % of GDP (@tbl-ct-yield).
 
-| Year | Status of the figure | Budget of the Fund<br>(JD, current) | Budget of the Fund<br>(million JD of 2025) |
-|---|---|---|---|
-| 2024 | Actual | 259,190,669 | 264.9 |
-| 2025 | Budget | 284,204,000 | 284.2 |
-| 2025 | Revised | 283,690,000 | 283.7 |
-| 2026 | Budget | 284,638,000 | |
-| 2027 | Indicative | 284,702,000 | |
-| 2028 | Indicative | 284,765,000 | |
+| Year | Status of the figure | Budget of the Fund<br>(JD, current) |
+|---|---|---|
+| 2024 | Actual | 259,190,669 |
+| 2025 | Budget | 284,204,000 |
+| 2025 | Revised | 283,690,000 |
+| 2026 | Budget | 284,638,000 |
+| 2027 | Indicative | 284,702,000 |
+| 2028 | Indicative | 284,765,000 |
 
 : Budget of the National Aid Fund, chapter 2802, 2024-2028 {#tbl-ct-cost}
 
-Source: [@jo-budget-law-2025, table, p. 3; @jo-budget-law-2026, tables, pp. 3 and 14]; the 2026 total of 285,189,000 JD includes 551,000 JD of capital expenditure. Constant dinars: the 2024 amount multiplied by the ratio of the implicit GDP deflators of 2025 and 2024 (104.1 and 101.8, 2023 = 100): 2024 published by the Department of Statistics [@dos-national-accounts-databank-2024], 2025 computed as current over constant GDP from the *Statistical Yearbook of Jordan 2025* [@dos-statistical-yearbook-2025]. The 2024 and 2025 national accounts are provisional, so the constant figures are calculations on provisional accounts, not observed values. The GDP deflator is not the consumer price index.
+Source: [@jo-budget-law-2025, table, p. 3; @jo-budget-law-2026, tables, pp. 3 and 14]; the 2026 total of 285,189,000 JD includes 551,000 JD of capital expenditure. The budget of the Fund, an aggregate, is not converted into constant dinars.
 
 The budget law of 2022 [@jo-budget-law-2022, table 24, p. 40] attributes 87,000,000 JD to the Fund among its estimated expenditure for children. That amount is the share of the Fund's spending imputed to children, not the budget of the Fund.
 
-<!-- TODO (donnees) série 2019-2023 du budget du Fonds en JD courants et constants (lois de budget antérieures non relevées) ; déflateur 2025-2028 non réalisé -->
+<!-- TODO (donnees) série 2019-2023 du budget du Fonds en JD courants et en part de la dépense générale (lois de budget antérieures non relevées) ; agrégat : pas de monnaie constante (règle nature → enrichissement) -->
 
 <!-- TODO (documentaliste) hausse du budget des transferts récurrents de 100 à 240 millions de JD entre 2019 et 2023 : source secondaire (Banque mondiale, 17 octobre 2024) non capturée -->

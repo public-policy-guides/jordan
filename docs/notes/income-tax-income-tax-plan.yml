@@ -210,8 +210,8 @@ sections:
       - '"الضرائب على الدخل والأرباح"'
       - '"ضريبة الدخل"'
     etablit: >-
-      Actual receipts of the personal income tax in the budget laws, 2007-2024, in current and
-      constant dinars, as a share of tax revenue, general revenue and GDP.
+      Actual receipts of the personal income tax in the budget laws, 2007-2024, in current
+      dinars, as a share of tax revenue, general revenue and GDP (aggregate: no constant dinars).
     prose:
       - >-
         Article 1111 of the revenue tables of the budget laws (actual column: individuals 001
