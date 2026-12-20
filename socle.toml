@@ -26,3 +26,7 @@ pays = "jordanie"
 # figures riches, backlog, manifestes, numérotation).
 [verifier]
 editorial_bloquant = true
+
+[publication]
+optimiser = true
+manifestes = ["structure-en.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
