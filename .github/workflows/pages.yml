@@ -36,7 +36,7 @@ jobs:
         uses: astral-sh/setup-uv@v10.4.2  # plus d'étiquette majeure depuis v8 : version exacte
 
       - name: Synchroniser l'environnement
-        run: uv sync --extra site
+        run: uv sync --extra site --extra dev
 
       # Contrôles du guide sans rendu (D11, décision du 20/12) : non bloquant une semaine, puis à rendre bloquant.
       - name: Contrôles du guide (ppg-verify-all --no-render, non bloquant)
