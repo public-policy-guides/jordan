@@ -38,6 +38,11 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site
 
+      # Contrôles du guide sans rendu (D11, décision du 20/12) : non bloquant une semaine, puis à rendre bloquant.
+      - name: Contrôles du guide (ppg-verify-all --no-render, non bloquant)
+        continue-on-error: true
+        run: uv run ppg-verify-all --no-render
+
       - name: Assembler le multi-book
         run: uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
       - name: Garde-fou golden (non-régression du contenu)
