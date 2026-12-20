@@ -38,9 +38,8 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site --extra dev
 
-      # Contrôles du guide sans rendu (D11, décision du 20/12) : non bloquant une semaine, puis à rendre bloquant.
-      - name: Contrôles du guide (ppg-verify-all --no-render, non bloquant)
-        continue-on-error: true
+      # Contrôles du guide sans rendu (D11) : bloquant depuis le 20/12 (huit guides BILAN OK en CI).
+      - name: Contrôles du guide (ppg-verify-all --no-render)
         run: uv run ppg-verify-all --no-render
 
       - name: Assembler le multi-book
