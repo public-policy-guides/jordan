@@ -1,6 +1,16 @@
----
-title: Cash transfers
----
+# Overview {.unnumbered}
 
 The National Aid Fund pays the main cash transfers of Jordan. This volume sets out the law that
 governs them, the programmes through which they are paid, the households they reach and their cost.
+
+{{< include _gen/overview-policies.md >}}
+
+{{< include _gen/overview-weight.md >}}
+
+## How this volume is organised {#sec-cash-transfers-plan}
+
+- @sec-cash-transfers — The monthly cash transfers of the National Aid Fund, created by Law No. 36 of 1986, which leaves the categories, conditions and amounts of aid to instructions of the Fund's board. The chapter sets out the two programmes that pay each month — the monthly financial aid and the Unified Cash Transfer of April 2022, formerly Takaful-1 — with the households covered since 2015, the targeting by an income model and the temporary emergency transfers of 2020-2021, and gives the amounts in force under the instructions of 2022, 2023 and 2026, the average monthly aid per household in dinars of 2025 (84 JD in 2022 against 98 JD in 2017) and the budget of the Fund, 259.2 million JD in 2024.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

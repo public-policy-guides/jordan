@@ -1,6 +1,16 @@
----
-title: General sales tax
----
+# Overview {.unnumbered}
 
 The general sales tax of Jordan is governed by General Sales Tax Law No. 6 of 1994, as amended.
 This volume sets out its rates, the goods and services it covers, and what it yields.
+
+{{< include _gen/overview-policies.md >}}
+
+{{< include _gen/overview-weight.md >}}
+
+## How this volume is organised {#sec-sales-tax-plan}
+
+- @sec-sales-tax — The general sales tax created by Law No. 6 of 1994 in place of the consumption tax of 1988: a general rate, a special tax on the goods of Schedule 1, a zero rate on Schedule 2 and exports, and an exemption for Schedule 3. The chapter dates the general rate of 13 % from 1 January 2001 and of 16 % from Law No. 5 of 2004, sets out the rates and treatments of the consolidated law of 2022-2023, and follows actual receipts from 2007 to 2024: between 8.6 % and 11.2 % of GDP from 2008, and about two thirds of tax revenue from 2010.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

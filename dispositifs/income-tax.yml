@@ -8,7 +8,8 @@
 id: income-tax
 titre: Personal income tax
 etapes:
-  - periode: 1933-1964
+  - id: lois-1933-1964
+    periode: 1933-1964
     nature: >
       Successive income tax laws of 1933 (in force from April 1933), No. 50 of 1951, No. 12 of 1954
       and No. 25 of 1964 (in force from 1 April 1964).

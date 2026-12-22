@@ -43,6 +43,11 @@ parties:
     chapitres:
     - index.qmd
     - _framework.qmd
+    adjacent_topics:
+    - {topic: The general sales tax and its yield, volume: sales-tax}
+    - {topic: The personal income tax and its yield, volume: income-tax}
+    - {topic: The subsidies on goods and the fuel compensation in the budget, volume: subsidies}
+    - {topic: The recurrent cash aid of the National Aid Fund, volume: cash-transfers}
 - titre: III. Generation and allocation of primary income
   compte: revenus_primaires
   resume: 'Taxes on products and production: what is levied on sales and imports of goods and
@@ -57,6 +62,12 @@ parties:
     - _sales_tax.qmd
     annexes:
     - _glossaire.qmd
+    policies: [sales-tax]
+    weight: {ref: sales-tax, label: fig-sales-tax-weight, caption: 'What the general sales tax weighs: actual receipts as a share of GDP, of tax revenue and of general revenue'}
+    adjacent_topics:
+    - {topic: GDP and the tax revenue of the general budget, volume: framework}
+    - {topic: The personal income tax, volume: income-tax}
+    - {topic: The subsidies on the prices of foodstuffs and fuels, volume: subsidies}
   - slug: subsidies
     titre: Price subsidies
     resume: 'Subsidies on goods paid by the general budget (foodstuffs, wheat and fodder, petroleum
@@ -67,6 +78,12 @@ parties:
     - _subsidies.qmd
     annexes:
     - _glossaire.qmd
+    policies: [subsidies]
+    founding: {subsidies: null}
+    weight: {ref: subsidies, label: fig-subsidies-weight, caption: 'What the subsidies on goods weigh: actual spending of article 253 as a share of GDP and of general expenditure'}
+    adjacent_topics:
+    - {topic: The National Aid Fund and its cash transfers, volume: cash-transfers}
+    - {topic: Subsidies and transfers among the lines of the general budget, volume: framework}
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: 'Current taxes on income and social contributions: what households and firms pay, and
@@ -82,6 +99,13 @@ parties:
     - _income_tax.qmd
     annexes:
     - _glossaire.qmd
+    policies: [income-tax]
+    founding: {income-tax: lois-1933-1964}
+    weight: {ref: income-tax, label: fig-income-tax-weight, caption: 'What the personal income tax weighs: actual receipts of article 1111 as a share of GDP, of tax revenue and of general revenue'}
+    adjacent_topics:
+    - {topic: The social security contributions levied on wages, volume: social-security}
+    - {topic: The general sales tax, volume: sales-tax}
+    - {topic: GDP and the tax revenue of the general budget, volume: framework}
   - slug: social-security
     titre: Social security
     resume: 'Contributions to the Social Security Corporation and the pensions they finance: rates
@@ -91,6 +115,11 @@ parties:
     - _social_security.qmd
     annexes:
     - _glossaire.qmd
+    policies: [social-security]
+    founding: {social-security: loi-1978}
+    adjacent_topics:
+    - {topic: The personal income tax on wages, volume: income-tax}
+    - {topic: The cash transfers of the National Aid Fund, volume: cash-transfers}
   - slug: cash-transfers
     titre: Cash transfers
     resume: 'The cash transfers of the National Aid Fund: the law of 1986, the emergency transfers
@@ -100,3 +129,10 @@ parties:
     - _cash_transfers.qmd
     annexes:
     - _glossaire.qmd
+    policies: [national-aid-fund]
+    founding: {national-aid-fund: loi-1986}
+    weight: {ref: national-aid-fund, label: fig-cash-transfers-weight, caption: 'What the recurrent cash aid of the National Aid Fund weighs: actual spending as a share of GDP and of general expenditure'}
+    adjacent_topics:
+    - {topic: The price subsidies that cash compensation replaced, volume: subsidies}
+    - {topic: The pensions of the Social Security Corporation, volume: social-security}
+    - {topic: The GDP deflator used for amounts in constant dinars, volume: framework}

@@ -1,0 +1,16 @@
+# Figure data — generated on 2026-12-22
+# series : jo-budget-art-253, jo-budget-depenses-publiques, jo-pib-courant
+# sources (citation) : 
+# source notes : 
+# method/assumptions : 
+# note : What the subsidies on goods weigh: actual spending of article 253 as a share of GDP and of general expenditure
+Year,"Spending, current prices (million JD)",% of general expenditure,% of GDP
+2015,195.4,2.5,0.6
+2016,131.3,1.7,0.4
+2018,55.7,0.7,0.2
+2019,0.0,0.0,0.0
+2020,0.0,0.0,0.0
+2021,55.0,0.6,0.2
+2022,60.0,0.6,0.2
+2023,157.0,1.4,0.4
+2024,217.6,1.9,0.5

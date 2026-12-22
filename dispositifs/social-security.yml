@@ -6,7 +6,8 @@
 id: social-security
 titre: Social security contributions and pensions
 etapes:
-  - periode: 1978-2000
+  - id: loi-1978
+    periode: 1978-2000
     nature: >
       Temporary Social Security Law No. 30 of 1978, cited by the current law.
     portee: rupture

@@ -1,8 +1,18 @@
----
-title: Price subsidies
----
+# Overview {.unnumbered}
 
 The general budget of Jordan subsidises the prices of some goods: foodstuffs, wheat and fodder and,
 until 2012, petroleum products. This volume sets out what the budget pays, how cash compensation to
 households replaced the subsidy on fuel in 2012 and on bread in 2018, and why the electricity
 subsidy does not appear in the budget.
+
+{{< include _gen/overview-policies.md >}}
+
+{{< include _gen/overview-weight.md >}}
+
+## How this volume is organised {#sec-subsidies-plan}
+
+- @sec-subsidies — The subsidies by which the general budget holds the sale price of foodstuffs and, until 2012, of petroleum products below their cost, from the open-ended food subsidies born after the devaluations of 1988-89; no founding law of these subsidies is identified, and the subsidy on goods rests on article 253 of each budget law. The chapter dates five turning points (1988-89, 1996, February 2008, 14 November 2012 and 2018), of which only the last two rest on an official Jordanian text identified here, and three times a subsidy on a product gives way to a cash compensation to households (1996, 2012 for fuels, 2018 for bread). It sets out the subsidies in force on 1 January 2026, the electricity subsidy carried by NEPCO outside the budget, what the subsidies cost family of sources by family (217.6 million JD in 2024, 0.5 % of GDP), the IMF assessment of 2012 of who gains from fuel subsidies, and their place in the national accounts.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

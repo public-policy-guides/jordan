@@ -4,7 +4,14 @@ This volume documents Jordan's personal income tax: the current law, its schedul
 exemptions, and the lineage of the successive income tax laws that preceded it. The tax is
 governed today by Income Tax Law No. 34 of 2014, amended by Law No. 38 of 2018.
 
-The [personal income tax](_income_tax.html) chapter presents the lineage of the laws, the
-computation of the tax, the four successive schedules and the law on 1 January 2020. It ties each
-rule to the text that lays it down, and each text to its publication in the *Official Gazette*
-where that reference is known.
+{{< include _gen/overview-policies.md >}}
+
+{{< include _gen/overview-weight.md >}}
+
+## How this volume is organised {#sec-income-tax-plan}
+
+- @sec-income-tax — The tax on the income of natural persons, from the income tax law of 1933 to Law No. 34 of 2014 as amended by Law No. 38 of 2018. The chapter dates the four breaks of the schedule — twelve brackets in 1985, two rates from 1 January 2010, three from 1 January 2015, six brackets from 5 % to 30 % from 1 January 2019 — and the fall of the exemptions since 2015, sets out the law on 1 January 2020 and the national solidarity contribution of 1 % above 200,000 JD, and follows actual receipts of article 1111 from 2007 to 2024, which reach 1.0 % of GDP in 2024.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
