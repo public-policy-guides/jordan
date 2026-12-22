@@ -277,7 +277,17 @@ Because the exemption for dependants is granted once whatever their number, the 
 
 <!-- TODO (donnees) ancrage des trois niveaux de revenu (salaire moyen ou médian : DoS, SSC) : non cherché -->
 
-<!-- TODO (figures) fig-it-average-rate : taux moyen selon le revenu brut (0-100 000 JD) pour les trois ménages ; après saisie des paramètres (barème, exemptions) dans dispositifs/income-tax.yml ; script de calcul scripts/income_tax_typical_cases.py à étendre -->
+Across the whole range of gross income the same three households keep their order (@fig-it-average-rate). The single wage earner pays from 9,000 JD, the one-earner couple from 18,000 JD and the single pensioner from 39,000 JD. At 100,000 JD a year their average rates are 20.3 %, 18.0 % and 12.8 %, still below the 25 % of the bracket that reaches 1,000,000 JD (calculated).
+
+```{python}
+#| label: fig-it-average-rate
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from figures import average_rate
+average_rate.onglets()
+```
+
+Reading note: illustrative calculation, not data, under the hypotheses of @tbl-it-typical-cases; the couple claims no documented expenses. Average rate = tax / gross income, for gross incomes from 0 to 100,000 JD a year in steps of 500 JD. Schedule and exemptions in force from 1 January 2020 [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.14, 9 and 11, pp. 7, 11-13].
 
 ## National solidarity account contribution {#sec-it-solidarity}
 

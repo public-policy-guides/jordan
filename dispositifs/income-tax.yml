@@ -134,3 +134,69 @@ etapes:
     textes:
       - titre: Regulation No. 59 of 2015 on tax returns, records, documents and profit rates (as amended)
         article: art. 6 A.3 and A.6
+
+# Paramètres saisis d'après docs/notes/income-tax-research-note.md (§ 2 et 3), taux en fraction.
+# Barème : [[seuil inférieur de la tranche, taux], …], revenu imposable annuel en dinars.
+# Loi 57/1985 : l'art. 17 B limite la progressivité à 45 % pour les personnes physiques, ce qui
+# contredit les tranches à 50 et 55 % du même article (non tranché ; tranches saisies telles que lues).
+# 2019-01-01 : deux étapes commencent ce jour (loi-2018, instructions-2-2019) → rattachement explicite.
+parametres:
+  - id: bareme_ir
+    type: bareme
+    libelle: Income tax schedule for individuals
+    champ: annual taxable income, rate on each bracket
+    unite: "%"
+    etapes: {"2019-01-01": loi-2018}
+    valeurs:
+      "1985": [[0, 0.05], [1000, 0.10], [2000, 0.15], [4000, 0.20], [6000, 0.25], [9000, 0.30],
+               [12000, 0.35], [16000, 0.38], [20000, 0.40], [25000, 0.45], [30000, 0.50],
+               [36000, 0.55]]
+      "2010-01-01": [[0, 0.07], [12000, 0.14]]
+      "2015-01-01": [[0, 0.07], [10000, 0.14], [20000, 0.20]]
+      "2019-01-01": [[0, 0.05], [5000, 0.10], [10000, 0.15], [15000, 0.20], [20000, 0.25],
+                     [1000000, 0.30]]
+  - id: exoneration_personnelle
+    libelle: Personal exemption
+    champ: >-
+      taxpayer; 1985-2009: single person (600 dinars for a married person, plus 200 per dependent
+      child or parent)
+    unite: JD
+    etapes: {"2019-01-01": loi-2018}
+    valeurs: {"1985": 400, "2010-01-01": 12000, "2015-01-01": 12000, "2019-01-01": 10000,
+              "2020-01-01": 9000}
+  - id: exoneration_personnes_a_charge
+    libelle: Exemption for dependants
+    champ: whatever their number, from 2010
+    unite: JD
+    etapes: {"2019-01-01": loi-2018}
+    valeurs: {"2010-01-01": 12000, "2015-01-01": 12000, "2019-01-01": 10000, "2020-01-01": 9000}
+  # Frais justifiés en 2019 (enfants : 1 000 par enfant, 3 000 au plus ?) : seule la presse (Roya, ISTD,
+  # 2019-12-16) dit « 3 000 avant 2020 » ; le texte de l'art. 9 A.3 pour 2019 n'est pas relu → non saisi.
+  - id: deduction_frais_menage
+    libelle: Deduction for expenses (household)
+    champ: Law No. 34 of 2014 as enacted, total for the household
+    unite: JD
+    etapes: {"2019-01-01": loi-2018}
+    valeurs: {"2015-01-01": 4000, "2019-01-01": null}
+  - id: deduction_frais_adulte
+    libelle: Deduction for documented expenses (taxpayer, spouse)
+    champ: each of the taxpayer and the spouse, on invoices
+    unite: JD
+    valeurs: {"2020-01-01": 1000}
+  - id: deduction_frais_enfants
+    libelle: Deduction for documented expenses (children)
+    champ: 1,000 dinars per child, at most
+    unite: JD
+    valeurs: {"2020-01-01": 3000}
+  - id: plafond_exonerations
+    libelle: Ceiling on total exemptions
+    champ: taxpayer and spouse together
+    unite: JD
+    etapes: {"2019-01-01": loi-2018}
+    valeurs: {"2010-01-01": 24000, "2015-01-01": 28000, "2019-01-01": 23000}
+  - id: contribution_solidarite
+    libelle: National solidarity contribution
+    champ: individuals, taxable income above 200,000 dinars
+    unite: "%"
+    etapes: {"2019-01-01": loi-2018}
+    valeurs: {"2019-01-01": 0.01}
