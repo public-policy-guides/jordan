@@ -19,6 +19,37 @@ etapes:
       - titre: National Aid Fund Law No. 36 of 1986
         article: art. 6 (resources), art. 8 (instructions on categories, conditions and amounts)
 
+  # Instructions lues le 2026-12-23 (corpus mena, naf-instructions-takaful1-2019-ar.pdf et
+  # naf-instructions-aides-financieres-2020-ar.pdf ; registre, entrée NAF).
+  - id: takaful1-2019
+    periode: 2019-2021
+    date_effet: "2019-01-01"
+    nature: >
+      The complementary support instructions No. 8 of 2019 create Takaful-1 for poor households
+      outside the monthly aid: a standard gap of 135 dinars for households in relative poverty and
+      136 dinars for the working poor, ten classes of need, a support computed for a year and paid
+      in four quarterly instalments.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Complementary support instructions No. 8 of 2019
+        article: art. 1, 16-20, 31, 33, 34 and 42
+
+  - id: instructions-2020
+    periode: January 2020 onwards
+    date_effet: "2020-01-01"
+    nature: >
+      The instructions on financial aid for the protection of needy families of 2019, in force from
+      1 January 2020, set the monthly aid by a formula on a standard gap of 200 dinars, ten classes
+      of need and a coverage of 25 to 100 per cent by household size, between 45 and 200 dinars a
+      month; households already paid keep a transitional difference. They add a scale for households
+      of persons with disabilities and aid for humanitarian cases.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Instructions on financial aid for the protection of needy families of 2019
+        article: art. 1, 18, 36, 38, 39 and 42
+
   - periode: 2020-2021
     nature: >
       Temporary emergency cash transfers: Takaful-2 reaches 241,332 households in 2020 and
@@ -74,7 +105,7 @@ etapes:
     date_effet: "2023-11-01"
     nature: >
       The amended instructions No. 5 of 2023 on financial aid for the protection of needy families
-      set the monthly aid by a formula: the standard gap, of 0 to 200 dinars, divided by the ten
+      keep the formula of the instructions of 2020: the standard gap, of 0 to 200 dinars, divided by the ten
       classes of need, times the complement to 10 of the household's score. The share of the 200
       dinar gap that can be covered is 25 per cent for one person, 50 per cent for two, 75 per
       cent for three and 100 per cent for four or more.

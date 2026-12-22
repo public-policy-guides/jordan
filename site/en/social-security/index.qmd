@@ -6,13 +6,11 @@ regulations. This volume sets out the contributions it levies and the pensions i
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » : aucune série de cotisations de la Social Security Corporation (rattachement social-security sans série de rendement dans plan-macro.yml) -->
+<!-- TODO (rédacteur) : figure « Ce que pèse … » de l'aperçu : la série des cotisations SSC vit dans figures/coverage.py (fig-ss-coverage), pas au catalogue ni dans plan-macro.yml ; à brancher si la série passe au catalogue (décision ouverte) -->
 
 ## How this volume is organised {#sec-social-security-plan}
 
-- @sec-social-security — The contributions levied on wages for the five branches of Social Security Law No. 1 of 2014, up to a wage ceiling of 3,000 JD: since 1 September 2024, 14.25 % for the employer and 7.5 % for the employee, most of it for old age, disability and death. The chapter dates the later texts of 2019, 2023 and 2024, compares the three reductions of the employer's old-age contribution for young workers, and sets out the old-age pension at 60 for men and 55 for women after 180 months of contributions, and the stricter early retirement of those insured after 2019.
-
-<!-- TODO (redacteur) : la section « What contributions yield » (@sec-ss-yield) est vide ; compléter l'entrée du plan quand la série de cotisations de la SSC existera -->
+- @sec-social-security — The contributions levied on wages for the five branches of Social Security Law No. 1 of 2014, up to a wage ceiling of 3,000 JD: since 1 September 2024, 14.25 % for the employer and 7.5 % for the employee, most of it for old age, disability and death. The chapter dates the later texts of 2019, 2023 and 2024, compares the three reductions of the employer's old-age contribution for young workers, and sets out the old-age pension at 60 for men and 55 for women after 180 months of contributions, and the stricter early retirement of those insured after 2019. It closes on what contributions yield: old-age, disability and death contributions of 4.5 % of GDP in 2024, almost wholly absorbed by recurring pensions (4.4 %).
 
 {{< include _gen/overview-families.md >}}
 

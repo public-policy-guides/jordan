@@ -32,6 +32,21 @@
   "note": "Prises sur l'art. 8 de la loi 36/1986 ; en vigueur au 1/4/2022 (art. 1) ; fichier nommé « 2023 » sur naf.gov.jo, copie Internet Archive du 14/4/2025 ; scannée, lue en image ; sha256 4c20e62f0a668766dba2b7bc0b7698566f69b1032f3d331bca5daef11b541f94 ; 2 737 253 o ; corpus naf-instructions-uct-2023-ar.pdf (= naf-instructions-dnu-2023-ar.pdf) ; JO non vu"
  },
  {
+  "id": "naf-instructions-financial-aid-2019",
+  "type": "legislation",
+  "title": "تعليمات المعونات المالية لحماية الاسر المحتاجة رقم ( ) لسنة 2019",
+  "title-short": "Instructions on financial aid for the protection of needy families of 2019",
+  "authority": "صندوق المعونة الوطنية",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "note": "Prises sur l'art. 8 (ز) de la loi 36/1986 ; numéro laissé en blanc dans la copie ; en vigueur au 1/1/2020 (art. 1) ; 44 p. ; couche texte dégradée, art. 1, 18, 36, 38-39, 42 lus en image (p. 1, 8, 18-21) le 2026-12-23 ; sha256 122f34c078d940f216bc34f0dd22f099762bd968c974757b004078e0a702dc51 ; 2 436 846 o ; corpus naf-instructions-aides-financieres-2020-ar.pdf ; copie Internet Archive de naf.gov.jo (juin 2022 ; fichier 03_03_تعليمات_المعونات_المالية_لحماية_الاسر_المحتاجة_رقم_)(لسنة_2020.pdf), horodatage exact non consigné ; JO non vu"
+ },
+ {
   "id": "naf-instructions-financial-aid-2023",
   "type": "legislation",
   "title": "التعليمات المعدلة لتعليمات المعونات المالية لحماية الأسر المحتاجة رقم (5) لسنة 2023",
@@ -566,5 +581,133 @@
    ]
   },
   "note": "Prises sur l'art. 8 (ز) de la loi 36/1986 ; en vigueur au 1/1/2019 (art. 1) ; 29 p. ; couche texte dégradée  art. 17-19 lus en image (p. 5)  art. 31-34 et 42 en couche texte ; sha256 45c126ab436b65e19f1c829175a6ccffb56ca8380faab5490c124de21551e609 ; 1 759 991 o ; corpus naf-instructions-takaful1-2019-ar.pdf ; copie Internet Archive de naf.gov.jo (juin 2022 ; fichier 14-تعليمات_برنامج_الدعم_التكميلي_-تكافل1.pdf), horodatage exact non consigné ; JO non vu"
+ },
+ {
+  "id": "jo-communique-16-2020",
+  "type": "legislation",
+  "title": "بلاغ رقم (16) لسنة 2020 صادر بالاستناد لأحكام أمر الدفاع رقم (24) لسنة 2020",
+  "title-short": "Communiqué No. 16 of 2020 under Defence Order No. 24",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     26
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff352e2dc97c.pdf",
+  "note": "JO n° 5686 du 27/12/2020 d'après l'index de Workers House (annonce : numéro non imprimé sur les pages reproduites), p. 4773-4774 (pages vues) ; pris sur البند (ثالثاً) de l'ordre 24 ; signé le 26/12/2020 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 6957b386045be30521adfea466cfd2d0c7b9013db5423a7b4f588a7a264da67b ; 279 187 o ; corpus workershouse-communique-16-2020-ar.pdf"
+ },
+ {
+  "id": "jo-communique-30-2021",
+  "type": "legislation",
+  "title": "بلاغ رقم (30) لسنة 2021 صادر بالاستناد لأحكام أمر الدفاع رقم (24) لسنة 2020",
+  "title-short": "Communiqué No. 30 of 2021 under Defence Order No. 24",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     11
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_61d2b4ea6116c.pdf",
+  "note": "JO n° 5711 du 12/4/2021 d'après l'index de Workers House (annonce : numéro non imprimé sur les pages reproduites), p. 1442-1444 (pages vues) ; pris sur البندين (أولاً) و(خامساً) de l'ordre 24 ; signé le 11/4/2021 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 8c636d643838da4d9857e3284468837661c6e6a577399513c1db5639284d10be ; 432 136 o ; corpus workershouse-communique-30-2021-ar.pdf"
+ },
+ {
+  "id": "jo-communique-37-2021",
+  "type": "legislation",
+  "title": "بلاغ رقم (37) لسنة 2021 صادر بالاستناد لأحكام أمر الدفاع رقم (24) لسنة 2020",
+  "title-short": "Communiqué No. 37 of 2021 under Defence Order No. 24",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     27
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_61d2b5451a15b.pdf",
+  "note": "JO n° 5720 du 1/6/2021 d'après l'index de Workers House (annonce : numéro non imprimé sur les pages reproduites), p. 1958-1959 (pages vues) ; pris sur البنود (أولاً) و(ثالثاً) و(سابعاً) de l'ordre 24 ; signé le 27/5/2021 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 8bbc1ddabeb857bc74a4cb4ad02be9182d62deb76a9411082bb1b1e5993922ba ; 299 252 o ; corpus workershouse-communique-37-2021-ar.pdf"
+ },
+ {
+  "id": "jo-communique-45-2021",
+  "type": "legislation",
+  "title": "بلاغ رقم (45) لسنة 2021 صادر بالاستناد لأحكام أمر الدفاع رقم (24) لسنة 2020",
+  "title-short": "Communiqué No. 45 of 2021 under Defence Order No. 24",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     21
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_61d2b5c1a9af8.pdf",
+  "note": "JO n° 5745 du 21/9/2021 (couverture lue), p. 4110 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 bed341701cc31832522dec7c4a6b10acbacc0e2df599f7c6fc4ad2b355a9a1d4 ; 1 161 264 o ; corpus workershouse-communique-45-2021-ar.pdf"
+ },
+ {
+  "id": "jo-communique-52-2021",
+  "type": "legislation",
+  "title": "بلاغ رقم (52) لسنة 2021 صادر بالاستناد لأحكام البند (ثامناً) من أمر الدفاع رقم (24) لسنة 2020",
+  "title-short": "Communiqué No. 52 of 2021 under Defence Order No. 24",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     12,
+     27
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_61d2b74249237.pdf",
+  "note": "JO n° 5764 du 27/12/2021 (couverture lue), p. 5827 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 2712127eafcee21f9652592976b649f080394a0a5dce81638357070f270199e1 ; 988 061 o ; corpus workershouse-communique-52-2021-ar.pdf"
+ },
+ {
+  "id": "jo-defence-order-24-2020",
+  "type": "legislation",
+  "title": "أمر دفاع رقم (24) لسنة 2020",
+  "title-short": "Defence Order No. 24 of 2020",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     15
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff34ece26cbb.pdf",
+  "note": "Pris sur la loi de défense n° 13 de 1992 ; JO n° 5683 du 15/12/2020 (couverture lue)  p. 4609-4610 ; signée le 13/12/2020 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 475c334846f3fd69d41c796565360285a86fb999d743a9d74d214de60f5a671d ; 1 288 044 o ; corpus workershouse-ordre-defense-24-2020-ar.pdf"
+ },
+ {
+  "id": "wb-jordan-pension-per-2021",
+  "type": "report",
+  "title": "Hashemite Kingdom of Jordan. Social Security Corporation (SSC): Toward Coverage Expansion and a More Adequate, Equitable and Sustainable Pension System (Jordan — Public Expenditure Review: Pension)",
+  "title-short": "Jordan pension public expenditure review",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://documents1.worldbank.org/curated/en/560551617132436893/pdf/Hashemite-Kingdom-of-Jordan-Social-Security-Corporation-SSC-Toward-Coverage-Expansion-and-a-More-Adequate-Equitable-and-Sustainable-Pension-System.pdf",
+  "note": "Source non nationale. Année à vérifier sur la page de garde (chemin d'URL ~mars 2021)."
  }
 ]

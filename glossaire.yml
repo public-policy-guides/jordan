@@ -939,33 +939,39 @@ entries:
 
   - id: defence-law
     acronyme: null
-    statut: provisoire   # textes des ordonnances non lus
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
-    references: []
-    voir_aussi: [istidama, unemployment-insurance-fund]
+    statut: valide   # en-tête des ordonnances lu en image (2026-12-23) ; activation : mop-ect-rsa-2021, p. 7
+    source_definition: {ref: jo-defence-order-24-2020, locator: "title, p. 4609"}
+    references: [mop-ect-rsa-2021]
+    voir_aussi: [istidama, unemployment-insurance-fund, tadamon, musaned, himaya, tamkeen-iqtisadi]
     en:
       terme: Defence Law
       definition: >-
-        The law under which the Prime Minister issued the Defence Orders of 2020 and 2021, which
-        temporarily changed social security rules during COVID-19.
+        Law No. 13 of 1992, activated by royal decree in March 2020, under which the Prime Minister
+        issued the Defence Orders of 2020 and 2021, which temporarily set aside ordinary legislation,
+        including social security rules, during the Covid-19 crisis.
       synonymes: [Defence Order]
     ar:
-      terme: قانون الدفاع
+      terme: قانون الدفاع   # lu : « قانون الدفاع رقم (13) لسنة 1992 », en-tête des ordonnances 9, 14, 24
 
   - id: istidama
     acronyme: null
-    statut: provisoire   # source BM non nationale ; candidate wb-jordan-pension-per-2021
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
-    references: []
-    voir_aussi: [defence-law, unemployment-insurance-fund, unemployment-allowance]
+    statut: valide   # ordonnance 24, art. 3, et communiqués 16/2020, 30, 37, 45, 52/2021 lus en image (2026-12-23)
+    source_definition: {ref: jo-defence-order-24-2020, locator: "art. 3, p. 4609"}
+    references: [jo-communique-16-2020, jo-communique-30-2021, jo-communique-37-2021, jo-communique-45-2021, jo-communique-52-2021, wb-jordan-pension-per-2021]
+    voir_aussi: [defence-law, unemployment-insurance-fund, unemployment-allowance, himaya]
     en:
       terme: Estidama
       definition: >-
-        The 2020-2021 programme under which the Social Security Corporation paid part of the wages of employees
-        of enterprises hit by COVID-19.
+        The programme created by Defence Order No. 24 of December 2020 to preserve private-sector
+        jobs, run by the Social Security Corporation with the government, the Corporation's share
+        paid from the surplus of work-injury insurance; communiqués of the Prime Minister set its
+        terms: from December 2020, 75 % of the insured wage of Jordanian employees in the
+        hardest-hit sectors, half from the programme and half from the firm, and 50 % in firms not
+        permitted to work; from late 2021 up to 100 % of the wage in the hardest-hit sectors; it
+        ran until June 2022.
       synonymes: [Istidama]
     ar:
-      terme: استدامة
+      terme: استدامة   # lu : « برنامج "استدامة" », ordonnance 24, art. 3
 
   - id: civil-retirement-law
     acronyme: null
@@ -1012,51 +1018,74 @@ entries:
   # --- Passe « définitions » du 2026-12-22 (rédacteur) : entrées créées, toutes provisoires ---
   - id: himaya
     acronyme: null
-    statut: provisoire   # décrit par la BM seulement ; ordonnance de défense 14 non lue
-    source_definition: {ref: wb-jordan-pension-per-2021, locator: "Box III.2"}
-    references: []
+    statut: valide   # ordonnance 14, part. 1, et communiqués 17/2020, 30, 37/2021 lus en image (2026-12-23)
+    source_definition: {ref: jo-defence-order-14-2020, locator: "part 1, p. 2255"}
+    references: [jo-defence-order-24-2020, jo-communique-17-2020, jo-communique-37-2021]
     voir_aussi: [defence-law, unemployment-insurance-fund, istidama, musaned, tamkeen-iqtisadi]
     en:
       terme: Himaya
       definition: >-
-        The programme of Defence Order No. 14 of June 2020 under which the Social Security
-        Corporation paid half of the insured wage of employees of tourism and transport firms,
-        financed from the surplus of the unemployment insurance fund.
-      synonymes: []
+        The programme of Defence Order No. 14 of 2020 under which the Social Security Corporation
+        paid, from June to December 2020, 50 % of the insured wage, between 220 and 400 JD a month,
+        to employees of private tourism and transport firms, from the surplus of the unemployment
+        insurance account, as a debt of the firm; from December 2020 it instead financed the
+        firm's share of Istidama in these sectors, up to 500 JD, then 1,000 JD, a month per worker.
+      synonymes: [Protection programme]
     ar:
-      terme: حماية   # note documentaire social-security 2026-12-22 ; 0 résultat dans l'index du corpus
+      terme: حماية   # lu : « برنامج حماية », ordonnance 14, p. 2255
 
   - id: musaned
     acronyme: null
-    statut: provisoire   # décrit par la BM seulement ; ordonnance de défense 9 non lue
-    source_definition: {ref: wb-jordan-pension-per-2021, locator: "Box III.2"}
-    references: []
-    voir_aussi: [defence-law, himaya, tamkeen-iqtisadi, istidama]
+    statut: valide   # ordonnance 9, art. 3-5, lue en image (2026-12-23)
+    source_definition: {ref: jo-defence-order-9-2020, locator: "art. 3-5, pp. 1997-1998"}
+    references: [jo-defence-order-14-2020, jo-defence-order-24-2020]
+    voir_aussi: [defence-law, tadamon, himaya, tamkeen-iqtisadi, istidama, unemployment-insurance-fund]
     en:
       terme: Musaned
       definition: >-
-        The support programme of Defence Order No. 9 of 2020 for insured and voluntary
-        contributors of the Social Security Corporation with at least 12 contributions and a wage
-        of 500 JD or less; the World Bank does not describe its benefit.
-      synonymes: [Musaned 3]
+        The three support programmes of Defence Order No. 9 of April 2020 for insured persons of the
+        Social Security Corporation: an allowance from unemployment insurance of 50 % of the insured
+        wage, 150 to 350 JD a month for three months, to those who stopped working (Musaned 1); a
+        withdrawal from the person's own unemployment savings account (Musaned 2); and an advance on
+        the person's future rights (Musaned 3).
+      synonymes: [Musaned 1, Musaned 2, Musaned 3]
     ar:
-      terme: مساند   # note documentaire social-security 2026-12-22 ; 0 résultat dans l'index du corpus
+      terme: مساند   # lu : « برنامج مساند (1) », ordonnance 9, p. 1997
 
   - id: tamkeen-iqtisadi
     acronyme: null
-    statut: provisoire   # décrit par la BM seulement ; ordonnance de défense 14 non lue
-    source_definition: {ref: wb-jordan-pension-per-2021, locator: "Box III.2"}
-    references: []
+    statut: valide   # ordonnance 14, part. 2-3, lue en image (2026-12-23)
+    source_definition: {ref: jo-defence-order-14-2020, locator: "parts 2-3, p. 2256"}
+    references: [jo-defence-order-24-2020]
     voir_aussi: [defence-law, himaya, musaned]
     en:
       terme: Tamkeen Iqtisadi
       definition: >-
-        The two programmes of Defence Order No. 14 of 2020 that paid partial old-age
-        contributions from June to December 2020 (Tamkeen 1) or a single lump sum of 5 % of wages,
-        up to 200 JD, to insured persons earning 700 JD or less (Tamkeen 2).
+        The two programmes of Defence Order No. 14 of 2020: from June to December 2020, designated
+        private firms could insure their employees only partially for old age, at 5 % of wages from
+        the firm and 3.25 % from the employee (Tamkeen 1); and insured persons of those firms earning
+        700 JD or less could draw an advance of 5 % of their insured career wages, up to 200 JD,
+        deducted from the lump-sum compensation (Tamkeen 2).
       synonymes: [Economic enabling]
     ar:
-      terme: تمكين اقتصادي   # note documentaire social-security 2026-12-22
+      terme: تمكين اقتصادي   # lu : « برنامج تمكين اقتصادي (1) », ordonnance 14, p. 2256
+
+  - id: tadamon
+    acronyme: null
+    statut: valide   # ordonnance 9, art. 1-2, lue en image (2026-12-23)
+    source_definition: {ref: jo-defence-order-9-2020, locator: "art. 1-2, pp. 1996-1997"}
+    references: []
+    voir_aussi: [defence-law, musaned, unemployment-insurance-fund]
+    en:
+      terme: Tadamon
+      definition: >-
+        The two solidarity programmes of Defence Order No. 9 of April 2020: an allowance of 50 % of
+        the insured wage, 165 to 500 JD a month, to employees of registered firms who stopped working
+        in April and May 2020 (Tadamon 1); and a flat 150 JD a month to employees of unregistered
+        firms that registered all of them with the Social Security Corporation (Tadamon 2).
+      synonymes: [Tadamon 1, Tadamon 2, Solidarity programme]
+    ar:
+      terme: تضامن   # lu : « برنامج تضامن (1) », ordonnance 9, p. 1996
 
   - id: deferred-old-age-pension
     acronyme: null
