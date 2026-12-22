@@ -1,6 +1,20 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "agent": {
+    "adaptateur-pays": {
+      "description": "Générique (socle : tous pays). Branche un pays sur l'app générique de politiques publiques (openfisca-policy-app) : implémente le contrat Country (variantes, agrégats, scénario, cache, empreinte, onglets) dans le paquet du pays, sans changer un chiffre. Surchargeable par pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/adaptateur-pays.md}"
+    },
     "analyste-sources": {
       "description": "Analyste générique des sources d'un dépôt-pays « repères ». Cartographie le registre (sources/registre.yml), vérifie les statuts et les piliers, repère les incohérences entre le registre, le catalogue et les documents. Lecture seule, économe en tokens. Surchargeable : un dépôt-pays peut fournir sa propre version dans son .pi/agents/analyste-sources.md.",
       "mode": "subagent",
@@ -87,6 +101,20 @@
       },
       "prompt": "{file:../../socle-socio-fiscal/.pi/agents/comptable-national.md}"
     },
+    "constructeur-enquete": {
+      "description": "Générique (socle : tous pays). Construit les données d'entrée d'un modèle de microsimulation à partir de l'enquête ménages PUBLIÉE seulement (EHCVM, ENBCV…) : étapes séparées, test démographique d'abord, inversion net → brut, écriture complète ou rien. Suit la fiche de chaîne du dépôt. Surchargeable.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/constructeur-enquete.md}"
+    },
     "controleur-tableaux": {
       "description": "Générique (socle : tous pays, toutes sources). Trie les anomalies de séries extraites de PDF (contrôles comptables en écart, conflits, sauts, raccords) en relisant les seules pages en cause ; classe chaque cas (extraction, libellé, document, révision) dans un CSV de diagnostic. Suit la fiche de chaîne du dépôt (docs/chaines/<source>.md). Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
@@ -156,6 +184,32 @@
       },
       "prompt": "{file:../../socle-socio-fiscal/.pi/agents/extracteur-tableaux.md}"
     },
+    "gardien-non-regression": {
+      "description": "Générique (socle : tous pays). Fige le comportement d'un moteur de simulation AVANT une migration (clés de cache, format des exports, instantanés chiffrés) puis vérifie qu'il est inchangé APRÈS, à la tolérance de la fiche. Suit la fiche de chantier du dépôt (docs/chaines/<chantier>.md). Surchargeable.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/gardien-non-regression.md}"
+    },
+    "integrateur-pr": {
+      "description": "Générique (socle : tous dépôts). Livre un lot DÉJÀ prêt : branche, commit des seuls fichiers désignés, vérification locale de la fiche, PR, attente de la CI, fusion si verte et si la consigne l'autorise (ppg-pr). Ne modifie aucun code. Économe (haiku). Surchargeable.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/integrateur-pr.md}"
+    },
     "juriste": {
       "description": "Juriste fiscal/social générique d'un dépôt-pays « repères ». Trouve et identifie les textes de loi (code des impôts, lois de finances, décrets) et leurs références de Journal officiel (numéro, date, article), reconstitue la lignée d'un dispositif (continuités/ruptures) et fournit les liens vers la législation. Appuie le modèle « dispositif → textes » (socle.dispositif). Tranche aussi un écart de calcul par le droit (mode arbitrage). Lecture seule + web ; surchargeable par le dépôt-pays.",
       "mode": "subagent",
@@ -170,6 +224,20 @@
         "edit": false
       },
       "prompt": "{file:../../socle-socio-fiscal/.pi/agents/juriste.md}"
+    },
+    "monteur-versions": {
+      "description": "Générique (socle : tous pays). Monte une dépendance Python (modèle OpenFisca, openfisca-ceq, survey-manager…) d'une version à une autre : écart publié (ppg-diff-packages), imports cassés, dépendances retirées, adaptations minimales, preuve par les garde-fous inchangés. Surchargeable.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/monteur-versions.md}"
     },
     "redacteur": {
       "description": "Générique (socle : tous pays). Rédige le contenu français (.qmd) d'une section d'un dépôt « repères », à partir d'une note documentaire sourcée. Écrit une prose DÉVELOPPÉE (histoire, contexte, notions, économie), pas un squelette de tables. Documente la loi, jamais le modèle OpenFisca. N'invente ni clé de référence ni ancre de glossaire. Surchargeable par le pays.",
@@ -198,6 +266,34 @@
         "bash": true
       },
       "prompt": "{file:../../socle-socio-fiscal/.pi/agents/terminologue.md}"
+    },
+    "traducteur-libelles": {
+      "description": "Générique (socle : tous pays). Tient les catalogues de libellés affichés d'une app multilingue (clé → texte par langue) : repère les textes en dur, crée les clés, complète les langues demandées sans inventer de terme technique non sourcé, liste les manques. Économe (haiku). Surchargeable.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/traducteur-libelles.md}"
+    },
+    "verificateur-oracle": {
+      "description": "Générique (socle : tous pays). Compare une simulation à un oracle (sorties d'une autre équipe ou d'une autre chaîne) : test démographique préalable, descente agrégat → variable → individu, classement des écarts L/V/I, cause confirmée par changement unique. Lecture et calcul, pas de correctif. Surchargeable.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/verificateur-oracle.md}"
     }
   }
 }
