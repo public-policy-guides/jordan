@@ -1,0 +1,40 @@
+# Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
+name: Give feedback on the form
+description: Structure, readability, level of detail, what is missing for the guide to serve you
+title: 'Feedback: '
+labels:
+- retour-lecteur
+- forme
+body:
+- type: markdown
+  attributes:
+    value: Tell us what helped you and what got in your way. No remark is too small.
+- type: dropdown
+  id: lecteur
+  attributes:
+    label: In what capacity do you read the guide?
+    options:
+    - Government or social security fund
+    - Teaching or research
+    - Development agency or donor
+    - Consulting, business or trade union
+    - Press or civil society
+    - Other
+- type: textarea
+  id: recherche
+  attributes:
+    label: What you were looking for
+  validations:
+    required: true
+- type: textarea
+  id: avis
+  attributes:
+    label: What was missing, or what got in your way
+    description: An unclear structure, an obscure passage, a hard-to-read table, a missing topic.
+  validations:
+    required: true
+- type: input
+  id: citation
+  attributes:
+    label: Would you like to be thanked in the acknowledgements?
+    description: If so, under which name. No one is named without their consent.

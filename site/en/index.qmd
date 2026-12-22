@@ -57,3 +57,11 @@ Current taxes on income and social contributions: what households and firms pay,
   The cash transfers of the National Aid Fund: the law of 1986, the emergency transfers of 2020-2021, the Unified Cash Transfer, the households covered and the budget of the Fund.
 
 :::
+
+## Other pages
+
+::: {.pages-generales}
+
+- [Contribute](contribute.html)
+
+:::
