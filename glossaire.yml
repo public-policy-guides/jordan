@@ -213,6 +213,141 @@ entries:
     ar:
       terme: المعونات المالية الشهرية
 
+  - id: emergency-cash-transfer
+    acronyme: ECT
+    statut: provisoire   # terme anglais du projet BM ; arabe de la note (formule vue aussi : برنامج الدعم النقدي المؤقت)
+    source_definition: {ref: mop-ect-rsa-2021}
+    references: []
+    voir_aussi: [national-aid-fund, unified-cash-transfer, daily-wage-workers]
+    en:
+      terme: Emergency cash transfer
+      definition: >-
+        The temporary cash support paid by the National Aid Fund to households hit by the COVID-19
+        restrictions of 2020, financed in part by the World Bank project P173974.
+      synonymes: [Emergency Cash Transfer COVID-19 Response]
+    ar:
+      terme: التحويلات النقدية الطارئة
+
+  - id: daily-wage-workers
+    acronyme: null
+    statut: provisoire   # terme anglais à attester ; arabe de la note
+    source_definition: {ref: naf-annual-report-2020}
+    references: []
+    voir_aussi: [emergency-cash-transfer, national-aid-fund]
+    en:
+      terme: Daily-wage workers
+      definition: >-
+        The informal workers paid by the day, whom the Takaful-2 emergency programme of 2020 supported
+        during the COVID-19 restrictions.
+      synonymes: []
+    ar:
+      terme: عمال المياومة
+
+  - id: performance-based-condition
+    acronyme: PBC
+    statut: provisoire   # sens à vérifier (note : écarts de chiffres PBC non expliqués)
+    source_definition: {ref: wb-aide-memoire-p173974-2025}
+    references: []
+    voir_aussi: [emergency-cash-transfer]
+    en:
+      terme: Performance-based condition
+      definition: >-
+        A condition on which the World Bank ties the disbursement of part of its financing for the emergency
+        cash transfer project, for example the number of households reached.
+      synonymes: [Performance-based conditions]
+    ar:
+      terme: الشروط المبنية على الأداء
+
+  - id: estimated-income
+    acronyme: null
+    statut: provisoire   # traduction anglaise de la note ; arabe : الدخل الحقيقي / الدخل المقدر (art. 2)
+    source_definition: {ref: naf-instructions-uct-2022, locator: "art. 2"}
+    references: []
+    voir_aussi: [unified-cash-transfer, targeting, unified-national-registry]
+    en:
+      terme: Estimated income
+      definition: >-
+        The household income that the National Aid Fund estimates from the registry data, set against the
+        actual income declared or documented when the instructions require it.
+      synonymes: [Actual income]
+    ar:
+      terme: الدخل المقدر
+
+  - id: emergency-aid
+    acronyme: null
+    statut: provisoire   # instructions de l'aide d'urgence (2017/2018) non lues ; définition à confirmer
+    source_definition: {ref: jo-naf-law-36-1986}
+    references: []
+    voir_aussi: [national-aid-fund, monthly-financial-aid]
+    en:
+      terme: Emergency aid
+      definition: >-
+        The one-off aid that the National Aid Fund pays to a household facing an emergency or a
+        disaster, outside its monthly programmes.
+      synonymes: [Urgent aid]
+    ar:
+      terme: معونة طارئة
+
+  - id: bread-support-programme
+    acronyme: null
+    statut: provisoire   # montants à lire en image (rapport 2020 p. 40-41)
+    source_definition: {ref: naf-annual-report-2020, locator: "printed p. 40-41"}
+    references: []
+    voir_aussi: [bread-subsidy, national-aid-fund]
+    en:
+      terme: Bread support programme
+      definition: >-
+        The programme managed by the National Aid Fund that pays cash to the households entitled to
+        compensation for the end of the bread subsidy in 2018.
+      synonymes: [Bread subsidy compensation]
+    ar:
+      terme: برنامج دعم الخبز
+
+  - id: national-school-feeding-programme
+    acronyme: null
+    statut: provisoire   # libellé arabe à confirmer ; base juridique côté MoE non trouvée ; candidate wfp-moe-school-feeding-investment-case-2025
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [social-safety-net]
+    en:
+      terme: National School Feeding Programme
+      definition: >-
+        The Ministry of Education programme that provides meals to pupils of public schools, with the
+        support of the World Food Programme.
+      synonymes: [Healthy Meals]
+    ar:
+      terme: null
+
+  - id: poverty-pockets
+    acronyme: null
+    statut: provisoire   # notion DoS ; source à trouver (dos-statistical-yearbook-2025 ? non vérifié)
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [targeting]
+    en:
+      terme: Poverty pockets
+      definition: >-
+        The communities of which at least 25 % of the population lives below the poverty line, in the
+        classification of the Department of Statistics.
+      synonymes: []
+    ar:
+      terme: جيوب الفقر
+
+  - id: civil-health-insurance
+    acronyme: null
+    statut: provisoire   # texte du système 83/2004 non lu ; candidate jo-civil-health-insurance-regulation-83-2004
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [national-aid-fund, health-insurance-branch]
+    en:
+      terme: Civil health insurance
+      definition: >-
+        The government health insurance scheme under Regulation No. 83 of 2004, which covers public
+        employees and other categories, including those the state treats as non-affluent.
+      synonymes: [Civil Health Insurance Fund]
+    ar:
+      terme: التأمين الصحي المدني
+
   # --- Volume framework (et subsidies) -----------------------------------------------------------
 
   - id: economic-classification
@@ -265,6 +400,132 @@ entries:
     ar:
       terme: المنافع الاجتماعية
 
+  - id: bread-subsidy
+    acronyme: null
+    statut: provisoire   # terme anglais : GAIN JO18001 ; arabe « سقف سعر الخبز » aussi (note) ; décision de 2018 non vue
+    source_definition: {ref: naf-annual-report-2020}
+    references: []
+    voir_aussi: [staple-foodstuffs-subsidy, bread-support-programme, unified-flour]
+    en:
+      terme: Bread subsidy
+      definition: >-
+        The state support that keeps the price of Arab bread low; since February 2018 the ministry sets price caps and no longer pays bakeries, and the National Aid Fund compensates households in cash.
+      synonymes: [Bread price cap]
+    ar:
+      terme: دعم الخبز
+
+  - id: unified-flour
+    acronyme: null
+    statut: provisoire   # sources : Martínez 2018, Al-Ghad 12/3/2026 (non clés) ; variante arabe دقيق القمح الموحد
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [bread-subsidy, fodder-subsidy]
+    en:
+      terme: Unified flour
+      definition: >-
+        Wheat flour at 78 % extraction, subsidised and reserved for the cheapest Arab bread.
+      synonymes: [Al-muwahhad]
+    ar:
+      terme: الطحين الموحد
+
+  - id: fodder-subsidy
+    acronyme: null
+    statut: provisoire   # loi de budget concernée à identifier ; variante : دعم القمح والأعلاف
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [subsidy-on-goods, unified-flour]
+    en:
+      terme: Fodder subsidy
+      definition: >-
+        The subsidy that holds the price of fodder for livestock breeders below its cost.
+      synonymes: [Wheat and fodder subsidy]
+    ar:
+      terme: دعم الأعلاف
+
+  - id: fuel-pricing-committee
+    acronyme: null
+    statut: provisoire   # candidate memr-fuel-pricing-committee-communique (année non lue)
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [automatic-fuel-pricing-mechanism, liquefied-petroleum-gas, fixed-fuel-tax]
+    en:
+      terme: Fuel Pricing Committee
+      definition: >-
+        The committee of the Ministry of Energy and Mineral Resources that announces each month the prices of petroleum products and of the LPG cylinder.
+      synonymes: [Petroleum products pricing committee]
+    ar:
+      terme: لجنة تسعير المشتقات النفطية
+
+  - id: fixed-fuel-tax
+    acronyme: null
+    statut: provisoire   # libellé arabe complet à confirmer ; lois de budget 2023-25 non relues pour l'article
+    source_definition: {ref: jo-budget-law-2025}
+    references: []
+    voir_aussi: [special-tax, fuel-pricing-committee]
+    en:
+      terme: Lump-sum fuel tax
+      definition: >-
+        The specific tax, charged by amount rather than by percentage, on petroleum products, set in the budget laws.
+      synonymes: [Fixed tax on petroleum products]
+    ar:
+      terme: الضريبة المقطوعة
+
+  - id: subsidised-household-tariff
+    acronyme: null
+    statut: provisoire   # candidate emrc-retail-tariff-2022 ; seuils non lus ; non subventionnée : التعريفة الكهربائية غير المدعومة
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [electricity-subsidy-platform, fuel-adjustment-clause]
+    en:
+      terme: Subsidised household tariff
+      definition: >-
+        The lower electricity tariff for household consumption below a threshold; consumption above it pays the unsubsidised tariff.
+      synonymes: [Unsubsidised household tariff]
+    ar:
+      terme: التعريفة الكهربائية المدعومة
+
+  - id: electricity-subsidy-platform
+    acronyme: null
+    statut: provisoire   # candidate emrc-retail-tariff-2022
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [subsidised-household-tariff, fixed-cash-subsidy]
+    en:
+      terme: Electricity subsidy platform
+      definition: >-
+        The platform through which eligible households receive the fixed cash subsidy on their electricity bill.
+      synonymes: []
+    ar:
+      terme: منصة دعم الكهرباء
+
+  - id: fixed-cash-subsidy
+    acronyme: null
+    statut: provisoire   # candidate emrc-retail-tariff-2022 ; brochure § 6 ثالثاً ج
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [electricity-subsidy-platform]
+    en:
+      terme: Fixed cash subsidy
+      definition: >-
+        The fixed amount credited on the electricity bill of eligible households.
+      synonymes: []
+    ar:
+      terme: الدعم النقدي الثابت
+
+  - id: fuel-adjustment-clause
+    acronyme: null
+    statut: provisoire   # candidate emrc-retail-tariff-2022 ; brochure § 2
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [subsidised-household-tariff]
+    en:
+      terme: Fuel adjustment clause
+      definition: >-
+        The tariff item that passes the difference in the price of fuel used for power generation on to electricity bills.
+      synonymes: [Fuel price difference tariff]
+    ar:
+      terme: تعريفة بند فرق أسعار الوقود
+
   # --- Volume income-tax -------------------------------------------------------------------------
 
   - id: taxable-income
@@ -315,6 +576,90 @@ entries:
       synonymes: [National solidarity account contribution, National contribution account]
     ar:
       terme: حساب المساهمة الوطنية   # nom du compte tel qu'imprimé (art. 11 F.1) ; l'ISTD traduit « National Solidarity Account »
+
+  - id: dependant
+    acronyme: null
+    statut: provisoire   # liste des degrés à relire en p. 4 EN
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 2, p. 4"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [personal-exemption, family-exemption-ceiling, breadwinner]
+    en:
+      terme: Dependant
+      definition: >-
+        The spouse, children and certain relatives whom the taxpayer maintains and for whom he or she claims the dependants' exemption.
+      synonymes: [Dependent]
+    ar:
+      terme: المعال
+
+  - id: family-exemption-ceiling
+    acronyme: null
+    statut: provisoire   # sens de la « différence » (art. 9 C) non éclairci ; arabe de la note
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 9 B.1 and C, pp. 11-12"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [personal-exemption, dependant, taxable-income]
+    en:
+      terme: Family exemption ceiling
+      definition: >-
+        The limit of 23,000 JD on the exemptions of a taxpayer and dependants, whether spouses file jointly or separately.
+      synonymes: [Ceiling of family exemptions]
+    ar:
+      terme: سقف الإعفاءات العائلية
+
+  - id: breadwinner
+    acronyme: null
+    statut: provisoire   # traduction ISTD non officielle ; texte arabe à relire
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 9 E, p. 12"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [dependant, personal-exemption]
+    en:
+      terme: Breadwinner (female)
+      definition: >-
+        The woman who maintains the dependants and is entitled to their exemption; competing claimants share it by documented support or equally.
+      synonymes: [Female breadwinner]
+    ar:
+      terme: المرأة المعيلة
+
+  - id: resident-natural-person
+    acronyme: null
+    statut: provisoire   # définition à relire en EN p. 4
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 2, p. 4"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income, personal-exemption]
+    en:
+      terme: Resident natural person
+      definition: >-
+        A natural person who stays in Jordan 183 days in the tax period, or a Jordanian official posted abroad.
+      synonymes: [Resident]
+    ar:
+      terme: الشخص الطبيعي المقيم
+
+  - id: withholding-tax
+    acronyme: null
+    statut: provisoire   # terme arabe de la note (aussi : ضريبة الدخل المقتطعة) ; art. 12 non relu en EN
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 12"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income]
+    en:
+      terme: Withholding tax
+      definition: >-
+        The income tax that the payer withholds from certain payments and pays to the tax administration.
+      synonymes: [Tax withheld at source]
+    ar:
+      terme: الاقتطاع من المصدر
+
+  - id: electronic-invoicing-system
+    acronyme: null
+    statut: provisoire   # règlement 34/2019 non en clés ; candidate jo-invoicing-regulation-34-2019
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 23 F, p. 21"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income]
+    en:
+      terme: National electronic invoicing system
+      definition: >-
+        The national platform on which sellers issue their invoices electronically to the tax administration, under art. 23 (f) of the law.
+      synonymes: [JoFotara]
+    ar:
+      terme: نظام الفوترة الوطني الإلكتروني
 
   # --- Volume sales-tax --------------------------------------------------------------------------
 
@@ -432,3 +777,234 @@ entries:
       synonymes: [Early retirement pension, Early retirement]
     ar:
       terme: راتب التقاعد المبكر
+
+  - id: old-age-pension
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 62"}
+    references: []
+    voir_aussi: [early-pension, minimum-pension, wage-ceiling]
+    en:
+      terme: Old-age pension
+      definition: >-
+        The monthly pension that the Social Security Corporation pays to an insured person who reaches the
+        old-age pension age with the required contributions.
+      synonymes: []
+    ar:
+      terme: راتب تقاعد الشيخوخة
+
+  - id: natural-disability-pension
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 67"}
+    references: []
+    voir_aussi: [old-age-pension]
+    en:
+      terme: Natural disability pension
+      definition: >-
+        The pension paid to an insured person whose total or partial disability does not come from work,
+        on the conditions of the law.
+      synonymes: [Disability pension]
+    ar:
+      terme: راتب اعتلال العجز الطبيعي
+
+  - id: dependant-increase
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: ssc-reg-15-2015-benefits, locator: "règl. 15/2015, art. 56-60"}
+    references: []
+    voir_aussi: [old-age-pension]
+    en:
+      terme: Dependant increase
+      definition: >-
+        The addition to a pension for the dependants of the pensioner, as set by the benefits regulation.
+      synonymes: [Increase for dependants]
+    ar:
+      terme: زيادة الإعالة
+
+  - id: lump-sum-compensation
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 70"}
+    references: []
+    voir_aussi: [old-age-pension]
+    en:
+      terme: Lump-sum compensation
+      definition: >-
+        The single payment made to an insured person or to the survivors who do not meet the conditions
+        for a pension.
+      synonymes: []
+    ar:
+      terme: تعويض الدفعة الواحدة
+
+  - id: unemployment-allowance
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 53 and 57"}
+    references: []
+    voir_aussi: [unemployment-insurance-fund, istidama]
+    en:
+      terme: Unemployment allowance
+      definition: >-
+        The allowance paid to an insured person who loses a job, drawn from the individual unemployment
+        saving account that the contributions feed.
+      synonymes: [Unemployment saving account]
+    ar:
+      terme: بدل التعطل
+
+  - id: maternity-allowance
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 45"}
+    references: []
+    voir_aussi: [daily-allowance]
+    en:
+      terme: Maternity leave allowance
+      definition: >-
+        The allowance that the Social Security Corporation pays to an insured woman during her maternity leave.
+      synonymes: [Maternity allowance]
+    ar:
+      terme: بدل إجازة الأمومة
+
+  - id: daily-allowance
+    acronyme: null
+    statut: provisoire   # art. 29 ; le texte dit « بدل » ou « تعويض » selon l'article, à vérifier
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 29"}
+    references: []
+    voir_aussi: [maternity-allowance]
+    en:
+      terme: Daily allowance
+      definition: >-
+        The daily compensation paid to an insured person who cannot work because of an occupational injury.
+      synonymes: []
+    ar:
+      terme: التعويض اليومي
+
+  - id: pension-indexation
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 90 ; règl. 15/2015 ch. 14"}
+    references: []
+    voir_aussi: [old-age-pension, minimum-pension, wage-ceiling]
+    en:
+      terme: Annual pension increase
+      definition: >-
+        The yearly adjustment of pensions to inflation, as set by the law and by the benefits regulation.
+      synonymes: [Indexation]
+    ar:
+      terme: الزيادة السنوية
+
+  - id: minimum-pension
+    acronyme: null
+    statut: provisoire   # définition à relire sur le texte ; terme anglais non attesté ou à confirmer
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 89 (a)"}
+    references: []
+    voir_aussi: [old-age-pension, pension-indexation]
+    en:
+      terme: Minimum pension
+      definition: >-
+        The floor below which an old-age pension cannot fall, set by the law and revised by decision.
+      synonymes: []
+    ar:
+      terme: الحد الأدنى لراتب التقاعد
+
+  - id: unemployment-insurance-fund
+    acronyme: null
+    statut: provisoire   # art. 3 non revérifié ; sens du fonds en 2020-21 : source BM non nationale
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 3"}
+    references: []
+    voir_aussi: [unemployment-allowance, defence-law]
+    en:
+      terme: Unemployment insurance fund
+      definition: >-
+        The social security fund that finances unemployment allowances and, in 2020 and 2021, the Defence Order programmes.
+      synonymes: [Unemployment fund]
+    ar:
+      terme: صندوق التعطل عن العمل
+
+  - id: health-insurance-branch
+    acronyme: null
+    statut: provisoire   # statut 2026 de la branche non confirmé
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 3 (a)-5"}
+    references: []
+    voir_aussi: [civil-health-insurance]
+    en:
+      terme: Health insurance branch
+      definition: >-
+        The branch of social security that art. 3 of the law provides for health insurance, whose activation
+        depends on decisions of the Council of Ministers.
+      synonymes: []
+    ar:
+      terme: التأمين الصحي
+
+  - id: defence-law
+    acronyme: null
+    statut: provisoire   # textes des ordonnances non lus
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [istidama, unemployment-insurance-fund]
+    en:
+      terme: Defence Law
+      definition: >-
+        The law under which the Prime Minister issued the Defence Orders of 2020 and 2021, which
+        temporarily changed social security rules during COVID-19.
+      synonymes: [Defence Order]
+    ar:
+      terme: قانون الدفاع
+
+  - id: istidama
+    acronyme: null
+    statut: provisoire   # source BM non nationale ; candidate wb-jordan-pension-per-2021
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [defence-law, unemployment-insurance-fund, unemployment-allowance]
+    en:
+      terme: Estidama
+      definition: >-
+        The 2020-2021 programme under which the Social Security Corporation paid part of the wages of employees
+        of enterprises hit by COVID-19.
+      synonymes: [Istidama]
+    ar:
+      terme: استدامة
+
+  - id: civil-retirement-law
+    acronyme: null
+    statut: provisoire   # loi non lue ; date de fermeture à établir ; candidate mof-civil-retirement-law-34-1959
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [military-retirement-law, pension-bill]
+    en:
+      terme: Civil Retirement Law
+      definition: >-
+        The law No. 34 of 1959 that governs the pensions of civil servants, closed to new entrants and replaced by social security for them.
+      synonymes: [Closed to new entrants]
+    ar:
+      terme: قانون التقاعد المدني
+
+  - id: military-retirement-law
+    acronyme: null
+    statut: provisoire   # numéro et date non établis ; non lue
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [civil-retirement-law, pension-bill]
+    en:
+      terme: Military Retirement Law
+      definition: >-
+        The law that governs the pensions of military personnel, closed to new entrants in 2003.
+      synonymes: []
+    ar:
+      terme: قانون التقاعد العسكري
+
+  - id: pension-bill
+    acronyme: null
+    statut: provisoire   # candidate mof-semiannual-report-2024-pension-table
+    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    references: []
+    voir_aussi: [civil-retirement-law, military-retirement-law]
+    en:
+      terme: Pension bill
+      definition: >-
+        The annual budget spending on civil and military pensions.
+      synonymes: []
+    ar:
+      terme: فاتورة التقاعد
