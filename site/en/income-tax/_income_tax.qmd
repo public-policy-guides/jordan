@@ -24,12 +24,13 @@ The tax is due by individuals on their income from employment, from a business a
 - **Each break rewrote the rates and the exemptions at once.** Twelve brackets in 1985, two rates in 2010, three in 2015, six in 2019.
 - **The exemptions have fallen since 2015.** The exemption for the taxpayer is 12,000 JD in 2015-2018, 10,000 JD in 2019 and 9,000 JD from 2020; so is the exemption for dependants.
 - **The top rate of 30 % applies above 1,000,000 JD of taxable income**, and a solidarity contribution of 1 % is added above 200,000 JD.
+- **The exemption for dependants is granted once, whatever their number.** On a wage of 24,000 JD a year, a one-earner couple with two children owes 350 JD of tax, a single wage earner 1,500 JD (illustrative calculation, @sec-it-typical-cases).
 
 Taxes on income and profits, which also include the tax on companies, brought in 1,470.0 million JD of the 5,122.0 million JD of tax revenue in January-September 2025, or 29 % (calculated) [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35] (see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)).
 
 The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @fig-it-yield) [@jo-budget-law-2026, tables 6 and 8; @dos-national-accounts-databank-2024, table 1].
 
-The chapter first traces the origins of the tax (@sec-it-origins) and how it is computed (@sec-it-calculation). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law), and ends with the [national solidarity contribution](#g-national-solidarity-contribution) (@sec-it-solidarity) and what the tax yields (@sec-it-yield).
+The chapter first traces the origins of the tax (@sec-it-origins), how it is computed (@sec-it-calculation) and how it is withheld from wages and pensions (@sec-it-withholding). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law): the personal and family exemptions of art. 9 (@sec-it-exemptions), the exempt part of pensions and end-of-service benefits (@sec-it-pensions), and the tax due by three illustrative households (@sec-it-typical-cases). It ends with the [national solidarity contribution](#g-national-solidarity-contribution) (@sec-it-solidarity) and what the tax yields (@sec-it-yield).
 
 <!-- TODO (figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché) -->
 
@@ -64,16 +65,45 @@ The tax due by a resident individual results from the following steps, defined b
 1. *Gross income* is the income from all taxable sources: employment income (salaries, wages, bonuses and benefits), income from a business activity (a commercial, industrial, agricultural, professional, service or craft activity carried on for profit) and investment income (income other than from employment or business activity). Exempt income is excluded from gross income.
 2. *Net income* is gross income after the permitted charges. The term is added to the definitions by Law No. 38 of 2018 [@jo-income-tax-law-38-2018, art. 2].
 3. *Taxable income* is net income after carried-forward losses, personal exemptions and donations.
-4. The *brackets* of art. 11 are applied to taxable income, after the exemptions of art. 9 ([personal exemption](#g-personal-exemption), dependants, expenses, ceilings), which the section on the law in 2020 sets out.
+4. The *brackets* of art. 11 are applied to taxable income, after the exemptions of art. 9 ([personal exemption](#g-personal-exemption), dependants, expenses, ceilings), which @sec-it-exemptions sets out.
 5. The *national solidarity contribution* (art. 11 F.1.f) is added above 200,000 JD of taxable income.
 
-A *resident natural person* is a person present in Jordan for at least 183 days during the period. A *dependant* is a spouse, a child, an ascendant or a relative up to the second degree supported by the taxpayer [@istd-income-tax-law-34-2014-consolidated-en, pp. 2-3].
+A [resident natural person](#g-resident-natural-person) is a person present in Jordan for at least 183 days during the period. A [dependant](#g-dependant) is a spouse, a child, an ascendant or a relative up to the second degree supported by the taxpayer [@istd-income-tax-law-34-2014-consolidated-en, pp. 2-3].
 
 Let $R$ be taxable income, $b_k$ the upper limit of bracket $k$ and $\tau_k$ its rate, with $b_0 = 0$. The tax is
 $$T(R) = \sum_k \tau_k \, \max\bigl(0,\ \min(R, b_k) - b_{k-1}\bigr),$$
-the last bracket having no upper limit. For $R = 1{,}000{,}000$ JD, the four first brackets give 250, 500, 750 and 1,000 JD, and the 25 % bracket gives 245,000 JD on the 980,000 JD above 20,000 JD: $T = 250 + 500 + 750 + 1{,}000 + 245{,}000 = 247{,}500$ JD.
+the last bracket having no upper limit. For $R = 1{,}000{,}000$ JD, the four first brackets give 250, 500, 750 and 1,000 JD, and the 25 % bracket gives 245,000 JD on the 980,000 JD above 20,000 JD: $T = 250 + 500 + 750 + 1{,}000 + 245{,}000 = 247{,}500$ JD. For ordinary wages and pensions, @sec-it-typical-cases applies the same formula to three illustrative households.
 
 <!-- TODO (documentaliste) numéros d'articles de la chaîne de liquidation hors art. 9 et 11 : à relever -->
+
+<!-- TODO (documentaliste) traitement fiscal de la cotisation salariale à la Sécurité sociale (déductible ou non) : aucune règle trouvée ; ne rien écrire -->
+
+## Withholding from wages and pensions {#sec-it-withholding}
+
+For wage earners and pensioners, the tax is not paid in one sum after the year: the payer deducts it each month and transfers it to the Income and Sales Tax Department (ISTD). This [withholding tax](#g-withholding-tax) is organised, since 1 January 2019, by the executive instructions No. 2 of 2019 on income tax withholding, issued under art. 12 F of Law No. 34 of 2014 and applicable to 2019 and the following years [@mof-withholding-instructions-2-2019, art. 16]. The instructions are known from a private republication, the Sarh tax library, which states that it reproduces the file published by the official body; their Official Gazette reference is not identified.
+
+<!-- RECHERCHE JO-IR-002 : référence au JO des instructions 2/2019 et du règlement 59/2015 modifié (voir docs/notes/introuvables.md) -->
+
+The employer withholds the tax from the monthly wage on a monthly schedule. It applies the rates of art. 11 to brackets of 416 JD and to a last threshold of 83,333 JD, roughly one twelfth of the annual brackets of 5,000 JD and of the 1,000,000 JD threshold (calculated), after one twelfth of the personal exemption and of the exemption for dependants of art. 9 A.1 and A.2 [@mof-withholding-instructions-2-2019, art. 3]. To claim the exemption for dependants, the employee gives the employer a statement of family status [@mof-withholding-instructions-2-2019, art. 5]. A legal person that pays a pension withholds the tax only on the part of the [gross monthly pension](#g-gross-monthly-pension) above 2,500 JD, the part the law exempts (@sec-it-pensions), with the same monthly schedule, and pays it over within 30 days [@mof-withholding-instructions-2-2019, art. 3 and 8].
+
+The deductions for [documented expenses](#g-documented-expenses-exemption) of art. 9 A.3 (care, education, rent, interest on housing loans and [*murabaha*](#g-murabaha)) are accepted by the auditor only "on presentation of the invoices and supporting documents": up to 1,000 JD for the taxpayer and 1,000 JD for the spouse from 2020, and 1,000 JD per dependent child from 2019, for three children at most [@mof-withholding-instructions-2-2019, art. 7 C]. The tax withheld during the year is settled by the annual return, which may differ from the sum of the monthly deductions.
+
+<!-- TODO (donnees) écart entre la retenue mensuelle (barème 416 / 83 333) et l'impôt annuel : non calculé dans la note ; à tester sur un cas-type -->
+
+<!-- TODO (documentaliste) art. 12 de la loi 34/2014 (retenue à la source) : à relire en EN et en AR pour ancrer le paragraphe sur la loi ; antécédent de la retenue avant 2019 absent du matériau -->
+
+::: {.chronologie-repliable titre="Who need not file a return, 2019 and 2020 onwards (regulation No. 59 of 2015 as amended, announced)"}
+Regulation No. 59 of 2015 on tax returns, records, documents and profit rates, in its amended version republished on a private legal website (amendments not dated article by article, Official Gazette reference not identified), exempts the following resident individuals from filing a return (the [filing exemption](#g-filing-exemption)) [@mof-tax-returns-regulation-59-2015, art. 6 A.3 and A.6].
+
+| Resident individual | Income | 2019<br>(JD a year) | 2020 onwards<br>(JD a year) |
+|---|---|---|---|
+| Not a breadwinner | Net income at most | 10,000 | 9,000 |
+| Breadwinner | Net income at most | Not given | 18,000 |
+| Not a breadwinner, or breadwinner whose spouse has taxable income | Pension as only income, at most | 40,000 | 39,000 |
+| Breadwinner | Pension as only income, at most | 50,000 | 48,000 |
+
+The thresholds of 39,000 and 48,000 JD for pensioners equal the 30,000 JD of pension that art. 4 A.14 exempts each year plus 9,000 or 18,000 JD of exemptions of art. 9 (calculated).
+:::
 
 ## The major reforms {#sec-it-reforms}
 
@@ -123,9 +153,13 @@ Law No. 38 of 2018 enters into force on 1 January 2019 [@jo-income-tax-law-38-20
 
 Although it amends Law No. 34 of 2014 rather than replacing it, the law changes the schedule, the exemptions and the financing at once.
 
+The change of 1 January 2020 is a stage written into Law No. 38 of 2018 itself, not a later reform: art. 9 sets from the outset 10,000 JD for 2019 and 9,000 JD "for the year 2020 and the following years" for the taxpayer and for dependants, and adds from 2020 the deductions of 1,000 JD of documented expenses for the taxpayer and for the spouse [@istd-income-tax-law-34-2014-consolidated-en, art. 9 A, pp. 11-12]. On 16 December 2019 the ISTD presented the step as leaving the total of family exemptions unchanged at 23,000 JD, and specified that members of the family other than the spouse are separate taxpayers [@royanews-istd-family-exemptions-2019].
+
+Since 2019, no law amending the schedule or the exemptions of Law No. 34 of 2014 is identified (@sec-it-state-of-law). The implementing texts that apply them, the withholding instructions of 2019, the regulation on tax returns and the regulation on invoicing, are presented in @sec-it-withholding and @sec-it-exemptions.
+
 ## The law on 1 January 2020 {#sec-it-state-of-law}
 
-On 1 January 2020, the tax on the income of an individual follows the schedule of art. 11 A.1 of Law No. 34 of 2014 as replaced by Law No. 38 of 2018 [@istd-income-tax-law-34-2014-consolidated-ar, art. 11 A.1, p. 16; @istd-income-tax-law-34-2014-consolidated-en, art. 11 A.1, p. 13].
+On 1 January 2020, the tax on the income of an individual follows the schedule of art. 11 A.1 of Law No. 34 of 2014 as replaced by Law No. 38 of 2018 [@istd-income-tax-law-34-2014-consolidated-ar, art. 11 A.1, p. 16; @istd-income-tax-law-34-2014-consolidated-en, art. 11 A.1, p. 13]. The six brackets apply after the exemptions of art. 9, which reach at most 10,000 JD for a single taxpayer and 23,000 JD for a household (calculated).
 
 | Bracket of taxable income<br>(JD) | Rate<br>(%) |
 |---|---|
@@ -138,7 +172,13 @@ On 1 January 2020, the tax on the income of an individual follows the schedule o
 
 : Schedule of the personal income tax, 2019 onwards {#tbl-it-schedule-2020 .tableau-prose}
 
-Art. 9 sets the exemptions from 2020 [@istd-income-tax-law-34-2014-consolidated-ar, art. 9, pp. 14-15; @istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12]. The personal exemption is 9,000 JD, and so is the exemption for dependants, without limit on their number. Expenses (care, schooling, rent, housing interest, *murabaha*) are deductible up to 1,000 JD for the taxpayer, 1,000 JD for the spouse, and 1,000 JD per child within 3,000 JD. The total of exemptions is capped at 23,000 JD, whether spouses file jointly or separately (art. 9 B.1), and at 23,000 JD for each taxpayer or spouse (art. 9 C). A non-resident Jordanian may claim exemptions for dependants resident in Jordan whom they support (art. 9 D).
+Since 2020, the English translation of the law published by the ISTD and an Arabic consolidation republished as amended up to 2026 give the same text of arts. 9 and 11 [@istd-income-tax-law-34-2014-consolidated-en, art. 9 and 11, pp. 11-13]. No law amending the schedule or the exemptions between 2020 and 2025 is identified in the sources consulted; the schedule and the exemptions of 1 January 2020 therefore remain, in the state of the texts identified, those of Law No. 38 of 2018, a continuity that is announced, not established on the Official Gazette.
+
+<!-- TODO (bibliographe) : consolidation arabe de jordan-lawyer.com (« jusqu'à 2026 ») sans clé ; verser une clé (statut annonce) pour la citer ici -->
+
+<!-- RECHERCHE JO-IR-001 : lois, règlements ou instructions modifiant le barème ou l'art. 9 de la loi 34/2014 entre 2020 et 2025, fiche it-amendements-2020-2025 (voir docs/notes/introuvables.md) -->
+
+Art. 9 grants a [personal exemption](#g-personal-exemption) of 9,000 JD, an exemption of 9,000 JD for [dependants](#g-dependant) whatever their number, and deductions for documented expenses of 1,000 JD for the taxpayer, 1,000 JD for the spouse and 1,000 JD per child within 3,000 JD [@istd-income-tax-law-34-2014-consolidated-ar, art. 9, pp. 14-15; @istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12]. The total is capped at 23,000 JD, the [family exemption ceiling](#g-family-exemption-ceiling), which @sec-it-exemptions details with the rules for couples, breadwinners and non-residents.
 
 {{< include _gen/it-state-of-law-etat-du-droit.md >}}
 
@@ -147,6 +187,97 @@ The national solidarity contribution of 1 % above 200,000 JD, presented in the n
 {{< include _gen/it-state-of-law-registre.md >}}
 
 <!-- TODO (donnees) population couverte (contribuables, part exonérée) : source à trouver -->
+
+### Personal and family exemptions (art. 9) {#sec-it-exemptions}
+
+From 2020, art. 9 lets a resident individual deduct from net income a [personal exemption](#g-personal-exemption) of 9,000 JD, an exemption of 9,000 JD for [dependants](#g-dependant) "regardless of their number", and deductions for documented expenses of 1,000 JD for the taxpayer, 1,000 JD for the spouse and 1,000 JD per child, 3,000 JD at most (@tbl-it-exemptions-2020). A dependant is the spouse, a child, an ascendant or a relative up to the second degree whom the taxpayer supports; a [resident natural person](#g-resident-natural-person) is one present in Jordan for at least 183 days of the tax period [@istd-income-tax-law-34-2014-consolidated-en, art. 2 and 9, pp. 2-3 and 11-12].
+
+| Exemption | Amount<br>(JD a year) | Article |
+|---|---|---|
+| Personal exemption of the taxpayer | 9,000 | 9 A.1 |
+| Dependants, whatever their number | 9,000 | 9 A.2 |
+| Documented expenses of the taxpayer | 1,000 | 9 A.3 a |
+| Documented expenses of the spouse | 1,000 | 9 A.3 b |
+| Documented expenses per child | 1,000, within 3,000 | 9 A.3 c |
+| Ceiling of the exemptions of the taxpayer and dependants, joint or separate returns | 23,000 | 9 B.1 |
+
+: Exemptions of art. 9 for a resident individual, 2020 onwards {#tbl-it-exemptions-2020 .tableau-prose}
+
+Source: [@istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12]. Amounts in current dinars, fixed by the law for 2020 and the following years.
+
+A single taxpayer with invoices thus deducts at most 10,000 JD. A one-earner couple deducts 22,000 JD with two children and documented expenses for everyone, and reaches the ceiling of 23,000 JD with three children (calculated).
+
+The deductions of art. 9 A.3 cover, in the words of the ISTD translation, "medical expenses, educational expenses, rent, home loan interest, and murabaha", the last an Islamic form of financing [@istd-income-tax-law-34-2014-consolidated-en, art. 9 A.3, p. 11]. They require proof: the withholding instructions of 2019, known from a private republication, admit them only on presentation of invoices and supporting documents [@mof-withholding-instructions-2-2019, art. 7 C]. Invoices themselves are governed by Regulation No. 34 of 2019 on the organisation and control of invoicing, issued under art. 23 F of the law, published in the Official Gazette No. 5572 of 1 May 2019 according to the legal database that reproduces it, and in force sixty days later: it requires an invoice for every sale or service of 1 JD or more, treats a rental contract that carries the required particulars as an invoice, and lets the ISTD receive invoice data from sellers electronically, the legal ground, with art. 23 F, of the national [electronic invoicing system](#g-electronic-invoicing-system) [@jo-invoicing-regulation-34-2019, art. 5, 9 and 13; @istd-income-tax-law-34-2014-consolidated-en, art. 23 F, p. 21]. No text identified ties the deductions of art. 9 to that system.
+
+<!-- TODO (documentaliste) instruction ISTD sur la forme des factures (art. 9 A.3), JoFotara et application Fawateri : rien à écrire avant lecture -->
+
+The law does not impose joint taxation on spouses. A joint return or assessment requires the consent of both (art. 9 B.2), and whether the spouses file jointly or separately, the exemptions of the taxpayer and of the dependants may not exceed 23,000 JD (art. 9 B.1). Art. 9 C adds, in the ISTD translation, that "the taxpayer or the taxpayer's spouse may benefit from the exemption granted in accordance with the provisions of Paragraph (a) of this Article provided that the exemption granted does not exceed (23,000) dinars" [@istd-income-tax-law-34-2014-consolidated-en, art. 9 B and C, pp. 11-12]; the Arabic text speaks of the *difference* of exemption (فرق الإعفاء). How the exemption for dependants is shared when both spouses earn a taxable income is not fixed by any text identified.
+
+<!-- TODO (documentaliste) couples à deux revenus : répartition de l'exemption des personnes à charge et sens de « la différence » (9 C) ; instruction ISTD ou guide du contribuable -->
+
+A woman who supports dependants, the [female breadwinner](#g-breadwinner), is entitled to the exemption for dependants of paragraph A. When several breadwinners claim it, it is shared according to each one's documented part of the support, and otherwise in equal parts (art. 9 E). A Jordanian who is not resident may claim the exemption for dependants who reside in Jordan and whom he supports (art. 9 D) [@istd-income-tax-law-34-2014-consolidated-en, art. 9 D and E, p. 12].
+
+Persons with disabilities receive a separate relief: 2,000 JD "for each person with continuous or permanent disability" is an exempt income under art. 4 A.20, not an exemption of art. 9 [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.20, pp. 7-8]. The withholding instructions grant it for the taxpayer, the spouse and dependent children on a letter of the Higher Council for the Rights of Persons with Disabilities [@mof-withholding-instructions-2-2019, art. 9]. According to the ISTD, these 2,000 JD come on top of the other exemptions, whatever the number of persons concerned [@royanews-istd-family-exemptions-2019].
+
+<!-- TODO (documentaliste) texte arabe officiel de l'art. 9 : relire à l'image le PDF ISTD (pp. 14-15) ; montant de 2 000 JD hors plafond de 23 000 : à confirmer par une instruction -->
+
+::: {.chronologie-repliable titre="Exemptions of art. 9, 2019 and 2020 onwards"}
+Law No. 38 of 2018 wrote both years into art. 9 [@istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12; @mof-withholding-instructions-2-2019, art. 7 C].
+
+| Exemption | 2019<br>(JD) | 2020 onwards<br>(JD) |
+|---|---|---|
+| Personal exemption (9 A.1) | 10,000 | 9,000 |
+| Dependants, whatever their number (9 A.2) | 10,000 | 9,000 |
+| Documented expenses of the taxpayer (9 A.3 a) | None | 1,000 |
+| Documented expenses of the spouse (9 A.3 b) | None | 1,000 |
+| Documented expenses per child, at most three (9 A.3 c) | 1,000 | 1,000 |
+| Ceiling (9 B.1) | 23,000 | 23,000 |
+
+The ISTD described the step of 2020 as raising the documented expenses to 5,000 JD (1,000 + 1,000 + 3,000) instead of 3,000 JD, in line with the invoicing system, the total of family exemptions remaining at 23,000 JD [@royanews-istd-family-exemptions-2019].
+:::
+
+### Exempt pensions and end-of-service benefits {#sec-it-pensions}
+
+The law exempts "the first 2,500 dinars of the gross monthly pension", that is 30,000 JD a year (calculated) [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.14, p. 7]. The Arabic text (أول (2500) دينار من اجمالي الراتب التقاعدي الشهري بما فيه المعلولة) includes in the pension the disability pension (*al-ma'luliya*), which the ISTD translation renders as "severance payments". Only the part of a pension above that amount enters taxable income; the payer withholds the tax on it each month (@sec-it-withholding). Pensions paid by the Social Security Corporation are presented in the [Social security volume](../social-security/_social_security.html#sec-ss-pensions).
+
+<!-- TODO (documentaliste) texte arabe cité d'après la consolidation de jordan-lawyer.com (secondaire) : relire sur le PDF arabe de l'ISTD -->
+
+<!-- TODO (documentaliste) ordre d'imputation : exemption de 2 500 JD par mois avant ou après l'art. 9 (hypothèse de la note, cohérente avec le règlement 59/2015) : à confirmer ; régime des pensions de la Sécurité sociale au regard de l'impôt : non traité -->
+
+The [end-of-service benefit](#g-end-of-service-benefit) paid by an employer is exempt according to the period of service it rewards: in full for service before 31 December 2009, for half for service from 2010 to 2014, and for its first 15,000 JD for service from 1 January 2015. The excess is taxed at 9 %, outside the schedule of art. 11 [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.13, p. 7; @mof-withholding-instructions-2-2019, art. 4].
+
+On the side of the employer, contributions to the Social Security Corporation or to a retirement or savings fund are a deductible charge (art. 6 K), and the income of such funds is exempt (art. 4 D) [@istd-income-tax-law-34-2014-consolidated-en, art. 4 D and 6 K, pp. 8 and 20]. The tax treatment of the employee's own contribution is not fixed by any text identified.
+
+::: {.chronologie-repliable titre="Other exempt employment income (art. 4), 2019 onwards"}
+Besides pensions and end-of-service benefits, art. 4 exempts the allowances of Jordanian diplomats posted abroad (4 B.1), meals, housing provided by the employer, and equipment and uniforms (4 B.2-4), the income of a blind or completely incapacitated person (4 A.15), and 2,000 JD for each person with continuous or permanent disability (4 A.20) [@istd-income-tax-law-34-2014-consolidated-en, art. 4, pp. 7-8].
+:::
+
+### Three households: tax due under the 2020 law {#sec-it-typical-cases}
+
+Three illustrative households, a single wage earner, a one-earner couple with two children and a pensioner, show what the schedule and the exemptions of 2020 mean for ordinary incomes (@tbl-it-typical-cases). They are calculations, not observed data. Each household is shown with only the [personal exemption](#g-personal-exemption) and, where it has [dependants](#g-dependant), the exemption for them, and again with the full documented expenses of art. 9 A.3, which stay below the [family exemption ceiling](#g-family-exemption-ceiling) of 23,000 JD.
+
+<!-- Tableau produit par scripts/income_tax_typical_cases.py (uv run python scripts/income_tax_typical_cases.py) ; ne pas retoucher à la main. -->
+
+| Household | Exemptions of art. 9<br>(JD) | Tax, 12,000 JD<br>(JD) | Average rate, 12,000 JD<br>(%) | Tax, 24,000 JD<br>(JD) | Average rate, 24,000 JD<br>(%) | Tax, 60,000 JD<br>(JD) | Average rate, 60,000 JD<br>(%) |
+|---|---|---|---|---|---|---|---|
+| Single wage earner | 9,000 | 150 | 1.3 | 1,500 | 6.3 | 10,250 | 17.1 |
+| Single wage earner, with invoices | 10,000 | 100 | 0.8 | 1,350 | 5.6 | 10,000 | 16.7 |
+| One-earner couple, two children | 18,000 | 0 | 0.0 | 350 | 1.5 | 8,000 | 13.3 |
+| One-earner couple, two children, with invoices | 22,000 | 0 | 0.0 | 100 | 0.4 | 7,000 | 11.7 |
+| Single pensioner | 9,000 | 0 | 0.0 | 0 | 0.0 | 2,750 | 4.6 |
+| Pensioner, breadwinner | 18,000 | 0 | 0.0 | 0 | 0.0 | 1,050 | 1.8 |
+
+: Tax due in three illustrative households, law in force from 2020, by annual gross income of 12,000, 24,000 and 60,000 JD (JD a year) {#tbl-it-typical-cases}
+
+Illustrative calculation, not data. Gross income is a wage or a pension, the household's only income. Tax = schedule of art. 11 A.1 applied to taxable income, rounded down to the dinar (art. 11 E). Taxable income = gross income − exemptions of art. 9 (2020 onwards), with no other deduction; the employee's Social Security contribution is not deducted (no rule identified). "With invoices": 1,000 JD of documented expenses for each person (art. 9 A.3). For the pensioner, the first 30,000 JD a year (2,500 JD a month, art. 4 A.14) are exempted before the exemptions of art. 9 (hypothesis, not verified); "breadwinner" means personal and dependants' exemptions without documented expenses. The solidarity contribution is nil at these incomes. Average rate = tax / gross income (calculated). The three income levels are chosen without statistical anchor and say nothing of how frequent each household is. Sources: [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.14, 9 and 11, pp. 7, 11-13].
+
+Because the exemption for dependants is granted once whatever their number, the couple pays less than the single wage earner at every level of wage: nothing at 12,000 JD, 350 JD instead of 1,500 JD at 24,000 JD, and 8,000 JD instead of 10,250 JD at 60,000 JD. Documented expenses lower the tax by 50 to 1,000 JD where tax is due, the most for the couple at 60,000 JD, whose four documented persons take 4,000 JD out of the 25 % bracket (calculated). A pensioner owes nothing as long as the pension stays within the 30,000 JD a year that the law exempts; at 5,000 JD a month the single pensioner pays 2,750 JD, an average rate of 4.6 %, against 17.1 % for a single wage earner with the same gross income.
+
+<!-- TODO (documentaliste) couple à deux salaires : attend la règle de répartition (9 C) ; cas d'un enfant handicapé (art. 4 A.20) non chiffré -->
+
+<!-- TODO (donnees) ancrage des trois niveaux de revenu (salaire moyen ou médian : DoS, SSC) : non cherché -->
+
+<!-- TODO (figures) fig-it-average-rate : taux moyen selon le revenu brut (0-100 000 JD) pour les trois ménages ; après saisie des paramètres (barème, exemptions) dans dispositifs/income-tax.yml ; script de calcul scripts/income_tax_typical_cases.py à étendre -->
 
 ## National solidarity account contribution {#sec-it-solidarity}
 

@@ -552,5 +552,85 @@
       ]
     },
     "note": "mof-bulletin-mensuel-2026-10-ar.pdf"
+  },
+  {
+    "id": "jo-invoicing-regulation-34-2019",
+    "type": "legislation",
+    "title": "نظام تنظيم شؤون الفوترة والرقابة عليها رقم 34 لسنة 2019 (Regulation No. 34 of 2019 on the organisation and control of invoicing)",
+    "title-short": "Invoicing regulation 34/2019",
+    "authority": "المملكة الأردنية الهاشمية",
+    "container-title": "الجريدة الرسمية",
+    "number": "34",
+    "volume": "5572",
+    "page": "2517",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          5,
+          1
+        ]
+      ]
+    },
+    "URL": "https://www.adaleh.info/Art.aspx?Typ=2&Id=1251",
+    "note": "pris en vertu de l'art. 23 F de la loi 34/2014 ; en vigueur 60 jours après publication ; JO n° 5572, p. 2517, 1/5/2019 tel que cité par Adaleh (JO non vu) ; texte lu sur Adaleh (base juridique privée) ; statut annonce (note income-tax-research-note-2026-12-22, § 1.2)"
+  },
+  {
+    "id": "mof-withholding-instructions-2-2019",
+    "type": "legislation",
+    "title": "تعليمات اقتطاع ضريبة الدخل لسنة 2019، التعليمات التنفيذية رقم (2) لسنة 2019 (Executive instructions No. 2 of 2019 on income tax withholding)",
+    "title-short": "Withholding instructions 2/2019",
+    "authority": "Ministry of Finance, Kingdom of Jordan",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://online.sarhint.com/tax-library/withholding-instructions-2-2019",
+    "note": "prises en vertu de l'art. 12 F de la loi 34/2014 ; en vigueur du 1/1/2019 (art. 16) ; référence au JO non trouvée ; texte lu dans la bibliothèque fiscale privée Sarh (republication « du fichier publié par l'organe officiel ») ; statut annonce (note income-tax-research-note-2026-12-22, § 1.2)"
+  },
+  {
+    "id": "mof-tax-returns-regulation-59-2015",
+    "type": "legislation",
+    "title": "نظام الإقرارات الضريبية والسجلات والمستندات ونسب الأرباح رقم 59 لسنة 2015 (Regulation No. 59 of 2015 on tax returns, records, documents and profit rates, as amended)",
+    "title-short": "Tax returns regulation 59/2015, as amended",
+    "authority": "المملكة الأردنية الهاشمية",
+    "number": "59",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          5,
+          26
+        ]
+      ]
+    },
+    "URL": "https://jordan-lawyer.com/2021/05/08/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9/",
+    "note": "republication web secondaire (jordan-lawyer.com), texte modifié « jusqu'en 2025 », modifications non datées par article ; référence au JO non trouvée ; statut annonce (note income-tax-research-note-2026-12-22, § 1.2)"
+  },
+  {
+    "id": "royanews-istd-family-exemptions-2019",
+    "type": "article-newspaper",
+    "title": "الضريبة: لاتغيير على مجموع اعفاءات الاسرة خلال العام 2020",
+    "title-short": "ISTD statement on family exemptions in 2020 (Roya News)",
+    "container-title": "رؤيا الإخباري (Roya News)",
+    "author": [
+      {
+        "literal": "Income and Sales Tax Department (statement by Moussa Tarawneh)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          16
+        ]
+      ]
+    },
+    "URL": "https://royanews.tv/news/199944",
+    "note": "déclaration de l'adjoint du directeur général de l'ISTD rapportée par la presse ; lue (note income-tax-research-note-2026-12-22, § 1.2)"
   }
 ]

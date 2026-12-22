@@ -68,7 +68,7 @@ sections:
       - "(documentaliste) modifications de la loi 57/1985 non recensées"
     blocs:
       - type: registre
-        titre: "Income tax laws, 1933-2018: texts, entry into force and Official Gazette reference"
+        titre: "Income tax texts since 1933: laws, implementing texts, entry into force and Official Gazette reference"
         ancres: true
   - id: calculation
     type: calcul

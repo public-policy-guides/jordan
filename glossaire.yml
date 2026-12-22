@@ -1008,3 +1008,270 @@ entries:
       synonymes: []
     ar:
       terme: فاتورة التقاعد
+
+  # --- Passe « définitions » du 2026-12-22 (rédacteur) : entrées créées, toutes provisoires ---
+  - id: himaya
+    acronyme: null
+    statut: provisoire   # décrit par la BM seulement ; ordonnance de défense 14 non lue
+    source_definition: {ref: wb-jordan-pension-per-2021, locator: "Box III.2"}
+    references: []
+    voir_aussi: [defence-law, unemployment-insurance-fund, istidama, musaned, tamkeen-iqtisadi]
+    en:
+      terme: Himaya
+      definition: >-
+        The programme of Defence Order No. 14 of June 2020 under which the Social Security
+        Corporation paid half of the insured wage of employees of tourism and transport firms,
+        financed from the surplus of the unemployment insurance fund.
+      synonymes: []
+    ar:
+      terme: حماية   # note documentaire social-security 2026-12-22 ; 0 résultat dans l'index du corpus
+
+  - id: musaned
+    acronyme: null
+    statut: provisoire   # décrit par la BM seulement ; ordonnance de défense 9 non lue
+    source_definition: {ref: wb-jordan-pension-per-2021, locator: "Box III.2"}
+    references: []
+    voir_aussi: [defence-law, himaya, tamkeen-iqtisadi, istidama]
+    en:
+      terme: Musaned
+      definition: >-
+        The support programme of Defence Order No. 9 of 2020 for insured and voluntary
+        contributors of the Social Security Corporation with at least 12 contributions and a wage
+        of 500 JD or less; the World Bank does not describe its benefit.
+      synonymes: [Musaned 3]
+    ar:
+      terme: مساند   # note documentaire social-security 2026-12-22 ; 0 résultat dans l'index du corpus
+
+  - id: tamkeen-iqtisadi
+    acronyme: null
+    statut: provisoire   # décrit par la BM seulement ; ordonnance de défense 14 non lue
+    source_definition: {ref: wb-jordan-pension-per-2021, locator: "Box III.2"}
+    references: []
+    voir_aussi: [defence-law, himaya, musaned]
+    en:
+      terme: Tamkeen Iqtisadi
+      definition: >-
+        The two programmes of Defence Order No. 14 of 2020 that paid partial old-age
+        contributions from June to December 2020 (Tamkeen 1) or a single lump sum of 5 % of wages,
+        up to 200 JD, to insured persons earning 700 JD or less (Tamkeen 2).
+      synonymes: [Economic enabling]
+    ar:
+      terme: تمكين اقتصادي   # note documentaire social-security 2026-12-22
+
+  - id: deferred-old-age-pension
+    acronyme: null
+    statut: provisoire   # terme anglais à confirmer ; l'arabe de l'art. 63 (راتب تقاعد الشيخوخة الوجوبي) désigne la pension « obligatoire » : lien non établi ; absent du chapitre
+    source_definition: {ref: ssc-ss-law-1-2014-consolidated-2025-en, locator: "art. 63 and Table 6, p. 142"}
+    references: [jo-ss-law-1-2014]
+    voir_aussi: [old-age-pension, early-pension]
+    en:
+      terme: Deferred old-age pension
+      definition: >-
+        The old-age pension of an insured person who keeps working beyond the legal age of 60 for
+        men or 55 for women, up to 65 or 60, at an annuity rate that rises with each year of
+        deferral.
+      synonymes: [Deferred increase]
+    ar:
+      terme: null   # non attesté comme tel dans le corpus (voir commentaire du statut)
+
+  - id: medical-reference
+    acronyme: null
+    statut: provisoire   # composition et procédure non lues
+    source_definition: {ref: jo-ss-law-11-2023, locator: "art. 7 (art. 67 h)"}
+    references: [jo-ss-law-1-2014]
+    voir_aussi: [natural-disability-pension, lump-sum-compensation]
+    en:
+      terme: Medical reference
+      definition: >-
+        The medical body that the Social Security Corporation designates and whose
+        recommendation underlies its decisions on disability, such as the end of service of an
+        insured person for natural disability.
+      synonymes: [Designated medical reference]
+    ar:
+      terme: المرجع الطبي   # note documentaire social-security 2026-12-22 (art. 2)
+
+  - id: documented-expenses-exemption
+    acronyme: null
+    statut: provisoire   # sens de la répartition entre conjoints à deux revenus non éclairci
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 9 A.3, p. 11"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 9 A.3, p. 11"}
+    references: [mof-withholding-instructions-2-2019]
+    voir_aussi: [personal-exemption, family-exemption-ceiling, murabaha, electronic-invoicing-system]
+    en:
+      terme: Documented expenses exemption
+      definition: >-
+        The deduction of art. 9 A.3 for medical and educational expenses, rent, home loan interest
+        and murabaha, accepted only on presentation of invoices and supporting documents, up to
+        1,000 JD for the taxpayer, 1,000 JD for the spouse and 1,000 JD for each of three children
+        at most.
+      synonymes: [Exemptions against documented expenses]
+    ar:
+      terme: إعفاءات مقابل نفقات العلاج والتعليم والإيجار وفوائد قروض الإسكان والمرابحة   # note documentaire income-tax 2026-12-22 (art. 9 A.3) ; intitulé descriptif, non un terme défini
+
+  - id: murabaha
+    acronyme: null
+    statut: provisoire   # définition tirée du chapitre ; pas de définition légale lue
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 9 A.3, p. 11"}
+    references: []
+    voir_aussi: [documented-expenses-exemption]
+    en:
+      terme: Murabaha
+      definition: >-
+        An Islamic form of financing, whose cost is one of the documented expenses that art. 9
+        A.3 of the income tax law allows a taxpayer to deduct.
+      synonymes: []
+    ar:
+      terme: المرابحة   # note documentaire income-tax 2026-12-22 (art. 9 A.3)
+
+  - id: gross-monthly-pension
+    acronyme: null
+    statut: provisoire   # lecture de « المعلولة » (invalidité) contre « severance payments » (ISTD) à relire sur l'arabe officiel
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 4 A.14, p. 7"}
+    references: [mof-withholding-instructions-2-2019]
+    voir_aussi: [taxable-income, withholding-tax, end-of-service-benefit]
+    en:
+      terme: Gross monthly pension
+      definition: >-
+        The monthly pension before any tax, whose first 2,500 JD, or 30,000 JD a year, the income
+        tax law exempts; only the part above enters taxable income.
+      synonymes: []
+    ar:
+      terme: اجمالي الراتب التقاعدي الشهري   # art. 4 A.14, orthographe du texte cité au chapitre (consolidation secondaire jordan-lawyer.com)
+
+  - id: end-of-service-benefit
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 4 A.13, p. 7"}
+    references: [mof-withholding-instructions-2-2019]
+    voir_aussi: [gross-monthly-pension, taxable-income, withholding-tax]
+    en:
+      terme: End-of-service benefit
+      definition: >-
+        The sum an employer pays when service ends, exempt in full for service before 31 December
+        2009, for half for service from 2010 to 2014 and for its first 15,000 JD for service from
+        2015; the excess is taxed at 9 %.
+      synonymes: [Severance payment]
+    ar:
+      terme: مكافأة نهاية الخدمة   # note documentaire income-tax 2026-12-22 (art. 4 A.13)
+
+  - id: filing-exemption
+    acronyme: null
+    statut: provisoire   # règlement 59/2015 modifié lu sur un site privé ; JO non identifié
+    source_definition: {ref: mof-tax-returns-regulation-59-2015, locator: "art. 6 A.3 and A.6"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [breadwinner, taxable-income]
+    en:
+      terme: Filing exemption
+      definition: >-
+        The dispensation from filing an annual return that regulation No. 59 of 2015 grants to a
+        resident individual whose net income, or whose pension as only income, stays under a
+        threshold that depends on whether he or she is a breadwinner.
+      synonymes: [Tax return exemption]
+    ar:
+      terme: الإعفاء من تقديم الإقرار   # note documentaire income-tax 2026-12-22 (règlement 59/2015, art. 6)
+
+  - id: immediate-aid
+    acronyme: null
+    statut: provisoire   # instructions non lues
+    source_definition: {ref: naf-annual-report-2022, locator: "pp. 26-30"}
+    references: []
+    voir_aussi: [emergency-aid, national-aid-fund, physical-rehabilitation-aid]
+    en:
+      terme: Immediate aid
+      definition: >-
+        The cash aid that the managers of the branches of the National Aid Fund grant for an
+        urgent need such as arrears of bills, treatment or school needs.
+      synonymes: []
+    ar:
+      terme: معونة فورية   # note documentaire cash-transfers 2026-12-22
+
+  - id: physical-rehabilitation-aid
+    acronyme: null
+    statut: provisoire   # instructions non lues
+    source_definition: {ref: naf-annual-report-2022, locator: "pp. 26-30"}
+    references: [naf-annual-report-2018]
+    voir_aussi: [emergency-aid, immediate-aid, national-aid-fund]
+    en:
+      terme: Physical rehabilitation aid
+      definition: >-
+        The aid of the National Aid Fund for medical devices, at most 600 JD a person, granted
+        once every five years on the report of an approved medical centre.
+      synonymes: []
+    ar:
+      terme: معونة التأهيل الجسماني   # note documentaire cash-transfers 2026-12-22
+
+  - id: quarterly-additional-aid
+    acronyme: null
+    statut: provisoire   # instructions (2016) non lues
+    source_definition: {ref: naf-annual-report-2022, locator: "pp. 26-30"}
+    references: [naf-annual-report-2018]
+    voir_aussi: [monthly-financial-aid, national-aid-fund]
+    en:
+      terme: Quarterly additional aid
+      definition: >-
+        The aid that the National Aid Fund pays every three months, on top of the monthly
+        financial aid, to large households and to households with several sick or disabled members.
+      synonymes: []
+    ar:
+      terme: null   # libellé arabe non établi dans le corpus (ne pas inventer)
+
+  - id: winter-aid
+    acronyme: null
+    statut: provisoire   # instructions non identifiées ; libellé arabe à confirmer
+    source_definition: {ref: naf-annual-report-2022, locator: "p. 31"}
+    references: []
+    voir_aussi: [monthly-financial-aid, unified-cash-transfer, national-aid-fund]
+    en:
+      terme: Winter aid
+      definition: >-
+        The cash aid that the National Aid Fund pays each December to all households of its
+        monthly financial aid and of the Unified Cash Transfer, by size of household.
+      synonymes: []
+    ar:
+      terme: null   # « معونة الشتاء » proposé par la note documentaire, à confirmer dans le rapport 2022
+
+  - id: takaful-plus
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: naf-annual-report-2022, locator: "pp. 33-38"}
+    references: []
+    voir_aussi: [national-aid-fund, civil-health-insurance]
+    en:
+      terme: Takaful+
+      definition: >-
+        The name under which the National Aid Fund links its beneficiaries to additional
+        services: civil health insurance, solar energy systems, children's centres, vouchers,
+        training and employment.
+      synonymes: [Takaful Plus]
+    ar:
+      terme: الخدمات الإضافية "تكافل+"   # note documentaire cash-transfers 2026-12-22 (rapport NAF 2022)
+
+  - id: electronic-wallet
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: naf-uct-operations-manual-2022, locator: "pp. 5-6"}
+    references: [naf-annual-report-2020]
+    voir_aussi: [unified-cash-transfer, national-aid-fund]
+    en:
+      terme: Electronic wallet
+      definition: >-
+        The mobile payment account into which the National Aid Fund can pay a beneficiary, as an
+        alternative to a bank account; from 2020 it pays Takaful-1 through wallets only.
+      synonymes: [E-wallet]
+    ar:
+      terme: المحفظة الإلكترونية   # note documentaire cash-transfers 2026-12-22
+
+  - id: jordan-social-registry
+    acronyme: JSR
+    statut: provisoire   # absent du texte du chapitre ; lien exact avec le registre unifié national à établir
+    source_definition: {ref: wb-restructuring-p173974-2025, locator: "pp. 1-3"}
+    references: []
+    voir_aussi: [unified-national-registry, performance-based-condition]
+    en:
+      terme: Jordan Social Registry
+      definition: >-
+        The name given to the front end of the national unified registry, meant to give a single
+        channel of access to five social services.
+      synonymes: []
+    ar:
+      terme: null   # non attesté dans le corpus

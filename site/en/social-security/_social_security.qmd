@@ -1,6 +1,6 @@
-# Social security contributions and pensions {#sec-social-security}
+# Social security: contributions, benefits and pensions {#sec-social-security}
 
-This chapter covers the contributions levied on wages for social insurance and the old-age pensions they finance. Social Security Law No. 1 of 2014 [@jo-ss-law-1-2014] entrusts social insurance to the Social Security Corporation and covers five branches: old age, disability and death, work injuries, maternity and unemployment. A health branch is provided for, but its entry into force depends on a decision of the Council of Ministers [@jo-ss-law-1-2014, art. 3].
+This chapter covers the contributions levied on wages for social insurance and the old-age pensions they finance. Social Security Law No. 1 of 2014 [@jo-ss-law-1-2014] entrusts social insurance to the Social Security Corporation and covers five branches: old age, disability and death, work injuries, maternity and unemployment. A health branch is provided for, but its entry into force depends on a decision of the Council of Ministers [@jo-ss-law-1-2014, art. 3]. Civil servants and military personnel who retire under the [Civil Retirement Law](#g-civil-retirement-law) or the [Military Retirement Law](#g-military-retirement-law) are outside the Corporation's compulsory insurance: the law of 2014 applies to workers who are not subject to either law and excludes those who pay retirement deductions under them [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 4 (a) 2 and (b) 1, pp. 13-14].
 
 ## Overview {#sec-ss-overview}
 
@@ -9,21 +9,21 @@ Employers and employees finance the insurance by contributions on wages, up to a
 | Date and text | What the law seeks, in its own words | Before → after | What it creates |
 |---|---|---|---|
 | 1978, temporary Social Security Law No. 30 of 1978 | Purpose not recorded | Not recorded | Not recorded: the text has not been read; the law of 2014 cites it [@jo-ss-law-1-2014, art. 89 (d)] |
-| 2014, Social Security Law No. 1 of 2014 | Purpose not recorded | Law No. 19 of 2001 and temporary Law No. 7 of 2010 (repealed [@jo-ss-law-1-2014, art. 107]; pensions recalculated [@jo-ss-law-1-2014, art. 108]) → old-age rate raised each 1 January up to 11 % for the employer and 6.5 % for the employee [@jo-ss-law-1-2014, art. 59] | Five branches; a wage ceiling [@jo-ss-law-1-2014, art. 20]; the old-age pension at 60 for men and 55 for women [@jo-ss-law-1-2014, art. 62] |
-| 2019, Law No. 24 of 2019 | Purpose not recorded | Early pension from 50, or from 45 with 300 months of contributions → from 55 for men and 52 for women, for new entrants [@jo-ss-law-24-2019, art. 6 (art. 64 h)] | An exemption from old-age insurance for young workers in firms of 25 employees or fewer [@jo-ss-law-24-2019, art. 2 (art. 4 d)], repealed in 2023 [@jo-ss-law-11-2023, art. 2] |
-| 1 January 2023, Law No. 11 of 2023 | Purpose not recorded | Exemption of young workers (art. 4 d) → reduction of up to 50 % of the employer's old-age share for Jordanians under 30 [@jo-ss-law-11-2023, art. 6 (art. 59 c)] | Partial coverage of workers on agricultural holdings [@jo-ss-law-11-2023, art. 6 (art. 59 d)] |
+| 2014, Social Security Law No. 1 of 2014 | Purpose not recorded | Law No. 19 of 2001 and temporary Law No. 7 of 2010 (repealed [@jo-ss-law-1-2014, art. 107]; pensions recalculated [@jo-ss-law-1-2014, art. 108]) → old-age rate raised each 1 January up to 11 % for the employer and 6.5 % for the employee [@jo-ss-law-1-2014, art. 59] | Five branches; a wage ceiling [@jo-ss-law-1-2014, art. 20]; the old-age pension at 60 for men and 55 for women [@jo-ss-law-1-2014, art. 62]; a health branch, applied by decision of the Council of Ministers [@jo-ss-law-1-2014, art. 3] |
+| 2019, Law No. 24 of 2019 | Purpose not recorded | Early pension from 50, or from 45 with 300 months of contributions → from 55 for men and 52 for women, for new entrants [@jo-ss-law-24-2019, art. 6 (art. 64 h)] | An exemption from old-age insurance for young workers in firms of 25 employees or fewer [@jo-ss-law-24-2019, art. 2 (art. 4 d)], repealed in 2023 [@jo-ss-law-11-2023, art. 2]; an annual pension increase capped at 20 JD, the same amount for every pension [@ssc-ss-law-1-2014-consolidated-2025-en, art. 90 (b)-(e), p. 87] |
+| 1 January 2023, Law No. 11 of 2023 | Purpose not recorded | Exemption of young workers (art. 4 d) → reduction of up to 50 % of the employer's old-age share for Jordanians under 30 [@jo-ss-law-11-2023, art. 6 (art. 59 c)] | Partial coverage of workers on agricultural holdings [@jo-ss-law-11-2023, art. 6 (art. 59 d)]; a right to the maternity allowance with six contributions in the twelve months before the leave [@jo-ss-law-11-2023, art. 5 (art. 44 a)] |
 | 2024, Regulations No. 45, 56, 59, 60 and 74 of 2024 | Purpose not recorded | Rates of the branches restated: 14.25 % for the employer, 7.5 % for the employee (Regulation No. 56, effective 1 September 2024 [@ssc-reg-14-2015-coverage, art. 12]) | A reduction of 40 or 20 % of the employer's old-age share for young Jordanians (Regulation No. 45 [@ssc-reg-45-2024-old-age-reduction, art. 3]); maternity protection (Regulation No. 74 [@ssc-reg-74-2024-maternity]) |
 
 : The founding law and the main later texts of social security contributions, 1978-2024 {#tbl-ss-breaks}
 
-- **The old-age, disability and death branch carries most of the contribution**: 11 of the 14.25 % paid by the employer and 6.5 of the 7.5 % paid by the employee.
-- **Contributions stop at a [wage ceiling](#g-wage-ceiling) of 3,000 JD**, revised each January according to inflation [@jo-ss-law-1-2014, art. 20 (b)].
-- **Three texts have reduced the employer's old-age contribution for young workers since 2019** (2019, 2023 and 2024); the first, an exemption, is repealed from 1 January 2023.
-- **The old-age pension is due at 60 for men and 55 for women**, after 180 months of contributions; early retirement is stricter for those insured after 2019.
+- **The old-age, disability and death branch carries most of the contribution**: 11 of the 14.25 % paid by the employer and 6.5 of the 7.5 % paid by the employee, up to a [wage ceiling](#g-wage-ceiling) of 3,000 JD revised each January according to inflation.
+- **The [old-age pension](#g-old-age-pension) accrues 2.5 % per year of contribution on the first 1,500 JD of the average wage of the last 36 contributions, and 2 % above**; it is due at 60 for men and 55 for women after 180 contributions.
+- **Unemployment insurance is an individual savings account**: the unemployment allowance is a drawing on it, for three or six months, and the balance is returned to the insured person on final exit.
+- **The [health branch](#g-health-insurance-branch) is provided for but not applied**: its start depends on a decision of the Council of Ministers that is not identified.
 
-<!-- TODO (donnees) poids : recettes de cotisations et nombre d'assurés cotisants de la Social Security Corporation (rapport annuel) ; part du PIB -->
+<!-- TODO (donnees) poids : recettes de cotisations et nombre d'assurés cotisants de la Social Security Corporation (rapport annuel, non obtenu) ; part du PIB -->
 
-The chapter first sets out how contributions are computed (@sec-ss-calculation), then the reforms (@sec-ss-reforms) and the law on 1 September 2024 (@sec-ss-state-of-law). It then presents the reductions for young workers (@sec-ss-young-workers), the old-age and early pensions (@sec-ss-pensions) and what contributions yield (@sec-ss-yield).
+The chapter first sets out how contributions are computed (@sec-ss-calculation), how the old-age and early pensions are computed and what they are worth for typical careers (@sec-ss-pensions), and the benefits of the other branches (@sec-ss-branches). It then dates the reforms (@sec-ss-reforms) and states the law on 1 September 2024 (@sec-ss-state-of-law). Four secondary topics follow: the reductions for young workers (@sec-ss-young-workers), the benefits paid by the Corporation during the Covid-19 crisis of 2020-2021 (@sec-ss-crisis-2020), health insurance (@sec-ss-health) and the civil and military pension schemes that remain outside the Corporation (@sec-ss-civil-military). The last section is reserved for what contributions yield (@sec-ss-yield).
 
 <!-- TODO (figures) frise des textes de la sécurité sociale, 1978-2024 -->
 
@@ -43,21 +43,146 @@ Law No. 1 of 2014 [@jo-ss-law-1-2014] covers old age, disability and death, work
 
 : Contribution rates by branch, from 1 September 2024 {#tbl-ss-rates}
 
-The old-age, disability and death rate rises by 0.5 point for the employer and 0.25 point for the employee each 1 January from 2014, up to the 11 % and 6.5 % shown [@jo-ss-law-1-2014, art. 59; @ssc-ss-law-1-2014-consolidated-2023-ar, art. 59]. The rates for the other branches are those of Coverage Regulation No. 14 of 2015 as amended by Regulation No. 56 of 2024 [@ssc-reg-14-2015-coverage, art. 12]. The totals exclude military personnel and hazardous occupations. For hazardous occupations the employer pays 1 additional point [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 64 (c) 3, p. 58]. For military insured persons the Jordan Armed Forces and security services pay 17 % of wages for old age, disability and death and work injuries when real growth of the previous year is below 5 %, 21.5 % when it equals 5 % and 26 % when it exceeds 5 %, and deduct 6.5 % from wages [@jo-ss-law-11-2023, art. 9 (art. 72 a, items 2 and 4)]. Voluntary insured persons pay 14.5 % of the wage, up to 17.5 % [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 59 (a) 3, p. 54].
+The old-age, disability and death rate rises by 0.5 point for the employer and 0.25 point for the employee each 1 January from 2014, up to the 11 % and 6.5 % shown [@jo-ss-law-1-2014, art. 59; @ssc-ss-law-1-2014-consolidated-2023-ar, art. 59]. The rates for the other branches are those of Coverage Regulation No. 14 of 2015 as amended by Regulation No. 56 of 2024 [@ssc-reg-14-2015-coverage, art. 12]; the consolidated texts of 2021 and 2023 give the same 2 %, 0.75 % and 0.5 and 1 % [@ssc-ss-law-1-2014-consolidated-2025-en, art. 24 (a), 42 (a) 1 and 48, pp. 36, 44 and 48]. The totals exclude military personnel and hazardous occupations. For hazardous occupations the employer pays 1 additional point [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 64 (c) 3, p. 58]. For military insured persons the Jordan Armed Forces and security services pay 17 % of wages for old age, disability and death and work injuries when real growth of the previous year is below 5 %, 21.5 % when it equals 5 % and 26 % when it exceeds 5 %, and deduct 6.5 % from wages [@jo-ss-law-11-2023, art. 9 (art. 72 a, items 2 and 4)]. Voluntary insured persons paid 14.5 % of the wage in the text of 2014, raised by 0.75 point each January from 1 January 2014 up to 17.5 % [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 59 (a) 3, pp. 53-54].
 
+Two rules allow the rates or their use to vary within a branch. The board of the Corporation may raise the work-injury rate up to 4 % according to the employer's compliance with occupational health and safety standards and the accident record of the sector [@ssc-ss-law-1-2014-consolidated-2025-en, art. 33, p. 39]. Since Law No. 24 of 2019, up to 25 % of maternity contributions may finance social protection programmes linked to maternity, such as childcare, under a regulation [@ssc-ss-law-1-2014-consolidated-2025-en, art. 42 (b), p. 44]; Regulation No. 74 of 2024 is that regulation [@ssc-reg-74-2024-maternity].
 
-Contributions are levied on wages up to a ceiling. The ceiling is 3,000 JD [@jo-ss-law-1-2014, art. 20 (a)] and is revised each January according to inflation [@jo-ss-law-1-2014, art. 20 (b)]. A ceiling of 5,000 JD applies to military insured persons [@jo-ss-law-24-2019, art. 8 (art. 71 h 2), p. 5562]. The health branch has no rate: its entry into force depends on a decision of the Council of Ministers [@jo-ss-law-1-2014, art. 3].
+Contributions are levied on wages up to a ceiling. The [wage ceiling](#g-wage-ceiling) is 3,000 JD [@jo-ss-law-1-2014, art. 20 (a)] and is revised each January according to the inflation of the previous year [@jo-ss-law-1-2014, art. 20 (b); @ssc-ss-law-1-2014-consolidated-2025-en, art. 90 (a) 1, p. 87]. A ceiling of 5,000 JD applies to those insured before 15 October 2009 [@ssc-ss-law-1-2014-consolidated-2025-en, art. 20 (c), p. 30] and to military insured persons [@jo-ss-law-24-2019, art. 8 (art. 71 h 2), p. 5562]. The Corporation announced an indexed ceiling of 3,668 JD for 2025 and 3,733 JD for 2026. The health branch has no rate: its entry into force depends on a decision of the Council of Ministers [@jo-ss-law-1-2014, art. 3].
 
+<!-- TODO (bibliographe) plafonds 2025-2026 (3 668 et 3 733 JD) et plafonds chômage (612 et 623 JD) : communiqué SSC repris par Petra le 14/5/2026, entrée du registre mena ; aucune clé dans references.json : à créer, puis citer -->
 
-<!-- TODO (documentaliste) valeur courante du plafond indexé : non trouvée ; ne calculer aucune cotisation maximale -->
+<!-- TODO (donnees) escalier du plafond indexé 2014-2026 (montant individuel : JD courants et constants, jo-ipc) : valeurs 2014-2024 à lire dans les communiqués SSC (non ouverts) ; ne calculer aucune cotisation maximale avant -->
+
+<!-- TODO (documentaliste) calendrier exact des paliers du taux vieillesse 2014-2017 et taux avant 2014 (lois 19/2001, 7/2010) : non lus -->
 
 <!-- TODO (documentaliste) taux de la branche santé : non chiffré -->
 
-<!-- TODO (documentaliste) règles militaires partielles ; prestations chômage, accidents du travail, maternité non résumées -->
+## Old-age and early pensions {#sec-ss-pensions}
+
+The [old-age pension](#g-old-age-pension) is due at 60 for men and 55 for women, after 180 months of contributions, of which 84 must be actual contributions [@jo-ss-law-1-2014, art. 62]. It equals 2.5 % per year of service of the average wage of the last 36 months, on the first 1,500 JD, and 2 % above. The pension is increased by 12 % for the first dependant and by 6 % for each of the second and third dependants.
+
+::: {.callout-note}
+## The old-age pension formula, law in force on 1 September 2024
+
+$$P = n \times \left[\,2.5\,\% \times \min(W;\ 1{,}500) + 2\,\% \times \max(W - 1{,}500;\ 0)\,\right] + 40$$
+
+- $P$: monthly pension on award, in JD, before dependant increases and before annual indexation;
+- $n$: years of contribution (at least 15, i.e. 180 contributions);
+- $W$: monthly average of the contributory wages of the last 36 contributions, in JD [@ssc-ss-law-1-2014-consolidated-2025-en, art. 62 (b), p. 55];
+- 1,500 JD: the threshold above which the accrual rate falls from 2.5 % to 2 % per year;
+- 40 JD: the amount added to old-age and disability pensions on award [@ssc-ss-law-1-2014-consolidated-2025-en, art. 89 (b), p. 86; @ssc-reg-15-2015-benefits, art. 46 (b)].
+
+Values of the text as consolidated in 2023 and of the regulations of 2024; several of these values may be changed by later texts (@sec-ss-reforms).
+:::
+
+Two rules protect the reference wage $W$ against late jumps. For the calculation, the average may not exceed by more than 60 % the wage at the start of the last 48 contributions (the last 60 for the early pension), nor fall more than 20 % below it [@ssc-ss-law-1-2014-consolidated-2025-en, art. 62 (d), p. 56, and art. 64 (d) 4]. The pension then receives the [dependant increase](#g-dependant-increase): 12 % for the first dependant, at least 10 JD and at most 100 JD, and 6 % for each of the second and third, at least 10 JD and at most 25 JD each; three dependants at most are counted, and the regulation lists who counts as a dependant (a wife, unmarried, widowed or divorced daughters, sons under 23, and, on a court decision, parents and siblings) [@ssc-ss-law-1-2014-consolidated-2025-en, art. 62 (c), p. 55; @ssc-reg-15-2015-benefits, art. 56-60]. A pension, increases included, may not exceed the average wage $W$ on which it was calculated [@ssc-ss-law-1-2014-consolidated-2025-en, art. 91 (a), p. 88].
+
+A [minimum pension](#g-minimum-pension) is set by decision of the Council of Ministers and reviewed every five years [@ssc-ss-law-1-2014-consolidated-2025-en, art. 89 (a), p. 86]; a Jordanian's pension below it is raised to it even beyond the cap of art. 91 (a) [@jo-ss-law-11-2023, art. 15 (art. 91 b, item 2)]. An insured person who keeps working after 60 (men) or 55 (women) may defer the pension up to 65 or 60 and then accrues at higher rates: for men, from 2.6 % on the first tranche and 2.1 % above at 61, up to 3 % and 2.5 % at 65 [@ssc-ss-law-1-2014-consolidated-2025-en, art. 63 and Table 6, p. 142].
+
+<!-- TODO (documentaliste) valeurs du minimum de pension (100, 125, 160 JD) : décisions du Conseil des ministres 2019-2020 non vues (presse seulement) : ne pas écrire -->
+
+<!-- TODO (documentaliste) assiette de la majoration pour charges (avant ou après les 40 JD) : non tranchée -->
+
+Once awarded, pensions follow the rule of [pension indexation](#g-pension-indexation) of art. 90, as amended by Law No. 24 of 2019. Each May, old-age, disability and death pensions rise by the lower of the inflation rate and the growth of the average wage of the previous year; the increase is capped at 20 JD, a cap itself indexed, and it is paid as the same amount in JD to every pension. Negative inflation does not lower pensions. The increase of 20 JD granted in 2011 leaves the base of the calculation from 1 January 2023. Early pensions are indexed only from 60 (men) or 55 (women), or on death [@ssc-ss-law-1-2014-consolidated-2025-en, art. 90 (b)-(e), p. 87; @ssc-reg-15-2015-benefits, art. 77-78]. Because the increase is an equal amount in JD, it is a larger percentage of a small pension than of a large one.
+
+The [early pension](#g-early-pension) is governed by art. 64 of the law [@jo-ss-law-1-2014]. Under the regime of 2014, the insured person may retire from the age of 50 with 252 actual months of contributions for men and 228 for women, or with 300 months from the age of 45; the pension is computed on the last 60 months and reduced according to age. The reduction ranges, for men, from 20 % at 45 to 11 % at 50 and 2 % at 59, and, for women, from 14 % at 45 to 6 % at 50 and 2 % at 54 [@ssc-ss-law-1-2014-consolidated-2025-en, art. 64 (a) and (d), Table 5, p. 141]. Law No. 24 of 2019 sets stricter conditions for new entrants: men need 55 years and 252 months, women 52 years and 228 months [@jo-ss-law-24-2019, art. 6 (art. 64 h), pp. 5556-5557]. The pension is reduced by 22, 18, 14, 10 and 5 % for men retiring at 55 to 59, and by 25, 15 and 5 % for women retiring at 52 to 54. On award, an early pension receives 20 JD instead of 40, and another 20 JD at 60 (men) or 55 (women), or on death [@ssc-ss-law-1-2014-consolidated-2025-en, art. 89 (c), p. 86]. From the age of 47, an early pension may be combined with a wage, within limits of 60 % to 85 % that depend on age and on the amount of the pension [@ssc-ss-law-1-2014-consolidated-2025-en, art. 85 and Table 7, p. 143].
+
+::: {.callout-note collapse="true"}
+## Early pension: reductions by age and combination with a wage, regimes of 2014 and 2019
+
+| Age on retirement | Men, regime of 2014<br>(reduction, %) | Men, new entrants from 2019<br>(reduction, %) | Women, regime of 2014<br>(reduction, %) | Women, new entrants from 2019<br>(reduction, %) |
+|---|---|---|---|---|
+| 45 | 20 | not open | 14 | not open |
+| 50 | 11 | not open | 6 | not open |
+| 52 | not recorded | not open | not recorded | 25 |
+| 53 | not recorded | not open | not recorded | 15 |
+| 54 | not recorded | not open | 2 | 5 |
+| 55 | not recorded | 22 | not open | not open |
+| 56 | not recorded | 18 | not open | not open |
+| 57 | not recorded | 14 | not open | not open |
+| 58 | not recorded | 10 | not open | not open |
+| 59 | 2 | 5 | not open | not open |
+
+Sources: regime of 2014, [@ssc-ss-law-1-2014-consolidated-2025-en, Table 5, p. 141]; new entrants, [@jo-ss-law-24-2019, art. 6 (art. 64 h), pp. 5556-5557]. "Not open": the early pension is not available at that age under that regime (women reach the old-age pension at 55). "Not recorded": intermediate value of Table 5 not transcribed. The combination of an early pension with a wage, from age 47, is limited to 60 % to 85 % of the pension according to age and amount [@ssc-ss-law-1-2014-consolidated-2025-en, art. 85 and Table 7, p. 143].
+:::
+
+<!-- TODO (documentaliste) table 5 (réductions de la retraite anticipée, régime 2014) : valeurs intermédiaires non reprises dans la note ; table 6 et table 7 : idem -->
+
+<!-- TODO (figures) escalier des réductions de la retraite anticipée par âge, 2014 contre 2019 (taux : aucune normalisation) : après la table 5 complète -->
+
+**A worked example.** A man retires at 60 after 25 years of contributions, with an average wage $W$ of 1,000 JD over his last 36 contributions and no dependant. His pension is $25 \times 2.5\,\% \times 1{,}000 = 625$ JD, plus 40 JD on award: 665 JD a month, or 66.5 % of $W$, below the cap of art. 91 (a). This is an illustrative computation from art. 62 (b) and 89 (b), before indexation, not an observed pension. @tbl-ss-pension-cases repeats the computation for five average wages and three career lengths.
+
+| Average wage W<br>(JD per month) | Pension, 15 years<br>(JD per month) | Pension / W, 15 years<br>(%) | Pension, 25 years<br>(JD per month) | Pension / W, 25 years<br>(%) | Pension, 35 years<br>(JD per month) | Pension / W, 35 years<br>(%) |
+|---|---|---|---|---|---|---|
+| 500 | 227.5 | 45.5 | 352.5 | 70.5 | 477.5 | 95.5 |
+| 1,000 | 415.0 | 41.5 | 665.0 | 66.5 | 915.0 | 91.5 |
+| 1,500 | 602.5 | 40.2 | 977.5 | 65.2 | 1,352.5 | 90.2 |
+| 2,000 | 752.5 | 37.6 | 1,227.5 | 61.4 | 1,702.5 | 85.1 |
+| 3,000 | 1,052.5 | 35.1 | 1,727.5 | 57.6 | 2,402.5 | 80.1 |
+
+: Illustrative monthly old-age pension on award by average wage and length of contribution, law in force on 1 September 2024 (JD of the year of award) {#tbl-ss-pension-cases}
+
+Reading note: illustrative computations, not observed pensions. Pension at the legal age, $P = n \times [2.5\,\% \times \min(W; 1{,}500) + 2\,\% \times \max(W - 1{,}500; 0)] + 40$ JD [@ssc-ss-law-1-2014-consolidated-2025-en, art. 62 (b) and 89 (b), pp. 55 and 86]; no dependant; before annual indexation and without the minimum pension. The cap of art. 91 (a), pension at most $W$, is applied and is not reached in this grid. 3,000 JD is the statutory wage ceiling of art. 20 (a).
+<!-- computed by scripts/ss_pension_typical_cases.py -->
+
+The table shows the two features of the formula. The replacement rate rises with the length of the career, from about 40 % after 15 years to about 90 % after 35 years for wages up to 1,500 JD. Above 1,500 JD, the lower accrual rate and the fixed 40 JD make the ratio fall with the wage: after 35 years it is 95.5 % at 500 JD and 80.1 % at 3,000 JD.
+
+<!-- TODO (donnees) salaire moyen assuré à lire au rapport annuel SSC (552-627 JD, presse, périmètres incohérents) avant tout cas « salaire moyen » ; aucune colonne « avec conjoint » tant que l'assiette de la majoration n'est pas tranchée -->
+
+## Disability, death, work-injury, maternity and unemployment benefits {#sec-ss-branches}
+
+Besides the old-age pension (@sec-ss-pensions), the Corporation pays the benefits of the other branches; their contribution rates are in @tbl-ss-rates, and health insurance is treated in @sec-ss-health. @tbl-ss-benefits summarises who is entitled and what is paid; the four sub-sections below give the rules in full.
+
+| Benefit | Entitlement | Amount | Duration |
+|---|---|---|---|
+| Natural disability pension (total) | 60 actual contributions, of which 24 consecutive | 50 % of the average wage of the last 36 contributions up to 1,500 JD, 30 % above, plus 0.5 or 1 % per year | Pension |
+| Natural death pension (in service) | 24 actual contributions, of which 6 consecutive | 50 % of the average wage of the last 12 contributions, plus 0.5 or 1 % per year | Pension to survivors |
+| Work injury, temporary incapacity | Insured person injured at work | Daily allowance of 75 % of the daily contributory wage; first three days paid by the employer | During temporary incapacity |
+| Work injury, permanent total incapacity or death | Insured person injured at work | 75 % of the contributory wage at the date of the accident | Pension |
+| Maternity | 6 months of maternity contributions before the leave, or 6 contributions in the 12 months before | 100 % of the last contributory wage | The periods of the Labour Code |
+| Unemployment | 36 actual contributions, one at least to this branch; under 60 (men) or 55 (women) | 75, 65, 55 then 45 % of the last contributory wage, within a net cap | 3 months (under 180 contributions) or 6 months |
+
+: Benefits of the disability and death, work-injury, maternity and unemployment insurances, law in force on 1 September 2024 {#tbl-ss-benefits}
+
+Sources: [@ssc-ss-law-1-2014-consolidated-2025-en, art. 29-30, 44-45, 50-53, 66-67, pp. 38-39, 44-45, 48-50 and 61-63]; maternity entitlement as amended by [@jo-ss-law-11-2023, art. 5 (art. 44 a)].
+
+### Disability and death {#sec-ss-disability-death}
+
+The old-age, disability and death branch also pays pensions when an insured person becomes unable to work or dies before retirement for reasons unrelated to work. The [natural disability pension](#g-natural-disability-pension) requires 60 actual contributions, of which 24 consecutive, and a claim within six months of the end of service. The total pension is 50 % of the average wage of the last 36 contributions up to 1,500 JD and 30 % above; it rises by 0.5 % per year of contribution for an insured person with at least 60 contributions, and by 1 % per year with at least 120. It is increased by 25 % when the insured person needs the help of a third person, within the limit of the minimum wage. A partial disability pension is 75 % of the total pension [@ssc-ss-law-1-2014-consolidated-2025-en, art. 67 (a), (c) and (d), pp. 62-63].
+
+The natural death pension follows the same pattern. An insured person who dies in service opens a pension after 24 actual contributions, of which 6 consecutive; the pension is 50 % of the average wage of the last 12 contributions, with the same additions of 0.5 % or 1 % per year. Since Law No. 11 of 2023, a death outside service also opens the pension when the insured person had 120 contributions, of which 12 consecutive, and the interruption did not exceed 60 months [@ssc-ss-law-1-2014-consolidated-2025-en, art. 66 (a)-(d), pp. 61-62].
+
+When no pension opens, the insured person receives a [lump sum compensation](#g-lump-sum-compensation) of 15 % of the average wage of the last 24 contributions for each contribution. An insured person who leaves before 60 (men) or 55 (women) and no longer falls within the insurance receives 10 %, 12 % or 15 % of the contributory wage per year, for up to 120, 121 to 215, and 216 contributions or more [@ssc-ss-law-1-2014-consolidated-2025-en, art. 70 (a)-(b), p. 65; @ssc-reg-15-2015-benefits, art. 25]. Survivors share a pension according to Table 4 annexed to the law; sons receive their share up to the age of 23, and the shares together may not exceed three times the minimum pension [@ssc-ss-law-1-2014-consolidated-2025-en, art. 79-85 and Table 4, p. 138].
+
+<!-- TODO (documentaliste) table 4 (parts des survivants) : lue en partie ; non reproduite -->
+
+### Work injuries {#sec-ss-work-injury}
+
+The work-injury insurance, financed by the employer alone, covers accidents at work and occupational diseases. It pays medical care, including transport, rehabilitation and prostheses, a daily allowance, pensions and compensation, and funeral costs [@ssc-ss-law-1-2014-consolidated-2025-en, art. 25-26, p. 36]. During temporary incapacity the insured person receives a [daily allowance](#g-daily-allowance) of 75 % of the daily contributory wage at the date of the accident; the employer pays the first three days [@ssc-ss-law-1-2014-consolidated-2025-en, art. 29 (a)-(c), p. 38]. The employer must declare the accident to the Corporation within 14 working days, failing which it bears 15 % of the cost of care [@ssc-ss-law-1-2014-consolidated-2025-en, art. 27 (b)-(e), p. 37].
+
+Permanent total incapacity opens a pension of 75 % of the contributory wage at the date of the accident, increased by 25 % when the insured person needs assistance, within the limit of the statutory minimum wage; a death caused by a work injury opens a pension of the same 75 % of the contributory wage. Partial incapacity of 30 % or more opens a pension proportional to the total pension; below 30 %, the insured person receives a lump sum equal to the rate of incapacity times the total pension times 36 months [@ssc-ss-law-1-2014-consolidated-2025-en, art. 30, pp. 38-39]. A work-injury pension may be combined with earnings from work [@ssc-ss-law-1-2014-consolidated-2025-en, art. 40, p. 42]. Table 1 annexed to the law lists the occupational diseases and Table 2 the degrees of incapacity; an occupational disease is covered up to two years after the end of the employment [@ssc-ss-law-1-2014-consolidated-2025-en, art. 34 and 39, Tables 1-2, pp. 96-129].
+
+### Maternity {#sec-ss-maternity}
+
+The maternity insurance, also financed by the employer alone, pays a [maternity allowance](#g-maternity-allowance) during maternity leave. A woman is entitled to it after six months of maternity contributions before the leave or, since Law No. 11 of 2023, six contributions, continuous or not, in the twelve months before; the birth is proven by an official certificate [@ssc-ss-law-1-2014-consolidated-2025-en, art. 44 (a)-(b), p. 44; @ssc-reg-15-2015-benefits, art. 18 (b)]. The leave lasts for the periods set by the Labour Code [@ssc-ss-law-1-2014-consolidated-2025-en, art. 44, p. 44].
+
+The allowance equals the last wage subject to contributions at the start of the leave, that is 100 % of the wage. The leave counts as actual service, and old-age and unemployment contributions are withheld from the allowance [@ssc-ss-law-1-2014-consolidated-2025-en, art. 45 (a)-(b), p. 45]. The allowance may not be combined with work; it may be combined with a work-injury pension; with the unemployment allowance, only the higher is paid [@ssc-ss-law-1-2014-consolidated-2025-en, art. 46 (a)-(b) and 56 (a)].
+
+<!-- TODO (documentaliste) durée du congé de maternité (Code du travail, loi 8/1996 modifiée, art. 70) : non lue -->
+
+### Unemployment {#sec-ss-unemployment}
+
+The unemployment insurance works as an individual savings account of each insured person, fed by the contributions of 0.5 % of the employer and 1 % of the employee. The [unemployment allowance](#g-unemployment-allowance) is a drawing on this account; the balance is returned to the insured person on final exit from the insurance, and a debit balance is recovered on the pension [@ssc-ss-law-1-2014-consolidated-2025-en, art. 57 (a)-(b), p. 51; @ssc-reg-15-2015-benefits, art. 23]. The State may also contribute to this insurance [@ssc-ss-law-1-2014-consolidated-2025-en, art. 48 (a)-(d), p. 48].
+
+An insured person who loses a job is entitled after 36 actual contributions, at least one of them to this branch, below 60 (men) or 55 (women), on a claim filed while unemployed [@ssc-ss-law-1-2014-consolidated-2025-en, art. 50 (a), p. 48; @ssc-reg-15-2015-benefits, art. 22 (a)]. The allowance lasts three months for an insured person with fewer than 180 contributions and six months with 180 or more [@ssc-ss-law-1-2014-consolidated-2025-en, art. 52 (a), p. 49]. It equals 75 % of the last contributory wage in the first month, 65 % in the second, 55 % in the third and 45 % from the fourth to the sixth, within a net cap of 500 JD a month indexed each year on inflation [@ssc-ss-law-1-2014-consolidated-2025-en, art. 53 (a)-(b), p. 50]. The Corporation announced a net cap of 612 JD for 2025 and 623 JD for 2026. Payment starts in the month after the claim, and the period counts as service, old-age contributions being withheld [@ssc-ss-law-1-2014-consolidated-2025-en, art. 52 (b) and 54].
+
+The right may be used three times at most in a career, each new right requiring 36 new contributions [@ssc-ss-law-1-2014-consolidated-2025-en, art. 55, p. 50]. Since Law No. 24 of 2019, the account may also be drawn in advance for children's education or for medical care [@ssc-ss-law-1-2014-consolidated-2025-en, art. 52 (c), p. 49]. A Jordanian whose debit exceeds three times the average wage is excluded, and a non-Jordanian needs a credit balance [@ssc-ss-law-1-2014-consolidated-2025-en, art. 58, p. 51].
+
+<!-- TODO (documentaliste) plafond net de l'allocation chômage 2014-2024 : communiqués SSC non ouverts (591 et 603 JD : extraits de recherche) -->
 
 ## The major reforms {#sec-ss-reforms}
 
-The contribution system rests on one break, Law No. 1 of 2014, which Law No. 24 of 2019, Law No. 11 of 2023 and the regulations of 2024 then adjust. Law No. 1 of 2014 was signed on 13 January 2014 [@ssc-ss-law-1-2014-consolidated-2021-ar, after art. 110, p. 95]. It repeals Law No. 19 of 2001 [@jo-ss-law-1-2014, art. 107] and provides for the recalculation of the pensions granted under temporary Law No. 7 of 2010 [@jo-ss-law-1-2014, art. 108]. Law No. 24 of 2019 amends art. 4, 42, 45, 52, 64, 66, 71, 72, 76, 77, 78, 90 and 92, adds an art. 85 bis [@jo-ss-law-24-2019, art. 2-15, pp. 5554-5568] and enters into force on its publication [@jo-ss-law-24-2019, art. 1]. Law No. 11 of 2023 amends Law No. 1 of 2014; the amended text allows a reduction of the employer's old-age contribution for young Jordanians [@jo-ss-law-11-2023, art. 6 (art. 59 c)]. The regulations of 2024 amend the coverage [@ssc-reg-14-2015-coverage], benefits [@ssc-reg-15-2015-benefits] and committees [@ssc-reg-16-2015-committees] regulations, reduce the employer's old-age contribution for young Jordanians [@ssc-reg-45-2024-old-age-reduction] and organise maternity protection [@ssc-reg-74-2024-maternity]. The table summarises the texts classified as breaks.
+The contribution system rests on one break, Law No. 1 of 2014, which Law No. 24 of 2019, Law No. 11 of 2023 and the regulations of 2024 then adjust. Law No. 1 of 2014 was signed on 13 January 2014 [@ssc-ss-law-1-2014-consolidated-2021-ar, after art. 110, p. 95]. It repeals Law No. 19 of 2001 [@jo-ss-law-1-2014, art. 107] and provides for the recalculation of the pensions granted under temporary Law No. 7 of 2010 [@jo-ss-law-1-2014, art. 108]. Law No. 24 of 2019 amends art. 4, 42, 45, 52, 64, 66, 71, 72, 76, 77, 78, 90 and 92, adds an art. 85 bis [@jo-ss-law-24-2019, art. 2-15, pp. 5554-5568] and enters into force on its publication [@jo-ss-law-24-2019, art. 1]. Among these changes, the new art. 90 indexes pensions each May by an equal amount capped at 20 JD (@sec-ss-pensions), and art. 52 (c) allows advance withdrawals from the unemployment account for education and care (@sec-ss-unemployment). Law No. 11 of 2023 amends Law No. 1 of 2014; the amended text allows a reduction of the employer's old-age contribution for young Jordanians [@jo-ss-law-11-2023, art. 6 (art. 59 c)] and opens the natural death pension to deaths outside service (@sec-ss-disability-death). The regulations of 2024 amend the coverage [@ssc-reg-14-2015-coverage], benefits [@ssc-reg-15-2015-benefits] and committees [@ssc-reg-16-2015-committees] regulations, reduce the employer's old-age contribution for young Jordanians [@ssc-reg-45-2024-old-age-reduction] and organise maternity protection [@ssc-reg-74-2024-maternity]. The table summarises the texts classified as breaks.
 
 
 {{< include _gen/ss-reforms-reformes.md >}}
@@ -71,11 +196,13 @@ Two earlier laws are known by their relation to the law of 2014: temporary Law N
 
 <!-- TODO (documentaliste) JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés -->
 
-<!-- TODO (juriste) classement : loi 24/2019 comme étape de 1/2014 ; deux lectures possibles ; la revue humaine tranche -->
+
 
 ### Law No. 1 of 2014 {#sec-ss-law-2014}
 
 Law No. 1 of 2014 [@jo-ss-law-1-2014] covers five branches: old age, disability and death, work injuries, maternity and unemployment. It raises the old-age, disability and death contribution in steps each 1 January from 2014 to 11 % for the employer and 6.5 % for the employee [@jo-ss-law-1-2014, art. 59], sets the wage ceiling [@jo-ss-law-1-2014, art. 20] and defines the old-age pension [@jo-ss-law-1-2014, art. 62] and the [early pension](#g-early-pension) [@jo-ss-law-1-2014, art. 64]. It follows temporary Law No. 30 of 1978, Law No. 19 of 2001 and temporary Law No. 7 of 2010.
+
+The same law provides for a health insurance branch that the first four insurances do not wait for: they apply on its entry into force, whereas health insurance applies only by decision of the Council of Ministers on the recommendation of the board [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 3 (b)-(e), p. 12] (@sec-ss-health). It also draws the line with the public retirement schemes: persons subject to the Civil or Military Retirement Law are excluded, and an employer already bound by a compulsory retirement scheme may join the Corporation only voluntarily [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 4 (a) 2, 4 (b) 1 and 6 (c), pp. 13-15] (@sec-ss-civil-military).
 
 
 {{< include _gen/ss-law-2014-registre.md >}}
@@ -90,7 +217,7 @@ Law No. 11 of 2023, published in Official Gazette No. 5851 of 16 April 2023 [@jo
 - A woman is also entitled to maternity leave with six contributions, continuous or not, in the twelve months before the leave [@jo-ss-law-11-2023, art. 5 (art. 44 a)].
 - Insured persons covered by the reduction of art. 59 (c) are fully covered by old-age insurance from the age of 30 and may contribute voluntarily on a supplementary basis. Workers on agricultural holdings are covered for work injuries and maternity until the Council of Ministers extends all branches to them, and the board may cover other groups partially for old age by regulation [@jo-ss-law-11-2023, art. 6 (art. 59 c and d)].
 - For military insured persons, it sets the conditions of retirement: 240 actual contributions in military service and the age of 45 for men under 60 and women under 55, or 180 contributions from those ages [@jo-ss-law-11-2023, art. 8 (art. 71 b)]. The Jordan Armed Forces and security services pay 17 % of military wages when real growth of the previous year is below 5 %, 21.5 % when it equals 5 % and 26 % when it exceeds 5 %; the public sector other than the armed forces pays 2 % for work injuries [@jo-ss-law-11-2023, art. 9 (art. 72 a)].
-- The designated medical reference of the Corporation also recommends the end of service, for natural disability, of non-military insured persons working in the armed forces and security services [@jo-ss-law-11-2023, art. 7 (art. 67 h)]. In case of death, loss or disability of a military insured person, the rights are settled under both this law and the Military Retirement Law and the more favourable applies, including to earlier cases; a regulation on military insured persons governs the public-sector chapter [@jo-ss-law-11-2023, art. 11 (art. 78 a, items 1 and 3)].
+- The designated [medical reference](#g-medical-reference) of the Corporation also recommends the end of service, for natural disability, of non-military insured persons working in the armed forces and security services [@jo-ss-law-11-2023, art. 7 (art. 67 h)]. In case of death, loss or disability of a military insured person, the rights are settled under both this law and the Military Retirement Law and the more favourable applies, including to earlier cases; a regulation on military insured persons governs the public-sector chapter [@jo-ss-law-11-2023, art. 11 (art. 78 a, items 1 and 3)].
 - It sets floors for the work-injury disability pension of military insured persons, at 40, 45 or 50 % of the average contributory wage of military insured persons in January of the previous year, for fewer than 120, 120 to 179, and 180 or more contributions [@jo-ss-law-11-2023, art. 10 (art. 76 c)], and allows holders of a military early pension or partial disability pension to combine up to 500 JD of it with a wage [@jo-ss-law-11-2023, art. 13 (art. 85 g)]. A civil servant or military person whose service ends before the period required for a pension under the civil or military retirement law may ask that it be counted under this law, at no cost to the Treasury, the armed forces or the security services [@jo-ss-law-11-2023, art. 14 (art. 85 bis)].
 - A survivor's pension is redistributed when a daughter or sister is divorced or widowed after the death [@jo-ss-law-11-2023, art. 12 (art. 81 c)].
 - A pension, increases included, may not exceed the average wage on which it was calculated [@ssc-ss-law-1-2014-consolidated-2025-en, art. 91 (a)]. The exceptions to this cap now include a Jordanian's pension below the minimum pension, which is raised to the minimum with all the increases due, including for pensions granted earlier, and a military insured person's pension up to the last contributory wage [@jo-ss-law-11-2023, art. 15 (art. 91 b, items 2 and 4)].
@@ -98,9 +225,17 @@ Law No. 11 of 2023, published in Official Gazette No. 5851 of 16 April 2023 [@jo
 
 <!-- TODO (documentaliste) règl. 45/2024 : conflit de date d'effet (publication ou 1/8/2024) ; durée de la réduction non fixée -->
 
+::: {.callout-note}
+## A bill under discussion, December 2026
+
+According to the newspaper Al-Araby Al-Jadeed, the Labour Committee of the House of Representatives adopted on 15 December 2026 a social security bill amending 44 of its 60 articles; the bill has not been voted [@alaraby-ss-bill-2026-12-15]. As reported, it would raise the old-age pension age gradually to 63 for men and 58 for women, raise the contributions required for the early pension to 360 for men and 300 for women from 2028, and set the minimum pension at 220 JD [@alaraby-ss-bill-2026-12-15]. These measures are announced, not law: they enter neither the tables nor the state of the law of this chapter.
+:::
+
+<!-- TODO (documentaliste) projet de loi 2026 : texte du projet et vote : à suivre ; réécrire l'encadré à l'adoption -->
+
 ## The law on 1 September 2024 {#sec-ss-state-of-law}
 
-On 1 September 2024, effective date of Regulation No. 56 of 2024, the contribution rates are those restated by Coverage Regulation No. 14 of 2015 as amended [@ssc-reg-14-2015-coverage, art. 12], shown in @tbl-ss-rates. The table below lists the texts in force and what each contributes.
+On 1 September 2024, effective date of Regulation No. 56 of 2024, the contribution rates are those restated by Coverage Regulation No. 14 of 2015 as amended [@ssc-reg-14-2015-coverage, art. 12], shown in @tbl-ss-rates. The old-age and early pensions are computed as set out in @sec-ss-pensions, and the benefits of the other branches are those of @tbl-ss-benefits. The health branch is not applied at that date (@sec-ss-health). The table below lists the texts in force and what each contributes.
 
 
 {{< include _gen/ss-state-of-law-etat-du-droit.md >}}
@@ -108,7 +243,7 @@ On 1 September 2024, effective date of Regulation No. 56 of 2024, the contributi
 
 <!-- TODO (juriste) : l'état du droit engendré range le règl. 45/2024 à « 2024 onwards » alors que sa date d'effet est en conflit ; corriger la date dans dispositifs/social-security.yml -->
 
-<!-- TODO (donnees) population couverte (assurés cotisants, employeurs) : source à trouver -->
+<!-- TODO (donnees) population couverte (assurés cotisants, retraités, employeurs) : rapport annuel SSC à obtenir -->
 
 ## Reductions for young workers {#sec-ss-young-workers}
 
@@ -127,17 +262,68 @@ Three measures reduce or remove the employer's old-age contribution for young wo
 
 <!-- TODO (documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu -->
 
-## Old-age and early pensions {#sec-ss-pensions}
+## Social security benefits in the Covid-19 crisis, 2020-2021 {#sec-ss-crisis-2020}
 
-The old-age pension is due at 60 for men and 55 for women, after 180 months of contributions, of which 84 must be actual contributions [@jo-ss-law-1-2014, art. 62]. It equals 2.5 % per year of service of the average wage of the last 36 months, on the first 1,500 JD, and 2 % above. The pension is increased by 12 % for the first dependant and by 6 % for each of the second and third dependants.
+In 2020 and 2021 the Corporation paid temporary wage support to insured workers and firms hit by the Covid-19 closures. These programmes rest on the [Defence Law](#g-defence-law), No. 13 of 1992, which a royal decree activated on 17 March 2020 on the recommendation of the Council of Ministers and which allows the Prime Minister to suspend ordinary legislation; by June 2020 the Council of Ministers had issued 13 defence orders, covering among other things social security, working conditions, wages, closures and economic protection programmes [@mop-ect-rsa-2021, p. 7]. Defence Order No. 6 prohibited the dismissal of employees of the formal sector and limited wage cuts to 50 % in closed sectors [@mop-ect-rsa-2021, pp. 7 and 51]. The orders themselves are not identified, and the programmes below are described as the World Bank presents them.
 
+<!-- RECHERCHE JO-SS-003 : ordonnances de défense 1, 6, 9, 14, 24 (et 52) de 2020-2021 et circulaire 30/2021, JO, montants et bénéficiaires par programme (voir docs/notes/introuvables.md) -->
 
-Early retirement is governed by art. 64 of the law [@jo-ss-law-1-2014]. Under the regime of 2014, the insured person may retire from the age of 50 with 252 actual months of contributions for men and 228 for women, or with 300 months from the age of 45; the pension is computed on the last 60 months and reduced according to age. Law No. 24 of 2019 sets stricter conditions for new entrants: men need 55 years and 252 months, women 52 years and 228 months [@jo-ss-law-24-2019, art. 6 (art. 64 h), pp. 5556-5557]. The pension is reduced by 22, 18, 14, 10 and 5 % for men retiring at 55 to 59, and by 25, 15 and 5 % for women retiring at 52 to 54.
+According to the World Bank, Defence Order No. 1 let insured persons skip two months of old-age contributions [@wb-jordan-pension-per-2021, note 19]. The World Bank then describes the programmes of @tbl-ss-crisis.
 
+| Programme | Who | What the Corporation pays | Financing |
+|---|---|---|---|
+| Programme 1, [Istidama](#g-istidama) | Employees of affected firms registered with the Corporation | 50 % of the wage, as a temporary unemployment allowance | Not stated separately |
+| Programme 2 | Employees of firms not registered with the Corporation | Registration of the employees in unemployment insurance, the firm paying 140 JD per employee once | Not stated separately |
+| Programme 3, [Musaned](#g-musaned) 3 (Defence Order No. 9) | Insured and voluntary contributors with at least 12 contributions and a wage of 500 JD or less | Not described in the source | Not stated separately |
+| [Himaya](#g-himaya) (Defence Order No. 14, June 2020) | Firms of tourism and transport, applications from June to December 2020 | 50 % of the insured wage, at least 220 JD and at most 400 JD; the firm pays 20 %, up to 200 JD | Surplus of the unemployment insurance fund, repaid by the firms by the end of June 2023; the government bears 3 % annual interest |
+| [Tamkeen Iqtisadi](#g-tamkeen-iqtisadi) 1 (Defence Order No. 14) | Not described in the source | Partial old-age contributions from June to December 2020, the period counted at 50 % for the pension | Not stated separately |
+| Tamkeen Iqtisadi 2 (Defence Order No. 14) | Insured persons with a wage of 700 JD or less | A single lump sum of 5 % of wages, up to 200 JD | Not stated separately |
 
-<!-- TODO (documentaliste) barème des réductions de la retraite anticipée du régime 2014 (art. 64) : non repris dans la note -->
+: Social security programmes of the Covid-19 crisis, 2020-2021, as described by the World Bank {#tbl-ss-crisis}
+
+Source: [@wb-jordan-pension-per-2021, Box III.2]. Reading note: description by the World Bank, not a reading of the defence orders. "Not stated separately": the World Bank gives the financing of Himaya only; for the programmes as a whole, see the text below the table.
+
+The World Bank adds that the benefits were mostly covered by the unemployment savings accounts of the insured persons, and that the surplus of the social security investment fund could be mobilised, the Defence Law allowing laws to be amended temporarily [@wb-jordan-pension-per-2021, Box III.2]. The [unemployment insurance fund](#g-unemployment-insurance-fund) thus served, in 2020 and 2021, as a source of income support beyond the unemployment allowance of @sec-ss-unemployment. Workers outside social security received transfers from the National Aid Fund, set out in the volume on cash transfers ([programmes of the National Aid Fund](../cash-transfers/_cash_transfers.html#sec-ct-programmes)).
+
+## Health insurance {#sec-ss-health}
+
+Law No. 1 of 2014 lists health insurance among the insurances it covers, but treats it apart from the four others. The [health insurance branch](#g-health-insurance-branch) appears in art. 3 (a) 5; the first four insurances apply on the entry into force of the law (art. 3 b), whereas health insurance applies by decision of the Council of Ministers on the recommendation of the board of the Corporation. That decision sets the start date, the groups covered, the date of the first phase and of the following ones, the areas, and the categories of employers and workers in each phase (art. 3 c). The Council of Ministers may exempt firms from interest and fines for six months at most from the start of health insurance (art. 3 d). It decides the application of the insurance to beneficiaries, contributors and dependants, a special health insurance fund is created within the Corporation, and a regulation is to fix the beneficiaries, conditions, contribution rate, management of the fund and benefits (art. 3 e) [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 3, p. 12; @jo-ss-law-1-2014, art. 3].
+
+No decision of the Council of Ministers or regulation applying health insurance is identified, and art. 3 is unchanged in the consolidated texts of 2023 and 2025. In the state of the texts identified, the branch therefore has neither a rate nor beneficiaries, and the coverage regulation lists no health contribution [@ssc-reg-14-2015-coverage, art. 12; @ssc-ss-law-1-2014-consolidated-2023-ar, art. 3; @ssc-ss-law-1-2014-consolidated-2025-en, art. 3].
+
+<!-- RECHERCHE JO-SS-001 : décision du Conseil des ministres ou règlement appliquant l'assurance santé de la loi 1/2014, statut en 2026 (voir docs/notes/introuvables.md) -->
+
+Public health insurance exists outside the Corporation. [Civil health insurance](#g-civil-health-insurance) is run by a Civil Health Insurance Fund that appears as an independent government unit, budget unit 8113, in each budget law of government units from 2009 to 2016. The Ministry of Finance counts employees' contributions to the health insurance fund among budget revenue [@mof-half-year-report-2017, p. 4], and follows a budget programme No. 4625, "extending the health insurance umbrella" [@mof-half-year-report-2017, p. 18; @mof-half-year-report-2018, p. 15]. The households supported by the National Aid Fund receive health insurance cards from the Ministry of Health; they are presented in the volume on cash transfers ([targeted aid and additional services](../cash-transfers/_cash_transfers.html#sec-ct-other-aid)).
+
+<!-- TODO (bibliographe) lois de budget des unités gouvernementales 2009-2016 (fonds 8113, gbd-loi-budget-unites-AAAA-tableaux-ar.pdf) : aucune clé ; à créer, puis citer -->
+
+<!-- TODO (documentaliste) RF-A5-2 : règlement d'assurance maladie civile 83/2004 (taux, bénéficiaires) : non lu -->
+
+<!-- TODO (donnees) colonnes du fonds 8113 et du programme 4625 : montants non interprétés ; pas de figure avant -->
+
+## Civil and military pension schemes outside the Corporation {#sec-ss-civil-military}
+
+Civil servants and military personnel who retire under the [Civil Retirement Law](#g-civil-retirement-law) or the [Military Retirement Law](#g-military-retirement-law) receive their pensions from the government, not from the Corporation; according to non-Jordanian sources, both schemes are closed to new entrants (see below). The Ministry of Finance publishes their cost, the [pension bill](#g-pension-bill), in its half-year reports; its scope covers the retirees of the government civil and military schemes and the military insured persons of the Corporation, so it is not the cost of the closed schemes alone.
+
+**The pension bill rose by about half in ten years**, from 1,115.4 million JD in 2014 to 1,660.0 million JD in 2023 (current prices), and the number of pensioners from 308,261 to 405,632, of whom 93,794 and 139,670 survivors, the heirs of deceased pensioners [@mof-half-year-report-2018, p. 13; @mof-half-year-report-2024, p. 13]. In the Ministry's own ratios, the bill fell from 5.1 % of GDP, 19.0 % of current expenditure and 17.3 % of total expenditure in 2020 to 4.6 %, 17.2 % and 15.1 % in 2023; the GDP base of these ratios is not stated [@mof-half-year-report-2024, p. 13]. The World Bank puts the cost of the old civil and military schemes at about 1.4 billion JD in 2019 and expects it to increase until around 2023 [@wb-jordan-pension-per-2021, § I.2].
+
+<!-- TODO (donnees) série jo-mof-pension-bill (JD millions, 2014-2023, rapports semestriels MoF, tableau des retraités) et nombre de pensionnés : entrée de catalogue + instantané ; figure fig-ss-pension-bill en part des dépenses totales et courantes (jo-cbj-depenses, jo-cbj-depenses-courantes) et du PIB (jo-pib-courant, base dite) ; remplace alors les colonnes de ratios du MoF -->
+
+<!-- TODO (donnees) prolonger avant 2014 (bulletin MoF 2008 p. 21, rapports 2017 et antérieurs) et la ligne budgétaire « التقاعد والتعويضات » 2009-2026 (OCR) -->
+
+The line between these schemes and the Corporation is drawn by Law No. 1 of 2014. Its compulsory insurance applies to workers who are not subject to the Civil or Military Retirement Law, and it excludes those who pay retirement deductions under either law; an employer already bound by a compulsory retirement scheme may insure its staff with the Corporation only on a voluntary basis [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 4 (a) 2, 4 (b) 1 and 6 (c), pp. 13-15]. Military personnel recruited since the closure of the military scheme are insured with the Corporation under rules of their own (@sec-ss-reforms-2019-2024).
+
+The closure of the two schemes to new entrants is known only from non-Jordanian sources. According to the World Bank, the Corporation covered only private-sector workers until 1995; reform laws of 1995 and 2003 closed the civil and military schemes to new entrants, so that all new hiring in the government and the army came under the Corporation [@wb-jordan-pension-per-2021, § I.1]. The US Social Security Administration reports that from 1995 newly hired civil servants were required to join the Corporation, with the intention of phasing out the civil service plan within 50 years, and that the military scheme was closed to new recruits in June 2003 [@ssa-international-update-2004-07]. In its letter to the IMF of 19 June 2003, the government states that the Council of Ministers decided in December 2002 to enrol new military recruits in the Corporation from 31 December 2002, and that amendments to the Military Retirement Law were adopted in mid-March 2003 [@imf-jordan-loi-mefp-2003, § 3 and 7]. The Civil Retirement Law in force is Law No. 34 of 1959, as announced by secondary sources. The laws of closure, their articles and their Official Gazette references are not identified, and the dates of these sources differ; the closure is therefore presented as announced, not as a break of this chapter.
+
+<!-- RECHERCHE JO-SS-002 : lois fermant les régimes de retraite civile (1995) et militaire (2002-2003), loi 34/1959 consolidée, numéro de la loi de retraite militaire (voir docs/notes/introuvables.md) -->
+
+<!-- TODO (bibliographe) loi 34/1959 : clé candidate mof-civil-retirement-law-34-1959 (URL non téléchargée) et chronologie du Civil Society Knowledge Centre : à créer, puis citer -->
+
+<!-- TODO (architecte) si les lois civile et militaire sont lues : chapitre propre (autre épine) dans ce volume ; cette section devient un renvoi -->
+
+<!-- TODO (donnees) encadré replié « Budget line 'retirement and compensation', 2010-2014 » (loi de budget 2012, tableau 6 : 744 675 ; 843 000 ; 999 000 ; 1 062 000 ; 1 133 000 milliers de JD, clé jo-budget-law-2012) : à produire en composant riche (série), un tableau Markdown brut échoue au cliquet de ppg-check-tables -->
 
 ## What contributions yield {#sec-ss-yield}
 
 
-<!-- TODO (donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants, part du PIB ; agrégats : pas de monnaie constante) -->
+<!-- TODO (donnees) recettes de cotisations et dépenses de prestations de la SSC : rapports annuels SSC 2014-2024 (ssc.gov.jo inaccessible le 2026-12-22) ; agrégats : part des dépenses ou recettes de l'État et du PIB, pas de monnaie constante -->

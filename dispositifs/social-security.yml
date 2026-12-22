@@ -4,7 +4,7 @@
 # statut : verifie (texte lu) | annonce (connu par un autre texte).
 
 id: social-security
-titre: Social security contributions and pensions
+titre: "Social security: contributions, benefits and pensions"
 etapes:
   - id: loi-1978
     periode: 1978-2000
@@ -58,13 +58,28 @@ etapes:
       art. 85 bis (art. 2 to 15). It exempts young workers (28 or under)
       in firms of 25 employees or fewer from old-age insurance for at most five years, the employer
       paying 1 per cent for disability and death, and raises the conditions of early retirement for
-      new entrants: 55 years and 252 months for men, 52 years and 228 months for women.
+      new entrants: 55 years and 252 months for men, 52 years and 228 months for women. Art. 90, as
+      amended, raises pensions each May by the lower of inflation and average wage growth, capped
+      at 20 dinars and paid as the same amount to every pension.
     portee: etape
     statut: verifie
     textes:
       - titre: Law No. 24 of 2019 amending the Social Security Law
-        article: art. 2 (art. 4 d), art. 6 (art. 64 h)
+        article: art. 2 (art. 4 d), art. 6 (art. 64 h), art. 90 (indexation)
         jo: Official Gazette, p. 5554-5568
+
+  # Ordonnances de défense : connues par la Banque mondiale (wb-jordan-pension-per-2021) ; textes non lus
+  # (fiche RF-C4-1, note social-security 2026-12-22-b).
+  - periode: 2020-2021
+    nature: >
+      Under the Defence Law No. 13 of 1992, activated in March 2020, defence orders let insured
+      persons defer old-age contributions (Order No. 1) and fund temporary wage support from the
+      unemployment insurance (Musaned, Order No. 9; Himaya and Tamkeen Iqtisadi, Order No. 14).
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Defence Law No. 13 of 1992
+      - titre: Defence Orders No. 1, 6, 9, 14 and 24 (2020-2021)
 
   # Texte lu le 2026-12-07 dans la reproduction du centre Adaleh (adaleh.info, Art.aspx?Typ=2&Id=1382 ;
   # sources-mena corpus/jordanie/adaleh-ssc-loi-11-2023-ar.html), pas dans le JO lui-même.
@@ -82,7 +97,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Law No. 11 of 2023 amending the Social Security Law
-        article: art. 1, art. 2 (art. 4 d), art. 6 (art. 59 a and c)
+        article: art. 1, art. 2 (art. 4 d), art. 6 (art. 59 a and c), amended art. 44 a (maternity) and 66 (death outside service), amending articles not recorded
         jo: Official Gazette No. 5851, p. 1782, 16 April 2023
 
   - periode: 2024 onwards

@@ -45,6 +45,17 @@ la capture Wayback de 4649 du 2016-08-21).
 - **Impôt sur le revenu** : barèmes et JO des lois de 1933, 50/1951, 12/1954, 25/1964 (chiffres
   brouillés) ; loi temporaire 34/1982 (aucun fichier) ; modifications de la loi 57/1985 entre 1985 et
   2009 ; seconde source pour la loi 28/2009 ; population couverte.
+- **Impôt sur le revenu, droit 2020-2025** (fiches de la note `income-tax-research-note-2026-12-22.md`, § 5 ;
+  ancres `RECHERCHE` du chapitre `site/en/income-tax/_income_tax.qmd`) :
+  - `JO-IR-001` (fiche `it-amendements-2020-2025`) : toute loi, tout règlement ou toute instruction modifiant le
+    barème (art. 11) ou les exemptions (art. 9) de la loi 34/2014 entre 2020 et 2025. Requêtes du 2026-12-22 :
+    « قانون معدل لقانون ضريبة الدخل 2025 … المادة 9 », « Jordan income tax law amendment 2025 personal exemption
+    9,000 », « قانون معدل لقانون ضريبة الدخل رقم لسنة 2020…2024 » : aucune loi modificative ; consolidation arabe
+    de jordan-lawyer.com (« jusqu'à 2026 ») inchangée. Couverture : pages web secondaires ; istd.gov.jo refusé ;
+    JO et lob.gov.jo non consultés. Rejouer : lob.gov.jo « القوانين النافذة », page ISTD « الجديد في أحكام القانون ».
+  - `JO-IR-002` : référence au JO des instructions exécutives 2/2019 (retenue à la source, art. 12 F) et du
+    règlement 59/2015 modifié (déclarations), et dates de ses modifications ; textes lus sur Sarh et
+    jordan-lawyer.com seulement.
 - **Sécurité sociale** : valeur courante du plafond indexé ; taux de la branche santé ; JO des lois
   1/2014 et 11/2023 et des règlements 45 et 74/2024 ; date d'effet du règl. 45/2024 ; recettes de
   cotisations et assurés cotisants (rapport annuel de la SSC).
@@ -64,3 +75,25 @@ la capture Wayback de 4649 du 2016-08-21).
     formule), ajustement mensuel de 2013 et son maintien, prix de la bouteille de GPL. Requêtes :
     `لجنة تسعير` (0), `التسعير` (0), `أسطوانة` (0), `الغاز` (0), `المشتقات النفطية` ; memr.gov.jo
     injoignable (couverture : corpus au 2026-12-11 ; seul le FMI décrit le mécanisme).
+- **Sécurité sociale, passe du 2026-12-22** (fiches des notes `social-security-research-note-2026-12-22-b.md`,
+  ancres `RECHERCHE` du chapitre `site/en/social-security/_social_security.qmd`) :
+  - `JO-SS-001` (RF-A5-1) : décision du Conseil des ministres ou règlement appliquant l'assurance santé de la loi
+    1/2014 (art. 3 c, e). Requêtes de l'index : `التأمين الصحي`, `تأمين صحي` ; couverture : règlements SSC 2024
+    (intitulés), textes consolidés 2023 (ar) et 2025 (en) ; site de la SSC non consulté.
+  - `JO-SS-002` (RF-A4-1) : lois fermant les régimes de retraite civile (1995 selon BM et SSA) et militaire
+    (décision du 31/12/2002, amendements de mars 2003 selon la lettre au FMI) ; loi 34/1959 consolidée ; numéro de la
+    loi de retraite militaire. Requêtes : index `التقاعد المدني`, `التقاعد العسكري` ; web (2 requêtes) ; mof.gov.jo et
+    spac.gov.jo en timeout.
+  - `JO-SS-003` (RF-C4-1) : ordonnances de défense 1, 6, 9, 14, 24 (et 52) de 2020-2021 et circulaire 30/2021, avec
+    JO ; montants et bénéficiaires par programme. Requêtes : index `أمر الدفاع` (3 occurrences, MoP/BM), `مساند` (0),
+    `Estidama`, `Tadamon` (0) ; pm.gov.jo et ssc.gov.jo non lus.
+- **Fonds national d'aide, passe du 2026-12-22** (notes `cash-transfers-research-note-2026-12-22.md` §9 et `-b.md` §5 ;
+  ancres `RECHERCHE` du chapitre `site/en/cash-transfers/_cash_transfers.qmd`) :
+  - `JO-NAF-001` (fiche `naf-instructions-takaful1-2019`) : instructions « originales » du programme de soutien
+    complémentaire Takaful-1 (2019) et modifications 2020-2021 ; barème avant 2022 ; base juridique de Takaful-2/3.
+    Requêtes de l'index : `تكافل`, `الدعم التكميلي`, `تعليمات الدعم التكميلي`, `سقف` (pays jordanie) ; couverture :
+    corpus au 2026-12-22. Pistes : naf.gov.jo `EB_List_Page`, Wayback CDX, JO, lob.gov.jo.
+  - `JO-NAF-002` : instructions de l'aide d'hiver ; aide au chauffage en nature ; aide d'électricité du Fonds.
+    Requêtes : `التدفئة`, `الشتوية`, `الكهرباء` (0 pertinent) ; couverture : corpus NAF au 2026-12-22.
+  - `JO-NAF-003` : base juridique et budget de l'alimentation scolaire (ministère de l'Éducation). Requêtes :
+    `التغذية المدرسية` (0), `school feeding` (0) ; web : PAM/ONU seulement.

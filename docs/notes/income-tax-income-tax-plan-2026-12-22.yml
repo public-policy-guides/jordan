@@ -1,0 +1,436 @@
+# Plan du chapitre « Income tax » (volume income-tax), édition anglaise.
+dispositif: dispositifs/income-tax.yml
+# Révision du 2026-12-22 (fiche : income-tax-income-tax-plan-2026-12-22.md).
+# Matériau : docs/notes/income-tax-research-note.md et income-tax-research-note-2026-12-22.md
+# (seules sources factuelles). Ancres existantes conservées ; nouvelles : sec-it-withholding,
+# sec-it-exemptions, sec-it-pensions, sec-it-typical-cases, tbl-it-exemptions-2020, tbl-it-typical-cases.
+chapitre:
+  titre: Personal income tax
+  ancre: sec-income-tax
+  prefixe: it
+qmd: site/en/income-tax/_income_tax.qmd
+date_etat: "2020-01-01"
+sections:
+  - id: overview
+    type: en_bref
+    titre: Overview
+    etablit: >-
+      A tax on the income of natural persons, levied on taxable income by progressive brackets
+      after personal and dependant exemptions, governed since 2015 by law 34/2014 as amended by
+      law 38/2018; four breaks (1985, 2010, 2015, 2019).
+    prose:
+      - >-
+        Opening, under the level-1 title (r. 16.0): the object of the chapter and the founding
+        text in force, law 34/2014 as amended by law 38/2018 (art. 9 exemptions, art. 11 schedule).
+      - >-
+        One paragraph (r. 16.1): who pays (individuals: employment, business, investment income),
+        the schedule since 2019 (six brackets, 5 % to 30 %, exemptions capped at 23,000 JD from
+        2020), four breaks, with the call to the breaks table.
+      - >-
+        Breaks table tbl-it-breaks, four columns (Date and text | What the law seeks, in its own
+        words | Before → after | What it creates), one row per break of the device file (57/1985,
+        28/2009, 34/2014, 38/2018); purpose not recorded for all four; no top rate for 57/1985
+        (art. 17 B to settle).
+      - >-
+        Three points in bold: each break rewrote rates and exemptions at once; exemptions fall from
+        12,000 JD (2015-2018) to 10,000 (2019) then 9,000 (2020); top rate 30 % above 1,000,000 JD,
+        solidarity contribution of 1 % above 200,000 JD.
+      - >-
+        Weight: taxes on income and profits (companies included) 1,470.0 of 5,122.0 million JD of
+        tax revenue in January-September 2025, 29 % (calculated), relative link to the Framework
+        volume (sec-fw-public-revenue). Personal tax alone (article 1111): 396 million JD in
+        2024, 6.2 % of tax revenue, 1.0 % of GDP (fig-it-yield). Then the plan of the chapter in
+        prose with its @sec- cross-references, now including withholding (@sec-it-withholding),
+        the art. 9 exemptions (@sec-it-exemptions), exempt pensions (@sec-it-pensions) and the
+        three households (@sec-it-typical-cases).
+      - >-
+        Optional fourth bold point (2026-12-22): each spouse is a separate taxpayer and the
+        dependants' exemption is given once per household; a one-earner couple with two
+        children pays 350 JD on 24,000 JD of wages, a single person 1,500 JD (illustrative,
+        @sec-it-typical-cases). No new break: tbl-it-breaks unchanged.
+    todo:
+      - "(figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché)"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
+  - id: origins
+    type: mise_en_place
+    titre: Origins of the tax
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - '"قانون ضريبة الدخل" AND 1964'
+      - '"قانون مؤقت" AND "ضريبة الدخل"'
+      - '"المكلفين"'
+    etablit: >-
+      The tax descends from a 1933 law and successive laws (1951, 1954, 1964, a temporary law of
+      1982-1984), none of whose schedules is established by the note; the first schedule read on
+      the page is that of law 57/1985.
+    prose:
+      - >-
+        The antecedent is the 1933 income tax law, in force in April 1933 according to its text.
+        State the lineage 1933, 50/1951, 12/1954, 25/1964 in one sentence each, status
+        announced: no schedule, rate or exemption of these laws is given.
+      - >-
+        Name law 34/1982 (temporary, 1982-1984) only as cited in the consolidated English text
+        (p.43); no file, no date of entry into force.
+    todo:
+      - "(documentaliste) lois 1933, 50/1951, 12/1954 : chiffres brouillés ; barème 1933 (tableau A) non extrait"
+      - "(documentaliste) loi 25/1964 : année d'entrée en vigueur brouillée ; numéro lu seulement dans la consolidée anglaise"
+      - "(documentaliste) loi temporaire 34/1982 : aucun fichier"
+      - "(documentaliste) modifications de la loi 57/1985 non recensées"
+    blocs:
+      - type: registre
+        titre: "Income tax texts since 1933: laws, implementing texts, entry into force and Official Gazette reference"
+        ancres: true
+  - id: calculation
+    type: calcul
+    titre: How the tax is computed
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - '"الدخل الخاضع للضريبة"'
+      - '"الشخص الطبيعي" AND "الإعفاء"'
+    etablit: >-
+      From gross income to tax due: net income, taxable income after losses, exemptions and
+      donations, then the brackets; resident status at 183 days. For wage earners and
+      pensioners the tax is withheld monthly by the payer and settled by the annual return.
+    prose:
+      - >-
+        Chain of liquidation in numbered steps, each tied to its article of law 34/2014 as
+        amended (unchanged). Step 4 now points to @sec-it-exemptions (not to the whole
+        state-of-law section). Glossary links, first occurrence only: #g-taxable-income,
+        #g-personal-exemption, #g-resident-natural-person, #g-dependant.
+      - >-
+        Worked example unchanged (1,000,000 JD -> 247,500 JD); add one sentence pointing to the
+        illustrative cases (@sec-it-typical-cases) for ordinary incomes.
+    todo:
+      - "(documentaliste) numéros d'articles de la chaîne de liquidation hors art. 9 et 11 : à relever"
+      - "(documentaliste) traitement fiscal de la cotisation salariale à la Sécurité sociale (déductible ou non) : aucune règle trouvée ; ne rien écrire"
+    sous_sections:
+      - id: withholding
+        titre: Withholding from wages and pensions
+        recherche:
+          - '"اقتطاع" AND "ضريبة الدخل"'
+          - '"تعليمات" AND "اقتطاع"'
+        etablit: >-
+          Employers withhold the tax from wages each month on a monthly schedule that takes
+          one twelfth of the personal and dependants' exemptions; payers of pensions withhold
+          on the part above 2,500 JD a month; the annual return settles the difference.
+          Executive instructions No. 2 of 2019, under art. 12 F of the law, in force from
+          1 January 2019.
+        prose:
+          - >-
+            Essential first: who withholds (employer; payer of a pension), on what (monthly
+            wage; pension above 2,500 JD gross a month), with which schedule (monthly brackets,
+            1/12 of art. 9 A.1 and A.2), from which date (1 January 2019). Instructions 2/2019,
+            art. 3, 5, 8 and 16. Link #g-withholding-tax.
+          - >-
+            What the employee provides: a statement of family status to the employer (art. 5);
+            invoices for the art. 9 A.3 expenses are accepted by the auditor on presentation
+            (art. 7 C), with the periods the instructions give (2020 onwards for taxpayer and
+            spouse, 2019 onwards per child). The return regularises: no figure on the gap
+            between monthly and annual tax (not computed in the note).
+          - >-
+            Source status said in the text: instructions read in a private republication
+            (Sarh tax library), Official Gazette reference not found. Cite the candidate key
+            mof-withholding-instructions-2-2019 once versed; until then the paragraph waits.
+          - >-
+            Who need not file (regulation 59/2015 as amended, art. 6 A.3 and A.6): give only in
+            the folded callout below, marked "announced" (secondary text, amendments not dated
+            by article, no Gazette reference).
+          - >-
+            Folded callout, title: "Who need not file a return, 2019 and 2020 onwards
+            (regulation No. 59 of 2015 as amended, announced)": 9,000 / 18,000 JD of net
+            income; 39,000 / 48,000 JD for a resident whose only income is a pension; 2019
+            values in brackets. One sentence: the 39,000 and 48,000 thresholds equal 30,000
+            JD of exempt pension plus 9,000 or 18,000 JD of exemptions (calculated).
+        todo:
+          - "(documentaliste) instructions 2/2019 et règlement 59/2015 : référence au JO et texte officiel (fiche it-amendements-2020-2025)"
+          - "(documentaliste) art. 12 de la loi 34/2014 (retenue à la source) : à relire en EN et en AR pour ancrer le paragraphe sur la loi"
+          - "(bibliographie) verser mof-withholding-instructions-2-2019 et mof-tax-returns-regulation-59-2015 (statut annonce)"
+          - "(glossaire) proposer filing-exemption (الإعفاء من تقديم الإقرار) ; non créé"
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - '"قانون معدل" AND "ضريبة الدخل"'
+      - '"قانون مؤقت" AND "ضريبة الدخل"'
+    etablit: >-
+      Four successive schedules, each with its own exemptions: 1985, 2010, 2015, 2019.
+    prose:
+      - >-
+        One paragraph per reform: what the law seeks (own words of its title; "object not
+        recorded" where the note has none), context (no source in the note: leave a TODO),
+        before -> after.
+      - >-
+        Between reforms: one sentence each on 1985-2009 (no change recorded in the note, but the
+        amendments of law 57/1985 are not listed) and on the passage from the temporary law to
+        the permanent one.
+      - >-
+        Since 2019 (entre-temps, one sentence, r. 16): no amending law found up to 2025 in the
+        sources consulted (secondary consolidations; Gazette and lob.gov.jo not consulted), so
+        status "announced"; the 2020 change of exemptions is programmed by law 38/2018 itself;
+        implementing texts (instructions 2/2019 on withholding, regulation 59/2015 as amended,
+        invoicing regulation 34/2019) are in @sec-it-withholding and @sec-it-exemptions.
+    blocs:
+      - type: reformes
+    todo:
+      - "(documentaliste) contexte de chaque réforme : aucune source d'époque dans la note"
+      - "(donnees) figure du taux marginal supérieur : aucune série dans data/seriescache ; ne pas produire tant que le point 45 % / 55 % de 57/1985 n'est pas tranché"
+    sous_sections:
+      - id: reform-1985
+        titre: "Law 57/1985: twelve brackets"
+        etablit: "Twelve brackets from 5 % to 55 %, personal allowances of 400, 600 and 200 JD."
+        prose:
+          - >-
+            Schedule as read on the page (art. 17, JO p.1411) with the allowances (art. 13, JO
+            p.1409). The 55 % top rate and the 45 % ceiling in art. 17 B are in contradiction
+            in the same article: state the contradiction as open, assert neither figure as the
+            top rate.
+        blocs:
+          - type: registre
+            titre: "Schedule of law 57/1985 by bracket, with allowances"
+        todo:
+          - "(juriste) art. 17 B (45 %) contre tranches 50 % et 55 % : trancher avant toute phrase sur le taux maximal"
+      - id: reform-2009
+        titre: "Temporary law 28/2009: two rates"
+        recherche:            # ppg-needs : index du corpus sources-mena
+          - '"قانون مؤقت" AND "ضريبة الدخل"'
+          - '"income tax" AND 2009'
+        etablit: "From 1 January 2010, 7 % up to 12,000 JD and 14 % above; 12,000 JD exemptions."
+        prose:
+          - >-
+            Single-source status (verified in one source); annual reduction (art. 11 C) not
+            verified, not mentioned as a rule.
+        todo:
+          - "(documentaliste) loi 28/2009 : seconde source ; réduction annuelle art. 11 C"
+      - id: reform-2014
+        titre: "Law 34/2014: three rates"
+        recherche:            # ppg-needs : index du corpus sources-mena
+          - '"الدخل الخاضع للضريبة"'
+          - '"income tax" AND 2014'
+        etablit: "From 1 January 2015, 7 %, 14 % and 20 %; exemptions of 12,000 JD, 4,000 JD for expenses, ceiling 28,000 JD."
+        prose:
+          - >-
+            Figures from the English text (verified); the Arabic digits are to be re-read before
+            publication.
+        todo:
+          - "(documentaliste) relire sur l'image les chiffres arabes de 34/2014 p.13-14"
+      - id: reform-2018
+        titre: "Law 38/2018: six brackets and lower exemptions"
+        etablit: "From 1 January 2019, brackets from 5 % to 30 %; exemptions 10,000 JD (2019) then 9,000 JD (2020); solidarity account."
+        prose:
+          - >-
+            Replaces art. 9 and art. 11 and defines net income (art. 2). Two readings of the
+            classification: a rupture (new schedule, new exemptions, new financing line) or a
+            stage of law 34/2014 (amending law, same architecture). Give both; human review
+            decides.
+          - >-
+            The 1 January 2020 change (personal and dependants' exemptions 10,000 -> 9,000 JD;
+            1,000 JD of documented expenses for the taxpayer and the spouse) is a stage written
+            into law 38/2018 itself, not a later reform: say so in one sentence, with the ISTD
+            statement of 16 December 2019 (Roya News) as context only: total family exemptions
+            unchanged at 23,000 JD, family members other than the spouse are separate taxpayers.
+  - id: state-of-law
+    type: etat_du_droit
+    titre: The law on 1 January 2020
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - '"المكلفين"'
+      - 'taxpayers'
+    etablit: >-
+      The schedule, the exemptions and the ceilings in force from 1 January 2020, the income
+      of employment and pensions that the law exempts, and what they mean for three household
+      types. Arts. 9 and 11 read in a consolidation said to run to 2026 are unchanged
+      (secondary, absence of later amendment not proven).
+    prose:
+      - >-
+        Essential first: on 1 January 2020 the schedule of art. 11 A.1 (six brackets) applies
+        after the art. 9 exemptions, at most 10,000 JD for a single taxpayer and 23,000 JD for
+        a household (calculated in the note, 2.1); then the schedule table tbl-it-schedule-2020
+        (kept). Title and date_etat kept: the note does not prove that nothing changed after
+        2020 (see the plan's fiche).
+      - >-
+        After the table, one paragraph "Since 2020": the consolidated Arabic text republished
+        as amended up to 2026 and the ISTD English text give the same arts. 9 and 11; no
+        amending law found up to 2025 in the sources consulted; status announced. Do not cite
+        the commercial page on a "2026 reform".
+      - >-
+        Exemptions in two sentences (personal 9,000; dependants 9,000 whatever their number;
+        documented expenses 1,000 / 1,000 / 1,000 per child within 3,000; ceiling 23,000), then
+        @sec-it-exemptions for the detail. Glossary: #g-personal-exemption, #g-dependant,
+        #g-family-exemption-ceiling.
+      - >-
+        Population covered: no figure in the notes; TODO, state nothing.
+    blocs:
+      - type: etat_du_droit
+        date: "2020-01-01"
+      - type: registre
+        titre: "Exemptions and deductions of the individual taxpayer, 2015-2020: personal, dependants, expenses, ceilings"
+    todo:
+      - "(donnees) population couverte (contribuables, part exonérée, part dispensée de déclaration) : source à trouver"
+      - "(documentaliste) fiche it-amendements-2020-2025 : lob.gov.jo et JO ; si aucune modification n'est trouvée dans une édition officielle, le titre pourra devenir « The law in force, 2020-2025 » (ancre inchangée)"
+    sous_sections:
+      - id: exemptions
+        titre: "Personal and family exemptions (art. 9)"
+        recherche:
+          - '"الإعفاء الشخصي"'
+          - '"المعالين" AND "الإعفاء"'
+          - '"المرأة المعيلة"'
+        etablit: >-
+          What art. 9 deducts for a resident individual from 2020: a personal exemption of
+          9,000 JD; 9,000 JD for dependants whatever their number; 1,000 JD of documented
+          expenses for the taxpayer, 1,000 JD for the spouse and 1,000 JD per child within
+          3,000 JD; a ceiling of 23,000 JD for spouses filing jointly or separately. Each
+          spouse is a taxpayer; joint filing requires consent.
+        prose:
+          - >-
+            Essential first, then a short table at one date (tableau-prose, not a dated
+            series): tbl-it-exemptions-2020, "Exemptions of art. 9 for a resident individual,
+            2020 onwards", three columns (Exemption | Amount (JD) | Article): 9 A.1, 9 A.2,
+            9 A.3 a-c, 9 B.1. Then one line giving the two totals of the note: 10,000 JD for a
+            single person with invoices; 22,000 JD with two children, 23,000 JD with three
+            (calculated). Glossary: #g-personal-exemption, #g-dependant,
+            #g-family-exemption-ceiling.
+          - >-
+            Documented expenses (9 A.3): which expenses (care, education, rent, interest on
+            housing loans, murabaha), in the law's words; the condition of invoices and
+            supporting documents comes from instructions 2/2019 art. 7 C (secondary
+            republication: say so). One sentence only on regulation 34/2019 on invoicing
+            (art. 23 F of the law; invoice from 1 JD; rental contract worth an invoice):
+            no link between it, JoFotara and the art. 9 deduction is asserted.
+            #g-electronic-invoicing-system at that sentence only.
+          - >-
+            Couples: no compulsory joint taxation; joint return or assessment only with the
+            spouses' consent (9 B.2); ceiling of 23,000 JD whether joint or separate (9 B.1);
+            the taxpayer or the spouse may benefit from "the difference" of exemption within
+            23,000 JD (9 C): quote the article, give no interpretation. Correct the current
+            sentence "23,000 JD for each taxpayer or spouse (art. 9 C)", which reads more into
+            9 C than the note establishes.
+          - >-
+            Female breadwinner (9 E): she is entitled to the dependants' exemption; if several
+            breadwinners claim it, sharing by documented share of support, otherwise equally.
+            #g-breadwinner. Non-resident Jordanian (9 D): dependants resident in Jordan.
+            #g-resident-natural-person.
+          - >-
+            Persons with disabilities: 2,000 JD per person (art. 4 A.20, an exempt income, not
+            an art. 9 exemption), on a letter of the Higher Council (instructions 2/2019 art.
+            9). That it comes on top of the 23,000 JD ceiling is said only as the ISTD's
+            statement (Roya News, 16 December 2019), not as a rule.
+          - >-
+            Folded callout, title: "Exemptions of art. 9, 2019 and 2020 onwards": the 2019
+            values (10,000 / 10,000; 1,000 per child from 2019) against 2020 onwards, to show
+            what the law itself programmed. Replaces nothing in the registre.
+        todo:
+          - "(documentaliste) couples à deux revenus : répartition de l'exemption des personnes à charge et sens de « la différence » (9 C) ; instruction ISTD ou guide du contribuable"
+          - "(documentaliste) instruction ISTD sur la forme des factures (art. 9 A.3), JoFotara et application Fawateri : rien à écrire avant lecture"
+          - "(documentaliste) texte arabe officiel de l'art. 9 : relire à l'image le PDF ISTD (pp. 14-15)"
+          - "(glossaire) proposer documented-expenses-exemption et murabaha ; non créés"
+          - "(bibliographie) verser jo-invoicing-regulation-34-2019 (JO 5572 annonce) et royanews-istd-family-exemptions-2019"
+      - id: pensions
+        titre: Exempt pensions and end-of-service benefits
+        recherche:
+          - '"الراتب التقاعدي"'
+          - '"مكافأة نهاية الخدمة"'
+        etablit: >-
+          The first 2,500 JD of a gross monthly pension, disability pension included, are exempt
+          (art. 4 A.14), i.e. 30,000 JD a year (calculated); end-of-service benefits are exempt
+          by length of service and the excess is taxed at 9 % outside the schedule (art. 4 A.13).
+        prose:
+          - >-
+            Essential first (art. 4 A.14, EN p. 7, Arabic quoted), then end-of-service benefits
+            (100 % for service before 31 December 2009, 50 % for 2010-2014, first 15,000 JD for
+            service from 1 January 2015; excess at 9 %). Withholding on pensions: renvoi to
+            @sec-it-withholding. Social Security pensions: not covered by the note, say nothing
+            beyond the article; link to the Social security volume only as a renvoi.
+          - >-
+            Other exempt employment income (art. 4 B.1-4: meals, housing provided, equipment and
+            uniforms, diplomats' allowances; 4 A.15 blind or totally disabled): one sentence,
+            in the folded callout "Other exempt employment income (art. 4)".
+          - >-
+            Pension schemes: the employer's contribution to the Social Security Corporation or
+            to a retirement or savings fund is a deductible charge for the employer (art. 6 K);
+            nothing on the employee's contribution (no rule found).
+        todo:
+          - "(documentaliste) ordre d'imputation : exemption de 2 500 JD par mois avant ou après l'art. 9 (hypothèse de la note, cohérente avec le règlement 59/2015) : à confirmer"
+          - "(documentaliste) régime des pensions de la Sécurité sociale au regard de l'impôt : non traité"
+          - "(glossaire) proposer gross-monthly-pension et end-of-service-benefit ; non créés"
+      - id: typical-cases
+        titre: "Three households: tax due under the 2020 law"
+        etablit: >-
+          Illustrative calculations, not data: a single wage earner, a one-earner couple with two
+          children, and a pensioner, at three levels of annual gross income, with and without
+          documented expenses; for wage earners the tax is nil or small up to 24,000 JD for the
+          couple and reaches 7,000 to 10,250 JD at 60,000 JD; the pensioner pays nothing below
+          30,000 JD a year.
+        prose:
+          - >-
+            Essential first in one sentence with the label "illustrative" and the call to the
+            table. Table tbl-it-typical-cases, "Tax due in three illustrative households, law in
+            force from 2020 (JD a year)": rows = single, single with invoices, couple 2 children,
+            couple with invoices, pensioner single, pensioner breadwinner; columns = 12,000,
+            24,000, 60,000 JD of gross income: tax due and average rate (tax / income, calculated,
+            one decimal). Values from note §3 only: single 150/100, 1,500/1,350, 10,250/10,000;
+            couple 0/0, 350/100, 8,000/7,000; pensioner (60,000 JD = 5,000 JD a month): 2,750
+            single, 1,050 breadwinner; at 12,000 and 24,000 JD a year the pension is below the
+            30,000 JD exempt by art. 4 A.14, hence 0.
+          - >-
+            Hypotheses in a note under the table, all from the note: wage or pension is the
+            only income; no charge other than art. 9; employee's Social Security contribution
+            not deducted (no rule found); taxable income rounded down to the dinar (art. 11 E);
+            for the pensioner, the 2,500 JD monthly exemption applied before art. 9 (hypothesis
+            not verified). The three income levels are chosen without statistical anchor: say
+            so.
+          - >-
+            Two points: the dependants' exemption is given once per household whatever the
+            number of dependants (so the couple pays less than the single person at every level);
+            documented expenses lower the tax by 50 to 1,000 JD in the table (calculated from the
+            note's rows). Glossary:
+            #g-personal-exemption, #g-dependant, #g-family-exemption-ceiling.
+          - >-
+            Not written (waits): two-earner couple (sharing of the dependants' exemption not
+            established); monthly withholding versus annual tax; disability case beyond one
+            sentence.
+        todo:
+          - "(figures) fig-it-average-rate : taux moyen selon le revenu brut (0-100 000 JD) pour les trois ménages ; après saisie des paramètres (barème, exemptions) dans dispositifs/income-tax.yml et script de calcul versionné ; taux : aucun enrichissement"
+          - "(donnees) ancrage des trois niveaux de revenu (salaire moyen ou médian : DoS, SSC) : non cherché"
+          - "(documentaliste) cas du couple à deux salaires : attend la règle de répartition (9 C)"
+  - id: solidarity
+    type: secondaire
+    titre: National solidarity account contribution
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - '"المساهمة الوطنية"'
+      - '"national contribution"'
+    etablit: >-
+      An additional 1 % on the taxable income of individuals above 200,000 JD, created by law
+      38/2018 (art. 11 F.1.f); it also applies to companies (F.1.a-e).
+    prose:
+      - >-
+        Born of law 38/2018. Rate and threshold read in the consolidated English text only;
+        say so. Companies are outside the chapter's scope: mention only.
+    blocs:
+      - type: registre
+        titre: "National solidarity contribution: rate and threshold by law"
+    todo:
+      - "(documentaliste) taux et seuil à confirmer dans le texte arabe de 38/2018"
+  - id: yield
+    type: rendement
+    titre: What the tax yields
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - '"الضرائب على الدخل والأرباح"'
+      - '"ضريبة الدخل"'
+    etablit: >-
+      Actual receipts of the personal income tax in the budget laws, 2007-2024, in current
+      dinars, as a share of tax revenue, general revenue and GDP (aggregate: no constant dinars).
+    prose:
+      - >-
+        Article 1111 of the revenue tables of the budget laws (actual column: individuals 001
+        and employees 002; in 2007-2011 also the social services tax 003): 99 million JD in 2007,
+        396 million in 2024; budget figures, actual only. The
+        2018-2019 break is said in words. Companies (article 1112) and the national contribution
+        account (1113) are outside the series.
+      - >-
+        In 2025 dinars: 222 million in 2017, 405 in 2024. About 4.5 % of tax revenue in 2017,
+        6.2 % in 2024; 0.6 % of GDP in 2017, 1.0 % in 2024. The step in 2019 follows Law
+        No. 38 of 2018.
+    blocs:
+      - type: rendement
+        ref: income-tax
+        label: fig-it-yield
+        riche: true
+        legende: Receipts of the personal income tax, article 1111 of the budget laws, 2007-2024
+base_legislative: false

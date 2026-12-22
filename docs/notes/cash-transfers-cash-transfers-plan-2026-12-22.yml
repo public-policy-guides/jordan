@@ -1,0 +1,387 @@
+# Plan révisé du chapitre « Cash transfers » (volume cash-transfers), édition anglaise, 2026-12-22.
+# Remplace cash-transfers-cash-transfers-plan.yml (conservé). Fiche : cash-transfers-cash-transfers-plan-2026-12-22.md.
+# Matériau : chapitre existant ; dispositifs/national-aid-fund.yml ; notes
+# cash-transfers-research-note-2026-12-22.md (C1, lignée Takaful) et -b.md (C3, aides en nature et services).
+# Aucun fait ajouté. Toutes les ancres #sec-ct-… existantes sont conservées ; les nouvelles sont marquées « nouvelle ».
+dispositif: dispositifs/national-aid-fund.yml
+chapitre:
+  titre: Cash transfers
+  ancre: sec-cash-transfers
+  prefixe: ct
+qmd: site/en/cash-transfers/_cash_transfers.qmd
+date_etat: "2025-05-01"
+sections:
+  - id: overview
+    type: en_bref
+    titre: Overview
+    recherche:
+      - '"صندوق المعونة الوطنية" AND "الموازنة"'
+      - '"تكافل"'
+    etablit: >-
+      The National Aid Fund pays two monthly cash programmes; the law of 1986 is the one break; the
+      lineage Takaful-1 (2019) → emergency Takaful-2 and Takaful-3 (2020-2021) → Unified Cash
+      Transfer (2022) and the instructions of 2022, 2023 and 2026 are its steps; budget about 284
+      million JD a year.
+    prose:
+      - >-
+        Opening unchanged (law No. 36 of 1986, art. 6 and 8), glossary link #g-national-aid-fund.
+      - >-
+        One paragraph: the two monthly programmes (#g-monthly-financial-aid, #g-unified-cash-transfer)
+        and, in one sentence, the lineage: Takaful-1, launched in May 2019 to extend the aid of the
+        Fund to poor households outside its existing programmes, became the monthly Unified Cash
+        Transfer in 2022; Takaful-2 and Takaful-3 were temporary emergency transfers
+        (#g-emergency-cash-transfer). Since 2020 a World Bank project (P173974) finances part of the
+        transfers. Say that the instructions of Takaful-1 (2019-2021) and of the emergency transfers
+        have not been found.
+      - >-
+        Table tbl-ct-breaks (founding law and main steps, r. 15; 4 columns) keeps its four rows and
+        gains two step rows, placed by date: May 2019, complementary support programme Takaful-1
+        (“instructions not found; known from the reports of the Fund”; what it seeks: “Purpose not
+        recorded”, the words of the report of the Fund being given in the prose, not in the table;
+        before → after: monthly financial aid only → a second programme, paid quarterly, for poor
+        households selected by a targeting formula); April 2020 – December 2021, Takaful-2 and
+        Takaful-3 (“instructions not found”; temporary, closed in December 2021). The row of April
+        2022 keeps “Takaful-1 paid in four quarterly instalments → …”.
+      - >-
+        Four points in bold, revised: aid set by instructions; two programmes pay each month (figures
+        unchanged); monthly financial aid per household in dinars of 2025 (fig-ct-monthly-aid,
+        unchanged); the emergency transfers of 2020-2021 were temporary, about 396,700 households at
+        their peak by the World Bank's count, and 74 % of the 2022 UCT beneficiaries came from them.
+      - >-
+        Weight paragraph unchanged; then the plan of the chapter with the new references
+        (@sec-ct-takaful-1, @sec-ct-emergency, @sec-ct-world-bank).
+    todo:
+      - "(donnees) part du budget du Fonds dans les dépenses de l'État (périmètre à dire, r. 11a) : dépenses totales 2024 (réalisation) non relevées"
+      - "(figures) frise des textes et programmes du Fonds, 1986-2026 (Takaful-1, Takaful-2, Takaful-3, UCT)"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
+      - "(documentaliste) instructions originales de Takaful-1 (2019) et de Takaful-2/3 : non trouvées ; tant qu'elles manquent, ni Takaful-1 ni l'UCT ne portent de rupture"
+
+  - id: fund-and-law
+    type: mise_en_place
+    titre: The National Aid Fund and its law
+    recherche:
+      - '"قانون صندوق المعونة الوطنية"'
+      - '"تعليمات الدعم التكميلي"'
+    etablit: >-
+      The Fund and the two articles that matter (art. 6 resources, art. 8 instructions); every
+      programme of the chapter, Takaful included, rests on art. 8.
+    prose:
+      - >-
+        Unchanged. Add one sentence: the instructions of 2022 of the Unified Cash Transfer are taken
+        under art. 8 and present themselves as an amendment of “original instructions” that have not
+        been found (C1 §3). Antecedent and context of the law of 1986: still not recorded (TODO).
+    blocs:
+      - type: reformes
+    todo:
+      - "(documentaliste) texte en vigueur du Fonds et de l'UCT (loi, règlement, instructions) et date ; antécédent et contexte de la loi de 1986"
+      - "(documentaliste) lettre de l'art. 8 visée par les instructions 3/2022 (ب ou ز, lecture sur image incertaine) ; numéro et date du JO de l'instruction 3/2022"
+
+  - id: programmes
+    type: calcul
+    titre: The programmes and the households covered
+    recherche:
+      - '"تكافل"'
+      - '"الدعم التكميلي"'
+      - '"التقرير السنوي" AND "صندوق المعونة"'
+    etablit: >-
+      The lineage Takaful-1 → Takaful-2 → Takaful-3 → Unified Cash Transfer: nature, dates, legal
+      basis, households, frequency, scale and financing, with the discrepancies between sources
+      written, not resolved.
+    prose:
+      - >-
+        Opening paragraph (kept, shortened): four programmes, all paid through the Fund under art. 8.
+        The 2022 / 2024 discrepancy on the name UCT is told once here (kept): the instructions and the
+        operations manual of 2022 bear the name; the World Bank aide-mémoire of 2025 says 2024.
+      - >-
+        Table tbl-ct-programmes, enlarged (short table, first plan, not folded): Programme | Nature
+        and frequency | Period | Households | Legal basis. Takaful-1: regular, quarterly (four
+        instalments of three months); designed September 2018 – March 2019, launched May 2019;
+        55,217 households paid in 2020; instructions not found. Takaful-2: emergency, monthly, three
+        months; 1 April – 30 June 2020; 241,332 (World Bank 2025); instructions not found.
+        Takaful-3: emergency, every two months, twelve months; 2021, closed December 2021; 155,376
+        (World Bank 2025); instructions not found. Unified Cash Transfer: regular, monthly; from
+        April 2022 (instructions) and 15 May 2022 (permanent registration); 120,266 at the end of
+        2022, 194,137 in May 2025; amended instructions No. 3 of 2022. Table note: the other counts
+        of Takaful-2 (246,000, World Bank 2021; 236,001, our sum of the governorates of the NAF
+        report 2020) and Takaful-3 (154,690, NAF report 2021) with their bases; three bases, not
+        reconciled. Source line per family (NAF reports, World Bank).
+      - >-
+        Keep the paragraph on 2022 (120,266 households, 11,629,145 JD a month; monthly financial aid
+        99,049 households) and the 74 % sentence. The 455,913 / 109,327 sentence moves to
+        @sec-ct-world-bank (project figures, not programme figures).
+    todo:
+      - "(documentaliste) instructions UCT postérieures à 2022 non trouvées ; écart terrains 74 880 JD (instructions) / 69 120 JD commun (manuel)"
+      - "(documentaliste) rapports annuels du Fonds 2017-2021 (Internet Archive) non capturés"
+    sous_sections:
+      - id: takaful-1
+        titre: Takaful-1, the complementary support programme, 2019-2021
+        ancre: sec-ct-takaful-1          # nouvelle
+        recherche:
+          - '"الدعم التكميلي"'
+          - '"معادلة الاستهداف"'
+        etablit: >-
+          How the Fund extended its aid to poor households outside its programmes: antecedent,
+          design, targeting formula, cohorts, quarterly payment, credits, financing.
+        prose:
+          - >-
+            Antecedent (C1 §1.1-1.2): the report of the Fund for 2018 records a directorate of
+            complementary support for poor Jordanian families excluded from existing programmes, in a
+            project to widen the targeting base; the report for 2020 dates the decision to the end of
+            2018 and gives its words (“widen the scope of targeting and increase coverage”), quoted as
+            the Fund's report, not as a text of law. Context: the national social protection strategy
+            2019-2025 and its target of about 185,000 households by 2022 (an announcement, World Bank
+            2021). Design September 2018 – March 2019 with partners; pilot of payment in Jerash
+            (MOPIC 2021, p. 45). Targeting formula of 57 indicators (#g-targeting), p. 32.
+          - >-
+            Cohorts: 25,000 households in 2019, 30,000 in 2020, 55,000 in all; target 85,000 in 2021
+            (C1 §1.7). Payment: yearly amount in four quarterly instalments; 55,217 households and
+            12,060,558 JD a quarter in 2020; electronic wallets only from 2020. Keep here the
+            existing paragraph on the 2018 announcement (25,000 / 30 M JD; 55,000 / 65 M; 85,000 /
+            100 M) and the 60 / 100 M JD yearly costs; add the credits of the operations manual
+            (30, 70, 100, 140 M JD for 2019-2022) and write the discrepancy for 2020: 65 M JD
+            announced (report 2018), 70 M JD allocated (manual), 60 M JD yearly cost (report 2020) —
+            three notions, not reconciled.
+          - >-
+            Scale before 2022: no official scale found. Do not print 136 JD as the Takaful-1
+            ceiling (World Bank gives “192 USD”, the conversion is ours) nor the 40-136 JD of Human
+            Rights Watch (secondary): TODO.
+          - >-
+            Financing: budget of the Fund first; the World Bank finances Takaful-1 for 55,000
+            households in 2020 and all 85,000 in 2021-2022, disbursed on performance-based
+            conditions (#g-performance-based-condition); details in @sec-ct-world-bank.
+          - >-
+            Last sentence: in 2022 the programme becomes the Unified Cash Transfer
+            (@sec-ct-uct-targeting); the operations manual calls the UCT an umbrella for the former
+            Takaful beneficiaries.
+        todo:
+          - "(documentaliste) instructions originales du programme de soutien complémentaire (2019) et modifications 2020-2021 (fiche proposée naf-instructions-takaful1-2019) ; barème officiel de Takaful-1 avant 2022"
+          - "(documentaliste) cohortes : la note C1 écrit « objectif 85 000 (25 000 de plus) » alors que 85 000 − 55 000 = 30 000 ; MOPIC « 25 000 sur 85 000 » : part financée par la Banque ? à relire"
+          - "(documentaliste) communiqué primaire du lancement de mai 2019 (seulement Banque mondiale et HRW)"
+      - id: emergency
+        titre: The emergency transfers of 2020 and 2021
+        ancre: sec-ct-emergency          # nouvelle
+        recherche:
+          - '"دعم عمال المياومة"'
+          - '"تكافل 3"'
+        etablit: >-
+          Takaful-2 and Takaful-3: public, period, frequency, scale, households (with the
+          discrepancies), financing, closure.
+        prose:
+          - >-
+            Move here the existing paragraph on Takaful-2 and Takaful-3 (NAF reports 2020 and 2021),
+            with #g-daily-wage-workers. Add: Takaful-3 announced in December 2020 for 100,000
+            households, extended by about 60,000 in March 2021; paid every two months over twelve
+            months (World Bank 2021), which supports the report's “six payments of two months” against
+            its “quarterly” (keep both statements of the report, as now). World Bank scales in USD
+            (70-192 for Takaful-2, 55-192 for Takaful-3) not printed in JD: the JD scale of Takaful-3
+            is to be read in the report 2021.
+          - >-
+            Peak: about 396,700 households for both (World Bank 2025), the sum of 241,332 and
+            155,376; whether a household received both is not known. Closure in December 2021; 74 %
+            of the 2022 UCT beneficiaries came from these programmes (sentence kept once, in
+            @sec-ct-programmes; here a reference).
+          - >-
+            Move tbl-ct-amounts here (anchor kept), with a warning in its note: MOPIC p. 26 gives
+            50 / 70 / 136 JD for six months as the temporary complement of component 1.3, a
+            component cancelled at the first additional financing (C1 §5); the same scale is that of
+            Takaful-2 (NAF report 2020, p. 32). Title of the table to be settled by the documentalist
+            (see the fiche, question 1); until then the rédacteur writes the two readings.
+          - >-
+            Renvoi, one sentence: the wage subsidies of Istidama (#g-istidama) and the other crisis
+            benefits of the Social Security Corporation in 2020-2021 are in the social security volume
+            ([crisis benefits of 2020-2021](../social-security/_social_security.html#sec-ss-crisis-2020)).
+        todo:
+          - "(documentaliste) barème en JD de Takaful-3 (rapport NAF 2021 p. 22-23) ; base juridique des transferts d'urgence (instructions, décision) non trouvée"
+          - "(redacteur) vérifier que #sec-ss-crisis-2020 existe dans le volume social-security avant publication (section en cours de rédaction)"
+      - id: series
+        titre: Households and amounts since 2015
+        ancre: sec-ct-series
+        etablit: >-
+          Monthly financial aid 2015-2022 (fig-ct-monthly-aid, tbl-ct-series-monthly) and Takaful-1
+          and winter aid (fig-ct-takaful): unchanged.
+        prose:
+          - >-
+            Unchanged, except the Takaful-1 paragraph, moved to @sec-ct-takaful-1 (fig-ct-takaful
+            stays here with its reading note). One sentence on the jump of temporary aid in 2018
+            (26,163 households): the report for 2018 ascribes the fall of recurring aid and the rise
+            of temporary aid to the amendment of 2017 that moved divorced women and their children
+            from recurring to temporary aid (C3 §1.3). Mark 2017 on fig-ct-monthly-aid (r. 27c).
+        todo:
+          - "(documentaliste) date et numéro des instructions modifiées de 2017 (aide récurrente / temporaire) et de 2018 (aide d'urgence) : non relevés"
+      - id: uct-targeting
+        titre: Eligibility and targeting of the Unified Cash Transfer
+        ancre: sec-ct-uct-targeting
+        etablit: >-
+          The 2022 instructions: asset criteria, income, poverty line, income model; registration
+          and payment.
+        prose:
+          - >-
+            Unchanged (#g-estimated-income). Add: the aid is paid monthly and is not due for months
+            before the application (manual, p. 6); payment by bank account or electronic wallet
+            (manual, p. 5-6). The national unified registry (#g-unified-national-registry) is named
+            in @sec-ct-world-bank only.
+        todo:
+          - "(documentaliste) instructions UCT postérieures à 2022 (seuil du ménage standard de 4,8 personnes)"
+
+  - id: amounts
+    type: calcul
+    titre: Amounts
+    recherche:
+      - '"المعونة الشهرية"'
+      - '"تعليمات" AND "الدعم النقدي"'
+    etablit: >-
+      The current scales: UCT 2022 (art. 19-20), formula of 2023, flat amounts of 2026; the amounts
+      of the emergency transfers are in @sec-ct-emergency.
+    prose:
+      - >-
+        Unchanged except the opening paragraph and tbl-ct-amounts, moved to @sec-ct-emergency;
+        replace them by one sentence of reference. tbl-ct-coverage and tbl-ct-special-cases stay
+        (short tables of law in force, not folded).
+    todo:
+      - "(documentaliste) seuil d'éligibilité du ménage standard (4,8 personnes) ; date du JO 6043 ; instructions DNU 2023 scannées, non lues"
+
+  - id: other-aid
+    type: secondaire
+    titre: Targeted aid and additional services
+    ancre: sec-ct-other-aid              # promue au niveau 2, ancre conservée
+    recherche:
+      - '"معونة طارئة"'
+      - '"التأهيل الجسماني"'
+      - '"التأمين الصحي"'
+    etablit: >-
+      What the Fund pays or gives besides its monthly programmes: one-off cash aids, winter aid and
+      fuel support, services in kind (Takaful+, health insurance), and the frontier with the bread
+      support programme and school feeding.
+    prose:
+      - >-
+        Short introduction: these aids adjust the monthly programmes for an event, a need or a group;
+        each rests on instructions of the board (art. 8), none of which has been read. Plan of the
+        sub-sections.
+    sous_sections:
+      - id: targeted-aid
+        titre: Emergency, immediate and rehabilitation aid
+        ancre: sec-ct-targeted-aid       # nouvelle
+        etablit: >-
+          The four one-off or additional cash aids, 2015-2022 (fig-ct-targeted).
+        prose:
+          - >-
+            Existing paragraphs kept (#g-emergency-aid). Add: physical rehabilitation aid is granted
+            once every five years to the same beneficiary, on the report of an approved medical
+            centre, at most 600 JD (report 2018): the 733 persons of 2022 are not a yearly flow of
+            new cases. The rise of emergency aid in 2018 follows an amendment of its instructions
+            that created new categories of beneficiaries (report 2018); immediate aid falls in 2017
+            with tighter control. Mark 2017 and 2018 on fig-ct-targeted (r. 27c), as amendments known
+            from the report only.
+          - >-
+            The 2018 figures (638 cases, 198,675 JD) are already in fig-ct-targeted: no new table.
+        todo:
+          - "(documentaliste) page exacte du rapport 2018 (analyse 2016-2018, tableaux 10 et 11) ; instructions de l'aide d'urgence et de l'aide de réhabilitation"
+      - id: winter-aid
+        titre: Winter aid and fuel support
+        ancre: sec-ct-winter-aid         # nouvelle
+        etablit: Winter aid and the fuel support of 2022 (tbl-ct-winter), unchanged.
+        prose:
+          - >-
+            Existing paragraph and tbl-ct-winter (short table, first plan) moved here with the
+            reference to @sec-sub-cash-compensation. One sentence: no instructions of the winter aid
+            found; no heating or electricity aid of the Fund found in the corpus (silence, not proof);
+            the solar systems are a service (@sec-ct-services).
+        todo:
+          - "(donnees) carburants 2022 : le produit nombre × montant × 6 dépasse le total d'environ 7 %"
+      - id: services
+        titre: Services in kind and health insurance
+        ancre: sec-ct-services           # nouvelle
+        etablit: >-
+          Takaful+ and the civil health insurance of beneficiaries, with their legal basis as far as
+          read.
+        prose:
+          - >-
+            Existing Takaful+ paragraph kept (2022 figures). Health insurance (#g-civil-health-insurance):
+            one of the objectives of the Fund, as its reports of 2015 and 2016 state, is to recommend
+            to the Ministry of Health health insurance cards for beneficiaries who cannot afford them;
+            the article of the law is not recorded. The regulation No. 83 of 2004, art. 42, is cited by
+            the report of 2022 and has not been read (status annonce: write “cited by the report”).
+            Cost: not isolated; the programme 4625 of the Ministry of Health covers all uninsured
+            persons and is not imputed to the Fund — one sentence, no figure.
+        todo:
+          - "(documentaliste) système 83/2004 (texte consolidé, art. 42, catégories, JO p. 3257 : numéro et date) ; série des assurés du NAF avant 2022"
+      - id: bread-and-school-feeding
+        titre: Bread support and school feeding
+        ancre: sec-ct-bread-school       # nouvelle
+        etablit: >-
+          Where two neighbouring programmes sit: bread support paid through the Fund's targeting
+          system (subsidies volume), and school feeding, run outside the Fund.
+        prose:
+          - >-
+            Bread (#g-bread-support-programme): two sentences. In 2020 the government ran the third
+            phase of the bread support programme through the Fund, whose targeting system served as
+            the unified system for government support; households of the Fund were eligible without
+            applying (NAF report 2020, pp. 40-41). Everything else — dates 2019 / 2020, amounts,
+            households — is in the subsidies volume
+            ([bread support programme](../subsidies/_subsidies.html#sec-sub-bread-programme)). No
+            figure of the 2020 table (association of figures and labels to be confirmed on image).
+          - >-
+            School feeding (#g-national-school-feeding-programme, #g-poverty-pockets): one paragraph,
+            stated as outside the Fund: programme of the Ministry of Education since 1975, supported
+            by the World Food Programme since 2012, targeted by area, not by the Fund; 520,000 pupils
+            in 2024; strategy 2021-2025 (Healthy Meals to 500,000 pupils by 2030, 29.5 M JD a year, a
+            projection). Figures of an external report (WFP/MoE 2025), named as such. Do not give the
+            cost-benefit results (study family, method not read) nor the other WFP counts.
+        todo:
+          - "(documentaliste) base juridique et budget de l'alimentation scolaire (lois de budget, MoE) ; pages du PDF WFP 2025"
+
+  - id: cost
+    type: rendement
+    titre: What the Fund costs
+    recherche:
+      - '"صندوق المعونة الوطنية" AND "الموازنة"'
+      - '"National Aid Fund"'
+    etablit: >-
+      The recurrent cash aid of the Fund (budget laws, 2015-2024) and the budget of chapter 2802
+      (2024-2028) — budget family; then, apart, the external financing of the World Bank.
+    prose:
+      - >-
+        Unchanged (fig-ct-yield, tbl-ct-cost, the 87 M JD sentence). One sentence of reference: the
+        credits of Takaful-1 (30 to 140 M JD, 2019-2022) are in @sec-ct-takaful-1 and are not added
+        to chapter 2802.
+    blocs:
+      - type: rendement
+        ref: national-aid-fund
+        label: fig-ct-yield
+        riche: true
+        legende: Recurrent cash aid of the National Aid Fund, table 6 of the budget laws, 2015-2024
+    todo:
+      - "(donnees) série 2019-2023 du budget du Fonds en JD courants et en part de la dépense générale"
+      - "(documentaliste) hausse de 100 à 240 millions de JD entre 2019 et 2023 : source secondaire (Banque mondiale, 17 octobre 2024) non capturée"
+    sous_sections:
+      - id: world-bank
+        titre: The World Bank project P173974
+        ancre: sec-ct-world-bank         # nouvelle
+        recherche:
+          - '"P173974"'
+        etablit: >-
+          The external financing of the transfers: three loans and a grant, 1,014.17 million USD,
+          disbursed on performance-based conditions; project counts, apart from the Fund's counts.
+        prose:
+          - >-
+            Short table tbl-ct-world-bank (not a series; first plan): operation, amount (M USD),
+            approval, original closing, current closing — IBRD 91390 + FCDO grant (350 + 24.17,
+            June 2020), AF1 IBRD 92820 (290, June 2021), AF2 IBRD 93480 (350, March 2022); total
+            1,014.17. Source: Restructuring Paper RES01164 (2025) and aide-mémoire (2025). In USD as
+            given; no conversion.
+          - >-
+            Prose: disbursed 968.55 M USD at the end of May 2025, 984.17 M (97 %) at the end of July
+            2025; 18 performance-based conditions, 17 met in August 2025, the national unified
+            registry (#g-unified-national-registry) pending. Project counts: 455,913 households
+            (target 400,000), 19.3 % women; 109,327 workers (Istidama, renvoi
+            @sec-ct-emergency → social security). The project indicator of 251,059 households
+            receiving Takaful transfers (June 2025) is counted by the project and is not the 194,137
+            UCT households: say so; do not give the revised indicator 234,372 → 171,837 (meaning not
+            explained).
+          - >-
+            One sentence of context, as context: the components of June 2020 (temporary transfers,
+            Takaful, a six-month complement cancelled at the first additional financing).
+        todo:
+          - "(documentaliste) verser au corpus le Restructuring Paper RES01164 et le RSA AF 2021 (URL et sha256 dans la note C1 §8) ; date exacte du Restructuring Paper"
+          - "(documentaliste) allocations par catégorie (partie 1.3 : 708,485 M USD) : à confirmer avant toute phrase"
+base_legislative: false

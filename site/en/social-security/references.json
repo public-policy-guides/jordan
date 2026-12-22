@@ -187,5 +187,175 @@
   "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
   "URL": "https://www.ssc.gov.jo/",
   "note": "adopté en Conseil des ministres le 15/10/2024 ; en vigueur à la publication ; JO non vu ; fichier SSC daté 2026 ; sha256 c78bc4d424e26b1592e8c79063cf6c30e5e2142beb6fae27003094b53479c299 ; 529 303 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+ },
+ {
+  "id": "mop-ect-rsa-2021",
+  "type": "report",
+  "title": "Emergency Cash Transfer / RSA Additional Financing (version arabe)",
+  "author": [
+   {
+    "literal": "Ministry of Planning and International Cooperation, Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "note": "mop-ect-rsa-additional-financing-ar-2021.pdf p. 28"
+ },
+ {
+  "id": "mof-half-year-report-2017",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2017)",
+  "title-short": "Half-year report 2017",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "septembre 2017 (page de titre ; fichier créé le 31 octobre 2017), 18 p. ; mof-rapport-semestriel-2017-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2018",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2018)",
+  "title-short": "Half-year report 2018",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     8
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 22 août 2019, 27 p. ; mof-rapport-semestriel-2018-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2024",
+  "type": "report",
+  "title": "التقرير نصف السنوي (2024)",
+  "title-short": "Half-year report 2024",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "mof-rapport-semestriel-2024-ar.pdf, p. 13 : tableau « اعداد المتقاعدين والنفقات التقاعدية » (2020-2023) ; clé candidate de la note documentaire 2026-12-22-b (mof-semiannual-report-2024-pension-table), renommée selon la famille mof-half-year-report ; URL du fichier à reprendre du registre"
+ },
+ {
+  "id": "wb-jordan-pension-per-2021",
+  "type": "report",
+  "title": "Hashemite Kingdom of Jordan. Social Security Corporation (SSC): Toward Coverage Expansion and a More Adequate, Equitable and Sustainable Pension System (Jordan — Public Expenditure Review: Pension)",
+  "title-short": "Jordan pension public expenditure review",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://documents1.worldbank.org/curated/en/560551617132436893/pdf/Hashemite-Kingdom-of-Jordan-Social-Security-Corporation-SSC-Toward-Coverage-Expansion-and-a-More-Adequate-Equitable-and-Sustainable-Pension-System.pdf",
+  "note": "Source non nationale. Année à vérifier sur la page de garde (chemin d'URL ~mars 2021)."
+ },
+ {
+  "id": "imf-jordan-loi-mefp-2003",
+  "type": "report",
+  "title": "Jordan — Letter of Intent, Memorandum of Economic and Financial Policies, and Technical Memorandum of Understanding, June 19, 2003",
+  "title-short": "Letter of Intent, June 2003",
+  "author": [
+   {
+    "literal": "Government of Jordan (Ministry of Finance; Central Bank of Jordan)"
+   }
+  ],
+  "publisher": "International Monetary Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2003,
+     6,
+     19
+    ]
+   ]
+  },
+  "URL": "https://www.imf.org/external/np/loi/2003/jor/01/index.htm",
+  "note": "Source non nationale ; texte du gouvernement jordanien."
+ },
+ {
+  "id": "ssa-international-update-2004-07",
+  "type": "report",
+  "title": "International Update, July 2004 (Jordan)",
+  "author": [
+   {
+    "literal": "U.S. Social Security Administration"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     7
+    ]
+   ]
+  },
+  "URL": "https://www.ssa.gov/policy/docs/progdesc/intl_update/2004-07/index.html",
+  "note": "Source non nationale, secondaire."
+ },
+ {
+  "id": "alaraby-ss-bill-2026-12-15",
+  "type": "article-newspaper",
+  "title": "لجنة العمل النيابية في الأردن تقر تعديلات «الضمان» برفع سن التقاعد",
+  "container-title": "العربي الجديد",
+  "author": [
+   {
+    "literal": "أنور الزيادات"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     15
+    ]
+   ]
+  },
+  "note": "presse ; projet de loi sur la sécurité sociale 2026 adopté en commission le 15/12/2026, non voté ; URL complète à reprendre de la recherche du 2026-12-22 (aajae.co/economy/…)"
  }
 ]

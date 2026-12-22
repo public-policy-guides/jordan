@@ -1,0 +1,406 @@
+# Plan révisé du chapitre « Social security » (volume social-security), édition anglaise — 2026-12-22.
+# Remplace social-security-social-security-plan.yml (2026-12-06) ; fiche : social-security-social-security-plan-2026-12-22.md.
+# Matériau : social-security-research-note.md (2026-12-06), social-security-research-note-2026-12-22.md (A1, A2),
+# social-security-research-note-2026-12-22-b.md (A4, A5, C4) et dispositifs/social-security.yml. Aucun fait ajouté.
+# Ancres existantes conservées : sec-social-security, sec-ss-overview, -calculation, -pensions, -reforms, -law-2014,
+# -reforms-2019-2024, -state-of-law, -young-workers, -yield ; tbl-ss-breaks, tbl-ss-rates, tbl-ss-young.
+# Règle de source pour le rédacteur (voir fiche § 2) : texte lu = écrit ; rapport extérieur (Banque mondiale, FMI, SSA)
+# = écrit en l'attribuant, statut « annonce », jamais dans un tableau du droit ; presse = non écrit, sauf le projet de
+# 2026 (encadré) et les valeurs indexées publiées par Petra (2025-2026), données comme annoncées par la Corporation.
+dispositif: dispositifs/social-security.yml
+chapitre:
+  # Titre élargi proposé (décision humaine, fiche § 1) ; ancre inchangée.
+  titre: "Social security: contributions, benefits and pensions"
+  ancre: sec-social-security
+  prefixe: ss
+qmd: site/en/social-security/_social_security.qmd
+date_etat: "2024-09-01"
+sections:
+  - id: overview
+    type: en_bref
+    titre: Overview
+    recherche:
+      - '"المؤمن عليهم" AND "الاشتراكات"'
+      - '"الضمان الاجتماعي" AND "إيرادات"'
+    etablit: >-
+      Compulsory social insurance run by the Social Security Corporation under Law No. 1 of 2014,
+      the one break whose text is read: contributions by branch up to an indexed ceiling, the
+      benefits of five branches (old-age pension first), a health branch provided for but not
+      applied, and, outside the Corporation, the closed civil and military schemes.
+    prose:
+      - >-
+        Opening, under the level-1 title (r. 16.0): Law No. 1 of 2014, the Corporation, five
+        branches; the health branch applies only by decision of the Council of Ministers (art. 3 c),
+        none found in the texts read. Keep the existing paragraph; add one sentence: civil servants
+        and military personnel under the Civil and Military Retirement Laws are outside the
+        Corporation (art. 4 a 2, 4 b 1), link #g-civil-retirement-law, #g-military-retirement-law.
+      - >-
+        Keep tbl-ss-breaks (title already "founding law and main later texts"): one break only.
+        Update rows in place, no new break: 2014 row, column "What it creates", add "a health
+        branch, applied by decision of the Council of Ministers (art. 3)"; 2019 row add "annual
+        pension increase capped at 20 JD, the same amount for every pension (art. 90 b-e)";
+        2023 row add "maternity right with 6 contributions in 12 months (art. 44 a)". Do not add
+        rows for the closure of the civil and military schemes, the defence orders or the 2026
+        bill (no article read; see sections below).
+      - >-
+        Points in bold (2 to 4, replace the current four): old-age branch carries 11 of 14.25 % and
+        6.5 of 7.5 %; old-age pension = 2.5 % per year on the first 1,500 JD of the average wage of
+        the last 36 contributions, 2 % above, at 60 (men) / 55 (women) after 180 contributions;
+        unemployment insurance is an individual savings account drawn for 3 or 6 months; the
+        health branch is not applied. Then the plan of the chapter with all @sec- references,
+        including the new sections.
+    todo:
+      - "(donnees) poids : recettes de cotisations et nombre d'assurés cotisants de la Social Security Corporation (rapport annuel, non obtenu) ; part du PIB"
+      - "(figures) frise des textes de la sécurité sociale, 1978-2024"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
+
+  - id: calculation
+    type: calcul
+    titre: How contributions are computed
+    recherche:
+      - '"الحد الأعلى" AND "الأجر"'
+    etablit: >-
+      Contribution rate by branch, employer and employee shares, the wage ceiling and its
+      indexation.
+    prose:
+      - >-
+        Keep tbl-ss-rates and the paragraph that follows (rates, phased old-age rise, hazardous
+        occupations, military, voluntary). Add, from the 2026-12-22 note: the voluntary rate rose
+        by 0.75 point each January from 14.5 % to 17.5 % (art. 59 a 3, Arabic text 2021); the
+        board may raise the work-injury rate up to 4 % by sector safety record (art. 33); up to
+        25 % of maternity contributions may fund maternity-related protection programmes
+        (art. 42 b, added by Law 24/2019; Regulation 74/2024). Rates of the other branches
+        unchanged in the texts read since 2014; say nothing of rates before 2014.
+      - >-
+        Wage ceiling (#g-wage-ceiling): 3,000 JD (art. 20 a), indexed each January on the previous
+        year's inflation (art. 20 b, art. 90 a 1); 5,000 JD for those insured before 15 October
+        2009 (art. 20 c) and for military insured. Values: 3,668 JD (2025) and 3,733 JD (2026) may
+        be given as announced by the Corporation (Petra, 14 May 2026); 2023 and 2024 values wait
+        (search extracts only). Compute no maximum contribution until the series is built.
+    todo:
+      - "(donnees) escalier du plafond indexé 2014-2026 (montant individuel : JD courants et constants, jo-ipc) : valeurs 2014-2024 à lire dans les communiqués SSC (non ouverts)"
+      - "(documentaliste) calendrier exact des paliers du taux vieillesse 2014-2017 et taux avant 2014 (lois 19/2001, 7/2010) : non lus"
+
+  - id: pensions
+    type: calcul
+    titre: How the old-age pension is computed
+    recherche:
+      - '"راتب تقاعد الشيخوخة"'
+      - '"الزيادة السنوية" AND "التضخم"'
+    etablit: >-
+      The old-age pension: conditions, reference wage, accrual rate, increases, minimum and
+      maximum, annual indexation; the early pension under the 2014 regime and for new entrants
+      since 2019; what a pension is worth for typical careers.
+    prose:
+      - >-
+        Moved before the reforms (economics first, r. 20); anchor sec-ss-pensions kept, the section
+        changes place only. Opening sentence: #g-old-age-pension at 60 (men) / 55 (women) after 180
+        contributions of which 84 actual (art. 62 a). Formula in symbols, one notation for the
+        chapter: P = n × [2.5 % × min(W; 1,500) + 2 % × max(W − 1,500; 0)], W = monthly average of
+        the last 36 contributory wages (art. 62 b), n = years of contribution; then + 40 JD on
+        award (art. 89 b). Smoothing rule (art. 62 d) in one sentence.
+      - >-
+        Increases and bounds: #g-dependant-increase 12 % for the first dependant (10 to 100 JD),
+        6 % for the second and third (10 to 25 JD), three at most (art. 62 c; Reg. 15 art. 56-60).
+        Maximum: pension with increases ≤ W (art. 91 a). #g-minimum-pension: set by the Council of
+        Ministers, reviewed every 5 years (art. 89 a), raised to it outside the cap (art. 91 b 2);
+        give no JD value (press only). Deferred retirement up to 65/60: higher accrual rates,
+        2.6 % / 2.1 % at 61 to 3 % / 2.5 % at 65 for men (art. 63, Table 6); give the end points only.
+      - >-
+        #g-pension-indexation, each May (art. 90 b-e, Law 24/2019; Reg. 15 art. 77-78): increase =
+        lower of inflation and average-wage growth of the previous year, at most 20 JD (itself
+        indexed), the same amount in JD for every pension; no decrease; the 20 JD of 2011 leave
+        the base from 1 January 2023; early pensions indexed only from 60/55. Say in one sentence
+        that equal amounts mean a larger rise in % for small pensions (reading of the rule, no figure).
+      - >-
+        #g-early-pension: keep the existing paragraph; add the 2014 reductions (Table 5) by their
+        end points only (men 20 % at 45, 11 % at 50, 2 % at 59; women 14 % at 45, 6 % at 50, 2 %
+        at 54) and the 20 JD (+20 JD at 60/55) of art. 89 c. Combining an early pension with a wage
+        (art. 85, Table 7): one sentence, detail in a callout.
+      - >-
+        Case-type: one worked example in the text (man, 60, 25 years, W = 1,000 JD, no dependant:
+        625 + 40 = 665 JD, below W), labelled "illustrative computation from art. 62 b and 89 b,
+        before indexation". Then the table tbl-ss-pension-cases (rows W = 500, 1,000, 1,500,
+        2,000, 3,000 JD; columns 15, 25, 35 years; cap of art. 91 a applied), produced by a
+        versioned script, not by hand (fiche § 6). No dependant column (base of the 12 % not settled).
+        No wage taken from the press: the average insured wage is added when the SSC report is read.
+      - >-
+        Callout collapsed "Early pension: reductions by age and combination with a wage": the full
+        Table 5 once read in full, the 2019 schedule (already in text), Table 7.
+    todo:
+      - "(documentaliste) table 5 (réductions de la retraite anticipée, régime 2014) : valeurs intermédiaires non reprises dans la note ; table 6 et table 7 : idem"
+      - "(documentaliste) valeurs du minimum de pension (100, 125, 160 JD) : décisions du Conseil des ministres 2019-2020 non vues (presse seulement) : ne pas écrire"
+      - "(documentaliste) assiette de la majoration pour charges (avant ou après les 40 JD) : non tranchée"
+      - "(donnees) tableau des cas-types (script versionné + instantané) ; salaire moyen assuré à lire au rapport annuel SSC (552-627 JD, presse, périmètres incohérents) avant tout cas « salaire moyen »"
+      - "(figures) escalier des réductions de la retraite anticipée par âge, 2014 contre 2019 (taux : aucune normalisation) : après la table 5 complète"
+
+  - id: branches
+    type: calcul
+    titre: Disability, death, work-injury, maternity and unemployment benefits
+    recherche:
+      - '"إصابات العمل" AND "بدل"'
+      - '"بدل التعطل"'
+      - '"بدل إجازة الأمومة"'
+    etablit: >-
+      For each of the other insurances: who is entitled, after how many contributions, and what
+      is paid; the rates are in tbl-ss-rates and are not repeated.
+    prose:
+      - >-
+        One introductory sentence referring to @tbl-ss-rates for rates; then one sub-section per
+        branch, each: entitlement, benefit, duration, combination rules. Old-age itself is in
+        @sec-ss-pensions; health in @sec-ss-health.
+      - >-
+        Table tbl-ss-benefits on first view (branch | entitlement | benefit | duration): disability,
+        death, work injury (temporary, permanent), maternity, unemployment; short, not collapsed.
+    sous_sections:
+      - id: disability-death
+        titre: Disability and death
+        etablit: "Natural disability and death pensions and the lump sum, paid by the old-age, disability and death branch."
+        prose:
+          - >-
+            #g-natural-disability-pension: 60 actual contributions of which 24 consecutive; claim
+            within 6 months; total pension 50 % of the average of the last 36 contributions up to
+            1,500 JD + 30 % above, +0.5 % per year (≥ 60) or +1 % (≥ 120); +25 % for a third
+            person (capped at the minimum wage); partial = 75 % of total (art. 67). Death: in
+            service, 24 actual contributions of which 6 consecutive, 50 % of the average of the
+            last 12, same additions; outside service with 120 contributions (Law 11/2023) (art. 66).
+          - >-
+            #g-lump-sum-compensation when no pension opens: 15 % of the average of the last 24
+            contributions × number of contributions; leaving before 60/55: 10 / 12 / 15 % per year
+            by length (art. 70; Reg. 15 art. 25). Survivors: shares by Table 4, sons to 23, total
+            ≤ 3 × the minimum pension (art. 79-85): one sentence, Table 4 not reproduced (read in part).
+      - id: work-injury
+        titre: Work injuries
+        etablit: "Care and cash benefits of the work-injury insurance."
+        prose:
+          - >-
+            Care (incl. transport, rehabilitation, prostheses), #g-daily-allowance 75 % of the
+            daily contributory wage during temporary incapacity, first 3 days by the employer
+            (art. 25-29); permanent total incapacity or death: pension of 75 % of the contributory
+            wage, +25 % for assistance (art. 30); partial ≥ 30 %: proportional pension; < 30 %:
+            lump sum = rate × total pension × 36 (art. 30 c-d); combination with earnings allowed
+            (art. 40). No minimum contribution period read: say nothing of one. Declaration within
+            14 working days (art. 27): one clause. Occupational diseases (Tables 1-2): one sentence.
+      - id: maternity
+        titre: Maternity
+        etablit: "Who receives the maternity leave allowance and how much."
+        prose:
+          - >-
+            #g-maternity-allowance: 6 months of maternity contributions before the leave, or 6
+            contributions in the 12 months before (Law 11/2023) (art. 44); allowance = last
+            contributory wage, i.e. 100 % (art. 45 a); leave counts as service, old-age and
+            unemployment contributions withheld (art. 45 b); no work, no cumulation with the
+            unemployment allowance (art. 46, 56). Duration: "the periods of the Labour Code"
+            (art. 44); give no number of weeks.
+        todo:
+          - "(documentaliste) durée du congé de maternité (Code du travail, loi 8/1996 modifiée, art. 70) : non lue"
+      - id: unemployment
+        titre: Unemployment
+        etablit: "The unemployment allowance, drawn on an individual savings account."
+        prose:
+          - >-
+            Nature first: an individual savings account, the allowance a drawing on it, the balance
+            returned on final exit, a debit recovered on the pension (art. 57; Reg. 15 art. 23)
+            (#g-unemployment-allowance, #g-unemployment-insurance-fund). Entitlement: 36 actual
+            contributions, one at least to this branch, under 60/55 (art. 50); duration 3 months
+            (< 180 contributions) or 6 (≥ 180) (art. 52 a); 75, 65, 55 then 45 % of the last wage
+            (art. 53 a); three times in a career, 36 new contributions each time (art. 55);
+            withdrawals for children's education or care (art. 52 c, Law 24/2019).
+          - >-
+            Net cap of 500 JD indexed yearly on inflation (art. 53 b): 612 JD (2025) and 623 JD
+            (2026) as announced by the Corporation (Petra, 14 May 2026); 2023 and 2024 wait.
+            Small table or one sentence; no series figure until 2014-2024 values are read.
+        todo:
+          - "(documentaliste) plafond net de l'allocation chômage 2014-2024 : communiqués SSC non ouverts (591 et 603 JD : extraits de recherche)"
+
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    recherche:
+      - '"قانون معدل لقانون الضمان الاجتماعي"'
+    etablit: >-
+      Law No. 1 of 2014 is the one break read; Laws 24/2019 and 11/2023 and the regulations of 2024
+      adjust it; a bill of 2026 is under discussion.
+    prose:
+      - >-
+        Keep the existing paragraph. Add to the account of Law 24/2019: the indexation rule of art.
+        90 (step of 2014) and the withdrawals of art. 52 c; to Law 11/2023: death outside service
+        (art. 66) and the maternity right (art. 44 a, already in the list). One mention each,
+        referring to @sec-ss-pensions and @sec-ss-branches; tell no rule twice (r. 17).
+      - >-
+        Callout (.callout-note, not collapsed, titled "A bill under discussion, December 2026"),
+        last element of the section, 3 sentences at most, every clause attributed to the press
+        (Al-Araby Al-Jadeed, 15 December 2026) and marked as announced: a bill amending 44 of the
+        60 articles adopted by the Labour Committee of the House on 15 December 2026, not voted;
+        it would raise the old-age age gradually to 63 (men) / 58 (women) and early retirement
+        contributions to 360 / 300 from 2028, and set the minimum pension at 220 JD. Nothing of it
+        enters tables, registers or the state of the law.
+    blocs:
+      - type: reformes
+    todo:
+      - "(documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans les notes"
+      - "(documentaliste) JO non cités : loi 1/2014, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés"
+      - "(juriste) classement : loi 24/2019 comme étape de 1/2014 (art. 64 h, art. 90) ; deux lectures possibles ; la revue humaine tranche"
+      - "(documentaliste) projet de loi 2026 : texte du projet et vote : à suivre ; réécrire l'encadré à l'adoption"
+    sous_sections:
+      - id: law-2014
+        titre: "Law No. 1 of 2014"
+        etablit: "Five branches applied on entry into force, a health branch left to the Council of Ministers; rising old-age rate."
+        prose:
+          - >-
+            Keep. Add the grouped births in one line each with a reference: health branch provided
+            for, applied by decision of the Council of Ministers (art. 3 b-e) → @sec-ss-health;
+            those under the civil or military retirement laws excluded (art. 4 a 2, 4 b 1, 6 c) →
+            @sec-ss-civil-military. Do not write "created by" for the unemployment savings account
+            or the health branch: the 2010 text is not read.
+        blocs:
+          - type: registre
+            titre: "Social security laws and regulations, 1978-2024: texts, entry into force and Official Gazette reference"
+            ancres: true
+      - id: reforms-2019-2024
+        titre: "Amendments of 2019, 2023 and 2024"
+        etablit: "Law 24/2019, Law 11/2023 and the regulations of 2024."
+        prose:
+          - "Keep as written (bulleted list of Law 11/2023 included)."
+        todo:
+          - "(documentaliste) règl. 45/2024 : conflit de date d'effet (publication ou 1/8/2024) ; durée de la réduction non fixée"
+
+  - id: state-of-law
+    type: etat_du_droit
+    titre: The law on 1 September 2024
+    etablit: >-
+      The rates, ceiling rules and benefit rules in force at the effective date of Regulation
+      56/2024.
+    prose:
+      - >-
+        Keep; refer to @tbl-ss-rates, @sec-ss-pensions and @tbl-ss-benefits without repeating them.
+        One sentence: the health branch is not applied in the texts read. Population covered: TODO,
+        state nothing (press figures of the SSC report wait).
+    blocs:
+      - type: etat_du_droit
+        date: "2024-09-01"
+    todo:
+      - "(juriste) l'état du droit engendré range le règl. 45/2024 à « 2024 onwards » alors que sa date d'effet est en conflit"
+      - "(donnees) population couverte (assurés cotisants, retraités, employeurs) : rapport annuel SSC à obtenir"
+
+  - id: young-workers
+    type: secondaire
+    titre: Reductions for young workers
+    etablit: >-
+      Three measures reduce or remove the employer's old-age contribution for young workers.
+    prose:
+      - "Keep as written (tbl-ss-young)."
+    todo:
+      - "(documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu"
+
+  - id: crisis-2020
+    type: secondaire
+    titre: Social security benefits in the Covid-19 crisis, 2020-2021
+    recherche:
+      - '"أمر الدفاع" AND "الضمان الاجتماعي"'
+      - '"استدامة" OR "مساند" OR "حماية"'
+    etablit: >-
+      Under the Defence Law, the Corporation paid temporary wage support from the unemployment
+      insurance, as described by the World Bank; the orders themselves are not read.
+    prose:
+      - >-
+        Opening sentence states the base and the status: Defence Law No. 13 of 1992 (#g-defence-law)
+        activated on 17 March 2020; defence orders adopted by the Council of Ministers; the
+        programmes are described "according to the World Bank" (wb-jordan-pension-per-2021, Box
+        III.2; MoP/WB document for the activation). No sentence rests on the press.
+      - >-
+        Table tbl-ss-crisis (programme | who | what the Corporation pays | financing), each row
+        cited to the World Bank: #g-istidama (workers of affected firms registered with the SSC,
+        50 % of wage as temporary unemployment allowance); registration of unregistered firms'
+        workers at 140 JD once; Musaned 3 (≥ 12 contributions, wage ≤ 500 JD, Order No. 9);
+        Himaya (tourism and transport, 50 % of insured wage within 220-400 JD, firm 20 % up to
+        200 JD, funded from the unemployment fund surplus, repaid by June 2023, 3 % interest borne
+        by the government); Tamkeen Iqtisadi 1 and 2. Then one sentence: financed mostly from the
+        unemployment savings accounts (WB). Amount per worker under Order 9 (150 JD), Circular 30
+        of 2021, Order 52 and Tadamon: not written.
+      - >-
+        Cross-reference both ways: one sentence and a link from @sec-ct-programmes (cash-transfers,
+        Takaful-2 for workers without social security) to @sec-ss-crisis-2020; this section links
+        back to @sec-ct-programmes. Domicile here (decision of 2026-12-22).
+    todo:
+      - "(documentaliste) RF-C4-1 : textes des ordonnances de défense 1, 6, 9, 14, 24 (et 52) et circulaire 30/2021, JO ; montants et bénéficiaires par programme (rapports SSC 2020-2021)"
+      - "(glossaire) entrées himaya, musaned, tamkeen-iqtisadi absentes de glossaire.yml : à créer (provisoire) avant rédaction"
+      - "(redacteur cash-transfers) ajouter la phrase de renvoi vers @sec-ss-crisis-2020 dans @sec-ct-programmes"
+
+  - id: health
+    type: secondaire
+    titre: Health insurance
+    recherche:
+      - '"التأمين الصحي" AND "مجلس الوزراء"'
+      - '"التأمين الصحي المدني"'
+    etablit: >-
+      The health branch of the Social Security Law is provided for but has not been applied in
+      the texts read; civil health insurance is a separate public fund.
+    prose:
+      - >-
+        #g-health-insurance-branch: art. 3 a 5 lists it; branches 1 to 4 apply on entry into force
+        (art. 3 b); health applies by decision of the Council of Ministers on the board's
+        recommendation, which sets start date, groups, phases, areas and employers (art. 3 c);
+        6-month waiver of interest and fines (art. 3 d); a special health fund and a regulation
+        fixing beneficiaries, rate and benefits (art. 3 e). Conclusion in the law's terms: no
+        decision or regulation in the texts read up to the consolidated text of 2025; no rate.
+      - >-
+        #g-civil-health-insurance: a Civil Health Insurance Fund appears as an independent
+        government unit (budget unit 8113) in the budget laws of 2009-2016; the MoF counts
+        employees' contributions to the fund among revenue; a budget programme 4625 "extending the
+        health insurance umbrella". Existence only: no rate, beneficiaries or amount. NAF
+        beneficiaries insured under it: refer to @sec-ct-other-aid (domicile cash-transfers).
+    todo:
+      - "(documentaliste) RF-A5-1 : décision du Conseil des ministres ou règlement d'application de l'assurance santé SSC : non trouvés ; statut 2026 à confirmer"
+      - "(documentaliste) RF-A5-2 : règlement d'assurance maladie civile 83/2004 (taux, bénéficiaires) : non lu"
+      - "(donnees) colonnes du fonds 8113 et du programme 4625 : montants non interprétés ; pas de figure avant"
+
+  - id: civil-military
+    type: secondaire
+    titre: Civil and military pension schemes outside the Corporation
+    recherche:
+      - '"قانون التقاعد المدني"'
+      - '"قانون التقاعد العسكري"'
+      - '"فاتورة التقاعد"'
+    etablit: >-
+      Civil servants and military personnel under the retirement laws are outside the
+      Corporation; their schemes are closed to new entrants and paid by the Treasury, a pension
+      bill of 1,660 million JD in 2023.
+    prose:
+      - >-
+        Economics first: the pension bill. Figure fig-ss-pension-bill (MoF semi-annual reports,
+        table "number of pensioners and pension expenditure", 2014-2023): aggregate → share of
+        total and current government expenditure and of GDP with its base, no constant JD; the
+        MoF's own ratios for 2020-2023 (4.6 % of GDP, 15.1 % of total expenditure in 2023) can be
+        quoted with their source. #g-pension-bill. Say the scope: retirees of the civil and
+        military government schemes and military insured of the SSC (note of the table). Second
+        series (pensioners, of which survivors) on the same figure or a twin panel.
+      - >-
+        Then the law: art. 4 a 2, 4 b 1 and 6 c of Law 1/2014 (read) draw the line; military
+        insured within the SSC refer to @sec-ss-reforms-2019-2024. Closure to new entrants,
+        attributed and marked as announced: civil servants from 1995 (World Bank; US SSA);
+        military: Council of Ministers decision of 31 December 2002 and amendments of the Military
+        Retirement Law in mid-March 2003, in the government's letter to the IMF of 19 June 2003
+        (SSA: June 2003). Civil Retirement Law No. 34 of 1959 (#g-civil-retirement-law): existence,
+        as announced. No article, no date of a law of closure, no benefit rule of either scheme.
+      - >-
+        Collapsed callout "Budget line 'retirement and compensation', 2010-2014": the five values
+        of the 2012 budget law (2010 actual, then estimates), family "budget law", not joined to
+        the MoF series (includes compensation).
+    todo:
+      - "(documentaliste) RF-A4-1 : loi 34/1959 consolidée, loi de la retraite militaire (n°), lois de fermeture (civil 1995, militaire 2003) : articles et JO ; réconcilier les dates"
+      - "(donnees) série jo-mof-pension-bill (JD millions, 2014-2023, rapports semestriels MoF, tableau des retraités) et nombre de pensionnés : entrée de catalogue + instantané ; dénominateurs jo-cbj-depenses, jo-cbj-depenses-courantes, jo-pib-courant"
+      - "(donnees) prolonger avant 2014 (bulletin MoF 2008 p. 21, rapports 2017 et antérieurs) et la ligne budgétaire « التقاعد والتعويضات » 2009-2026 (OCR)"
+      - "(architecte) si les lois civile et militaire sont lues : chapitre propre (autre épine) dans ce volume ; cette section devient un renvoi"
+
+  - id: yield
+    type: rendement
+    titre: What contributions yield
+    etablit: Receipts and benefits of the Corporation over time.
+    prose:
+      - >-
+        Not documented: do not write. Placeholder until the SSC annual reports are obtained
+        (aggregates: share of government expenditure or revenue and of GDP; no constant JD).
+    todo:
+      - "(donnees) recettes de cotisations et dépenses de prestations de la SSC : rapports annuels SSC 2014-2024 (ssc.gov.jo inaccessible le 2026-12-22)"
+base_legislative: false

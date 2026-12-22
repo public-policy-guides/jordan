@@ -462,5 +462,94 @@
   "URL": "https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly",
   "note": "dos-pxweb-cn-tableau-<n>-en.csv (n = 1 à 10 et 13) ; mis à jour 2025-12-18/23 selon le registre ; 2024 provisoire ; page : https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/ ; sha256 du tableau 1 : 887b3625c8b8fc0e488a0f26ea4e1de895c93f654825f8f09a23b1ca7ea89755 ; capture 2026-12-08",
   "title-short": "DoS national accounts databank"
+ },
+ {
+  "id": "wb-restructuring-p173974-2025",
+  "type": "report",
+  "title": "Restructuring Paper on a Proposed Loan Restructuring (Report No. RES01164), Jordan Emergency Cash Transfer COVID-19 Response Project (P173974)",
+  "title-short": "World Bank restructuring paper, project P173974, 2025",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8
+    ]
+   ]
+  },
+  "URL": "https://documents1.worldbank.org/curated/en/099082025200542434/pdf/P173974-af4ead3e-3ca5-41ff-b040-6ad2fc57172d.pdf",
+  "note": "source non nationale ; vu le 2026-12-22 ; sha256 5a5f45fb83f9746b06d1f8af6126b758c437a6a2bfd0fafe2f7ccd7614b4a1a4 ; non versé au corpus ; date exacte du document à confirmer"
+ },
+ {
+  "id": "wb-rsa-af-p173974-2021",
+  "type": "report",
+  "title": "Rapid Social Assessment for the Jordan Emergency Cash Transfer Project Additional Financing (P176807 / P173974)",
+  "title-short": "World Bank rapid social assessment, additional financing, 2021",
+  "author": [
+   {
+    "literal": "World Bank"
+   },
+   {
+    "literal": "National Aid Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://documents1.worldbank.org/curated/en/402741627603659684/pdf/Social-Assessment-for-Jordan-Emergency-Cash-Transfer-Project-Additional-Financing-P176807-Jordan-Emergency-Cash-Transfer-COVID-19-Response-Project-P173974.pdf",
+  "note": "source non nationale ; vu le 2026-12-22 ; sha256 089769b669e93944e6de3e88d3202ef859ee83df8300cc7fb511eeb740ee1f73 ; version anglaise du texte dont mop-ect-rsa-2021 est la version arabe ; non versé au corpus"
+ },
+ {
+  "id": "wfp-moe-school-feeding-investment-case-2025",
+  "type": "report",
+  "title": "School Feeding in Jordan: Healthy Meals Investment Case — Cost-Benefit Analysis Report",
+  "title-short": "WFP and Ministry of Education, school feeding investment case, 2025",
+  "author": [
+   {
+    "literal": "World Food Programme"
+   },
+   {
+    "literal": "Ministry of Education of Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://jordan.un.org/sites/default/files/2025-11/SCHOOL%20FEEDING%20IN%20JORDAN%20_online%20version-one-page.pdf",
+  "note": "source non nationale (PAM, coédité avec le ministère de l'Éducation) ; vu le 2026-12-22 (résumé et coûts) ; pages à fixer"
+ },
+ {
+  "id": "imf-cr-13-130-2013",
+  "type": "report",
+  "title": "Jordan: First Review Under the Stand-By Arrangement, Request for Waivers of Nonobservance of Performance Criteria, Modification of Performance Criteria, and Rephasing of Access — Staff Report",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     4
+    ]
+   ]
+  },
+  "number": "13/130",
+  "collection-title": "IMF Country Report",
+  "URL": "https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf",
+  "note": "sha256 fa561539def3de09836da28d119274a2e08cad41258fa66217344046843f230b ; 1 503 184 o ; rapport complété le 27 mars 2013"
  }
 ]

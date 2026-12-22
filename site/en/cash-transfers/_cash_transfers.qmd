@@ -10,11 +10,15 @@ This chapter covers the cash transfers that the [National Aid Fund](#g-national-
 
 ## Overview {#sec-ct-overview}
 
-The Fund pays monthly transfers to households without sufficient income: its [monthly financial aid](#g-monthly-financial-aid), for households whose head cannot work (elderly persons, persons with a permanent disability, orphans, women without a provider), and the [Unified Cash Transfer](#g-unified-cash-transfer), for poor households selected by an income model. The State finances both through the budget of the Fund. The law of 1986 is the one break of the chapter; the instructions of the board, which carry the amounts, are its steps (@tbl-ct-breaks).
+The Fund pays monthly transfers to households without sufficient income: its [monthly financial aid](#g-monthly-financial-aid), for households whose head cannot work (elderly persons, persons with a permanent disability, orphans, women without a provider), and the [Unified Cash Transfer](#g-unified-cash-transfer), for poor households selected by an income model. The State finances both through the budget of the Fund. The second programme has a lineage of its own. Takaful-1, launched in May 2019 to extend the aid of the Fund to poor households outside its existing programmes, became the monthly Unified Cash Transfer in 2022; in between, Takaful-2 and Takaful-3 were temporary [emergency cash transfers](#g-emergency-cash-transfer) of the Covid-19 crisis, paid in 2020 and 2021 [@naf-annual-report-2020, pp. 22 and 32; @wb-aide-memoire-p173974-2025, p. 2]. Since 2020 a World Bank project, P173974, finances part of these transfers (@sec-ct-world-bank). The instructions of the board under which Takaful-1 and the emergency transfers were paid are not identified here; these programmes are known from the reports of the Fund and from the World Bank (@sec-ct-takaful-1).
+
+The law of 1986 is the one break of the chapter. The programmes of 2019 to 2021 and the instructions of the board of 2022, 2023 and 2026, which carry the amounts, are its steps (@tbl-ct-breaks).
 
 | Date and text | What the text seeks, in its own words | Before → after | What it creates |
 |---|---|---|---|
 | 1986, National Aid Fund Law No. 36 [@jo-naf-law-36-1986] | Purpose not recorded | Antecedent not recorded → aid set by instructions of the board of the Fund (art. 8) | The National Aid Fund, financed by the budget law (art. 6) |
+| May 2019, complementary support programme Takaful-1; instructions not identified, programme known from the reports of the Fund [@naf-annual-report-2020, pp. 15 and 22; @wb-rsa-af-p173974-2021, p. 9 of the PDF file] | Purpose not recorded | Monthly financial aid only → a second programme, paid quarterly, for poor households selected by a targeting formula | Takaful-1, the complementary support programme |
+| April 2020 – December 2021, Takaful-2 and Takaful-3; instructions not identified [@naf-annual-report-2020, p. 32; @naf-annual-report-2021, p. 22; @wb-aide-memoire-p173974-2025, p. 2] | Purpose not recorded | No emergency transfer → temporary transfers to households of daily-wage and informal workers, closed in December 2021 | The emergency transfers of the Covid-19 crisis |
 | April 2022, amended instructions No. 3 of 2022 [@naf-instructions-uct-2022] | “Unified Cash Transfer programme for needy families” (title) | Takaful-1 paid in four quarterly instalments → 40 JD for the first person and 15 JD for each of the next four, at most 100 JD a month | The Unified Cash Transfer: income model, poverty line of 100 to 750 JD |
 | November 2023, amended instructions No. 5 of 2023 [@naf-instructions-financial-aid-2023] | “Financial aid for the protection of needy families” (title) | Amount of the earlier instructions not recorded → a standard gap of 0 to 200 JD, ten classes of need | The formula of the monthly financial aid |
 | 2026, instructions on special cases [@naf-instructions-special-cases-2026] | “Monthly cash aid to households and persons in special cases” (title) | Earlier instructions on these categories, set aside where they conflict (art. 35) → 50 or 65 JD a month for elderly persons, 40 to 100 JD for disability and humanitarian cases | Flat amounts for special cases |
@@ -24,51 +28,109 @@ The Fund pays monthly transfers to households without sufficient income: its [mo
 - **The Fund sets its aid by instructions, not by law.** The law of 1986 fixes no amount; every scale of this chapter comes from instructions of the board [@naf-instructions-uct-2022; @naf-instructions-financial-aid-2023; @naf-instructions-special-cases-2026].
 - **Two programmes pay each month.** At the end of 2022, the monthly financial aid reaches 99,049 households [@naf-annual-report-2022, p. 17] and the Unified Cash Transfer, formerly Takaful-1, 120,266 households [@naf-annual-report-2022, p. 22]; the Unified Cash Transfer reaches more than 194,137 households in May 2025 [@wb-aide-memoire-p173974-2025, p. 3].
 - **In dinars of 2025, the monthly financial aid per household of 2022 is below that of 2017**: 84 JD a month on average against 98, with the GDP deflator (@fig-ct-monthly-aid), calculated from the reports of the Fund [@naf-annual-report-2017, pp. 17 and 19; @naf-annual-report-2022, p. 17] and the national accounts [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025]; the consumer price index gives the same direction.
-- **The emergency transfers of the Covid-19 crisis were temporary.** Takaful-2 (2020) and Takaful-3 (2021) closed in December 2021 [@wb-aide-memoire-p173974-2025, p. 2].
+- **The emergency transfers of the Covid-19 crisis were temporary, but they fed the regular programme.** Takaful-2 (2020) and Takaful-3 (2021) reached about 396,700 households at their peak by the World Bank's count [@wb-restructuring-p173974-2025, pp. 1-3] and closed in December 2021; 74 % of the beneficiaries of the Unified Cash Transfer in 2022 had received one of them [@wb-aide-memoire-p173974-2025, p. 2].
 
 The budget of the Fund is 259.2 million JD in 2024, the actual figure of chapter 2802 of the budget law, and about 284 million JD a year in the budget laws for 2025 to 2028 (@tbl-ct-cost).
 
 <!-- TODO (donnees) part du budget du Fonds dans les dépenses de l'État (périmètre à dire, r. 11a) : dépenses totales 2024 (réalisation) non relevées -->
 
-The chapter first presents the law of the Fund (@sec-ct-fund-and-law), then its programmes and the households they cover (@sec-ct-programmes), with the series since 2015 (@sec-ct-series), the targeting of the Unified Cash Transfer (@sec-ct-uct-targeting) and the targeted aid (@sec-ct-other-aid). It then gives the amounts in force (@sec-ct-amounts) and what the Fund costs (@sec-ct-cost).
+The chapter first presents the law of the Fund (@sec-ct-fund-and-law), then its programmes and the households they cover (@sec-ct-programmes): Takaful-1 (@sec-ct-takaful-1), the emergency transfers of 2020 and 2021 (@sec-ct-emergency), the series since 2015 (@sec-ct-series) and the targeting of the Unified Cash Transfer (@sec-ct-uct-targeting). It then gives the amounts in force (@sec-ct-amounts) and the aid and services that the Fund adds to its monthly programmes (@sec-ct-other-aid). It ends with what the Fund costs (@sec-ct-cost) and with the World Bank project that finances part of the transfers (@sec-ct-world-bank).
 
-<!-- TODO (figures) frise des textes du Fonds, 1986-2026 -->
+<!-- TODO (figures) frise des textes et programmes du Fonds, 1986-2026 (Takaful-1, Takaful-2, Takaful-3, UCT) -->
+
+<!-- TODO (documentaliste) instructions originales de Takaful-1 (2019) et de Takaful-2/3 : non identifiées ; tant qu'elles manquent, ni Takaful-1 ni l'UCT ne portent de rupture (lecture A du plan du 2026-12-22, à trancher par la revue humaine) -->
 
 <!-- TODO (socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres -->
 
 ## The National Aid Fund and its law {#sec-ct-fund-and-law}
 
-The National Aid Fund Law of 1986 is the text on which the transfers rest. It creates the Fund and states its resources, which include the appropriations of the budget law [@jo-naf-law-36-1986, art. 6]. It does not fix the aid itself: the board of directors of the Fund sets by instructions the categories of persons entitled to aid, the conditions of entitlement and the amount or nature of the aid [@jo-naf-law-36-1986, art. 8]. The scale of the transfers is therefore a matter of instructions, set out in the section on amounts.
+The National Aid Fund Law of 1986 is the text on which the transfers rest. It creates the Fund and states its resources, which include the appropriations of the budget law [@jo-naf-law-36-1986, art. 6]. It does not fix the aid itself: the board of directors of the Fund sets by instructions the categories of persons entitled to aid, the conditions of entitlement and the amount or nature of the aid [@jo-naf-law-36-1986, art. 8]. The scale of the transfers is therefore a matter of instructions, set out in the section on amounts (@sec-ct-amounts). Every programme of this chapter rests on that article, Takaful included. The amended instructions No. 3 of 2022 of the Unified Cash Transfer are taken under art. 8 of the law and present themselves as an amendment, to be read with “original instructions” (التعليمات الاصلية) that are not identified here [@naf-instructions-uct-2022, art. 1].
 
 
 {{< include _gen/ct-fund-and-law-reformes.md >}}
 
 <!-- TODO (documentaliste) texte en vigueur du Fonds et de l'UCT (loi, règlement, instructions) et date ; antécédent et contexte de la loi de 1986 -->
 
+<!-- TODO (documentaliste) lettre de l'art. 8 visée par les instructions 3/2022 (ب ou ز, lecture sur image incertaine) ; numéro et date du JO de l'instruction 3/2022 -->
+
 ## The programmes and the households covered {#sec-ct-programmes}
 
-Three programmes, all paid through the Fund, appear in @tbl-ct-programmes. Takaful-2 and Takaful-3 are temporary emergency transfers; the Unified Cash Transfer is the name taken in 2022 by Takaful-1, the complementary support programme that the Fund created in its expansion of 2019 to 2021. A World Bank aide-mémoire of 2025 says that the Government “rebranded Takaful as the UCT in 2024”, while the same page counts beneficiaries of the Unified Cash Transfer in 2022 [@wb-aide-memoire-p173974-2025, p. 3]; the amended instructions No. 3 of April 2022 already bear the name in their title [@naf-instructions-uct-2022].
+Four programmes, all paid through the Fund under art. 8 of the law of 1986, appear in @tbl-ct-programmes. Takaful-1, the complementary support programme, is a regular transfer created in 2019; Takaful-2 and Takaful-3 are temporary emergency transfers of 2020 and 2021; the Unified Cash Transfer is the name taken in 2022 by Takaful-1, which the Fund then paid monthly. A World Bank aide-mémoire of 2025 says that the Government “rebranded Takaful as the UCT in 2024”, while the same page counts beneficiaries of the Unified Cash Transfer in 2022 [@wb-aide-memoire-p173974-2025, p. 3]; the amended instructions No. 3 of April 2022 already bear the name in their title [@naf-instructions-uct-2022], and so does the operations manual of the programme of the same year [@naf-uct-operations-manual-2022, p. 10].
 
-| Programme | Period | Households covered |
-|---|---|---|
-| Takaful-2 (emergency transfers) | 2020 | 241,332 |
-| Takaful-3 (emergency transfers) | 2021 | 155,376 |
-| Unified Cash Transfer (formerly Takaful-1) | End of 2022 | 120,266 |
-| Unified Cash Transfer (formerly Takaful-1) | May 2025 | 194,137, of which 51,437 from the former programme of the Fund and more than 20,000 new households |
+| Programme | Nature and frequency | Period | Households | Legal basis |
+|---|---|---|---|---|
+| Takaful-1, complementary support programme | Regular transfer; computed for a year, paid quarterly in four instalments of three months | Designed September 2018 – March 2019; launched May 2019; until 2021 | 55,217 paid in 2020 | Art. 8 of the law of 1986; instructions not identified |
+| Takaful-2, support programme for daily-wage workers | Emergency transfer; monthly, for three months | [1 April – 30 June 2020]{.insecable} | 241,332 | Art. 8 of the law of 1986; instructions not identified |
+| Takaful-3 | Emergency transfer; every two months, over twelve months | 2021; closed in [December 2021]{.insecable} | 155,376 | Art. 8 of the law of 1986; instructions not identified |
+| Unified Cash Transfer (formerly Takaful-1) | Regular transfer; monthly | From [1 April 2022]{.insecable} (instructions); registration open all year from [15 May 2022]{.insecable} | 120,266 at the end of 2022; 194,137 in May 2025, of which 51,437 from the former programme of the Fund and more than 20,000 new households | Amended instructions No. 3 of 2022 |
 
-: Programmes of cash transfers and households covered {#tbl-ct-programmes}
+: Programmes of cash transfers of the National Aid Fund: nature, period, households covered and legal basis, 2019-2025 {#tbl-ct-programmes}
 
-Source: [@wb-aide-memoire-p173974-2025, pp. 1-3; @naf-annual-report-2022, p. 22, for the end of 2022]. The temporary transfers close in December 2021.
+Sources: reports of the Fund for Takaful-1 [@naf-annual-report-2020, pp. 15 and 22] and the Unified Cash Transfer at the end of 2022 [@naf-annual-report-2022, p. 22]; World Bank for Takaful-2, Takaful-3 and May 2025 [@wb-aide-memoire-p173974-2025, pp. 1-3] and for the frequency of Takaful-3 [@wb-rsa-af-p173974-2021, table 2, p. 14 of the PDF file]; instructions and operations manual for the Unified Cash Transfer [@naf-instructions-uct-2022, art. 1; @naf-uct-operations-manual-2022, pp. 6 and 10]. Other counts of the emergency transfers rest on other bases and are not reconciled here: for Takaful-2, 246,000 households of informal workers in a World Bank assessment of 2021 [@wb-rsa-af-p173974-2021, table 2, p. 14 of the PDF file] and 236,001 households, our sum of the twelve governorates of the report of the Fund for 2020 [@naf-annual-report-2020, p. 33]; for Takaful-3, 154,690 households paid according to the report of the Fund for 2021 [@naf-annual-report-2021, pp. 22-23].
 
 The Fund added 25,000 households to the complementary support programme in 2019 and 30,000 in each of 2020 and 2021. In 2022 it raised the programme to 120,000 households, with an annual budget of 140 million JD, paid it monthly instead of quarterly and renamed it Unified Cash Transfer. At the end of 2022 the programme paid 11,629,145 JD a month to 120,266 households of 711,915 persons. The monthly financial aid of the Fund, the older programme for households whose head cannot work, paid 45 to 200 JD a month, 7,867,394 JD in all, to 99,049 households of 317,907 persons; elderly persons and their households were 27 % of these households, households of persons with a permanent total disability 16 % [@naf-annual-report-2022, pp. 17 and 22].
 
-Of the beneficiaries of the Unified Cash Transfer in 2022, 74 % had received Takaful-2 or Takaful-3. Over its whole duration the project covered 455,913 households against a target of 400,000, of which 19.3 % were headed by a woman, and 109,327 workers received wage subsidies under the project.
+The regular programme drew on the emergency ones: of the beneficiaries of the Unified Cash Transfer in 2022, 74 % had received Takaful-2 or Takaful-3, whose beneficiaries had been considered for Takaful-1 in 2022 [@wb-aide-memoire-p173974-2025, p. 2]. The sections that follow take the programmes in their order: Takaful-1 (@sec-ct-takaful-1), the emergency transfers (@sec-ct-emergency), the series of households and amounts (@sec-ct-series) and the rules of eligibility of the Unified Cash Transfer (@sec-ct-uct-targeting).
 
-The annual reports of the Fund describe the two emergency programmes. Takaful-2, the support programme for daily-wage workers, ran from 1 April to 30 June 2020 for households of informal workers who had lost their income in the Covid-19 crisis and had no social security cover: construction and maintenance workers, drivers, workers in shops, tourism, agriculture and small trades. It paid 50 JD a month to a single person, 70 JD to a household of two and 136 JD to a household of three or more, with about 250,000 households in view and 83 million JD for the three months, from the Himmat Watan fund and the Treasury [@naf-annual-report-2020, p. 32]. Its table by governorate gives, for one payment, 236,001 households of 1,012,357 persons and 28,267,016 JD (our sum of the twelve governorates; the report prints no total) [@naf-annual-report-2020, p. 33], against 241,332 households for the World Bank [@wb-aide-memoire-p173974-2025]. Takaful-3, in 2021, went to Jordanian households whose head had lost work or income as a daily-wage or informal worker; 382,682 households applied, 187,609 were visited and 154,690 households of 679,727 persons were paid, 28,591,604 JD for each payment [@naf-annual-report-2021, pp. 22-23]. The report says both that the amount was paid in six payments of two months each [@naf-annual-report-2021, p. 22] and that 28,591,604 JD is a quarterly amount [@naf-annual-report-2021, p. 23].
+<!-- TODO (documentaliste) rapports annuels du Fonds 2017-2021 dans l'Internet Archive, non capturés -->
+
+<!-- TODO (documentaliste) cohortes : « 30 000 en 2020 et en 2021 » (rapport 2022) contre la cible de 85 000 en 2021 (85 000 − 55 000 = 30 000) et MOPIC « 25 000 sur 85 000 » : part financée par la Banque ? à relire -->
+
+### Takaful-1, the complementary support programme, 2019-2021 {#sec-ct-takaful-1}
+
+Takaful-1 is the programme by which the Fund extended its cash aid to poor Jordanian households that its existing programmes left out. Until 2019 the Fund paid a regular transfer only through its monthly financial aid, reserved for households whose head cannot work (@sec-ct-series). The report of the Fund for 2018 records the creation of a directorate of complementary support (مديرية الدعم التكميلي), charged with overseeing the payment of complementary financial support to poor Jordanian families excluded from the existing programmes of social aid, within a “project to widen the targeting base of the Fund”; the same report announces an amendment of the instructions of financial aid for the protection of needy families, a manual of procedures for 2019 and the part of the Fund in the national social protection strategy 2019-2025 [@naf-annual-report-2018, p. 11 of the PDF file]. The report for 2020 dates the decision to the end of 2018, “when the Fund took the decision to widen the scope of targeting and increase coverage by launching the complementary support programme” [@naf-annual-report-2020, p. 40]. These are the words of the reports of the Fund, not of a text of law. The instructions of the programme are not identified. Takaful-1 therefore has, in the state of the texts identified, no published scale and no legal basis of its own beyond art. 8 of the law of 1986 (@sec-ct-fund-and-law).
+
+<!-- RECHERCHE JO-NAF-001 : instructions originales du programme de soutien complémentaire Takaful-1 (2019), leurs modifications 2020-2021, barème avant 2022, et base juridique de Takaful-2 et Takaful-3, fiche naf-instructions-takaful1-2019 (voir docs/notes/introuvables.md) -->
+
+The programme took shape within a national strategy. According to a World Bank assessment of 2021, the government launched the programme “Takaful; Solidarity” in May 2019, under the pillar “Dignity – social assistance” of the national social protection strategy 2019-2025, to extend the aid of the Fund to about 185,000 poor households by 2022, an announcement rather than a result [@wb-rsa-af-p173974-2021, p. 9 of the PDF file]. During the design phase, from September 2018 to March 2019, the Fund worked with a technical group of partners (the World Bank, UNICEF, UNHCR, the World Food Programme and the European Union), tested its registration form with 300 beneficiaries and piloted the payment in Jerash for 1,000 households; the World Bank evaluated the process of the first phase in October 2019 [@mop-ect-rsa-2021, pp. 37 and 45]. Households were selected by the “Takaful formula”, a [targeting](#g-targeting) formula of 57 economic and social indicators, reviewed by the World Bank and adopted by the government, with filters on the value or number of the assets of the household [@mop-ect-rsa-2021, p. 32].
+
+The programme grew by cohorts. The Fund paid 25,000 households in a first phase in 2019 and added 30,000 in a second phase in 2020, 55,000 in all [@naf-annual-report-2020, p. 22]; the assessment of the Ministry of Planning gives a target of at least 55,000 households in 2020 and of 25,000 out of 85,000 in 2021 [@mop-ect-rsa-2021, p. 9]. The lockdown of 2020 delayed the start of the second phase [@naf-annual-report-2020, p. 21]. The support due to a household was computed for a year and paid in four consecutive instalments of three months: in 2020 the Fund paid 55,217 households 12,060,558 JD a quarter [@naf-annual-report-2020, p. 22]. The programme sheet of the same report gives 55,000 households of 350,000 persons, 60 million JD a year and a quarterly payment, against 105,000 households of 400,000 persons, 101 million JD and a monthly payment for the monthly financial aid [@naf-annual-report-2020, p. 15]. From 2020 the Fund paid Takaful-1 through [electronic wallets](#g-electronic-wallet) only, dropping the option of bank accounts [@naf-annual-report-2020, p. 21].
+
+The amounts set aside for the programme are given by three sources that do not measure the same thing. The report for 2018 announced Takaful-1 for 25,000 households and 30 million JD in 2019, 55,000 households and 65 million JD in 2020, and 85,000 households and 100 million JD in 2021 [@naf-annual-report-2018, p. 10 of the PDF file]. The operations manual of the Unified Cash Transfer gives the credits allocated to the programme: 30 million JD in 2019, 70 million in 2020, 100 million in 2021 and 140 million in 2022; the budget of the households moved from the aid programme of the Fund to the Unified Cash Transfer moves with them [@naf-uct-operations-manual-2022, p. 4]. In their summary pages the reports of the Fund give a yearly cost of 60 million JD in 2020 and 100 million JD in 2021 for Takaful-1, against 101 million JD in each year for the monthly financial aid [@naf-annual-report-2020, p. 15; @naf-annual-report-2021, p. 12]. For 2020 the three figures differ: 65 million JD announced, 70 million JD allocated and 60 million JD of yearly cost, three notions that are not reconciled here. These credits are aggregates, read in current dinars; they are not added to the budget of the Fund of @sec-ct-cost.
+
+<!-- TODO (donnees) crédits de Takaful-1 2019-2022 (30, 70, 100, 140 M JD) en part de la dépense de l'État et du PIB : dénominateurs 2019-2022 à relever ; panneau de fig-ct-takaful -->
+
+No official scale of Takaful-1 before 2022 is identified; the amounts that a household received under the programme are therefore not given here.
+
+<!-- TODO (documentaliste) barème officiel de Takaful-1 avant 2022 : ne pas imprimer 136 JD (plafond « 192 USD » de la Banque mondiale, conversion nôtre) ni 40-136 JD (HRW, source secondaire) sans le texte des instructions ; communiqué primaire du lancement de mai 2019 (seulement Banque mondiale et HRW) -->
+
+The budget of the Fund financed the programme at first. The World Bank then financed Takaful-1 for 55,000 households in 2020 and for all 85,000 households in 2021 and 2022, under sub-component 1.2 of its project, with disbursements tied to [performance-based conditions](#g-performance-based-condition); the World Bank reports a decision of the government “to secure financing and continue Takaful-1 in 2021 and 2022” despite a difficult budget situation [@wb-rsa-af-p173974-2021, pp. 6, 11 and 14 of the PDF file; @mop-ect-rsa-2021, p. 9]. The project is described in @sec-ct-world-bank.
+
+In 2022 the programme became the Unified Cash Transfer, paid monthly (@sec-ct-uct-targeting). The operations manual, answering the question whether Takaful has ended, describes the Unified Cash Transfer as an umbrella that includes the former beneficiaries of Takaful [@naf-uct-operations-manual-2022, p. 60].
+
+### The emergency transfers of 2020 and 2021 {#sec-ct-emergency}
+
+The Covid-19 crisis led the Fund to pay, for the first time, temporary [emergency cash transfers](#g-emergency-cash-transfer) to households outside its regular programmes. The annual reports of the Fund describe the two programmes. Takaful-2, the support programme for [daily-wage workers](#g-daily-wage-workers), ran from 1 April to 30 June 2020 for households of informal workers who had lost their income in the Covid-19 crisis and had no social security cover: construction and maintenance workers, drivers, workers in shops, tourism, agriculture and small trades. It paid 50 JD a month to a single person, 70 JD to a household of two and 136 JD to a household of three or more, with about 250,000 households in view and 83 million JD for the three months, from the Himmat Watan fund and the Treasury [@naf-annual-report-2020, p. 32]. Its table by governorate gives, for one payment, 236,001 households of 1,012,357 persons and 28,267,016 JD (our sum of the twelve governorates; the report prints no total) [@naf-annual-report-2020, p. 33], against 241,332 households in a World Bank aide-mémoire of 2025 [@wb-aide-memoire-p173974-2025, p. 2] and 246,000 households, paid monthly 70 to 192 USD, in a World Bank assessment of 2021 [@wb-rsa-af-p173974-2021, table 2, p. 14 of the PDF file]. The three counts rest on different bases and are not reconciled here.
+
+Takaful-3 followed in 2021. The government announced it in December 2020 for 100,000 households of informal workers over twelve months, alongside the wage subsidy [Istidama](#g-istidama) for 100,000 workers of the formal sector, and extended it in March 2021 to about 60,000 more households; the target was revised to 160,000 households during implementation [@wb-rsa-af-p173974-2021, pp. 11-12 of the PDF file]. It went to Jordanian households whose head had lost work or income as a daily-wage or informal worker; 382,682 households applied, 187,609 were visited and 154,690 households of 679,727 persons were paid, 28,591,604 JD for each payment [@naf-annual-report-2021, pp. 22-23], against 155,376 households for the World Bank [@wb-aide-memoire-p173974-2025, p. 2]. The report says both that the amount was paid in six payments of two months each [@naf-annual-report-2021, p. 22] and that 28,591,604 JD is a quarterly amount [@naf-annual-report-2021, p. 23]; the World Bank describes a payment every two months over twelve months, 55 to 192 USD [@wb-rsa-af-p173974-2021, table 2, p. 14 of the PDF file], which agrees with the first of these statements.
+
+<!-- TODO (documentaliste) barème en JD de Takaful-3 (rapport NAF 2021 p. 22-23) ; base juridique des transferts d'urgence (instructions, décision) : voir RECHERCHE JO-NAF-001 -->
+
+At their peak the two programmes reached about 396,700 households by the World Bank's count [@wb-restructuring-p173974-2025, pp. 1-3], the sum of 241,332 and 155,376; whether some households received both is not known. The temporary transfers ended in December 2021, “when NAF transitioned from emergency programs to an expanded regular transfer” [@wb-aide-memoire-p173974-2025, p. 2]; a large share of their beneficiaries joined the Unified Cash Transfer in 2022 (@sec-ct-programmes).
+
+The scale of Takaful-2 is also the scale of a six-month complement that the assessment of the Ministry of Planning describes for 2021 (@tbl-ct-amounts). The amounts are aligned on the ceiling of Takaful, and the transfer is paid to households whose income is below 100 JD a month per person [@mop-ect-rsa-2021, pp. 7, 9 and 26].
+
+| Household size<br>(persons) | Monthly amount<br>(JD) |
+|---|---|
+| 3 or more | 136 |
+| 2 | 70 |
+| 1 | 50 |
+
+: Monthly amount of the emergency cash transfer, 2021, for six months {#tbl-ct-amounts}
+
+Source: [@mop-ect-rsa-2021, pp. 7, 9 and 26]. Two readings of this scale are possible. The assessment of the Ministry of Planning gives 50, 70 and 136 JD for six months as the temporary complement of component 1.3 of the World Bank project, a component cancelled at the first additional financing of 2021 [@mop-ect-rsa-2021, p. 9; @wb-rsa-af-p173974-2021, pp. 6 and 12 of the PDF file]; the same amounts are the monthly scale of Takaful-2, paid for three months from April to June 2020 [@naf-annual-report-2020, p. 32].
+
+<!-- TODO (documentaliste) titre de tbl-ct-amounts à régler (question 1 de la fiche du plan du 2026-12-22 : retitrer « Takaful-2, 2020 » sur NAF 2020 p. 32, ou garder « 2021 ») ; relire MOPIC p. 26 et NAF 2021 p. 22-23 -->
+
+The crisis benefits paid outside the Fund, the wage subsidies of Istidama and the other benefits of the Social Security Corporation in 2020 and 2021, are described in the volume on social security ([crisis benefits of 2020-2021](../social-security/_social_security.html#sec-ss-crisis-2020)).
 
 ### Households and amounts since 2015 {#sec-ct-series}
 
-The annual reports of the Fund give, each year, the households, persons and monthly cost of its monthly financial aid (@tbl-ct-series-monthly). Up to 2018 the reports split it into recurring aid, for households whose situation lasts (elderly persons, persons with a permanent total disability, orphans, divorced women, women without a provider), and temporary aid, for households in an exceptional situation (prisoners' families, humanitarian cases, temporary disability); both pay 50 to 200 JD a month. From 2020 the reports give one total for the monthly financial aid. The report for 2019 is not available.
+The annual reports of the Fund give, each year, the households, persons and monthly cost of its monthly financial aid (@tbl-ct-series-monthly). Up to 2018 the reports split it into recurring aid, for households whose situation lasts (elderly persons, persons with a permanent total disability, orphans, divorced women, women without a provider), and temporary aid, for households in an exceptional situation (prisoners' families, humanitarian cases, temporary disability); both pay 50 to 200 JD a month. From 2020 the reports give one total for the monthly financial aid. The report for 2019 is not available. The jump of temporary aid in 2018, to 26,163 households, follows a rule of law: the report for 2018 ascribes the fall of recurring aid and the rise of temporary aid to an amendment of the instructions in 2017, which moved divorced women and their children from recurring to temporary aid [@naf-annual-report-2018].
+
+<!-- TODO (documentaliste) date et numéro des instructions modifiées de 2017 (aide récurrente / temporaire) et de 2018 (aide d'urgence) ; page exacte du rapport 2018 (analyse 2016-2018, tableaux 10 et 11, PDF ~p. 25-27) -->
+
+<!-- TODO (figures) marquer 2017 (modification des instructions, connue par le rapport 2018 seul) sur fig-ct-monthly-aid, et 2017 et 2018 sur fig-ct-targeted (r. 27c) : modules figures/monthly_aid.py et naf_aids.py -->
 
 **The monthly financial aid grows until 2020, then falls back.** In current dinars it rises from 7.0 million JD a month in December 2015 to 8.7 million in December 2020, then falls to 7.9 million in December 2022, while the households paid rise from 88,879 to 108,443 in 2021 and fall to 99,049 in 2022. The total is an aggregate: it is read in current dinars, its weight in expenditure being given by the budget lines of @fig-ct-yield. What a household receives is read on the average aid per household paid, the total divided by the households of the same reports. In current dinars it moves between 78 and 86 JD a month; in dinars of 2025, the average of December 2022, 84.1 JD a month, is 14 % below that of December 2017, 97.8 JD, and 8 % below that of December 2020, 91.1 JD (@fig-ct-monthly-aid). These constant amounts use the GDP deflator, the index of the whole guide. Measured with the consumer price index, which follows the prices paid by households, the average of December 2022 is 17 % below that of December 2017 and 8 % below that of December 2020 (calculated from the framework volume): the loss of purchasing power is of the same order.
 
@@ -80,7 +142,7 @@ from figures import monthly_aid
 monthly_aid.onglets()
 ```
 
-Reading note: the amount is the monthly financial aid paid in December of each year, as given by the annual reports of the Fund (@tbl-ct-series-monthly); up to 2018 it is the sum of the recurring and the temporary aid, from 2020 the one total of the reports. It excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and the winter aid. The report for 2019 is not available, hence the gap. Left: the total, in current dinars. Right: the average per household paid, the total divided by the households paid in December (both from the same reports), in current dinars and in dinars of 2025. Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025, for 2025]; 2024 and 2025 provisional; see the framework volume). The GDP deflator is not the consumer price index: it measures the prices of all domestic production, not those of household consumption. Calculated values, not observed. The dotted vertical lines mark the creation of Takaful-1 (2019) and its change into the monthly Unified Cash Transfer (2022). The vertical axes start at zero.
+Reading note: the amount is the monthly financial aid paid in December of each year, as given by the annual reports of the Fund (@tbl-ct-series-monthly); up to 2018 it is the sum of the recurring and the temporary aid, from 2020 the one total of the reports. It excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and the [winter aid](#g-winter-aid). The report for 2019 is not available, hence the gap. Left: the total, in current dinars. Right: the average per household paid, the total divided by the households paid in December (both from the same reports), in current dinars and in dinars of 2025. Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics [@dos-national-accounts-databank-2024; @dos-statistical-yearbook-2025, for 2025]; 2024 and 2025 provisional; see the framework volume). The GDP deflator is not the consumer price index: it measures the prices of all domestic production, not those of household consumption. Calculated values, not observed. The dotted vertical lines mark the creation of Takaful-1 (2019) and its change into the monthly Unified Cash Transfer (2022). The vertical axes start at zero.
 
 | Year | Recurring aid:<br>households | Recurring aid:<br>persons | Recurring aid:<br>paid a month (JD) | Temporary aid:<br>households | Temporary aid:<br>paid a month (JD) |
 |---|---:|---:|---:|---:|---:|
@@ -96,7 +158,7 @@ Reading note: the amount is the monthly financial aid paid in December of each y
 
 Source: [@naf-annual-report-2015, pp. 15 and 21; @naf-annual-report-2016, pp. 9 and 15; @naf-annual-report-2017, pp. 17 and 19; @naf-annual-report-2018, pp. 13 and 16 of the PDF file; @naf-annual-report-2020, p. 15; @naf-annual-report-2021, p. 14; @naf-annual-report-2022, pp. 17 and 22]. From 2020 the reports give the monthly financial aid as one programme. For 2015 and 2016 the temporary aid is the total of recurring and temporary aid given by the report (88,879 households and 7,026,927 JD a month in 2015, 89,651 households and 6,999,181 JD in 2016) less the recurring aid; it equals the figures of the temporary aid tables. In 2017 the table of temporary aid by governorate gives 13,045,702 JD under the heading of a monthly amount, a yearly amount on the evidence of the text (1,107,237 JD a month).
 
-The complementary support programme, Takaful-1, appears in the tables of the reports from 2020 (@fig-ct-takaful). The report for 2018 announced it for 25,000 households and 30 million JD in 2019, 55,000 households and 65 million JD in 2020, and 85,000 households and 100 million JD in 2021 [@naf-annual-report-2018, p. 10 of the PDF file]. Takaful-1 was computed for a year and paid in four quarterly instalments until 2021, then monthly from 2022 as the Unified Cash Transfer. In their summary pages the reports give a yearly cost of 101 million JD for the monthly financial aid in 2020 and 2021, and of 60 million JD in 2020 and 100 million JD in 2021 for Takaful-1 [@naf-annual-report-2020, p. 15; @naf-annual-report-2021, p. 12]. The winter aid is paid each December to the households of the Fund; in 2022 it also goes to the households of the Unified Cash Transfer.
+The complementary support programme, Takaful-1, appears in the tables of the reports from 2020 (@fig-ct-takaful). It was computed for a year and paid in four quarterly instalments until 2021, then monthly from 2022 as the Unified Cash Transfer; its cohorts, its credits and its yearly cost are given with the programme (@sec-ct-takaful-1). The winter aid is paid each December to the households of the Fund; in 2022 it also goes to the households of the Unified Cash Transfer (@sec-ct-winter-aid).
 
 ```{python}
 #| label: fig-ct-takaful
@@ -120,54 +182,15 @@ The amended instructions No. 3 of 2022 of the Unified Cash Transfer programme fo
 
 Source: [@naf-instructions-uct-2022, art. 14 and 15, p. 3] (copy of the Internet Archive, 14 April 2025).
 
-The income of the household is estimated by a model of consumption built on the household expenditure and income survey of the Department of Statistics, which weighs the characteristics of the head of household, the household, its assets, its dwelling and its place of residence. The Fund retains the higher of declared and estimated income and ranks households by income per person, the poorest first [@naf-instructions-uct-2022, art. 16 and 18].
+The income of the household is estimated by a model of consumption built on the household expenditure and income survey of the Department of Statistics, which weighs the characteristics of the head of household, the household, its assets, its dwelling and its place of residence. The Fund retains the higher of declared and [estimated income](#g-estimated-income) and ranks households by income per person, the poorest first [@naf-instructions-uct-2022, art. 16 and 18].
+
+The aid is granted to needy households and paid monthly; it is not due for the months before the application [@naf-uct-operations-manual-2022, p. 6]. It is paid into a bank account or an electronic wallet [@naf-uct-operations-manual-2022, pp. 5-6]. The management of the programme runs in cycles of three months: filters each month, registration in the first month, the targeting formula and home visits in the second, payment in the third [@naf-uct-operations-manual-2022, p. 7].
 
 <!-- TODO (documentaliste) instructions UCT postérieures à 2022 (seuil du ménage standard de 4,8 personnes) non trouvées ; écart terrains 74 880 JD (instructions, art. 14) / plafond commun 69 120 JD (manuel, p. 5) -->
 
-### Targeted aid and additional services {#sec-ct-other-aid}
-
-Besides its two monthly programmes, the Fund pays targeted aid. Emergency aid goes to households hit by an exceptional event: in 2022 it reached 5,444 households for 1,100,400 JD, 79 % of them headed by a woman; the death of a member of the household (44 % of cases), the imprisonment of the head (26 %) and the death of the head (22 %) were the main events. Immediate aid, granted by the managers of the branches for urgent needs such as arrears of bills, treatment or school needs, reached 6,066 households for 110,800 JD. Physical rehabilitation aid pays for medical devices, at most 600 JD a person a year; it reached 733 persons for 311,263 JD. A quarterly additional aid, paid every three months on top of the monthly financial aid to large households and households with several sick or disabled members, reached 24,794 households for 2,269,950 JD [@naf-annual-report-2022, pp. 26-30].
-
-The annual reports give the same four aids for earlier years (@fig-ct-targeted). The amounts are paid over the year. The quarterly additional aid, whose instructions date from 2016, first appears with figures in 2017.
-
-```{python}
-#| label: fig-ct-targeted
-#| output: asis
-naf_aids.targeted()
-```
-
-Sources of @fig-ct-targeted (pages of the PDF file): [@naf-annual-report-2015, pp. 26, 27 and 29; @naf-annual-report-2016, pp. 26, 27 and 29; @naf-annual-report-2017, pp. 23, 24, 26 and 29; @naf-annual-report-2018, pp. 20-24 and 27; @naf-annual-report-2020, pp. 26-29; @naf-annual-report-2021, pp. 18-19; @naf-annual-report-2022, pp. 26-30]. The report for 2019 is not available. The report for 2018 gives other figures for 2017 (emergency aid 4,343 households, immediate aid 5,180, physical rehabilitation 723 persons). In 2021 the governorates of the emergency aid table do not add up to the printed total (4,978 households and 1,048,075 JD against 5,056 and 1,047,875). In 2018 the ceiling of the quarterly additional aid rose to 110 JD a quarter.
-
-Each December the Fund pays a winter aid to all households of the monthly financial aid and of the Unified Cash Transfer, and in 2022 the government added a fuel support paid to the same households for six months, from July 2022 to January 2023; both depend on the size of the household (@tbl-ct-winter). The cash compensations that replaced the subsidies on fuel in 2012 and on bread in 2018 are described in the volume on price subsidies ([cash compensation for the removal of subsidies](../subsidies/_subsidies.html#sec-sub-cash-compensation)).
-
-| Household | Households | Winter aid<br>(JD a household) | Winter aid paid<br>(JD) | Fuel support<br>(JD a household) | Fuel support paid<br>(JD) |
-|---|---:|---:|---:|---:|---:|
-| One or two persons | 50,608 | 12 | 567,435 | 8 | 2,260,614 |
-| Three or four persons | 41,732 | 15 | 584,893 | 11 | 2,563,180 |
-| Five persons or more | 127,133 | 18 | 2,138,193 | 14 | 9,938,104 |
-| Total | 219,473 | | 3,290,521 | | 14,761,898 |
-
-: Winter aid and fuel support of the National Aid Fund, 2022 {#tbl-ct-winter}
-
-Source: [@naf-annual-report-2022, p. 31]. The first row also covers humanitarian, exceptional and disability cases of one person; the second, humanitarian cases and disability cases of two persons; the third, disability cases of three persons.
-
-The Fund also links its beneficiaries to services under the name Takaful+ [@naf-annual-report-2022, pp. 34-38]. In 2022, 16,607 beneficiaries were insured under civil health insurance, by art. 42 of the civil health insurance regulation No. 83 of 2004; solar energy systems were installed for 5,539 households, with the Ministry of Energy and Mineral Resources; 26,917 children of beneficiary households, aged 10 to 18, joined the Makani centres run with UNICEF; and the Fund handed out 200 food parcels and 600 purchase vouchers worth 25 to 30 JD. Its training and employment programmes, for members aged 18 to 40 of beneficiary households, placed 444 persons in jobs with partners and 1,122 through the national employment platform Sajjel, and funded 502 home-based projects [@naf-annual-report-2022, p. 33].
-
-<!-- TODO (documentaliste) rapports annuels du Fonds 2017-2021 dans l'Internet Archive, non capturés ; carburants 2022 : le produit nombre × montant × 6 dépasse le total d'environ 7 % (effectifs variables au cours de la période ?) -->
-
 ## Amounts {#sec-ct-amounts}
 
-In 2021 the emergency transfer pays a monthly amount that depends on the size of the household, for six months. The amounts are aligned on the ceiling of Takaful, and the transfer is paid to households whose income is below 100 JD a month per person, as @tbl-ct-amounts shows.
-
-| Household size<br>(persons) | Monthly amount<br>(JD) |
-|---|---|
-| 3 or more | 136 |
-| 2 | 70 |
-| 1 | 50 |
-
-: Monthly amount of the emergency cash transfer, 2021, for six months {#tbl-ct-amounts}
-
-Source: [@mop-ect-rsa-2021, pp. 7, 9 and 26].
+The amounts of the emergency transfers of 2020 and 2021 are given with those programmes (@sec-ct-emergency). This section gives the scales in force under the instructions of 2022, 2023 and 2026.
 
 The scale of the current monthly aid is fixed by the instructions of the board of directors under art. 8 of the law [@jo-naf-law-36-1986].
 
@@ -205,6 +228,69 @@ Source: [@naf-instructions-special-cases-2026, art. 17, p. 1366] (Official Gazet
 
 <!-- TODO (documentaliste) seuil d'éligibilité du ménage standard (4,8 personnes) absent des instructions UCT de 2022 : instructions postérieures non trouvées ; date du JO 6043 non relevée ; instructions DNU 2023 scannées, non lues -->
 
+## Targeted aid and additional services {#sec-ct-other-aid}
+
+Besides its two monthly programmes, the Fund pays or provides aid that adjusts them for an event, a need or a group: one-off cash aid for an emergency, an immediate need or a medical device, and a quarterly supplement for large households (@sec-ct-targeted-aid); a winter aid each December and, in 2022, a fuel support (@sec-ct-winter-aid); and services in kind, among them health insurance (@sec-ct-services). Each of these aids rests on instructions of the board under art. 8 of the law of 1986 (@sec-ct-fund-and-law), none of which is identified here. Two neighbouring programmes, the bread support programme and school feeding, are paid or run outside the monthly programmes of the Fund (@sec-ct-bread-school).
+
+### Emergency, immediate and rehabilitation aid {#sec-ct-targeted-aid}
+
+The Fund pays four kinds of targeted aid on top of, or outside, its monthly programmes. [Emergency aid](#g-emergency-aid) goes to households hit by an exceptional event: in 2022 it reached 5,444 households for 1,100,400 JD, 79 % of them headed by a woman; the death of a member of the household (44 % of cases), the imprisonment of the head (26 %) and the death of the head (22 %) were the main events. [Immediate aid](#g-immediate-aid), granted by the managers of the branches for urgent needs such as arrears of bills, treatment or school needs, reached 6,066 households for 110,800 JD. [Physical rehabilitation aid](#g-physical-rehabilitation-aid) pays for medical devices, at most 600 JD a person a year; it reached 733 persons for 311,263 JD. A [quarterly additional aid](#g-quarterly-additional-aid), paid every three months on top of the monthly financial aid to large households and households with several sick or disabled members, reached 24,794 households for 2,269,950 JD [@naf-annual-report-2022, pp. 26-30].
+
+Physical rehabilitation aid is granted once every five years to the same beneficiary, on the report of an approved medical centre, within the ceiling of 600 JD [@naf-annual-report-2018]. The 733 persons of 2022 are therefore not a yearly flow of new cases; the same rule explains the fall of 2018, to 638 cases and 198,675 JD.
+
+The annual reports give the same four aids for earlier years (@fig-ct-targeted). The amounts are paid over the year. The quarterly additional aid, whose instructions date from 2016, first appears with figures in 2017. Two changes of rule mark the series, both known from the report for 2018 only. Immediate aid falls in 2017, which the report ascribes to tighter control, and rises again in 2018 with the population; emergency aid rises sharply in 2018 after an amendment of its instructions that created new categories of beneficiaries [@naf-annual-report-2018].
+
+```{python}
+#| label: fig-ct-targeted
+#| output: asis
+naf_aids.targeted()
+```
+
+Sources of @fig-ct-targeted (pages of the PDF file): [@naf-annual-report-2015, pp. 26, 27 and 29; @naf-annual-report-2016, pp. 26, 27 and 29; @naf-annual-report-2017, pp. 23, 24, 26 and 29; @naf-annual-report-2018, pp. 20-24 and 27; @naf-annual-report-2020, pp. 26-29; @naf-annual-report-2021, pp. 18-19; @naf-annual-report-2022, pp. 26-30]. The report for 2019 is not available. The report for 2018 gives other figures for 2017 (emergency aid 4,343 households, immediate aid 5,180, physical rehabilitation 723 persons). In 2021 the governorates of the emergency aid table do not add up to the printed total (4,978 households and 1,048,075 JD against 5,056 and 1,047,875). In 2018 the ceiling of the quarterly additional aid rose to 110 JD a quarter.
+
+<!-- TODO (documentaliste) instructions de l'aide d'urgence (modifiées en 2018) et de l'aide de réhabilitation physique : numéro, date ; page exacte du rapport 2018 (analyse 2016-2018, tableaux 10 et 11) -->
+
+### Winter aid and fuel support {#sec-ct-winter-aid}
+
+Each December the Fund pays a winter aid to all households of the monthly financial aid and of the Unified Cash Transfer, and in 2022 the government added a fuel support paid to the same households for six months, from July 2022 to January 2023; both depend on the size of the household (@tbl-ct-winter). The cash compensations that replaced the subsidies on fuel in 2012 and on bread in 2018 are described in the volume on price subsidies ([cash compensation for the removal of subsidies](../subsidies/_subsidies.html#sec-sub-cash-compensation)).
+
+| Household | Households | Winter aid<br>(JD a household) | Winter aid paid<br>(JD) | Fuel support<br>(JD a household) | Fuel support paid<br>(JD) |
+|---|---:|---:|---:|---:|---:|
+| One or two persons | 50,608 | 12 | 567,435 | 8 | 2,260,614 |
+| Three or four persons | 41,732 | 15 | 584,893 | 11 | 2,563,180 |
+| Five persons or more | 127,133 | 18 | 2,138,193 | 14 | 9,938,104 |
+| Total | 219,473 | | 3,290,521 | | 14,761,898 |
+
+: Winter aid and fuel support of the National Aid Fund, 2022 {#tbl-ct-winter}
+
+Source: [@naf-annual-report-2022, p. 31]. The first row also covers humanitarian, exceptional and disability cases of one person; the second, humanitarian cases and disability cases of two persons; the third, disability cases of three persons.
+
+The winter aid is a cash payment; the instructions that govern it are not identified, and the report for 2016 records only that the Fund paid it to all households of its monthly aid at the end of 2016 [@naf-annual-report-2016, p. 6]. No aid of the Fund for heating in kind or for electricity is identified either. The solar energy systems installed for households of the Fund are a service, not a cash aid (@sec-ct-services).
+
+<!-- RECHERCHE JO-NAF-002 : instructions de l'aide d'hiver du Fonds ; aide au chauffage en nature ; aide d'électricité du Fonds (voir docs/notes/introuvables.md) -->
+
+<!-- TODO (donnees) carburants 2022 : le produit nombre × montant × 6 dépasse le total d'environ 7 % (effectifs variables au cours de la période ?) -->
+
+### Services in kind and health insurance {#sec-ct-services}
+
+The Fund also links its beneficiaries to services under the name [Takaful+](#g-takaful-plus) [@naf-annual-report-2022, pp. 34-38]. In 2022, 16,607 beneficiaries were insured under civil health insurance, by art. 42 of the civil health insurance regulation No. 83 of 2004; solar energy systems were installed for 5,539 households, with the Ministry of Energy and Mineral Resources; 26,917 children of beneficiary households, aged 10 to 18, joined the Makani centres run with UNICEF; and the Fund handed out 200 food parcels and 600 purchase vouchers worth 25 to 30 JD. Its training and employment programmes, for members aged 18 to 40 of beneficiary households, placed 444 persons in jobs with partners and 1,122 through the national employment platform Sajjel, and funded 502 home-based projects [@naf-annual-report-2022, p. 33].
+
+Health insurance is among the objectives of the Fund. Its reports for 2015 and 2016 list, as the third objective of the Fund, to recommend to the Ministry of Health that it issue [civil health insurance](#g-civil-health-insurance) cards to beneficiaries of the Fund who cannot afford them, under the provisions and conditions of the civil health insurance regulation in force [@naf-annual-report-2015, p. 6; @naf-annual-report-2016, p. 7]. The regulation No. 83 of 2004 and its art. 42 are cited by the report for 2022; their text is not read here. The cost of the insurance of the beneficiaries of the Fund is not isolated in the budget: the programme of the Ministry of Health that widens health insurance covers all uninsured persons and is not imputed to the Fund.
+
+<!-- TODO (documentaliste) article de la loi 36/1986 portant l'objectif « assurance maladie » ; système 83/2004 (texte consolidé, art. 42, catégories, JO p. 3257 : numéro et date) ; série des assurés du NAF avant 2022 -->
+
+<!-- TODO (bibliographe) programme 4625 « توسيع مظلة التأمين الصحي » du ministère de la Santé : clé des rapports semestriels du ministère des Finances 2018-2020 (p. 15) à verser pour citer la phrase -->
+
+### Bread support and school feeding {#sec-ct-bread-school}
+
+The [bread support programme](#g-bread-support-programme) used the targeting system of the Fund. In 2020 the government decided to carry out the third phase of the programme through the Fund, whose targeting system served as the unified system for government support, and households of the Fund were eligible without applying [@naf-annual-report-2020, pp. 40-41]. Its dates, amounts and households are described in the volume on price subsidies ([bread support programme](../subsidies/_subsidies.html#sec-sub-bread-programme)).
+
+School feeding is run outside the Fund. The [national school feeding programme](#g-national-school-feeding-programme) is a programme of the Ministry of Education, active since 1975 and supported by the World Food Programme since 2012. It is targeted by area, not through the Fund: in 2024 it reached 520,000 pupils in [poverty pockets](#g-poverty-pockets), communities where at least a quarter of the population lives below the national poverty line, and in refugee camps. The national strategy 2021-2025 plans to extend its “Healthy Meals” to 500,000 pupils by 2030, at an estimated cost of 29.5 million JD a year, a projection, with a gradual transfer to the Ministry and 80 % national financing. These figures come from a report of the World Food Programme and the Ministry of Education [@wfp-moe-school-feeding-investment-case-2025]. No text of law establishing the programme is identified; it rests on the national strategy.
+
+<!-- RECHERCHE JO-NAF-003 : base juridique et budget de l'alimentation scolaire du ministère de l'Éducation (voir docs/notes/introuvables.md) -->
+
+<!-- TODO (documentaliste) pages du PDF WFP 2025 ; libellé arabe du programme d'alimentation scolaire -->
+
 ## What the Fund costs {#sec-ct-cost}
 
 **The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures [@jo-budget-law-2017; @jo-budget-law-2026, table 6, and the intervening laws] (@fig-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
@@ -228,6 +314,33 @@ Source: [@jo-budget-law-2025, table, p. 3; @jo-budget-law-2026, tables, pp. 3 an
 
 The budget law of 2022 [@jo-budget-law-2022, table 24, p. 40] attributes 87,000,000 JD to the Fund among its estimated expenditure for children. That amount is the share of the Fund's spending imputed to children, not the budget of the Fund.
 
+The credits allocated to Takaful-1 from 2019 to 2022, 30 to 140 million JD a year, are given with the programme (@sec-ct-takaful-1); they come from the operations manual of the Unified Cash Transfer and are not added to chapter 2802 of the budget laws, whose scope is not the same.
+
 <!-- TODO (donnees) série 2019-2023 du budget du Fonds en JD courants et en part de la dépense générale (lois de budget antérieures non relevées) ; agrégat : pas de monnaie constante (règle nature → enrichissement) -->
 
 <!-- TODO (documentaliste) hausse du budget des transferts récurrents de 100 à 240 millions de JD entre 2019 et 2023 : source secondaire (Banque mondiale, 17 octobre 2024) non capturée -->
+
+## The World Bank project P173974 {#sec-ct-world-bank}
+
+Part of the transfers of the Fund is financed from outside the budget law, by the Emergency Cash Transfer COVID-19 Response Project of the World Bank, approved in June 2020. Its figures come from the World Bank and are counted by the project's own methods; they are a different family of sources from the budget figures of @sec-ct-cost and from the counts of the Fund. The project consists of two loans of the International Bank for Reconstruction and Development, a third loan and a grant of the United Kingdom, 1,014.17 million USD in all (@tbl-ct-world-bank).
+
+| Operation | Amount<br>(million USD) | Approval | Original closing | Current closing |
+|---|---:|---|---|---|
+| IBRD loan 91390 and FCDO grant TF0B3363 | 350 + 24.17 | [25 June 2020]{.insecable} | [30 June 2022]{.insecable} | [31 December 2025]{.insecable} |
+| First additional financing, IBRD loan 92820 | 290 | June 2021 | [31 December 2023]{.insecable} | [31 December 2025]{.insecable} |
+| Second additional financing, IBRD loan 93480 | 350 | March 2022 | [31 December 2024]{.insecable} | [31 December 2025]{.insecable} |
+| Total committed | 1,014.17 | | | |
+
+: Financing of the World Bank project P173974 for the cash transfers of the National Aid Fund, 2020-2025 {#tbl-ct-world-bank .tableau-prose}
+
+Source: [@wb-restructuring-p173974-2025, pp. 1-3; @wb-aide-memoire-p173974-2025, table 1, p. 2]. Amounts in US dollars, as given by the World Bank; not converted. An extension of the closing date to [31 December 2026]{.insecable} is proposed in the restructuring paper of 2025. IBRD: International Bank for Reconstruction and Development; FCDO: Foreign, Commonwealth and Development Office of the United Kingdom.
+
+The project first financed temporary transfers. Its components of June 2020 were temporary transfers for 190,000 households over six months (component 1.1), Takaful-1 for at least 55,000 households in 2020 and 25,000 out of 85,000 in 2021 (component 1.2), and a six-month temporary complement for the households of Takaful-1 (component 1.3), cancelled at the first additional financing [@mop-ect-rsa-2021, p. 9; @wb-rsa-af-p173974-2021, pp. 6 and 12 of the PDF file]. The emergency transfers and Takaful-1 that the project financed are described in @sec-ct-emergency and @sec-ct-takaful-1.
+
+The project pays on results. At the end of May 2025, 968.55 million USD had been disbursed [@wb-aide-memoire-p173974-2025, table 1, p. 2], and 984.17 million USD, 97 % of the commitment, at the end of July 2025 [@wb-restructuring-p173974-2025, pp. 1-3]. Disbursement for the transfers is tied to eighteen [performance-based conditions](#g-performance-based-condition); sixteen were met in June 2025 and seventeen in August 2025, the one outstanding being the [national unified registry](#g-unified-national-registry), meant to give a single channel of access to five services [@wb-aide-memoire-p173974-2025, p. 2; @wb-restructuring-p173974-2025, pp. 1-3].
+
+Over its whole duration the project counts 455,913 households covered, against a target of 400,000, of which 19.3 % were headed by a woman, and 109,327 workers who received wage subsidies under Istidama, paid through the Social Security Corporation (@sec-ct-emergency) [@wb-aide-memoire-p173974-2025]. Its indicator of households receiving Takaful transfers rises from 45,000 in June 2020 to 251,059 on 30 June 2025, against a target of 170,000 [@wb-restructuring-p173974-2025, pp. 1-3]. That indicator is counted by the project and is not the 194,137 households of the Unified Cash Transfer in May 2025 (@tbl-ct-programmes).
+
+<!-- TODO (documentaliste) verser au corpus le Restructuring Paper RES01164 et le RSA AF 2021 (URL et sha256 dans la note C1 §8) ; date exacte du Restructuring Paper ; page de l'aide-mémoire pour 455 913 / 19,3 % / 109 327 -->
+
+<!-- TODO (documentaliste) allocations par catégorie (partie 1.3 : 708,485 M USD) à confirmer avant toute phrase ; indicateur PBC révisé 234 372 → 171 837 (sens non expliqué) non repris -->
