@@ -1,0 +1,49 @@
+# Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
+name: Report an error
+description: A rate, a date, a reference or a wording to correct
+title: 'Error: '
+labels:
+- retour-lecteur
+- erratum
+body:
+- type: markdown
+  attributes:
+    value: Thank you for taking the time. A few lines are enough.
+- type: dropdown
+  id: volume
+  attributes:
+    label: Volume concerned
+    options:
+    - Framework
+    - General sales tax
+    - Price subsidies
+    - Income tax
+    - Social security
+    - Cash transfers
+    - Several volumes, or I don't know
+  validations:
+    required: true
+- type: input
+  id: endroit
+  attributes:
+    label: Where is the error?
+    description: The section title, the table or figure number, or the page address.
+  validations:
+    required: true
+- type: textarea
+  id: constat
+  attributes:
+    label: What is written, and what it should say
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: How do you know?
+    description: A legal text, a document, a publication — or your experience in the field. The guide
+      keeps no value without a verified source; a lead already helps.
+- type: input
+  id: citation
+  attributes:
+    label: Would you like to be thanked in the acknowledgements?
+    description: If so, under which name. No one is named without their consent.

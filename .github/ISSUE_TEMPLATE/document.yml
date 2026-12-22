@@ -1,0 +1,55 @@
+# Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
+name: Point to or send a document
+description: Annual report, statistical yearbook, circular, study, thesis
+title: 'Document: '
+labels:
+- retour-lecteur
+- source-proposée
+body:
+- type: markdown
+  attributes:
+    value: 'The guide looks for documents that are not in the official gazette. It is enough to say
+
+      that a document exists and where it is: we take care of digitising it.
+
+      '
+- type: input
+  id: titre
+  attributes:
+    label: Which document is it?
+    description: Its title, or a description — "statistical yearbook of the social security fund, 1987".
+  validations:
+    required: true
+- type: input
+  id: auteur
+  attributes:
+    label: Who published it, and in which year?
+- type: dropdown
+  id: nature
+  attributes:
+    label: Type of document
+    options:
+    - Statistical yearbook or bulletin
+    - Annual report or financial statements
+    - Circular, note or instruction
+    - Study or report
+    - Thesis, dissertation or article
+    - Other
+- type: textarea
+  id: lieu
+  attributes:
+    label: Where can it be found?
+    description: A library, an office, a website, your own archives. If you can lend it or send a copy,
+      please say so.
+  validations:
+    required: true
+- type: textarea
+  id: interet
+  attributes:
+    label: What it would bring to the guide
+    description: The years covered, the data it contains, the scheme it sheds light on.
+- type: input
+  id: citation
+  attributes:
+    label: Would you like to be thanked in the acknowledgements?
+    description: If so, under which name. No one is named without their consent.

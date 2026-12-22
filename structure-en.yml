@@ -27,6 +27,7 @@ site:
     statement refers to the text or source on which it rests, so that the reader can check it.'
   pages_generales:
   - index
+  - {id: contribute, menu: true}
   number_depth: 4
   toc_depth: 4
   freeze: true

@@ -1,0 +1,26 @@
+---
+title: "Contribute"
+subtitle: "What the guide expects from its readers"
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+```{=comment}
+Socle template « contribute » (ppg-contributing --scaffold). The two _gen blocks are written by
+ppg-contributing from the issue forms and dispositifs/*.yml: do not edit them. Declare the page in
+the manifest: pages_generales: [{id: contribute, groupe: …}]. Text outside the blocks may be
+adapted by the country.
+```
+
+This guide improves through the people who know the ground: staff of administrations and social
+security funds, researchers, lawyers, journalists, anyone who has a text, a yearbook or a report at
+hand. **No technical skill is needed.**
+
+## How to contribute
+
+{{< include _gen/contribute-forms.md >}}
+
+## Texts looked for
+
+{{< include _gen/contribute-needs.md >}}
