@@ -1,0 +1,1106 @@
+periode,valeur,base,source,operation_scn,branche_isic4,libelle_dos
+2008,755.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2009,862.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2010,1065.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2011,1064.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2012,984.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2013,1069.51,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2014,1222.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2015,1333.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2016,1441.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2017,1476.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2018,1505.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2019,1518.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2020,1610.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2021,1738.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2022,1811.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2023,1974.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2024,2181.58,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,A,"Agriculture, forestry and fishing"
+2008,1379.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2009,1561.51,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2010,1933.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2011,1973.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2012,1829.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2013,1996.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2014,2253.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2015,2417.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2016,2714.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2017,2763.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2018,2819.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2019,2797.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2020,2898.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2021,3233.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2022,3371.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2023,3599.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2024,4059.29,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,A,"Agriculture, forestry and fishing"
+2008,623.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2009,699.28,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2010,867.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2011,909.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2012,845.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2013,926.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2014,1031.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2015,1083.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2016,1272.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2017,1287.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2018,1314.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2019,1279.22,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2020,1287.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2021,1494.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2022,1559.98,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2023,1624.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2024,1877.72,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,A,"Agriculture, forestry and fishing"
+2008,1205.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2009,813.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2010,901.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2011,1152.28,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2012,1043.22,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2013,804.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2014,956.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2015,1093.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2016,947.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2017,1003.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2018,1099.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2019,1259.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2020,1222.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2021,1407.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2022,1861.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2023,1410.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2024,1366.19,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,B,Mining and quarrying
+2008,1559.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2009,1144.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2010,1205.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2011,1483.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2012,1375.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2013,1051.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2014,1209.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2015,1352.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2016,1397.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2017,1444.28,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2018,1572.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2019,1797.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2020,1740.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2021,2018.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2022,2812.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2023,2189.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2024,2016.5,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,B,Mining and quarrying
+2008,354.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2009,330.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2010,303.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2011,331.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2012,332.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2013,246.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2014,253.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2015,259.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2016,450.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2017,441.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2018,472.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2019,537.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2020,518.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2021,611.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2022,950.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2023,778.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2024,650.32,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,B,Mining and quarrying
+2008,3565.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2009,3517.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2010,3651.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2011,4039.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2012,4216.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2013,4763.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2014,4979.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2015,5085.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2016,5159.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2017,5379.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2018,5513.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2019,5617.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2020,5356.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2021,5563.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2022,5964.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2023,6527.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2024,7019.03,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,C,Manufacturing
+2008,9927.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2009,9997.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2010,10312.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2011,10987.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2012,11829.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2013,13147.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2014,13541.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2015,13979.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2016,14325.77,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2017,14922.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2018,15375.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2019,15788.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2020,14909.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2021,15390.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2022,16271.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2023,17963.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2024,19848.51,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,C,Manufacturing
+2008,6362.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2009,6479.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2010,6661.35,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2011,6947.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2012,7613.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2013,8383.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2014,8561.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2015,8894.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2016,9166.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2017,9542.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2018,9862.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2019,10170.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2020,9552.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2021,9827.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2022,10307.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2023,11435.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2024,12829.48,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,C,Manufacturing
+2008,273.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2009,396.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2010,442.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2011,471.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2012,581.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2013,624.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2014,713.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2015,863.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2016,955.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2017,933.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2018,886.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2019,887.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2020,863.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2021,872.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2022,901.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2023,958.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2024,1034.34,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,D,"Electricity, gas, steam and air conditioning supply"
+2008,690.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2009,747.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2010,857.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2011,1692.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2012,2149.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2013,1908.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2014,1948.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2015,1910.35,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2016,1655.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2017,1748.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2018,1934.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2019,1954.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2020,1773.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2021,1788.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2022,1924.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2023,2115.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2024,2211.63,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,D,"Electricity, gas, steam and air conditioning supply"
+2008,417.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2009,350.98,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2010,415.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2011,1221.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2012,1568.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2013,1284.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2014,1234.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2015,1046.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2016,699.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2017,815.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2018,1047.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2019,1067.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2020,909.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2021,916.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2022,1023.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2023,1156.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2024,1177.29,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,D,"Electricity, gas, steam and air conditioning supply"
+2008,107.28,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2009,110.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2010,117.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2011,127.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2012,106.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2013,131.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2014,145.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2015,121.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2016,183.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2017,189.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2018,193.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2019,202.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2020,201.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2021,206.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2022,223.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2023,247.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2024,265.73,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,E,"Water supply; sewerage, waste management and remediation activities"
+2008,253.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2009,254.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2010,263.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2011,292.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2012,308.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2013,344.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2014,379.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2015,407.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2016,493.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2017,507.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2018,517.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2019,534.28,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2020,528.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2021,539.22,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2022,564.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2023,605.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2024,687.31,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,E,"Water supply; sewerage, waste management and remediation activities"
+2008,146.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2009,143.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2010,145.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2011,165.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2012,201.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2013,212.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2014,234.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2015,285.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2016,309.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2017,317.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2018,323.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2019,332.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2020,327.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2021,332.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2022,340.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2023,357.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2024,421.58,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,E,"Water supply; sewerage, waste management and remediation activities"
+2008,703.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2009,920.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2010,938.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2011,932.77,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2012,1008.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2013,1111.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2014,1192.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2015,1206.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2016,1216.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2017,1229.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2018,1240.08,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2019,1245.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2020,1203.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2021,1289.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2022,1399.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2023,1530.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2024,1496.3,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,F,Construction
+2008,3839.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2009,4457.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2010,4302.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2011,4275.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2012,4558.15,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2013,5061.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2014,5431.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2015,5703.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2016,6332.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2017,6405.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2018,6498.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2019,6612.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2020,5657.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2021,5870.35,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2022,6078.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2023,6341.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2024,7054.9,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,F,Construction
+2008,3135.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2009,3537.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2010,3363.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2011,3342.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2012,3550.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2013,3950.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2014,4239.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2015,4496.6,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2016,5116.74,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2017,5175.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2018,5258.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2019,5366.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2020,4454.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2021,4580.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2022,4679.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2023,4810.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2024,5558.61,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,F,Construction
+2008,1417.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2009,1528.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2010,1625.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2011,1736.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2012,1938.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2013,2165.68,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2014,2313.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2015,2344.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2016,2446.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2017,2542.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2018,2561.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2019,2615.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2020,2567.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2021,2694.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2022,2802.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2023,3082.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2024,3254.18,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2008,2297.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2009,2544.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2010,2745.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2011,2952.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2012,3276.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2013,3627.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2014,3849.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2015,4134.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2016,4085.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2017,4244.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2018,4282.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2019,4351.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2020,4252.22,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2021,4466.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2022,4649.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2023,4950.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2024,5377.6,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2008,880.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2009,1015.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2010,1119.35,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2011,1216.08,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2012,1337.74,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2013,1462.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2014,1535.77,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2015,1789.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2016,1638.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2017,1702.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2018,1720.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2019,1735.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2020,1685.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2021,1772.35,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2022,1847.22,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2023,1868.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2024,2123.42,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+2008,906.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2009,945.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2010,1119.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2011,1299.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2012,1457.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2013,1688.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2014,1777.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2015,1847.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2016,1971.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2017,1983.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2018,2023.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2019,2011.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2020,1670.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2021,1770.6,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2022,1851.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2023,2032.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2024,2160.34,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,H,Transportation and storage
+2008,2185.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2009,2132.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2010,2498.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2011,2953.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2012,3261.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2013,3592.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2014,3766.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2015,3719.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2016,3888.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2017,3911.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2018,4035.98,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2019,3984.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2020,3066.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2021,3457.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2022,3824.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2023,4232.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2024,4160.37,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,H,Transportation and storage
+2008,1279.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2009,1187.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2010,1378.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2011,1653.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2012,1804.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2013,1903.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2014,1989.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2015,1872.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2016,1916.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2017,1928.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2018,2012.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2019,1972.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2020,1395.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2021,1687.06,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2022,1973.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2023,2200.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2024,2000.03,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,H,Transportation and storage
+2008,283.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2009,278.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2010,301.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2011,324.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2012,361.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2013,390.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2014,413.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2015,405.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2016,405.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2017,427.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2018,450.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2019,492.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2020,446.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2021,467.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2022,517.22,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2023,592.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2024,614.08,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,I,Accommodation and food service activities
+2008,681.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2009,753.77,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2010,802.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2011,872.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2012,958.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2013,1028.46,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2014,1076.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2015,1065.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2016,1078.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2017,1114.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2018,1182.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2019,1243.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2020,1193.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2021,1255.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2022,1343.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2023,1447.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2024,1616.55,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,I,Accommodation and food service activities
+2008,398.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2009,475.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2010,501.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2011,547.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2012,596.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2013,638.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2014,663.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2015,659.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2016,672.06,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2017,686.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2018,732.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2019,750.51,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2020,746.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2021,788.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2022,826.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2023,855.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2024,1002.47,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,I,Accommodation and food service activities
+2008,634.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2009,701.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2010,780.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2011,676.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2012,700.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2013,667.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2014,642.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2015,686.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2016,676.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2017,699.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2018,738.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2019,811.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2020,872.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2021,912.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2022,1034.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2023,1167.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2024,1219.83,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,J,Information and communication
+2008,761.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2009,804.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2010,932.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2011,1155.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2012,1155.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2013,1271.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2014,1224.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2015,1148.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2016,1221.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2017,1279.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2018,1346.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2019,1451.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2020,1592.74,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2021,1677.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2022,1859.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2023,2013.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2024,2263.01,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,J,Information and communication
+2008,126.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2009,102.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2010,151.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2011,479.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2012,455.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2013,603.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2014,581.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2015,461.46,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2016,545.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2017,580.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2018,608.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2019,640.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2020,720.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2021,764.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2022,825.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2023,846.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2024,1043.18,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,J,Information and communication
+2008,850.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2009,876.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2010,1035.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2011,1171.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2012,1327.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2013,1440.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2014,1570.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2015,1648.6,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2016,1730.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2017,1844.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2018,1933.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2019,2026.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2020,2087.68,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2021,2170.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2022,2216.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2023,2347.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2024,2458.04,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,K,Financial and insurance activities
+2008,1243.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2009,1203.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2010,1396.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2011,1556.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2012,1771.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2013,2018.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2014,2071.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2015,2178.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2016,2316.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2017,2471.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2018,2586.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2019,2711.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2020,2776.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2021,2877.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2022,2996.68,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2023,3196.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2024,3300.38,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,K,Financial and insurance activities
+2008,392.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2009,327.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2010,361.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2011,385.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2012,444.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2013,578.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2014,500.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2015,529.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2016,585.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2017,627.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2018,652.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2019,685.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2020,688.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2021,707.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2022,780.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2023,848.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2024,842.34,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,K,Financial and insurance activities
+2008,2084.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2009,2229.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2010,2446.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2011,2660.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2012,2870.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2013,3064.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2014,3356.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2015,3616.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2016,3813.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2017,3987.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2018,4221.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2019,4431.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2020,4523.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2021,4624.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2022,4759.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2023,4971.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2024,5111.11,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,L,Real estate activities
+2008,2346.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2009,2507.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2010,2792.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2011,3056.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2012,3273.46,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2013,3491.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2014,3808.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2015,4108.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2016,4332.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2017,4530.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2018,4795.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2019,5034.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2020,5148.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2021,5269.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2022,5428.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2023,5631.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2024,5809.05,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,L,Real estate activities
+2008,261.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2009,278.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2010,345.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2011,396.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2012,402.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2013,427.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2014,452.68,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2015,491.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2016,518.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2017,542.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2018,573.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2019,602.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2020,624.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2021,645.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2022,669.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2023,659.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2024,697.94,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,L,Real estate activities
+2008,132.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2009,147.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2010,163.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2011,155.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2012,182.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2013,197.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2014,213.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2015,224.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2016,265.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2017,286.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2018,295.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2019,318.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2020,329.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2021,342.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2022,357.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2023,392.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2024,411.78,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,M,"Professional, scientific and technical activities"
+2008,185.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2009,205.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2010,227.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2011,224.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2012,260.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2013,283.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2014,305.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2015,325.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2016,376.65,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2017,405.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2018,425.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2019,458.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2020,478.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2021,499.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2022,521.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2023,567.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2024,597.82,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,M,"Professional, scientific and technical activities"
+2008,53.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2009,58.37,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2010,63.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2011,69.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2012,78.37,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2013,86.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2014,92.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2015,101.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2016,111.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2017,118.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2018,129.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2019,139.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2020,149.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2021,157.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2022,164.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2023,175.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2024,186.04,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,M,"Professional, scientific and technical activities"
+2008,98.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2009,107.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2010,125.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2011,120.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2012,139.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2013,151.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2014,164.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2015,173.6,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2016,198.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2017,211.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2018,224.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2019,237.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2020,253.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2021,265.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2022,275.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2023,299.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2024,314.75,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,N,Administrative and support service activities
+2008,224.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2009,250.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2010,283.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2011,280.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2012,324.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2013,353.15,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2014,378.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2015,397.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2016,460.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2017,489.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2018,515.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2019,551.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2020,578.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2021,604.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2022,631.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2023,705.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2024,734.47,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,N,Administrative and support service activities
+2008,126.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2009,142.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2010,158.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2011,160.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2012,184.98,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2013,201.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2014,213.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2015,223.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2016,261.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2017,278.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2018,291.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2019,314.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2020,324.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2021,339.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2022,355.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2023,406.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2024,419.72,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,N,Administrative and support service activities
+2008,1516.46,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2009,1838.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2010,1974.36,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2011,2104.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2012,2232.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2013,2356.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2014,2527.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2015,2637.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2016,2702.57,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2017,2776.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2018,2953.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2019,2973.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2020,3077.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2021,3163.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2022,3262.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2023,3415.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2024,3510.95,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,O,Public administration and defence; compulsory social security
+2008,2534.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2009,3067.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2010,3140.06,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2011,3356.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2012,3304.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2013,3447.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2014,3772.3,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2015,3818.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2016,4053.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2017,4166.6,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2018,4305.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2019,4331.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2020,4482.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2021,4503.13,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2022,4688.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2023,4926.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2024,5075.99,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,O,Public administration and defence; compulsory social security
+2008,1017.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2009,1229.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2010,1165.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2011,1252.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2012,1072.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2013,1091.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2014,1245.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2015,1180.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2016,1351.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2017,1389.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2018,1352.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2019,1358.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2020,1405.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2021,1340.06,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2022,1426.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2023,1510.15,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2024,1565.04,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,O,Public administration and defence; compulsory social security
+2008,1086.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2009,1221.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2010,1295.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2011,1424.51,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2012,1603.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2013,1806.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2014,1849.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2015,1890.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2016,1814.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2017,1852.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2018,1933.6,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2019,2022.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2020,2104.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2021,2198.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2022,2305.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2023,2409.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2024,2508.39,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,P,Education
+2008,1278.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2009,1434.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2010,1514.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2011,1662.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2012,1868.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2013,2100.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2014,2158.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2015,2203.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2016,2139.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2017,2192.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2018,2287.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2019,2405.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2020,2493.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2021,2601.27,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2022,2729.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2023,2852.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2024,2970.59,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,P,Education
+2008,192.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2009,213.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2010,219.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2011,238.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2012,264.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2013,293.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2014,309.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2015,313.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2016,325.58,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2017,339.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2018,354.19,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2019,382.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2020,388.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2021,402.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2022,423.77,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2023,443.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2024,462.2,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,P,Education
+2008,479.28,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2009,562.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2010,569.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2011,622.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2012,700.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2013,781.31,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2014,856.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2015,886.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2016,910.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2017,956.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2018,992.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2019,1031.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2020,1077.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2021,1167.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2022,1258.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2023,1387.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2024,1447.12,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,Q,Human health and social work activities
+2008,814.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2009,959.15,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2010,961.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2011,1049.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2012,1165.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2013,1276.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2014,1428.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2015,1467.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2016,1539.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2017,1639.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2018,1699.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2019,1771.86,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2020,1844.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2021,1980.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2022,2139.32,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2023,2339.78,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2024,2467.94,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,Q,Human health and social work activities
+2008,335.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2009,396.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2010,392.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2011,427.63,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2012,464.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2013,494.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2014,572.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2015,580.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2016,628.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2017,683.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2018,706.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2019,740.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2020,767.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2021,812.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2022,881.21,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2023,951.82,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2024,1020.82,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,Q,Human health and social work activities
+2008,82.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2009,87.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2010,101.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2011,111.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2012,118.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2013,134.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2014,141.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2015,162.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2016,170.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2017,177.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2018,180.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2019,185.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2020,155.51,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2021,170.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2022,189.16,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2023,199.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2024,210.5,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,R,"Arts, entertainment and recreation"
+2008,149.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2009,156.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2010,181.12,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2011,200.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2012,212.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2013,246.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2014,253.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2015,290.18,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2016,305.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2017,316.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2018,325.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2019,333.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2020,279.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2021,306.53,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2022,345.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2023,364.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2024,385.83,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,R,"Arts, entertainment and recreation"
+2008,67.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2009,68.96,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2010,79.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2011,89.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2012,93.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2013,111.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2014,112.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2015,128.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2016,135.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2017,139.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2018,144.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2019,148.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2020,123.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2021,135.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2022,155.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2023,164.5,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2024,175.32,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,R,"Arts, entertainment and recreation"
+2008,214.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2009,228.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2010,234.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2011,243.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2012,263.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2013,289.91,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2014,304.37,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2015,340.08,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2016,350.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2017,381.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2018,388.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2019,391.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2020,393.85,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2021,407.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2022,390.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2023,415.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2024,436.97,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,S,Other service activities
+2008,304.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2009,322.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2010,329.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2011,342.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2012,369.79,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2013,406.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2014,427.26,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2015,475.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2016,492.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2017,535.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2018,545.81,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2019,556.72,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2020,554.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2021,571.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2022,550.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2023,617.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2024,655.36,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,S,Other service activities
+2008,89.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2009,94.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2010,94.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2011,99.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2012,106.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2013,116.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2014,122.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2015,135.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2016,142.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2017,154.54,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2018,157.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2019,165.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2020,160.2,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2021,163.8,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2022,159.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2023,201.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2024,218.39,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,S,Other service activities
+2008,155.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2009,183.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2010,163.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2011,162.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2012,165.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2013,160.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2014,181.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2015,189.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2016,201.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2017,208.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2018,231.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2019,264.46,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2020,185.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2021,209.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2022,206.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2023,212.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2024,216.29,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2008,155.42,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2009,183.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2010,163.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2011,162.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2012,165.38,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2013,160.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2014,181.73,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2015,189.39,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2016,201.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2017,208.9,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2018,231.69,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2019,264.46,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2020,185.93,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2021,209.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2022,206.25,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2023,212.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2024,216.29,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2008,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2009,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2010,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2011,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2012,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2013,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2014,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2015,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2016,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2017,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2018,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2019,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2020,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2021,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2022,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2023,0.0,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2024,0.0,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+2008,16552.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2009,17557.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2010,19056.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2011,20600.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2012,22002.48,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2013,23799.1,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2014,25521.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2015,26759.34,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2016,27563.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2017,28547.23,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2018,29567.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2019,30544.98,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2020,30201.89,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2021,31642.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2022,33587.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2023,35577.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2024,37237.5,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1g,TOTAL,Gross Value Added at Basic Prices
+2008,1651.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2009,1941.33,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2010,2387.01,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2011,2573.71,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2012,2743.88,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2013,3090.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2014,3258.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2015,3340.43,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2016,3454.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2017,3783.05,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2018,4111.99,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2019,3989.62,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2020,3829.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2021,4356.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2022,4409.03,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2023,4270.52,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2024,4381.55,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",D.21-D.31,TOTAL,Net Taxes on Products
+2008,18204.11,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2009,19498.37,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2010,21443.97,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2011,23174.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2012,24746.35,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2013,26890.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2014,28779.92,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2015,30099.77,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2016,31018.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2017,32330.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2018,33679.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2019,34534.59,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2020,34031.56,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2021,35999.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2022,37997.02,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2023,39847.67,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2024,41619.05,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",B.1*g,TOTAL,Gross Domestic Product
+2008,32812.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2009,34689.49,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2010,36846.24,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2011,40534.37,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2012,43420.87,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2013,46811.94,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2014,49469.66,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2015,51293.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2016,53411.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2017,55298.68,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2018,57284.41,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2019,58934.14,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2020,56434.44,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2021,59122.04,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2022,62937.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2023,66874.75,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2024,71509.39,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.1,TOTAL,Gross Output at Current Prices
+2008,16259.7,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2009,17132.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2010,17789.29,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2011,19933.47,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2012,21418.4,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2013,23012.84,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2014,23947.83,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2015,24534.07,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2016,25847.64,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2017,26751.45,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2018,27716.95,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2019,28389.17,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2020,26232.55,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2021,27479.09,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2022,29349.76,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2023,31297.61,2023 (prix courants),"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption
+2024,34271.88,2023 (prix courants) ; provisoire,"DoS, PX-Web NationalAccount/Yearly, tables 1, 2, 3",P.2,TOTAL,Intermediate Consumption

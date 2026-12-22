@@ -530,3 +530,47 @@
       url: https://dosweb.dos.gov.jo
   caveats:
     - "Années de l'annuaire seules (1995, 2000, 2005, 2010, 2014-2016, 2020, 2023-2025), lues dans le tableau 2.1 (fin d'année). Ruptures en 2004 et 2015 (notes 5 et 7 du tableau, non lues). 2015 : résultat du recensement (9 531 700) ; population réestimée à 9 559 000."
+
+- id: jo.dos_branches_courant
+  titre: Production, consommation intermédiaire et valeur ajoutée par branche (CITI 4), prix courants
+  unite: millions de JD courants
+  perimetre: Jordanie, économie totale, 20 sections CITI rév. 4 + total ; PIB (B.1*g) et impôts nets sur les produits (D.21-D.31)
+  frequence: A
+  base: "Série DoS révisée 2008-2024 (2024 provisoire) ; page DoS : « base year 2016 » ; tableaux constants en 2023 = 100"
+  sources:
+    - nom: DoS, PX-Web, comptes annuels, tables 1 (PIB), 2 (production), 3 (consommation intermédiaire)
+      url: https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly
+      consulte_le: 2026-12-22
+  caveats:
+    - "Format long : une ligne par (période, opération SCN 2008, branche CITI 4). Opérations : P.1, P.2, B.1g par branche ; total : B.1g, D.21-D.31, B.1*g. Valeurs lues, rien de calculé."
+    - "Pas de secteurs institutionnels dans PX-Web (11 tables, toutes par activité) : S13, S14, S1, S2 non disponibles au DoS en ligne."
+    - "Contrôles (scripts/series_comptes_dos.py, data/diagnostics/jo-dos-comptes-controles.csv) : 425 identités courant, toutes dans l'arrondi (écart max 0,03)."
+    - "Ancienne base 1994 : jo-pib-courant-base1994, jamais raccordée."
+- id: jo.dos_branches_constant
+  titre: Production, consommation intermédiaire et valeur ajoutée par branche (CITI 4), prix constants (2023 = 100)
+  unite: millions de JD de 2023
+  perimetre: Jordanie, économie totale, 20 sections CITI rév. 4 + total
+  frequence: A
+  base: "Prix constants, 2023 = 100 (2024 provisoire)"
+  sources:
+    - nom: DoS, PX-Web, comptes annuels, tables 6 (PIB), 7 (production), 8 (consommation intermédiaire), prix constants
+      url: https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly
+      consulte_le: 2026-12-22
+  caveats:
+    - "Même format long que jo.dos_branches_courant. Jamais raccordée aux prix courants ni à l'ancienne base."
+    - "Les identités P.1 − P.2 = B.1g et les sommes de branches tiennent aussi à prix constants (à l'arrondi) : séries additives."
+- id: jo.fmi_gfs_s13
+  titre: Compte d'opérations des administrations publiques (S.13), FMI GFS
+  unite: millions de JD courants
+  perimetre: Jordanie, administrations publiques (S.13), statistiques de finances publiques (GFS), pas comptes nationaux SCN
+  frequence: A
+  base: "GFS 2014 ; années disponibles : 2008-2013, 2018, 2022, 2023 seulement"
+  sources:
+    - nom: FMI, GFS Statement of Operations (IMF.STA:GFS_SOO), JOR, S13, monnaie nationale
+      url: https://api.imf.org/external/sdmx/2.1/data/IMF.STA,GFS_SOO/JOR.S13.*.*.XDC.A
+      consulte_le: 2026-12-22
+  caveats:
+    - "Source internationale (déclaration des autorités à l'FMI) : pas les comptes SCN du DoS ; codes GFS en `code_gfs`, correspondance SCN approchée en `operation_scn`."
+    - "Années manquantes (2014-2017, 2019-2021, 2024) vides, jamais comblées. G23 (consommation de capital fixe) non déclarée : GGOB = G1 − G2 ; G2M = G2 + G31."
+    - "Contrôle 2011 : G2 dépasse la somme de ses composantes de 0,9 M JD (tolérance 0,4) : incohérence de la publication, non masquée."
+    - "Valeurs en unités de JD dans l'API (SCALE = 6), ramenées en millions."
