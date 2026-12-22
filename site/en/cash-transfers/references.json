@@ -551,5 +551,20 @@
   "collection-title": "IMF Country Report",
   "URL": "https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf",
   "note": "sha256 fa561539def3de09836da28d119274a2e08cad41258fa66217344046843f230b ; 1 503 184 o ; rapport complété le 27 mars 2013"
+ },
+ {
+  "id": "naf-instructions-takaful1-2019",
+  "type": "legislation",
+  "title": "تعليمات برنامج الدعم التكميلي للأسر المحتاجة رقم (8) لسنة 2019",
+  "title-short": "Complementary support instructions No. 8 of 2019",
+  "authority": "صندوق المعونة الوطنية",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "note": "Prises sur l'art. 8 (ز) de la loi 36/1986 ; en vigueur au 1/1/2019 (art. 1) ; 29 p. ; couche texte dégradée  art. 17-19 lus en image (p. 5)  art. 31-34 et 42 en couche texte ; sha256 45c126ab436b65e19f1c829175a6ccffb56ca8380faab5490c124de21551e609 ; 1 759 991 o ; corpus naf-instructions-takaful1-2019-ar.pdf ; copie Internet Archive de naf.gov.jo (juin 2022 ; fichier 14-تعليمات_برنامج_الدعم_التكميلي_-تكافل1.pdf), horodatage exact non consigné ; JO non vu"
  }
 ]

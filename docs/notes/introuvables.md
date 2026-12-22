@@ -57,7 +57,8 @@ la capture Wayback de 4649 du 2016-08-21).
     règlement 59/2015 modifié (déclarations), et dates de ses modifications ; textes lus sur Sarh et
     jordan-lawyer.com seulement.
 - **Sécurité sociale** : valeur courante du plafond indexé ; taux de la branche santé ; JO des lois
-  1/2014 et 11/2023 et des règlements 45 et 74/2024 ; date d'effet du règl. 45/2024 ; recettes de
+  1/2014 et 11/2023 et des règlements 45 et 74/2024 (45/2024 : JO n° 5942 du 1/8/2024 d'après des circulaires de
+  chambres de commerce, page non vue) ; recettes de
   cotisations et assurés cotisants (rapport annuel de la SSC).
 - **Fonds national d'aide (NAF)** : texte en vigueur (loi, règlement, instructions) du Fonds et de
   l'UCT ; instructions UCT postérieures à 2022 (seuil du ménage standard de 4,8 personnes) ; date du
@@ -87,12 +88,17 @@ la capture Wayback de 4649 du 2016-08-21).
   - `JO-SS-003` (RF-C4-1) : ordonnances de défense 1, 6, 9, 14, 24 (et 52) de 2020-2021 et circulaire 30/2021, avec
     JO ; montants et bénéficiaires par programme. Requêtes : index `أمر الدفاع` (3 occurrences, MoP/BM), `مساند` (0),
     `Estidama`, `Tadamon` (0) ; pm.gov.jo et ssc.gov.jo non lus.
+    **Trouvé en partie (2026-12-23)** : ordonnances 1, 6, 9, 14, 24 (images du JO, Workers House), lues et citées
+    (jo-defence-order-N-2020). Restent : n° du JO de 6, 9, 14 ; avis d'application de l'ordonnance 24 (Istidama) ;
+    avis 52/2021 ; circulaire 30/2021.
 - **Fonds national d'aide, passe du 2026-12-22** (notes `cash-transfers-research-note-2026-12-22.md` §9 et `-b.md` §5 ;
   ancres `RECHERCHE` du chapitre `site/en/cash-transfers/_cash_transfers.qmd`) :
   - `JO-NAF-001` (fiche `naf-instructions-takaful1-2019`) : instructions « originales » du programme de soutien
     complémentaire Takaful-1 (2019) et modifications 2020-2021 ; barème avant 2022 ; base juridique de Takaful-2/3.
     Requêtes de l'index : `تكافل`, `الدعم التكميلي`, `تعليمات الدعم التكميلي`, `سقف` (pays jordanie) ; couverture :
     corpus au 2026-12-22. Pistes : naf.gov.jo `EB_List_Page`, Wayback CDX, JO, lob.gov.jo.
+    **Trouvé en partie (2026-12-23)** : instructions n° 8 de 2019, barème lu et cité (naf-instructions-takaful1-2019).
+    Restent : modifications 2020-2021 ; base juridique de Takaful-2/3 ; JO.
   - `JO-NAF-002` : instructions de l'aide d'hiver ; aide au chauffage en nature ; aide d'électricité du Fonds.
     Requêtes : `التدفئة`, `الشتوية`, `الكهرباء` (0 pertinent) ; couverture : corpus NAF au 2026-12-22.
   - `JO-NAF-003` : base juridique et budget de l'alimentation scolaire (ministère de l'Éducation). Requêtes :

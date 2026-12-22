@@ -1,0 +1,17 @@
+# Figure data, generated on 2026-12-22
+# series : ssc-coverage
+# sources (citation) : 
+# source notes : 
+# method/assumptions : Shares of GDP: calculated values (contributions or pensions in current JD over GDP at current prices, base 2023), not published by the Corporation. Years 2015-2019 from table 56 of the report for 2019, years 2020-2024 from table 55 of the report for 2024.
+# note : Social Security Corporation: compulsorily insured persons and pensioners, 2017-2024 (thousands); old-age, disability and death contributions and recurring pensions, 2015-2024 (per cent of GDP)
+year,insured_active,establishments,pensioners,contributions_mjd,pensions_mjd,gdp_mjd,contributions_pct_gdp,pensions_pct_gdp,source
+2015,,,,1048.7,733.901,30099.77,3.48,2.44,"Social Security Corporation, annual report 2019, table 56, p. 93; GDP: DoS national accounts databank, table 1 (base 2023)"
+2016,,,,1186.58,818.4,31018.83,3.83,2.64,"Social Security Corporation, annual report 2019, table 56, p. 93; GDP: DoS national accounts databank, table 1 (base 2023)"
+2017,1215576.0,51279.0,209157.0,1332.227,909.383,32330.29,4.12,2.81,"Social Security Corporation, annual report 2017, pp. 12, 14 and 21; annual report 2019, table 56, p. 93; GDP: DoS national accounts databank, table 1 (base 2023)"
+2018,1235752.0,52854.0,225987.0,1421.809,1019.561,33679.45,4.22,3.03,"Social Security Corporation, annual report 2018, pp. 15, 17 and 24; annual report 2019, table 56, p. 93; GDP: DoS national accounts databank, table 1 (base 2023)"
+2019,1274660.0,54806.0,242181.0,1499.462,1144.233,34534.59,4.34,3.31,"Social Security Corporation, annual report 2019, pp. 22, 24 and 31; annual report 2019, table 56, p. 93; GDP: DoS national accounts databank, table 1 (base 2023)"
+2020,1253826.0,61822.0,260051.0,1499.69,1283.28,34031.56,4.41,3.77,"Social Security Corporation, annual report 2020, pp. 20, 22 and 29; annual report 2024, table 55, p. 110; GDP: DoS national accounts databank, table 1 (base 2023)"
+2021,1320852.0,64872.0,278170.0,1590.3,1403.73,35999.09,4.42,3.9,"Social Security Corporation, annual report 2021, pp. 17, 20 and 27; annual report 2024, table 55, p. 110; GDP: DoS national accounts databank, table 1 (base 2023)"
+2022,1386783.0,68413.0,298443.0,1769.12,1521.28,37997.02,4.66,4.0,"Social Security Corporation, annual report 2022, pp. 11, 13 and 17; annual report 2024, table 55, p. 110; GDP: DoS national accounts databank, table 1 (base 2023)"
+2023,1422709.0,69789.0,325944.0,1804.34,1659.91,39847.67,4.53,4.17,"Social Security Corporation, annual report 2023, pp. 29, 32 and 40; annual report 2024, table 55, p. 110; GDP: DoS national accounts databank, table 1 (base 2023)"
+2024,1458737.0,70396.0,359459.0,1874.38,1830.69,41619.05,4.5,4.4,"Social Security Corporation, annual report 2024, pp. 23, 26 and 34; annual report 2024, table 55, p. 110; GDP: DoS national accounts databank, table 1 (base 2023)"

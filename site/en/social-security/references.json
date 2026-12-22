@@ -163,13 +163,15 @@
   "issued": {
    "date-parts": [
     [
-     2024
+     2024,
+     8,
+     1
     ]
    ]
   },
   "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
   "URL": "https://www.ssc.gov.jo/",
-  "note": "art. 1 : à la publication ; page de garde : 1/8/2024 (conflit de date d'effet) ; art. 3 : réductions 40 % / 20 % ; JO non vu ; sha256 831193559aa4150c933608cee464945e8b919be71fe6754fd1ad093aae5dc1f6 ; 272 887 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  "note": "art. 1 : en vigueur à la publication au JO ; page de garde de l'édition SSC : « en vigueur à compter du 1/8/2024 » (pas de conflit : JO n° 5942 du 1/8/2024, d'après ramtha-chamber-reg-44-45-2024 pour le numéro et la circulaire 275718 de la Chambre de commerce d'Amman pour la date, extrait de recherche seulement ; JO non vu) ; art. 3 : réductions 40 % / 20 % ; art. 4 b et 6 c 1 : la réduction cesse quand une condition tombe, dont l'âge de 30 ans ; sha256 831193559aa4150c933608cee464945e8b919be71fe6754fd1ad093aae5dc1f6 ; 272 887 o ; URL candidate du fichier (recherche du 2026-12-23, téléchargement en échec, empreinte non comparée) : https://www.ssc.gov.jo/wp-content/uploads/2024/12/ + nom arabe du règlement (نظام-تخفيض-اشتراكات-…-القطاع-الخاص.pdf)"
  },
  {
   "id": "ssc-reg-74-2024-maternity",
@@ -357,5 +359,299 @@
    ]
   },
   "note": "presse ; projet de loi sur la sécurité sociale 2026 adopté en commission le 15/12/2026, non voté ; URL complète à reprendre de la recherche du 2026-12-22 (aajae.co/economy/…)"
+ },
+ {
+  "id": "ramtha-chamber-reg-44-45-2024",
+  "type": "webpage",
+  "title": "نظام العمل المرن/ ونظام تخفيض اشتراكات تأمين الشيخوخة والعجز والوفاة للعاملين في منشآت القطاع الخاص",
+  "title-short": "Ramtha Chamber of Commerce, circular on Regulations 44 and 45 of 2024",
+  "author": [
+   {
+    "literal": "غرفة تجارة الرمثا"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     6
+    ]
+   ]
+  },
+  "URL": "https://ramthachamber.org/?p=6918",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "circulaire ; les règlements 44 et 45/2024 publiés au JO n° 5942 ; date du numéro non donnée (1/8/2024 d'après la circulaire 275718 de la Chambre de commerce d'Amman)"
+ },
+ {
+  "id": "ssc-annual-report-2019",
+  "type": "report",
+  "title": "التقرير السنوي 2019 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2019",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2019-ar.pdf ; 99 p. ; sha256 0cb400445952ca60b98f484ba9afa47f2b21a5f7a4ecbbe6d35def34391783fa ; 1 769 767 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "ssc-annual-report-2020",
+  "type": "report",
+  "title": "التقرير السنوي 2020 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2020",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2020-ar.pdf ; 103 p. ; sha256 0daa8cdece5e14c90d8e960282ff85721650c14e204061530be66d9e584a2a66 ; 1 837 913 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "ssc-annual-report-2021",
+  "type": "report",
+  "title": "التقرير السنوي 2021 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2021",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2021-ar.pdf ; 102 p. ; sha256 0bebaf2e0c01c479c8236eb782bf69b727a4a39e9759647cd175fbb3caa84dff ; 2 012 762 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "ssc-annual-report-2022",
+  "type": "report",
+  "title": "التقرير السنوي 2022 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2022",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2022-ar.pdf ; 75 p. ; sha256 7aee47f5306d44b79d952978325ae4da57f8151f2cdb08d2af2c09dce02b689b ; 3 164 486 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "ssc-annual-report-2023",
+  "type": "report",
+  "title": "التقرير السنوي 2023 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2023",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2023-ar.pdf ; 116 p. ; sha256 3b38dec4e6a373a1971bc5369e56411882c5aa2528cccaebbb87dd25bea6ac4d ; 4 064 107 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "ssc-annual-report-2024",
+  "type": "report",
+  "title": "التقرير السنوي 2024 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2024",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2024-ar.pdf ; 114 p. ; sha256 88867121d0eba57d944a859afdc370068d75527ecfb98753962328a9ef1fc0c8 ; 2 429 585 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "dos-national-accounts-databank-2024",
+  "type": "dataset",
+  "title": "National Accounts, annual series 2008-2024, base 2023 (PX-Web, tables 1-10 and 13: GDP at current and constant prices, deflator)",
+  "author": [
+   {
+    "literal": "Department of Statistics, Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12
+    ]
+   ]
+  },
+  "URL": "https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly",
+  "note": "dos-pxweb-cn-tableau-<n>-en.csv (n = 1 à 10 et 13) ; mis à jour 2025-12-18/23 selon le registre ; 2024 provisoire ; page : https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/ ; sha256 du tableau 1 : 887b3625c8b8fc0e488a0f26ea4e1de895c93f654825f8f09a23b1ca7ea89755 ; capture 2026-12-08",
+  "title-short": "DoS national accounts databank"
+ },
+ {
+  "id": "ssc-annual-report-2017",
+  "type": "report",
+  "title": "التقرير السنوي 2017 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2017",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2017-ar.pdf ; 86 p. ; scanné (sans couche texte)  lu en image ; sha256 94d37b9464612cac6210ca1372f00780f427fa341d1c9663a5e0a0509cd3618c ; 12 114 857 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "ssc-annual-report-2018",
+  "type": "report",
+  "title": "التقرير السنوي 2018 — المؤسسة العامة للضمان الاجتماعي",
+  "title-short": "SSC annual report 2018",
+  "author": [
+   {
+    "literal": "المؤسسة العامة للضمان الاجتماعي"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "note": "ssc-rapport-annuel-2018-ar.pdf ; 92 p. ; scanné (sans couche texte)  lu en image ; sha256 e3b67df7b1a7659b02e7ddf713244eaefe31c8d791566a4c9dc2845f94449648 ; 12 455 580 o ; année de publication non lue : l'année indiquée est celle couverte ; copie Internet Archive de ssc.gov.jo (registre mena, « SSC — rapports annuels 2017-2024 ») ; numéros de page : ceux du fichier PDF"
+ },
+ {
+  "id": "jo-defence-order-1-2020",
+  "type": "legislation",
+  "title": "أمر دفاع رقم (1) لسنة 2020",
+  "title-short": "Defence Order No. 1 of 2020",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     19
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff34c29adace.pdf",
+  "note": "Pris sur la loi de défense n° 13 de 1992 ; JO n° 5626 du 19/3/2020 (couverture lue)  p. 1918-1919 ; signée le 19/3/2020 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 c9080b5e89e84f452dfba8d98f7d34272a12f35e7560ebb0ad564b91127f634a ; 3 343 670 o ; corpus workershouse-ordre-defense-01-2020-ar.pdf"
+ },
+ {
+  "id": "jo-defence-order-6-2020",
+  "type": "legislation",
+  "title": "أمر دفاع رقم (6) لسنة 2020",
+  "title-short": "Defence Order No. 6 of 2020",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4,
+     8
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff34e34af57f.pdf",
+  "note": "Pris sur la loi de défense n° 13 de 1992 ; JO p. 1981-1984 (pages lues) ; n° 5631 du 9/4/2020 d'après la légende de Workers House (annonce) ; signée le 8/4/2020 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 6f633c7559e425865f873e875576c4f38a5472a030ae7e56c80a818f14a546e2 ; 494 535 o ; corpus workershouse-ordre-defense-06-2020-ar.pdf"
+ },
+ {
+  "id": "jo-defence-order-9-2020",
+  "type": "legislation",
+  "title": "أمر دفاع رقم (9) لسنة 2020",
+  "title-short": "Defence Order No. 9 of 2020",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4,
+     16
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff34e6e1fd37.pdf",
+  "note": "Pris sur la loi de défense n° 13 de 1992 ; JO p. 1996-1999 (pages lues) ; n° 5634 d'après la légende de Workers House (annonce ; date de parution non vue) ; signée le 16/4/2020 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 5c196a59d54498a90f601495899f3905dda840b20280aaed4906722bfb8f29d5 ; 365 235 o ; corpus workershouse-ordre-defense-09-2020-ar.pdf"
+ },
+ {
+  "id": "jo-defence-order-14-2020",
+  "type": "legislation",
+  "title": "أمر دفاع رقم (14) لسنة 2020",
+  "title-short": "Defence Order No. 14 of 2020",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     16
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff34ea1c25fa.pdf",
+  "note": "Pris sur la loi de défense n° 13 de 1992 ; JO p. 2255-2257 (pages lues) ; n° 5646 du 16/6/2020 d'après la légende de Workers House (annonce) ; date de signature non relevée ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 c4243434fd0718303b4742236372e6899a2adcca3c3263506679e459d0d2c4c1 ; 294 041 o ; corpus workershouse-ordre-defense-14-2020-ar.pdf"
+ },
+ {
+  "id": "jo-defence-order-24-2020",
+  "type": "legislation",
+  "title": "أمر دفاع رقم (24) لسنة 2020",
+  "title-short": "Defence Order No. 24 of 2020",
+  "authority": "رئيس الوزراء",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     15
+    ]
+   ]
+  },
+  "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_5ff34ece26cbb.pdf",
+  "note": "Pris sur la loi de défense n° 13 de 1992 ; JO n° 5683 du 15/12/2020 (couverture lue)  p. 4609-4610 ; signée le 13/12/2020 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 475c334846f3fd69d41c796565360285a86fb999d743a9d74d214de60f5a671d ; 1 288 044 o ; corpus workershouse-ordre-defense-24-2020-ar.pdf"
  }
 ]

@@ -21,7 +21,7 @@ Employers and employees finance the insurance by contributions on wages, up to a
 - **Unemployment insurance is an individual savings account**: the unemployment allowance is a drawing on it, for three or six months, and the balance is returned to the insured person on final exit.
 - **The [health branch](#g-health-insurance-branch) is provided for but not applied**: its start depends on a decision of the Council of Ministers that is not identified.
 
-<!-- TODO (donnees) poids : recettes de cotisations et nombre d'assurés cotisants de la Social Security Corporation (rapport annuel, non obtenu) ; part du PIB -->
+- **Pensions now absorb almost all old-age contributions**: in 2024 the Corporation received 1,874 million JD of old-age, disability and death contributions, 4.5 % of GDP, and paid 1,831 million JD of recurring pensions, 4.4 % of GDP, against 3.5 % and 2.4 % in 2015 (@sec-ss-yield); 1,458,737 persons were compulsorily insured and active, and 359,459 pensions were in payment [@ssc-annual-report-2024, pp. 26, 34 and 110].
 
 The chapter first sets out how contributions are computed (@sec-ss-calculation), how the old-age and early pensions are computed and what they are worth for typical careers (@sec-ss-pensions), and the benefits of the other branches (@sec-ss-branches). It then dates the reforms (@sec-ss-reforms) and states the law on 1 September 2024 (@sec-ss-state-of-law). Four secondary topics follow: the reductions for young workers (@sec-ss-young-workers), the benefits paid by the Corporation during the Covid-19 crisis of 2020-2021 (@sec-ss-crisis-2020), health insurance (@sec-ss-health) and the civil and military pension schemes that remain outside the Corporation (@sec-ss-civil-military). The last section is reserved for what contributions yield (@sec-ss-yield).
 
@@ -209,7 +209,7 @@ The same law provides for a health insurance branch that the first four insuranc
 
 ### Amendments of 2019, 2023 and 2024 {#sec-ss-reforms-2019-2024}
 
-Law No. 24 of 2019 enters into force on its publication [@jo-ss-law-24-2019, art. 1, p. 5554]. Its art. 2 introduces a measure for young workers and its art. 6, which adds art. 64 (h), sets the conditions of early retirement for new entrants; both are presented in the sections below. Regulation No. 56 of 2024, which amends the coverage regulation and restates the contribution rates, is effective on 1 September 2024 [@ssc-reg-14-2015-coverage]; Regulations No. 60 and No. 59 of 2024, which amend the benefits and committees regulations, are effective on 12 September 2024 [@ssc-reg-15-2015-benefits; @ssc-reg-16-2015-committees]. Regulation No. 45 of 2024 reduces the employer's old-age contribution for young Jordanians [@ssc-reg-45-2024-old-age-reduction, art. 3]. Regulation No. 74 of 2024 organises maternity protection [@ssc-reg-74-2024-maternity].
+Law No. 24 of 2019 enters into force on its publication [@jo-ss-law-24-2019, art. 1, p. 5554]. Its art. 2 introduces a measure for young workers and its art. 6, which adds art. 64 (h), sets the conditions of early retirement for new entrants; both are presented in the sections below. Regulation No. 56 of 2024, which amends the coverage regulation and restates the contribution rates, is effective on 1 September 2024 [@ssc-reg-14-2015-coverage]; Regulations No. 60 and No. 59 of 2024, which amend the benefits and committees regulations, are effective on 12 September 2024 [@ssc-reg-15-2015-benefits; @ssc-reg-16-2015-committees]. Regulation No. 45 of 2024, published in Official Gazette No. 5942 [@ramtha-chamber-reg-44-45-2024] and in force on its publication [@ssc-reg-45-2024-old-age-reduction, art. 1], that is from 1 August 2024 according to the Corporation's edition [@ssc-reg-45-2024-old-age-reduction, cover page], reduces the employer's old-age contribution for young Jordanians [@ssc-reg-45-2024-old-age-reduction, art. 3]. Regulation No. 74 of 2024 organises maternity protection [@ssc-reg-74-2024-maternity].
 
 Law No. 11 of 2023, published in Official Gazette No. 5851 of 16 April 2023 [@jo-ss-law-11-2023, p. 1782], takes effect on 1 January 2023 [@jo-ss-law-11-2023, art. 1]. Besides the contribution rates and the reduction for young workers of art. 59, it makes the following changes.
 
@@ -223,7 +223,6 @@ Law No. 11 of 2023, published in Official Gazette No. 5851 of 16 April 2023 [@jo
 - A pension, increases included, may not exceed the average wage on which it was calculated [@ssc-ss-law-1-2014-consolidated-2025-en, art. 91 (a)]. The exceptions to this cap now include a Jordanian's pension below the minimum pension, which is raised to the minimum with all the increases due, including for pensions granted earlier, and a military insured person's pension up to the last contributory wage [@jo-ss-law-11-2023, art. 15 (art. 91 b, items 2 and 4)].
 
 
-<!-- TODO (documentaliste) règl. 45/2024 : conflit de date d'effet (publication ou 1/8/2024) ; durée de la réduction non fixée -->
 
 ::: {.callout-note}
 ## A bill under discussion, December 2026
@@ -241,9 +240,8 @@ On 1 September 2024, effective date of Regulation No. 56 of 2024, the contributi
 {{< include _gen/ss-state-of-law-etat-du-droit.md >}}
 
 
-<!-- TODO (juriste) : l'état du droit engendré range le règl. 45/2024 à « 2024 onwards » alors que sa date d'effet est en conflit ; corriger la date dans dispositifs/social-security.yml -->
 
-<!-- TODO (donnees) population couverte (assurés cotisants, retraités, employeurs) : rapport annuel SSC à obtenir -->
+The population covered at that date, insured persons, establishments and pensioners, is given with what contributions yield (@sec-ss-yield).
 
 ## Reductions for young workers {#sec-ss-young-workers}
 
@@ -253,37 +251,46 @@ Three measures reduce or remove the employer's old-age contribution for young wo
 |---|---|---|---|
 | Law No. 24 of 2019 [@jo-ss-law-24-2019, art. 2 (art. 4 d)], repealed from 1 January 2023 | 28 or under | 25 employees or fewer | No old-age insurance for five years at most; the employer pays 1 % for disability and death |
 | Law No. 1 of 2014 as amended in 2023 [@ssc-ss-law-1-2014-consolidated-2023-ar, art. 59 (c)] | Under 30, Jordanian, not previously insured | none stated | Reduction of up to 50 % of the employer's old-age share |
-| Regulation No. 45 of 2024 [@ssc-reg-45-2024-old-age-reduction, art. 3] | Under 30, Jordanian | Firms not wholly public, on request: 25 employees or fewer, then 26 to 50 | Reduction of 40 % (25 employees or fewer) or 20 % (26 to 50) |
+| Regulation No. 45 of 2024 [@ssc-reg-45-2024-old-age-reduction, art. 3-4], from 1 August 2024 | Under 30, Jordanian, not previously insured | Firms not wholly public, on request: 25 employees or fewer, then 26 to 50 | Reduction of 40 % (25 employees or fewer) or 20 % (26 to 50) |
 
 : Reductions of the employer's old-age contribution for young workers {#tbl-ss-young}
 
 
 <!-- TODO (architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note -->
 
-<!-- TODO (documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu -->
+The regulation sets no fixed duration: the reduction for a worker stops when one of the conditions of art. 4 (b) ceases [@ssc-reg-45-2024-old-age-reduction, art. 6 (c) 1], hence at the latest when the worker reaches 30 [@ssc-reg-45-2024-old-age-reduction, art. 4 (b) 3]; the worker may pay the difference to reach the full old-age contribution, month by month or in one payment [@ssc-reg-45-2024-old-age-reduction, art. 7].
+
+<!-- TODO (juriste) JO n° 5942 du 1/8/2024 connu par des circulaires de chambres de commerce : à voir au JO (page) -->
 
 ## Social security benefits in the Covid-19 crisis, 2020-2021 {#sec-ss-crisis-2020}
 
-In 2020 and 2021 the Corporation paid temporary wage support to insured workers and firms hit by the Covid-19 closures. These programmes rest on the [Defence Law](#g-defence-law), No. 13 of 1992, which a royal decree activated on 17 March 2020 on the recommendation of the Council of Ministers and which allows the Prime Minister to suspend ordinary legislation; by June 2020 the Council of Ministers had issued 13 defence orders, covering among other things social security, working conditions, wages, closures and economic protection programmes [@mop-ect-rsa-2021, p. 7]. Defence Order No. 6 prohibited the dismissal of employees of the formal sector and limited wage cuts to 50 % in closed sectors [@mop-ect-rsa-2021, pp. 7 and 51]. The orders themselves are not identified, and the programmes below are described as the World Bank presents them.
+In 2020 and 2021 the Corporation paid temporary wage support to insured workers and firms hit by the Covid-19 closures. These programmes rest on the [Defence Law](#g-defence-law), No. 13 of 1992, which a royal decree activated on 17 March 2020 on the recommendation of the Council of Ministers and which allows the Prime Minister to suspend ordinary legislation; by June 2020 the Council of Ministers had issued 13 defence orders, covering among other things social security, working conditions, wages, closures and economic protection programmes [@mop-ect-rsa-2021, p. 7]. Five of these orders are read here, on the pages of the Official Gazette reproduced by Workers House, a centre of labour studies; the number of the Gazette is printed on the copies of orders No. 1 and No. 24 only.
 
-<!-- RECHERCHE JO-SS-003 : ordonnances de défense 1, 6, 9, 14, 24 (et 52) de 2020-2021 et circulaire 30/2021, JO, montants et bénéficiaires par programme (voir docs/notes/introuvables.md) -->
+**Defence Order No. 1 suspended old-age insurance for three months.** Issued on 19 March 2020, it suspends the old-age insurance of the employees of private firms subject to the Labour Code for March, April and May 2020, public bodies, municipalities and state-owned companies excepted; disability and death insurance continue, the firm paying 1 % of wages for them besides the contributions of the other branches, and the sums due for the period may be paid in instalments without interest until 31 December 2023 [@jo-defence-order-1-2020, item 1, p. 1918]. A firm may keep its employees in old-age insurance and spread the contributions it cannot pay on the same terms [@jo-defence-order-1-2020, item 2, p. 1918]. The order also allows up to 50 % of the yearly maternity contributions to be used for aid in cash and in kind to needy elderly and sick persons [@jo-defence-order-1-2020, item 6, p. 1919]. The World Bank speaks of two months [@wb-jordan-pension-per-2021, note 19]; the order names three.
 
-According to the World Bank, Defence Order No. 1 let insured persons skip two months of old-age contributions [@wb-jordan-pension-per-2021, note 19]. The World Bank then describes the programmes of @tbl-ss-crisis.
+**Defence Order No. 6 set the wages to be paid during the closures.** Signed on 8 April 2020, it gives every private employee his usual wage for 18-31 March 2020; from 1 April, an employee working on site may agree to a cut of at most 30 %, and a firm that is closed pays at least 50 % of the wage [@jo-defence-order-6-2020, art. 1 and 4, pp. 1981-1982]. It forbids forcing an employee to resign and orders the reinstatement of those dismissed since 18 March [@jo-defence-order-6-2020, art. 8, pp. 1983-1984]. It pays nothing itself: the programmes that help firms bear these obligations are those of Defence Order No. 9, signed on 16 April 2020 [@jo-defence-order-9-2020, p. 1999], and of the later orders (@tbl-ss-crisis).
 
-| Programme | Who | What the Corporation pays | Financing |
+| Programme and text | Who | What is paid | Financing |
 |---|---|---|---|
-| Programme 1, [Istidama](#g-istidama) | Employees of affected firms registered with the Corporation | 50 % of the wage, as a temporary unemployment allowance | Not stated separately |
-| Programme 2 | Employees of firms not registered with the Corporation | Registration of the employees in unemployment insurance, the firm paying 140 JD per employee once | Not stated separately |
-| Programme 3, [Musaned](#g-musaned) 3 (Defence Order No. 9) | Insured and voluntary contributors with at least 12 contributions and a wage of 500 JD or less | Not described in the source | Not stated separately |
-| [Himaya](#g-himaya) (Defence Order No. 14, June 2020) | Firms of tourism and transport, applications from June to December 2020 | 50 % of the insured wage, at least 220 JD and at most 400 JD; the firm pays 20 %, up to 200 JD | Surplus of the unemployment insurance fund, repaid by the firms by the end of June 2023; the government bears 3 % annual interest |
-| [Tamkeen Iqtisadi](#g-tamkeen-iqtisadi) 1 (Defence Order No. 14) | Not described in the source | Partial old-age contributions from June to December 2020, the period counted at 50 % for the pension | Not stated separately |
-| Tamkeen Iqtisadi 2 (Defence Order No. 14) | Insured persons with a wage of 700 JD or less | A single lump sum of 5 % of wages, up to 200 JD | Not stated separately |
+| Tadamon 1 (Order No. 9, art. 1), April and May 2020 | Employees, with at least 12 contributions, who stopped working, of firms whose workers are all registered with the Corporation | 50 % of the insured wage, at least 165 and at most 500 JD a month; the firm first pays the Corporation 20 % of the wage, up to 250 JD | The Corporation; the firm pays any shortfall below the wage floor of Order No. 6 |
+| Tadamon 2 (Order No. 9, art. 2), April and May 2020 | Employees of firms not registered, which register all of them before 31 May 2020 and pay 140 JD per employee once | 150 JD a month, of which 100 JD from the Corporation and 50 JD from the firm; unemployment insurance only until the end of 2020, all branches from 1 January 2021 | The Corporation and the firm |
+| [Musaned](#g-musaned) 1 (Order No. 9, art. 3) | Insured persons in unemployment insurance whose work has ended or whose firm has been suspended, with at least 36 contributions | 50 % of the insured wage, at least 150 and at most 350 JD a month, for three months | Unemployment insurance |
+| Musaned 2 (Order No. 9, art. 4) | Insured Jordanians and resident foreigners | A withdrawal from the person's unemployment savings account, up to 450 JD over three months | The person's own account |
+| Musaned 3 (Order No. 9, art. 5; Order No. 14) | Insured persons with at least 12 contributions and a last wage of 500 JD or less; from June 2020 also insured persons not contributing on that date whose last wage is 1,000 JD or less | An advance of at most 5 % of the wages insured over the career, up to 450 JD over three months | The person's future rights |
+| [Himaya](#g-himaya) (Order No. 14), June to December 2020 | Firms of tourism and transport | 50 % of the insured wage, at least 220 and at most 400 JD a month; the firm first pays 20 %, up to 200 JD | Surplus of the unemployment account, a debt of the firm repaid by 30 June 2023; the government bears 3 % interest a year |
+| [Tamkeen Iqtisadi](#g-tamkeen-iqtisadi) 1 (Order No. 14), June to December 2020 | Firms designated by the Corporation, banks, insurance, electricity, water, telecommunications and education excepted | Partial old-age insurance: 5 % of wages from the firm and 3.25 % from the employee, plus 1 % for disability and death; the period counts in full for entitlement and by half for the old-age and early pensions | Contributions forgone |
+| Tamkeen Iqtisadi 2 (Order No. 14) | Insured persons of the same firms whose last wage is 700 JD or less | An advance of 5 % of the wages insured over the career, up to 200 JD, deducted from the lump-sum compensation | The person's future rights |
+| [Istidama](#g-istidama) (Order No. 24, art. 3), 2021 | Firms and sectors set by communiqué of the Prime Minister | A programme to preserve jobs in the private sector, amounts and duration set by communiqué | The government and the Corporation, the share of the Corporation from the surplus of work-injury insurance |
 
-: Social security programmes of the Covid-19 crisis, 2020-2021, as described by the World Bank {#tbl-ss-crisis}
+: Social security programmes of the Covid-19 crisis, 2020-2021, by defence order {#tbl-ss-crisis}
 
-Source: [@wb-jordan-pension-per-2021, Box III.2]. Reading note: description by the World Bank, not a reading of the defence orders. "Not stated separately": the World Bank gives the financing of Himaya only; for the programmes as a whole, see the text below the table.
+Sources: [@jo-defence-order-9-2020, art. 1-6, pp. 1996-1999; @jo-defence-order-14-2020, pp. 2255-2257; @jo-defence-order-24-2020, art. 3, p. 4609]. Reading note: Tadamon 1 and 2 and the Musaned programmes may not be combined; withdrawals from the unemployment insurance fund may not exceed its total surplus [@jo-defence-order-9-2020, art. 6]. The programmes of Order No. 14 are paid from the surpluses of the Corporation and of the social security investment fund [@jo-defence-order-14-2020, part 4, p. 2257]. The communiqués that set the amounts of Istidama have not been read.
 
-The World Bank adds that the benefits were mostly covered by the unemployment savings accounts of the insured persons, and that the surplus of the social security investment fund could be mobilised, the Defence Law allowing laws to be amended temporarily [@wb-jordan-pension-per-2021, Box III.2]. The [unemployment insurance fund](#g-unemployment-insurance-fund) thus served, in 2020 and 2021, as a source of income support beyond the unemployment allowance of @sec-ss-unemployment. Workers outside social security received transfers from the National Aid Fund, set out in the volume on cash transfers ([programmes of the National Aid Fund](../cash-transfers/_cash_transfers.html#sec-ct-programmes)).
+Defence Order No. 24, of 13 December 2020, carried the programmes into 2021: it continues and widens Musaned, Tamkeen Iqtisadi and Himaya, lets the Director General of the Corporation reinstate the suspension of old-age insurance of Order No. 1, creates Istidama, and requires the firms that benefit to declare wages for January 2021 no lower than those of January 2020 [@jo-defence-order-24-2020, art. 1-4, pp. 4609-4610]. The World Bank adds that the benefits were mostly covered by the unemployment savings accounts of the insured persons [@wb-jordan-pension-per-2021, Box III.2]. The [unemployment insurance fund](#g-unemployment-insurance-fund) thus served, in 2020 and 2021, as a source of income support beyond the unemployment allowance of @sec-ss-unemployment. The number of insured persons fell in 2020 and rose again in 2021 (@sec-ss-yield). Workers outside social security received transfers from the National Aid Fund, set out in the volume on cash transfers ([programmes of the National Aid Fund](../cash-transfers/_cash_transfers.html#sec-ct-programmes)).
+
+<!-- TODO (juriste) n° et date du JO des ordonnances 6, 9 et 14 (légendes Workers House : 5631, 5634, 5646) : à voir ; communiqués d'application de l'ordonnance 24 (Istidama : montants, secteurs, durée ; avis 22, 30, 37, 41, 45, 52/2021) non lus -->
+
+<!-- TODO (terminologue) définitions de himaya, musaned, tamkeen-iqtisadi, istidama : sourcer sur les ordonnances (jo-defence-order-9/14/24-2020) au lieu de la Banque mondiale -->
 
 ## Health insurance {#sec-ss-health}
 
@@ -326,4 +333,19 @@ The closure of the two schemes to new entrants is known only from non-Jordanian 
 ## What contributions yield {#sec-ss-yield}
 
 
-<!-- TODO (donnees) recettes de cotisations et dépenses de prestations de la SSC : rapports annuels SSC 2014-2024 (ssc.gov.jo inaccessible le 2026-12-22) ; agrégats : part des dépenses ou recettes de l'État et du PIB, pas de monnaie constante -->
+**Insured persons grow more slowly than pensioners.** At the end of 2024, 1,458,737 persons were compulsorily insured and active with the Corporation, in 70,396 active establishments, and 359,459 pensions were in payment, cumulative since the start of the insurance [@ssc-annual-report-2024, pp. 23, 26 and 34]. Five years earlier, at the end of 2019, there were 1,274,660 insured persons, 54,806 establishments and 242,181 pensioners [@ssc-annual-report-2019, pp. 22, 24 and 31]: the insured grew by 14 % over the five years, the pensioners by 48 % (calculated). The only fall is that of 2020, the year of the Covid-19 crisis, when the insured fell to 1,253,826 [@ssc-annual-report-2020, p. 22] (@sec-ss-crisis-2020). Insured persons here are those covered compulsorily; voluntary members are excluded.
+
+**Recurring pensions have caught up with old-age contributions.** In 2015 the Corporation received 1,048.7 million JD of old-age, disability and death contributions and paid 733.9 million JD of recurring pensions [@ssc-annual-report-2019, table 56, p. 93]; in 2024, 1,874.4 and 1,830.7 million JD [@ssc-annual-report-2024, table 55, p. 110]. Pensions were 70 % of these contributions in 2015 and 98 % in 2024 (calculated). Measured against GDP at current prices [@dos-national-accounts-databank-2024], contributions rise from 3.5 % to 4.5 % and pensions from 2.4 % to 4.4 % (@fig-ss-coverage). Contributions are aggregates: they are read in current dinars or as a share of GDP, never in constant dinars. The insurance surplus of the Corporation, all revenue of the insurance branches less all expenditure, peaks at 590.2 million JD in 2017 and stands at 317.9 million JD in 2024 [@ssc-annual-report-2019, table 56, p. 93; @ssc-annual-report-2024, table 55, p. 110]. These tables cover insurance operations only; the returns of the funds invested by the Corporation are not in them.
+
+```{python}
+#| label: fig-ss-coverage
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from figures import coverage
+coverage.onglets()
+```
+
+Reading note: left, persons compulsorily insured and active at the end of each year, and pensions in payment, cumulative at the end of each year, as written in the annual reports of the Corporation, 2017-2024 (the reports for 2017 and 2018, scanned, read on the page images). Right, contributions to the old-age, disability and death insurance (work injury, maternity and voluntary contributions excluded) and recurring pensions, as a share of GDP at current prices (base 2023); the shares are calculated values. Years 2015-2019 come from table 56 of the report for 2019, years 2020-2024 from table 55 of the report for 2024. The vertical axes start at zero.
+
+
+<!-- TODO (donnees) cotisations et pensions en part des dépenses ou recettes de l'État (jo-cbj-depenses) : non fait -->
