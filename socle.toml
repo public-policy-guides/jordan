@@ -25,6 +25,8 @@ pays = "jordanie"
 # Contrôles éditoriaux bloquants depuis le 2026-12-10 (0 écart : références, jargon, modèle,
 # figures riches, backlog, manifestes, numérotation).
 [verifier]
+# Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
+working_notes_blocking = true
 editorial_bloquant = true
 
 [publication]
