@@ -33,4 +33,5 @@ citations_bloquant = true
 
 [publication]
 optimiser = true
+quarto_version = "1.6.39"   # version locale et des autres guides (décision du 2026-12-23) : rendus reproductibles
 manifestes = ["structure-en.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut

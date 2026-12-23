@@ -31,6 +31,8 @@ jobs:
 
       - name: Installer Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.6.39"
 
       - name: Installer uv
         uses: astral-sh/setup-uv@v10.4.2  # plus d'étiquette majeure depuis v8 : version exacte
@@ -99,3 +101,13 @@ jobs:
       - name: Déployer sur Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # Mirror (tax-benefit.org): notified after each deployment when the MIRROR_WEBHOOK_URL secret
+      # is set (organisation secret, shared by every guide); no-op otherwise. Never fails the run.
+      - name: Notify the mirror
+        env:
+          MIRROR_WEBHOOK_URL: ${{ secrets.MIRROR_WEBHOOK_URL }}
+          MIRROR_WEBHOOK_SECRET: ${{ secrets.MIRROR_WEBHOOK_SECRET }}
+        run: |
+          if [ -z "$MIRROR_WEBHOOK_URL" ]; then echo "No mirror webhook (MIRROR_WEBHOOK_URL unset)"; exit 0; fi
+          curl -fsS -m 30 -X POST -H "X-Mirror-Secret: $MIRROR_WEBHOOK_SECRET" -d "repository=$GITHUB_REPOSITORY&sha=$GITHUB_SHA" "$MIRROR_WEBHOOK_URL" || echo "::warning::mirror webhook failed"

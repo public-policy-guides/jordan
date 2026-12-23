@@ -142,8 +142,13 @@ def onglets(fig_id: str | None = None) -> None:
             colonnes[f"{cle}_rate"] = f"{lib}: rate of the block (fils/kWh)"
         colonnes[f"{cle}_avg"] = f"{lib}: average price (fils/kWh)"
         colonnes[f"{cle}_bill"] = f"{lib}: bill (JD)"
+    vue_prix = _tracer(df, "avg")
+    # Denominator rule: an administered tariff, published in nominal fils per kWh; read in
+    # constant dinars it would no longer be the tariff in force (decision of 2026-12-23).
+    vue_prix.denominateur_exempt = ("administered tariff, published in nominal fils per kWh; "
+                                    "a constant-price reading would not be the tariff in force")
     fr.figure_tabs(
-        [("Average price per kWh", _tracer(df, "avg")), ("Monthly bill", _tracer(df, "bill"))],
+        [("Average price per kWh", vue_prix), ("Monthly bill", _tracer(df, "bill"))],
         df, SERIE, slug="electricity-tariff", nominal=False, fig_id=fig_id,
         caption=("Household electricity tariff: rate of the block and average price per kWh, "
                  "by monthly consumption, schedules of 2016 and 2022 (fils per kWh)"),
