@@ -1631,15 +1631,17 @@ entries:
 
   - id: supplementary-budget
     acronyme: null
-    statut: provisoire   # terme arabe relevé dans la note documentaire (loi 1/2019 art. 6 ه), non relu dans la loi ; définition de dépôt
+    statut: valide   # « قانون ملحق » relu à l'image : loi de budget 2018, art. 6 هـ (et lois 2011-2015, même formule) ; anglais : bulletin MoF bilingue de déc. 2008, tableau 4 (« ملحق موازنة » / « supplementary budget »)
     source_definition: {ref: cbj-annual-statistical-bulletin, locator: "table 17, notes 4-6"}
-    references: [jo-budget-law-2019]
+    source_traduction: {ref: mof-ggf-bulletin-2008-12, locator: "table 4, notes"}
+    references: [jo-budget-law-2018]
     voir_aussi: [general-budget, final-account]
     en:
       terme: Supplementary budget
       definition: >-
-        A law that adds to the voted budget of a year; the final accounts of 2010 to 2012 include
-        the supplementary budgets of those years.
+        A law that adds to the voted budget of a year: the budget laws require one before any
+        additional expenditure is made; the final accounts of 2010 to 2012 include the
+        supplementary budgets of those years.
       synonymes: [Supplementary law]
     ar:
       terme: قانون ملحق
@@ -1738,7 +1740,7 @@ entries:
         public debt.
       synonymes: [Interest payments]
     ar:
-      terme: فوائد القروض   # intitulé du bulletin du MoF (« Interest payments ») ; l'intitulé du groupe 24 dans les lois n'a pas été relu
+      terme: الفوائد   # intitulé du groupe 24, loi de budget 2026, tableau 15, p. 29 (relu à l'image ; articles 241 « الفوائد الخارجية », 242 « الفوائد الداخلية ») ; le bulletin du MoF dit « فوائد القروض » (« Interest payments »)
 
   - id: public-debt
     acronyme: null
