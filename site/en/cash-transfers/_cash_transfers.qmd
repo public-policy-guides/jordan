@@ -52,7 +52,7 @@ The National Aid Fund Law of 1986 is the text on which the transfers rest. It cr
 
 <!-- TODO (documentaliste) texte en vigueur du Fonds et de l'UCT (loi, règlement, instructions) et date ; antécédent et contexte de la loi de 1986 -->
 
-<!-- TODO (documentaliste) numéro et date du JO de l'instruction 3/2022. Lettre de l'art. 8 : ز (g), lue sur l'en-tête agrandi le 2026-12-23 ; 7e paragraphe de l'art. 8 de la loi (copie FAOLEX) : instructions sur les catégories, conditions et montants de l'aide. -->
+<!-- TODO (documentaliste) numéro et date du JO de l'instruction 3/2022 (la copie lue, 7 p., n'en porte aucune mention et finit sur les signatures de la commission de planification, de coordination et de suivi du Fonds : publication au JO non établie). Lettre de l'art. 8 : ز (g), lue sur l'en-tête agrandi le 2026-12-23 ; 7e paragraphe de l'art. 8 de la loi (copie FAOLEX) : instructions sur les catégories, conditions et montants de l'aide. -->
 
 ## The programmes and the households covered {#sec-ct-programmes}
 
