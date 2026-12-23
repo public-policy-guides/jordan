@@ -983,5 +983,51 @@
    ]
   },
   "note": "presse ; « هذا التأمين لم يتم تفعيله لغاية الآن »"
+ },
+ {
+  "id": "narc-civil-health-insurance-regulation-83-2004-consolidated-ar",
+  "type": "legislation",
+  "title": "نظام التامين الصحي المدني وتعديلاته رقم (83) لسنة 2004 (Civil Health Insurance Regulation No. 83 of 2004, as amended)",
+  "title-short": "Civil Health Insurance Regulation 83/2004, consolidated (NARC)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "number": "83",
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     7,
+     1
+    ]
+   ]
+  },
+  "publisher": "المركز الوطني لتطوير الموارد البشرية (NARC), consolidated text",
+  "URL": "https://web.archive.org/web/20241009200837/http://narc.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B5%D8%AD%D9%8A_%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A_%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87_%D8%B1%D9%82%D9%85_(83)_%D9%84%D8%B3%D9%86%D8%A9_2004.pdf",
+  "note": "texte consolidé non officiel (NARC), 16 p., en-tête « المنشور على الصفحة (3257) من عدد الجريدة الرسمية رقم (4666) بتاريخ 2004/7/1 » ; modifications notées par article jusqu'au règlement 82/2015 (8/2005, 46/2007, 91/2008, 44/2009, 47/2013, 50/2014, 82/2015) ; règlement modificatif de 2022 non intégré ; capture Wayback 20241009200837 ; corpus mena narc-nizam-taamin-sihhi-madani-83-2004-consolide-ar.pdf (sha256 49038053…) ; lu le 2026-12-24"
+ },
+ {
+  "id": "petra-civil-health-insurance-amendment-2022",
+  "type": "article-newspaper",
+  "title": "صدور النظام المعدل لنظام التأمين الصحي المدني في الجريدة الرسمية (Amending regulation of the Civil Health Insurance Regulation published in the Official Gazette)",
+  "container-title": "وكالة الأنباء الأردنية بترا (Jordan News Agency, Petra)",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.petra.gov.jo/Include/InnerPage.jsp?ID=201057&lang=ar&name=news",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "agence officielle, 16/1/2022 : règlement modificatif de 2022 « يقرأ مع النظام الاصلي رقم 83 لسنة 2004 », publié au JO le même jour (numéro du JO non donné) ; groupes de bénéficiaires, 5, 10 et 15 JD par mois ; capture Wayback 20220116181317 ; corpus mena petra-201057-civil-health-ar.html (sha256 f998fbfc…)"
  }
 ]
