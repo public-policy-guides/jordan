@@ -306,7 +306,6 @@ sections:
       - "(données) classification économique avant 2015 : loi 2016 = estimé 2016 seul (tableau 14) et réalisé de l'appareil civil seul (tableau 15) ; pas de réalisé par groupe dans les lois ≤ 2016 ; chercher comptes finals / bulletin MoF"
       - "(documentaliste) contenu du groupe 27 (prestations sociales) : comprend-il les retraites civiles et militaires de la ligne « التقاعد والتعويضات » du tableau 6 ? non établi ; ne pas rapprocher les deux dans la prose"
       - "(documentaliste) chute du groupe 26 entre 2018 et 2019 (122,5 → 21,1 M JD) : explication à chercher (rapports semestriels MoF, discours du budget)"
-      - "(données) dépenses par fonction (COFOG) : réalisé imprimé dans le tableau « خلاصة التصنيف الوظيفي للنفقات العامة المقدرة » des lois 2017-2026 (pages repérées, non lues) ; non extrait"
   - id: capital-expenditure
     type: autre
     titre: Capital expenditure by economic nature, 2008-2024
@@ -351,6 +350,68 @@ sections:
           (group 26) is printed as article 520 (group 25): the two parts of group 26 are not
           linked. From 2019 the general budget includes 29 public units that the actual of 2018
           leaves out. Shares of capital expenditure and of GDP, no constant dinars.
+  - id: function-expenditure
+    type: autre
+    titre: Public expenditure by function, 2015-2024
+    etablit: >-
+      The ten sections of the functional classification (COFOG 1999, codes 701-710) of public
+      expenditure, actual 2015-2024, from the functional summary table of the laws 2017-2026, as
+      shares of public expenditure and of GDP.
+    prose:
+      - >-
+        One sentence: the functional table classifies the same expenditure as table 6 by purpose;
+        its sections add up to public expenditure in each law (checked). Name the three largest
+        sections in 2024 from tbl-bud-function.
+      - >-
+        Two tables, never linked: 2019-2024 (new perimeter, laws 2021-2026, detailed table) and
+        2015-2018 (laws 2017-2020, summary table), because of the 29 units moved into the general
+        budget in 2019. The laws up to 2016 print the estimate only: no actual before 2015.
+      - >-
+        Do not compare a COFOG section with an economic group (e.g. social protection 710 with
+        the pensions line of table 6): no correspondence is printed.
+    blocs:
+      - type: tableau_series
+        label: tbl-bud-function
+        riche: true
+        legende: "Public expenditure of the general budget by function (COFOG section), actual, budget laws 2021-2026, 2019-2024"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        total: jo-budget-depenses-publiques
+        total_libelle: public expenditure
+        series:
+          - {serie: jo-budget-fonction-01-2021, libelle: "General public services (701)"}
+          - {serie: jo-budget-fonction-02-2021, libelle: "Defence (702)"}
+          - {serie: jo-budget-fonction-03-2021, libelle: "Public order and safety (703)"}
+          - {serie: jo-budget-fonction-04-2021, libelle: "Economic affairs (704)"}
+          - {serie: jo-budget-fonction-05-2021, libelle: "Environmental protection (705)"}
+          - {serie: jo-budget-fonction-06-2021, libelle: "Housing and community amenities (706)"}
+          - {serie: jo-budget-fonction-07-2021, libelle: "Health (707)"}
+          - {serie: jo-budget-fonction-08-2021, libelle: "Recreation, culture and religion (708)"}
+          - {serie: jo-budget-fonction-09-2021, libelle: "Education (709)"}
+          - {serie: jo-budget-fonction-10-2021, libelle: "Social protection (710)"}
+        note: >-
+          Table « خلاصة التصنيف الوظيفي للنفقات العامة » of the laws 2021-2026, line « مجموع المجموعة الوظيفية » of each section (current plus capital), column « actual » (year N-2). The sections add up to the public expenditure of table 6 in each law (checked). Shares of public expenditure and of GDP, no constant dinars.
+      - type: tableau_series
+        label: tbl-bud-function-2015
+        riche: true
+        legende: "Public expenditure of the general budget by function (COFOG section), actual, budget laws 2017-2020, 2015-2018 (former perimeter)"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        total: jo-budget-depenses-publiques
+        total_libelle: public expenditure
+        series:
+          - {serie: jo-budget-fonction-01, libelle: "General public services (701)"}
+          - {serie: jo-budget-fonction-02, libelle: "Defence (702)"}
+          - {serie: jo-budget-fonction-03, libelle: "Public order and safety (703)"}
+          - {serie: jo-budget-fonction-04, libelle: "Economic affairs (704)"}
+          - {serie: jo-budget-fonction-05, libelle: "Environmental protection (705)"}
+          - {serie: jo-budget-fonction-06, libelle: "Housing and community amenities (706)"}
+          - {serie: jo-budget-fonction-07, libelle: "Health (707)"}
+          - {serie: jo-budget-fonction-08, libelle: "Recreation, culture and religion (708)"}
+          - {serie: jo-budget-fonction-09, libelle: "Education (709)"}
+          - {serie: jo-budget-fonction-10, libelle: "Social protection (710)"}
+        note: >-
+          Summary table « خلاصة التصنيف الوظيفي للنفقات العامة » of the laws 2017-2020, total of each section, column « actual » (year N-2); the laws up to 2016 print the estimate only. The actual of 2018 leaves out the 29 public units moved into the general budget in 2019: not linked to the table from 2019. Shares of public expenditure and of GDP.
   - id: debt
     type: autre
     titre: Public debt

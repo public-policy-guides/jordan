@@ -3,12 +3,12 @@
  "n_pages": 26,
  "pages": {
   "en/budget/_budget.html": {
-   "empreinte": "dbd762847eee217dffc1f4b0d0c2e039d842ecc4",
-   "empreinte_cellules": "9c682debe69f8b6f42900622dba194177485bca7",
-   "empreinte_titres": "8dbf319d184fb26e83280462d0583ea4fe7983f2",
+   "empreinte": "72414d7e7231c053b12b7442c96e50c89aed8cb9",
+   "empreinte_cellules": "8d15040f5e9333ccbc463cc2cd495dcc8e538f59",
+   "empreinte_titres": "9aebf9ece856e19723bdac9dde3661cc1ff30ebf",
    "figures": 5,
-   "mots_prose": 14448,
-   "n_cellules": 3031,
+   "mots_prose": 17430,
+   "n_cellules": 3403,
    "titres": [
     "Table of contents",
     "2 The general budget",
@@ -21,8 +21,9 @@
     "2.4.3 The balance over the long period, 1967-2020",
     "2.5 Current expenditure by economic nature, 2015-2024",
     "2.6 Capital expenditure by economic nature, 2008-2024",
-    "2.7 Public debt",
-    "2.8 Tax revenue, by type and by volume"
+    "2.7 Public expenditure by function, 2015-2024",
+    "2.8 Public debt",
+    "2.9 Tax revenue, by type and by volume"
    ]
   },
   "en/budget/_glossaire.html": {

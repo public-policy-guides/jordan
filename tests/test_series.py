@@ -26,6 +26,16 @@ SCRIPTS = {
     "series_budget_capital": ["jo-budget-cap-g21", "jo-budget-cap-g22", "jo-budget-cap-g25",
                               "jo-budget-cap-g26", "jo-budget-cap-g26-2018", "jo-budget-cap-g28",
                               "jo-budget-cap-g31", "jo-budget-cap-a508"],
+    "series_budget_fonction": ["jo-budget-fonction-01", "jo-budget-fonction-02",
+                              "jo-budget-fonction-03", "jo-budget-fonction-04",
+                              "jo-budget-fonction-05", "jo-budget-fonction-06",
+                              "jo-budget-fonction-07", "jo-budget-fonction-08",
+                              "jo-budget-fonction-09", "jo-budget-fonction-10",
+                              "jo-budget-fonction-01-2021", "jo-budget-fonction-02-2021",
+                              "jo-budget-fonction-03-2021", "jo-budget-fonction-04-2021",
+                              "jo-budget-fonction-05-2021", "jo-budget-fonction-06-2021",
+                              "jo-budget-fonction-07-2021", "jo-budget-fonction-08-2021",
+                              "jo-budget-fonction-09-2021", "jo-budget-fonction-10-2021"],
     "series_dette": ["jo-dette-exterieure-cbj", "jo-dette-interieure-brute-cbj",
                      "jo-dette-interieure-gouv-central-cbj", "jo-dette-interieure-unites-cbj",
                      "jo-dette-totale-mof", "jo-dette-interieure-mof", "jo-dette-exterieure-mof",
@@ -79,6 +89,15 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-budget-cap-g26", "2015", 251.719),       # same page, last year before the 509 -> 520 reclassification
     ("jo-budget-cap-g26", "2014", 249.845753),    # law 2016, table 16, PDF p. 20 (image): 249,845,753 JD
     ("jo-budget-cap-g31", "2014", 659.537904),    # same page
+    ("jo-budget-fonction-01", "2015", 1370.891),       # law 2017, table 13, PDF p. 15 (image): 1,370,891 thousand JD
+    ("jo-budget-fonction-04", "2015", 512.18),         # same page, function 704
+    ("jo-budget-fonction-05", "2015", 45.669),         # same page, function 705
+    ("jo-budget-fonction-01-2021", "2019", 1545.002227),  # law 2021, table 13, PDF p. 20 (image): 1,545,002,227 JD
+    ("jo-budget-fonction-02-2021", "2019", 1227.874002),  # same page, function 702
+    ("jo-budget-fonction-03-2021", "2019", 1370.382977),  # same page, function 703
+    ("jo-budget-fonction-04-2021", "2019", 475.771388),   # law 2021, table 13, PDF p. 21 (image)
+    ("jo-budget-fonction-03-2021", "2024", 1679.315954),  # law 2026, table 13, PDF p. 21 (image): 1,679,315,954 JD
+    ("jo-budget-fonction-04-2021", "2024", 467.565428),   # law 2026, table 13, PDF p. 22 (image): 467,565,428 JD
     ("jo-budget-interets", "2007", 367.406),      # law 2009, table 6 (image): 367,406 thousand JD
     ("jo-budget-interets", "2014", 925.99),       # law 2016, table 6, PDF p. 6 (image): 925,990
     ("jo-budget-interets", "2024", 2078.134706),  # law 2026, table 6 = group 24 of table 15
