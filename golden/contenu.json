@@ -79,11 +79,11 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "47159cb747957a9026a51d6f39b3a0d02680de49",
+   "empreinte": "fabbbcf471ffb2dcafa28fdb955264e241421a44",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "0eba2f5ddb92dc8665ae4cd7307562ed3dff9390",
+   "empreinte_titres": "81f0c8f62bfe5c28a4d56cbbb00fe9f530bab815",
    "figures": 0,
-   "mots_prose": 412,
+   "mots_prose": 438,
    "n_cellules": 0,
    "titres": [
     "Contribute",
@@ -93,7 +93,8 @@
     "Price subsidies (foodstuffs, fuels, electricity)",
     "Personal income tax",
     "Social security: contributions, benefits and pensions",
-    "Cash transfers of the National Aid Fund"
+    "Cash transfers of the National Aid Fund",
+    "Corporate income tax"
    ]
   },
   "en/framework/_framework.html": {
