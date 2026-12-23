@@ -1,0 +1,11 @@
+# Figure data — generated on 2026-12-23
+# series : jo-dette-totale-mof, jo-dette-interieure-mof, jo-dette-exterieure-mof, jo-pib-courant
+# sources (citation) : Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « total debt excluding SSIF », end-year …; Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « interieure debt excluding SSIF », end-year …; Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « exterieure debt excluding SSIF », end-year …; DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)
+# source notes : 
+# method/assumptions : 
+# note : Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2022-2025, Ministry of Finance (millions of current JD)
+Year,Total debt,Domestic debt,External debt,Total debt — % of GDP,Domestic debt — % of GDP,External debt — % of GDP
+2022,30667.6,14178.7,16488.9,80.7105,37.3153,43.3952
+2023,32289.3,14081.4,18207.9,81.0318,35.3381,45.6938
+2024,34178.4,14843.4,19335.0,82.122,35.6649,46.4571
+2025,36559.9,16097.4,20462.5,83.5789,36.7999,46.7789

@@ -380,7 +380,7 @@ def article_253(lois: dict[int, Loi], corpus: Path, erreurs: list[str],
             if t6 is None or abs(t6 - reel) > 1:
                 erreurs.append(f"{n} : article 253 = {reel}, tableau 6 « {lib} » = {t6}")
         page = (f"p. {ce.page_imprimee} (PDF p. {ce.page_pdf})" if ce.page_imprimee
-                else f"PDF p. {ce.page_pdf} (no printed page number in the text layer)")
+                else f"PDF p. {ce.page_pdf} (no page number printed)")
         lignes.append({"periode": annee - 2, "valeur": round(loi.en_millions(reel), 6),
                        "source": (f"Budget law {annee}, table {ce.tableau} « {ce.TITRE} », "
                                   f"{page}, article 253 "

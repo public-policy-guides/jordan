@@ -186,10 +186,10 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - Department of Statistics, Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4 · [link ↗](https://dosweb.dos.gov.jo)
 - *unit* : millions de JD courants · *GDP base* : 2023
 
-- Budget law …, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 18 (no printed page number in the text layer), article 253 « إعانات لدعم السلع », column “actual” (…) (years 2015-2016)
-- Budget law 2020, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 25 (no printed page number in the text layer), article 253 « إعانات لدعم السلع », column “actual” (2018) (years 2018)
-- Budget law 2021, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 27 (no printed page number in the text layer), article 253 « إعانات لدعم السلع », column “actual” (2019) (years 2019)
-- Budget law …, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 28 (no printed page number in the text layer), article 253 « إعانات لدعم السلع », column “actual” (…) (years 2020, 2022-2023)
+- Budget law …, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 18 (no page number printed), article 253 « إعانات لدعم السلع », column “actual” (…) (years 2015-2016)
+- Budget law 2020, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 25 (no page number printed), article 253 « إعانات لدعم السلع », column “actual” (2018) (years 2018)
+- Budget law 2021, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 27 (no page number printed), article 253 « إعانات لدعم السلع », column “actual” (2019) (years 2019)
+- Budget law …, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », PDF p. 28 (no page number printed), article 253 « إعانات لدعم السلع », column “actual” (…) (years 2020, 2022-2023)
 - Budget law 2023, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. 27 (PDF p. 28), article 253 « إعانات لدعم السلع », column “actual” (2021) (years 2021)
 - Budget law 2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. 29 (PDF p. 29), article 253 « إعانات لدعم السلع », column “actual” (2024) (years 2024)
 - Budget law …, table 6, column “actual” (…) (years 2015-2016, 2018-2024)

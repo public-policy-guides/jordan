@@ -1,0 +1,15 @@
+# Overview {#sec-budget-presentation}
+
+This volume documents the general budget of the Jordanian central government: what it collects and spends each year, the deficit that results before and after foreign grants, the economic nature of its current expenditure and the public debt the deficits feed. The figures are the actuals printed in the budget laws of the General Budget Department, from 2007 to 2024, completed by the final accounts of the Central Bank of Jordan since 1967 and by the debt published by the Central Bank (to 2019) and the Ministry of Finance (2022-2025). Revenue by tax, the subsidies and the transfers of the budget are presented in the framework volume and in the volumes on each tax and transfer.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-budget-plan}
+
+- @sec-budget — The general budget of the central government, 2007-2024: revenue and expenditure (general expenditure of 11,537.5 million JD, 27.7 % of GDP, in 2024), the deficit before and after grants (−2,803.0 and −2,098.4 million JD in 2024), the eight groups of current expenditure by economic nature from 2015, and the public debt in two sources of different scope. The chapter dates the four breaks of the series, among them the entry of twenty-nine public units into the budget in 2019.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

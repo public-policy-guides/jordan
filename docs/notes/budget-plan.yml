@@ -1,0 +1,319 @@
+# Plan du chapitre « The general budget » (volume budget, partie I « The framework »), édition anglaise.
+# Architecte, 2026-12-23. Pas de note documentaire dédiée : matériau = séries du cache et leurs caveats
+# (catalog.yml, scripts/series_budget.py, series_budget_finances.py, series_dette.py, series_cbj.py),
+# cadrage docs/notes/budget-cadrage-2026-12-23.md, backlog (chantiers A et D, 16e session), registre
+# des sources (mena, section jordanie), volume framework. Aucun fait ajouté.
+# Chapitre de type « longue période du livre (budgétaire seul) » / cadre : pas de dispositif, pas de
+# base législative (comme framework-framework-plan.yml).
+# Hypothèse (b) de la décision ouverte : les sections sec-fw-public-revenue et sec-fw-subsidies restent
+# dans le framework ; ce chapitre y renvoie et ne recopie pas leurs tableaux. Fiche : budget-plan.md.
+chapitre:
+  titre: The general budget
+  ancre: sec-budget
+  prefixe: bud
+qmd: site/en/budget/_budget.qmd
+base_legislative: false
+sections:
+  - id: overview
+    type: en_bref
+    titre: Overview
+    etablit: >-
+      What the general budget of the central government spends, collects and borrows, 2007-2024
+      (actual column of the budget laws), how its deficit is financed by debt, and the breaks
+      that forbid reading the series across certain years.
+    prose:
+      - >-
+        Opening (r. 16.0), one paragraph: the object is the general budget of the central
+        government as voted each year by a budget law of the General Budget Department; each law
+        prints, beside the estimates, the actual of year N-2, which is the figure used here. The
+        budgets of the government units (own-budget agencies), the Social Security Corporation and
+        the national accounts of general government are outside the chapter (say why in one
+        clause: separate laws until 2022, separate accounts; no general government accounts
+        published since 2009). Callout « Sources and dating » refers to @sec-bud-sources.
+      - >-
+        Series breaks table tbl-bud-breaks, four columns (Date | What changes | Source that says
+        so | Consequence for reading): 1992-1993 (CBJ table 17: methodology of 2004 applied from
+        1993 only); 2010-2012 (supplementary budgets included); 2018-2019 (29 public units brought
+        into the general budget in 2019, the actual of 2018 leaves them out); laws 2009-2016
+        (deficit printed positive, sign reversed in the series). Facts from the caveats of
+        catalog.yml only. This table stands in for the breaks table of a policy chapter: the
+        chapter has no reform spine.
+      - >-
+        Two to four points in bold, economic first, each figure read from the components of the
+        chapter (never computed in the prose): (1) expenditure exceeds revenue every year
+        2007-2024, before and after grants (balance series); (2) grants weigh on the balance
+        (gap between the two balances); (3) within current expenditure, compensation of employees,
+        interest and social benefits are the three largest groups in 2015-2024; (4) the debt is
+        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2022-2025).
+      - >-
+        Plan of the chapter with its @sec- references; one sentence: revenue by tax and the
+        subsidy and transfer lines of the budget are in the framework volume
+        (sec-fw-public-revenue, sec-fw-subsidies) and in the tax and transfer volumes.
+    todo:
+      - "(rédacteur) chiffres de la vue d'ensemble : lus dans les composants tbl-bud-*, jamais recalculés (parts du PIB, parts des dépenses courantes)"
+      - "(documentaliste) budgets des unités gouvernementales (lois law-gu 2009-2022, au corpus GBD) : hors chapitre faute d'extraction ; à confirmer que la loi des unités n'existe plus après 2022 (registre : PDF 2023-2026 absents)"
+  - id: sources
+    type: autre
+    titre: Sources and dating
+    etablit: >-
+      Which table of which law gives which figure: the budget law of year N prints the actual of
+      N-2 (tables 6, 7 and 15); the CBJ bulletin gives final accounts on a cash basis back to 1967;
+      the two agree to the rounding in 2008-2020.
+    prose:
+      - >-
+        The budget laws (General Budget Department, laws 2009-2026; for 2010-2013 and 2015 the
+        main tables are in a separate file): table 6 « خلاصة الموازنة » (revenue, current and
+        capital expenditure, balances), table 7 (revenue by chapter and article), table 15
+        « خلاصة التصنيف الاقتصادي للنفقات الجارية » (current expenditure by economic group, laws
+        2017-2026). Column « فعلي » = actual of year N-2: the law of 2026 gives the actual of
+        2024. Units: thousands of JD in the laws 2017-2019, then JD; written in millions.
+      - >-
+        The Central Bank of Jordan annual statistical bulletin, table 17 (final accounts,
+        1967-2020, source Ministry of Finance); tables 18 and 19 (debt, to 2019). The Ministry of
+        Finance monthly bulletin of October 2026, table 34 (debt indicators, 2022-2025). Each is a
+        budgetary source but with its own scope: never spliced.
+      - >-
+        Accounting basis: one sentence and a link to sec-fw-public-revenue, where the gap of 2007
+        (commitment basis in the budget law, cash basis in the CBJ bulletin, 46.5 million JD of
+        rescheduled interest) is told in full; not repeated here (r. 17).
+      - >-
+        The 29 units of 2019 and the sign convention of the deficit: say each once, here, then
+        refer back to this section from the tables.
+    todo:
+      - "(documentaliste) cadre juridique du budget (loi organique ou loi d'organisation du budget général, articles de la Constitution sur le budget, calendrier de vote) : aucun texte au matériau ; sans lui, la section ne parle que des sources statistiques"
+      - "(documentaliste) intitulé et numéro de la loi ou de la décision qui fait entrer les 29 unités dans le budget général en 2019 : non identifiés"
+      - "(documentaliste) lois de budget dont les tableaux sont scannés (articles 2023-2025 ; tableaux 2013) : préciser si une valeur de série en dépend (catalog.yml)"
+  - id: revenue-expenditure
+    type: autre
+    titre: Revenue and expenditure, 2007-2024
+    etablit: >-
+      Domestic revenue, grants, general revenue and current, capital and general expenditure of
+      the general budget, 2007-2024, in millions of JD and as a share of GDP.
+    prose:
+      - >-
+        One sentence: what the table establishes (expenditure above revenue every year; the share
+        of capital expenditure in the total), read in tbl-bud-totals.
+      - >-
+        Composition of revenue (tax, non-tax, chapters 111 and 114): one sentence and a link to
+        tbl-fw-budget-revenue (framework), not repeated. Grants: say that they vary widely from
+        year to year (figures in the table).
+      - >-
+        Shares of GDP: GDP base 2023 from 2008 only; the share of 2007 is empty; the base 1994 is
+        not linked (say once, refer to the framework, tbl-fw-gdp-base1994). Break 2018-2019 said
+        in words (refer to @sec-bud-sources).
+      - >-
+        Long period: the CBJ bulletin gives the same aggregates from 1967 (tbl-fw-cbj-budget in
+        the framework); one sentence and a link; the balance over the long period is in
+        @sec-bud-balance.
+    blocs:
+      - type: tableau_series
+        label: tbl-bud-totals
+        riche: true
+        legende: "General budget of the central government, revenue and expenditure, actual, budget laws, 2007-2024"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        series:
+          - {serie: jo-budget-recettes-interieures, libelle: Domestic revenue}
+          - {serie: jo-budget-dons, libelle: Foreign grants}
+          - {serie: jo-budget-recettes-publiques, libelle: General revenue}
+          - {serie: jo-budget-depenses-courantes, libelle: Current expenditure}
+          - {serie: jo-budget-depenses-capital, libelle: Capital expenditure}
+          - {serie: jo-budget-depenses-publiques, libelle: General expenditure}
+        note: >-
+          Aggregates: shares of GDP (base 2023, from 2008), no constant dinars. Actual column of
+          the budget law of year N + 2, table 6. From 2019 the general budget includes 29 public
+          units that the actual of 2018 leaves out.
+    todo:
+      - "(données) figure riche des recettes et dépenses en part du PIB (deux courbes) : le tableau_series riche porte l'onglet Données ; une figure dédiée demanderait un rattachement ou un bloc serie — à décider avec le rédacteur"
+  - id: balance
+    type: autre
+    titre: The budget balance
+    etablit: >-
+      The balance of the general budget before and after grants, 2007-2024, as printed in table 6
+      (negative = deficit), and as a share of GDP; over the long period, the CBJ balance
+      1967-2020 as a separate family of the same nature.
+    prose:
+      - >-
+        One sentence: the balance is a printed line of table 6 (« العجز/الوفر قبل / بعد المنح »),
+        not a computation; the extraction checks that it equals revenue minus expenditure.
+      - >-
+        Points: deficit every year (no surplus in the actual columns 2007-2024); the gap between
+        the two balances is grants; the financing table of each law (« موازنة التمويل ») has a
+        line « تسديد عجز الموازنة » equal to the deficit after grants — the other financing lines
+        (borrowing, amortisation) are not extracted: say only that they exist.
+      - >-
+        Sign: until the law of 2016 the line reads « العجز » and the deficit is printed positive;
+        refer to @sec-bud-sources, do not repeat.
+    blocs:
+      - type: tableau_series
+        label: tbl-bud-balance
+        riche: true
+        legende: "Balance of the general budget before and after grants, actual, budget laws, 2007-2024"
+        unite: millions of current JD (negative = deficit)
+        pib: jo-pib-courant
+        series:
+          - {serie: jo-budget-solde-avant-dons, libelle: Balance before grants}
+          - {serie: jo-budget-solde-apres-dons, libelle: Balance after grants}
+        note: >-
+          Printed line of table 6; the laws 2009-2016 print the deficit as a positive number, its
+          sign is reversed here (negative = deficit). Shares of GDP from 2008 (base 2023). From
+          2019 the general budget includes 29 public units that the actual of 2018 leaves out.
+    sous_sections:
+      - id: balance-long-period
+        titre: The balance over the long period, 1967-2020
+        type: autre
+        etablit: >-
+          Overall balance of the central government, with and without grants, final accounts of
+          the CBJ bulletin (table 17), 1967-2020, as a share of GDP base 1994 (1976-2009).
+        prose:
+          - >-
+            CBJ family, kept apart from the budget-law table (same aggregate, other source, cash
+            basis): break 1992-1993 (methodology), supplementary budgets 2010-2012. Shares of GDP
+            only where the base 1994 GDP exists (1976-2009); after 2008 read tbl-bud-balance.
+            No splice of the two GDP bases.
+        blocs:
+          - type: tableau_series
+            label: tbl-bud-balance-cbj
+            riche: true
+            legende: "Overall balance of the central government, final accounts, CBJ annual statistical bulletin, 1967-2020"
+            unite: millions of current JD (deficit −)
+            pib: jo-pib-courant-base1994
+            series:
+              - {serie: jo-cbj-solde-hors-dons, libelle: Balance excluding grants}
+              - {serie: jo-cbj-solde, libelle: Balance including grants}
+            note: >-
+              Central Bank of Jordan, annual statistical bulletin, table 17 (final accounts;
+              source Ministry of Finance). From 1993 a later methodology (not applied to
+              1967-1992); 2010-2012 include the supplementary budgets. Shares of GDP base 1994,
+              1976-2009 only; not linked to the base 2023.
+    todo:
+      - "(données) financement du déficit (emprunts intérieurs et extérieurs, amortissements) : tableau « موازنة التمويل » des lois, non extrait (backlog chantier D)"
+  - id: current-expenditure
+    type: autre
+    titre: Current expenditure by economic nature, 2015-2024
+    etablit: >-
+      The eight groups of the economic classification of current expenditure (table 15 of the
+      laws 2017-2026), actual 2015-2024, as shares of current expenditure and of GDP.
+    prose:
+      - >-
+        One sentence: which groups weigh most (read in tbl-bud-economic: compensation of
+        employees, interest, social benefits).
+      - >-
+        Labels as printed: 21 compensation of employees (تعويضات العاملين), 22 use of goods and
+        services, 24 interest, 25 subsidies (الإعانات), 26 support / grants to government units
+        (الدعم /المنح), 27 social benefits (المنافع الاجتماعية), 28 other expenses, 31
+        non-financial assets (counted in current expenditure). No group 23 printed. The groups
+        add up to current expenditure of table 6 in each law (checked).
+      - >-
+        Links, one sentence each, no prose copied: group 25 and its article 253 → volume
+        subsidies; interest (group 24) → @sec-bud-debt; pensions paid by the Treasury (table 6
+        line « التقاعد والتعويضات ») → volume social-security; table 6 subsidy and safety net
+        lines → sec-fw-subsidies (framework).
+      - >-
+        Break: group 26 falls from 122.5 million JD (2018) to 21.1 million (2019); the source
+        does not explain it beyond the 29 units: say so, do not interpret. Group 25 of 2017 is the
+        printed group total (articles 253 and 255 not printed that year).
+    blocs:
+      - type: tableau_series
+        label: tbl-bud-economic
+        riche: true
+        legende: "Current expenditure of the general budget by economic group, actual, budget laws 2017-2026, 2015-2024"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        total: jo-budget-depenses-courantes
+        total_libelle: current expenditure
+        series:
+          - {serie: jo-budget-eco-g21, libelle: "Compensation of employees (21)"}
+          - {serie: jo-budget-eco-g22, libelle: "Use of goods and services (22)"}
+          - {serie: jo-budget-eco-g24, libelle: "Interest (24)"}
+          - {serie: jo-budget-eco-g25, libelle: "Subsidies (25)"}
+          - {serie: jo-budget-eco-g26, libelle: "Support / grants to government units (26)"}
+          - {serie: jo-budget-eco-g27, libelle: "Social benefits (27)"}
+          - {serie: jo-budget-eco-g28, libelle: "Other expenses (28)"}
+          - {serie: jo-budget-eco-g31, libelle: "Non-financial assets (31)"}
+        note: >-
+          Table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of each group,
+          column « actual » (year N-2). Aggregates: shares of current expenditure and of GDP, no
+          constant dinars. No group 23 is printed. From 2019 the general budget includes 29
+          public units that the actual of 2018 leaves out; group 26 falls from 2018 to 2019.
+    todo:
+      - "(données) classification économique avant 2015 (lois 2009-2016) : tableau absent ou non repéré ; à vérifier"
+      - "(documentaliste) contenu du groupe 27 (prestations sociales) : comprend-il les retraites civiles et militaires de la ligne « التقاعد والتعويضات » du tableau 6 ? non établi ; ne pas rapprocher les deux dans la prose"
+      - "(documentaliste) chute du groupe 26 entre 2018 et 2019 (122,5 → 21,1 M JD) : explication à chercher (rapports semestriels MoF, discours du budget)"
+      - "(données) dépenses en capital par nature ou par fonction : non extraites"
+  - id: debt
+    type: autre
+    titre: Public debt
+    etablit: >-
+      The outstanding public debt in two sources of different scope: CBJ bulletin (external debt
+      budget and guaranteed 1990-2019; domestic debt of the central government and own-budget
+      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2022-2025),
+      as shares of GDP; never added or spliced.
+    prose:
+      - >-
+        One sentence: the debt is a stock at the end of the year that the deficits feed (link to
+        @sec-bud-balance) and whose cost is the interest group (link to @sec-bud-current-expenditure).
+      - >-
+        CBJ family: external debt includes guaranteed debt and collateralized Brady bonds;
+        domestic debt is that of the budgetary central government plus the own-budget agencies,
+        without domestic guarantees. Say why no total is shown: the bulletin prints none and the
+        two scopes differ (catalog.yml). The edition in the corpus stops in 2019.
+      - >-
+        MoF family: total, domestic and external debt excluding the holdings of the Social
+        Security Investment Fund, end of 2022-2025; the total is printed. Different scope from
+        the CBJ: no link across 2019-2022; the years 2020-2021 are a gap (say it once).
+      - >-
+        Shares of GDP: CBJ table from 2008 only (base 2023); before 2008 no share is shown
+        (base 1994 not linked). Legal ceiling: the Income Tax Law (38/2018, art. 11 G) refers to
+        a ceiling set by a public debt law; link to the corporate-tax volume, no more.
+    blocs:
+      - type: tableau_series
+        label: tbl-bud-debt-cbj
+        riche: true
+        legende: "Outstanding public debt, external (1990-2019) and domestic (1998-2019), end of year, CBJ annual statistical bulletin"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        series:
+          - {serie: jo-dette-exterieure-cbj, libelle: "External debt, budget and guaranteed (incl. Brady bonds)"}
+          - {serie: jo-dette-interieure-brute-cbj, libelle: Gross domestic debt}
+          - {serie: jo-dette-interieure-gouv-central-cbj, libelle: "of which budgetary central government"}
+          - {serie: jo-dette-interieure-unites-cbj, libelle: "of which own-budget agencies"}
+        note: >-
+          Central Bank of Jordan, annual statistical bulletin, tables 18 and 19 (source Ministry
+          of Finance). External and domestic debt have different scopes (guaranteed debt in the
+          external, own-budget agencies in the domestic): no total is printed or computed.
+          Shares of GDP from 2008 (base 2023).
+      - type: tableau_series
+        label: tbl-bud-debt-mof
+        riche: true
+        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2022-2025, Ministry of Finance"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        series:
+          - {serie: jo-dette-totale-mof, libelle: Total debt}
+          - {serie: jo-dette-interieure-mof, libelle: Domestic debt}
+          - {serie: jo-dette-exterieure-mof, libelle: External debt}
+        note: >-
+          Ministry of Finance, monthly bulletin of October 2026, table 34 « main debt
+          indicators ». Scope differs from the CBJ tables: not linked. GDP of 2024 and 2025
+          provisional.
+    todo:
+      - "(données) dette 2020-2021 et série MoF avant 2022 : rapports semestriels MoF 2017-2026 au corpus, non exploités (backlog chantier D)"
+      - "(données) parts du PIB de la dette CBJ 1990-2007 : PIB base 1994 non utilisable dans le même bloc (tableau_series n'accepte qu'un PIB) ; option socle (pib par segments) ou second bloc — à trancher"
+      - "(données) intérêts payés (groupe 24) avant 2015 et dette garantie intérieure : non extraits"
+      - "(documentaliste) loi sur la dette publique (gestion, plafond) visée par 38/2018 art. 11 G : numéro, date et plafond non lus"
+  - id: tax-revenue
+    type: autre
+    titre: Tax revenue, by type and by volume
+    etablit: >-
+      Where tax revenue by type is read: the framework for chapters and the CBJ split, the tax
+      volumes for each article (1111, 1112, 1113, 1141); no table repeated here.
+    prose:
+      - >-
+        One paragraph of links (hypothesis (b)): revenue by chapter, 2007-2024
+        (tbl-fw-budget-revenue) and by tax, 2009-2025 (tbl-fw-cbjdb-revenue) in the framework;
+        personal income tax (article 1111) → income-tax volume, sec-it-yield; corporate income
+        tax and national contribution (1112, 1113) → corporate-tax volume, sec-cit-yield; general
+        sales tax (1141) → sales-tax volume, sec-gst-yield. Say what each gives in one clause.
+    todo:
+      - "(rédacteur) aucun tableau ici sous l'hypothèse (b) ; sous (a), les trois tableaux sec-fw-public-revenue viendraient dans cette section (voir budget-plan.md, § 7)"

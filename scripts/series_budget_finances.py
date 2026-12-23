@@ -86,7 +86,7 @@ def lire_groupes(lois: dict[int, Loi], corpus: Path, erreurs: list[str], infos: 
                          ce.total[j], [t6[j]], erreurs)
         libs = libelles_groupes(pdf, ce)
         page = (f"p. {ce.page_imprimee} (PDF p. {ce.page_pdf})" if ce.page_imprimee
-                else f"PDF p. {ce.page_pdf} (no printed page number in the text layer)")
+                else f"PDF p. {ce.page_pdf} (no page number printed)")
         for g, v in ce.groupes.items():
             if g not in libs:
                 erreurs.append(f"{n} : libellé du groupe {g} introuvable")

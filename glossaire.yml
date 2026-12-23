@@ -1566,3 +1566,206 @@ entries:
       synonymes: []
     ar:
       terme: null   # non attesté dans le corpus
+
+  # --- Volume budget -----------------------------------------------------------------------------
+
+  - id: general-budget
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-organic-budget-law-58-2008, locator: "art. 2"}
+    references: [jo-constitution-1952-rev-2016]
+    voir_aussi: [governmental-unit, fiscal-year, final-account]
+    en:
+      terme: General budget
+      definition: >-
+        The central government's plan of revenue and expenditure for a coming fiscal year, within
+        a medium-term fiscal framework, voted each year by a budget law.
+      synonymes: [General budget law]
+    ar:
+      terme: الموازنة العامة
+
+  - id: governmental-unit
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-organic-budget-law-58-2008, locator: "art. 2"}
+    references: [jo-budget-law-2019-units]
+    voir_aussi: [general-budget]
+    en:
+      terme: Governmental unit
+      definition: >-
+        A public agency, institution, authority or establishment with financial or administrative
+        independence, whose budget is voted in the law of the governmental units' budgets and not
+        in the general budget law.
+      synonymes: [Independent governmental unit]
+    ar:
+      terme: الوحدة الحكومية
+
+  - id: final-account
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-constitution-1952-rev-2016, locator: "art. 112"}
+    references: []
+    voir_aussi: [general-budget, fiscal-year]
+    en:
+      terme: Final account
+      definition: >-
+        The account of the revenue and expenditure actually made in a fiscal year, which the
+        government submits to the National Assembly within six months of the end of that year.
+      synonymes: [Final accounts]
+    ar:
+      terme: الحساب الختامي   # imprimé au pluriel (الحسابات الختامية) à l'art. 112
+
+  - id: fiscal-year
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-organic-budget-law-58-2008, locator: "art. 2"}
+    references: []
+    voir_aussi: [general-budget, final-account]
+    en:
+      terme: Fiscal year
+      definition: >-
+        The budget year, which runs from 1 January to 31 December.
+      synonymes: []
+    ar:
+      terme: السنة المالية
+
+  - id: supplementary-budget
+    acronyme: null
+    statut: provisoire   # terme arabe relevé dans la note documentaire (loi 1/2019 art. 6 ه), non relu dans la loi ; définition de dépôt
+    source_definition: {ref: cbj-annual-statistical-bulletin, locator: "table 17, notes 4-6"}
+    references: [jo-budget-law-2019]
+    voir_aussi: [general-budget, final-account]
+    en:
+      terme: Supplementary budget
+      definition: >-
+        A law that adds to the voted budget of a year; the final accounts of 2010 to 2012 include
+        the supplementary budgets of those years.
+      synonymes: [Supplementary law]
+    ar:
+      terme: قانون ملحق
+
+  - id: deficit-before-after-grants
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2026, locator: "table 6"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "central government fiscal table"}
+    references: []
+    voir_aussi: [foreign-grants, general-budget]
+    en:
+      terme: Deficit before and after grants
+      definition: >-
+        The balance of the general budget printed in table 6 of each budget law, negative when
+        expenditure exceeds revenue, first without and then with foreign grants.
+      synonymes: [Balance before grants, Balance after grants]
+    ar:
+      terme: العجز/الوفر قبل المنح وبعد المنح   # lignes « العجز/الوفر قبل المنح » et « … بعد المنح » (lois de budget)
+
+  - id: foreign-grants
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2026, locator: "table 6"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "central government fiscal table"}
+    references: []
+    voir_aussi: [deficit-before-after-grants]
+    en:
+      terme: Foreign grants
+      definition: >-
+        Transfers received from foreign governments and organisations, counted in general revenue
+        beside domestic revenue.
+      synonymes: []
+    ar:
+      terme: المنح الخارجية
+
+  - id: compensation-of-employees
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2026, locator: "table 15, group 21"}
+    source_traduction: {ref: jo-budget-law-2026, locator: "table 15, group 21"}
+    references: []
+    voir_aussi: [economic-classification, current-expenditure]
+    en:
+      terme: Compensation of employees
+      definition: >-
+        Group 21 of the economic classification of current expenditure: the pay of government
+        employees.
+      synonymes: []
+    ar:
+      terme: تعويضات العاملين
+
+  - id: current-expenditure
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2026, locator: "table 6"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "central government fiscal table"}
+    references: []
+    voir_aussi: [capital-expenditure, economic-classification]
+    en:
+      terme: Current expenditure
+      definition: >-
+        The expenditure of the general budget other than capital expenditure, split by the nature
+        of the payment into groups of the economic classification.
+      synonymes: [Current expenditures]
+    ar:
+      terme: النفقات الجارية
+
+  - id: capital-expenditure
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2026, locator: "table 6"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "central government fiscal table"}
+    references: []
+    voir_aussi: [current-expenditure]
+    en:
+      terme: Capital expenditure
+      definition: >-
+        The expenditure of the general budget on investment, printed in table 6 of the budget
+        laws beside current expenditure.
+      synonymes: [Capital expenditures]
+    ar:
+      terme: النفقات الرأسمالية
+
+  - id: interest
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2026, locator: "table 15, group 24"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "central government fiscal table"}
+    references: []
+    voir_aussi: [public-debt, economic-classification]
+    en:
+      terme: Interest
+      definition: >-
+        Group 24 of the economic classification of current expenditure: the cost of servicing the
+        public debt.
+      synonymes: [Interest payments]
+    ar:
+      terme: فوائد القروض   # intitulé du bulletin du MoF (« Interest payments ») ; l'intitulé du groupe 24 dans les lois n'a pas été relu
+
+  - id: public-debt
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-public-debt-law-26-2001, locator: "art. 2"}
+    references: [cbj-annual-statistical-bulletin, mof-ggf-bulletin-2026-10]
+    voir_aussi: [public-debt-ceiling, interest]
+    en:
+      terme: Public debt
+      definition: >-
+        The outstanding stock of the direct and indirect obligations of the government, split into
+        domestic debt and external debt.
+      synonymes: [Domestic public debt, External public debt]
+    ar:
+      terme: الدين العام   # الدين الداخلي / الدين الخارجي pour les deux composantes (note documentaire)
+
+  - id: public-debt-ceiling
+    acronyme: null
+    statut: provisoire   # pourcentages divergents selon les sources (60/60/80 ou 40/40/60 % du PIB) ; texte arabe officiel non vu
+    source_definition: {ref: jo-public-debt-law-26-2001, locator: "arts. 21-24"}
+    references: [imf-pima-jordan-2017, roya-debt-law-suspension-2014]
+    voir_aussi: [public-debt]
+    en:
+      terme: Public debt ceiling
+      definition: >-
+        The limits that the Public Debt Management Law sets on the outstanding domestic, external
+        and total public debt, in per cent of GDP at current prices.
+      synonymes: []
+    ar:
+      terme: null   # « سقف » n'est pas imprimé dans la loi (note documentaire)

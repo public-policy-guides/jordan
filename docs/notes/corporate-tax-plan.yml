@@ -317,6 +317,11 @@ sections:
         Same family, another source: the CBJ statistical database (node 103) matches article
         1112 within 0.1 million JD over 2009-2024; say it in one sentence, no second figure.
     blocs:
+      - type: rendement
+        ref: corporate-tax
+        label: fig-cit-yield
+        riche: true
+        legende: Receipts of the corporate income tax, article 1112 of the budget laws, 2007-2024
       - type: tableau_series
         label: tbl-cit-yield
         legende: "Receipts of the corporate income tax (article 1112) and of the national contribution account (article 1113), actual, budget laws"
@@ -347,8 +352,26 @@ sections:
             lines: industry, agriculture, development zones (manufacturing / other), Petra,
             investment incentives; ASEZA absent. Two years only, undated report: a short table,
             never mixed with article 1112.
-        todo:
-          - "(données) instantané des dépenses fiscales IS 2019-2020 par ligne (source mof-tax-expenditures-2022) à verser au cache et au catalogue"
+        blocs:
+          - type: tableau_series
+            label: tbl-cit-tax-expenditures
+            legende: "Tax expenditures of the corporate income tax estimated by the Ministry of Finance, 2019 and 2020"
+            unite: millions of current JD
+            decimales: 1
+            series:
+              - {serie: mof-de-is-total, libelle: "Total"}
+              - {serie: mof-de-is-industrie, libelle: "Industrial sector"}
+              - {serie: mof-de-is-agriculture, libelle: "Agricultural sector"}
+              - {serie: mof-de-is-zones-developpement, libelle: "Development zones"}
+              - {serie: mof-de-is-zones-developpement-manufacturier, libelle: "of which manufacturing"}
+              - {serie: mof-de-is-zones-developpement-autres, libelle: "of which other activities"}
+              - {serie: mof-de-is-petra, libelle: "Petra region"}
+              - {serie: mof-de-is-incitations-investissement, libelle: "Investment incentives"}
+            note: >-
+              Estimates against a benchmark of 20 % on all taxable income; the five lines industrial
+              sector, agricultural sector, development zones, Petra region and investment incentives
+              add up to the total. Investment incentives: Law No. 30 of 2014, art. 5; regulation of the
+              least developed areas; Regulation No. 18 of 2020 on industry. Two years only: not a
+              series, not comparable with the receipts of article 1112.
     todo:
-      - "(données) plan-macro.yml : rattachement corporate-tax (serie_rendement jo-budget-ir-societes, D.51), puis remplacer le tableau par le bloc rendement riche"
       - "(données) article 1113 : valeurs rondes 100,0 (2021) et 125,0 (2023) — vérifier qu'il s'agit bien de la colonne « réalisé »"

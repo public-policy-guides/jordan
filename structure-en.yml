@@ -49,6 +49,21 @@ parties:
     - {topic: The personal income tax and its yield, volume: income-tax}
     - {topic: The subsidies on goods and the fuel compensation in the budget, volume: subsidies}
     - {topic: The recurrent cash aid of the National Aid Fund, volume: cash-transfers}
+    - {topic: Expenditure, balance and debt of the general budget, volume: budget}
+  - slug: budget
+    titre: The general budget
+    resume: 'Revenue and expenditure of the general budget since 2007, the deficit before and
+      after grants, current expenditure by economic nature and the public debt.'
+    chapitres:
+    - index.qmd
+    - _budget.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: GDP and the tax revenue of the general budget, volume: framework}
+    - {topic: The subsidies on goods and the fuel compensation in the budget, volume: subsidies}
+    - {topic: The personal income tax and its yield, volume: income-tax}
+    - {topic: The corporate income tax and its yield, volume: corporate-tax}
 - titre: III. Generation and allocation of primary income
   compte: revenus_primaires
   resume: 'Taxes on products and production: what is levied on sales and imports of goods and

@@ -888,3 +888,58 @@
   caveats:
     - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
+
+# Dépenses fiscales de l'impôt sur les sociétés (scripts/series_mof_tax_expenditures.py) : étude du MoF,
+# deux années seulement, famille « étude » distincte des recettes budgétaires (article 1112).
+- id: mof-de-is-total
+  titre: "Tax expenditures of the corporate income tax, total"
+  unite: millions de JD courants
+  frequence: A
+  sources: &mofde
+    - nom: Ministry of Finance, tax expenditure estimates (direct and indirect taxes) 2019-2020, p. 5
+      url: https://www.mof.gov.jo
+  caveats: &mofdecav
+    - "Estimations contre une norme de 20 % sur tout le revenu imposable ; 2019 réestimé d'après les déclarations de 2021 ; deux années seulement, rapport non daté ; Aqaba (ASEZA) non couverte. Ne pas comparer aux recettes de l'article 1112."
+    - "Contrôle (scripts/series_mof_tax_expenditures.py) : cinq lignes = total, sous-lignes = zones de développement, à l'arrondi (0,05)."
+- id: mof-de-is-industrie
+  titre: "Tax expenditures of the corporate income tax: industrial sector"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav
+- id: mof-de-is-agriculture
+  titre: "Tax expenditures of the corporate income tax: agricultural sector"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav
+- id: mof-de-is-zones-developpement
+  titre: "Tax expenditures of the corporate income tax: development zones"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav
+- id: mof-de-is-zones-developpement-manufacturier
+  titre: "Tax expenditures of the corporate income tax: development zones, manufacturing activities"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav
+- id: mof-de-is-zones-developpement-autres
+  titre: "Tax expenditures of the corporate income tax: development zones, other activities"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav
+- id: mof-de-is-petra
+  titre: "Tax expenditures of the corporate income tax: Petra region"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav
+- id: mof-de-is-incitations-investissement
+  titre: "Tax expenditures of the corporate income tax: investment incentives"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdecav

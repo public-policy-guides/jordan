@@ -24,6 +24,10 @@ The aggregates against which the other volumes are read: population, national ac
 
   Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express amounts in dinars of 2025.
 
+- [The general budget](./budget/)
+
+  Revenue and expenditure of the general budget since 2007, the deficit before and after grants, current expenditure by economic nature and the public debt.
+
 ### III. Generation and allocation of primary income {#partie-2}
 
 [Generation and allocation of primary income accounts]{.etiquette-compte}

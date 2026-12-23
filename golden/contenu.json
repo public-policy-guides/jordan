@@ -1,7 +1,71 @@
 {
  "format": 2,
- "n_pages": 23,
+ "n_pages": 26,
  "pages": {
+  "en/budget/_budget.html": {
+   "empreinte": "a3d2900727cd60298d5f31786f40ca21eb737db6",
+   "empreinte_cellules": "8ea537a16a5f6b329d84491d6e419907fb2f75ce",
+   "empreinte_titres": "66f724da287994b372d25744dd32d991a0918a4c",
+   "figures": 0,
+   "mots_prose": 5976,
+   "n_cellules": 1226,
+   "titres": [
+    "Table of contents",
+    "2 The general budget",
+    "2.1 Overview",
+    "2.2 Sources and dating",
+    "2.3 Revenue and expenditure, 2007-2024",
+    "2.4 The budget balance",
+    "2.4.1 The balance in the budget laws, 2007-2024",
+    "2.4.2 The balance over the long period, 1967-2020",
+    "2.5 Current expenditure by economic nature, 2015-2024",
+    "2.6 Public debt",
+    "2.7 Tax revenue, by type and by volume"
+   ]
+  },
+  "en/budget/_glossaire.html": {
+   "empreinte": "1a66095b8ac0189533ae341bf9a75c83b1d95b0c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "d7b44b014f2a5c0b74496041a12e83b2d951a941",
+   "figures": 0,
+   "mots_prose": 910,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Capital expenditure",
+    "Compensation of employees",
+    "Current expenditure",
+    "Deficit before and after grants",
+    "Economic classification",
+    "Final account",
+    "Fiscal year",
+    "Foreign grants",
+    "General budget",
+    "Governmental unit",
+    "Interest",
+    "Public debt",
+    "Public debt ceiling",
+    "Social benefits",
+    "Subsidies",
+    "Supplementary budget"
+   ]
+  },
+  "en/budget/index.html": {
+   "empreinte": "d29238afb4391743282658d46abbd8a9141348e0",
+   "empreinte_cellules": "831c645180ef4b97dbbcedad7da01053d4590e3c",
+   "empreinte_titres": "0e1dc930d197e7230815a27331fcda82a695bc3e",
+   "figures": 0,
+   "mots_prose": 275,
+   "n_cellules": 10,
+   "titres": [
+    "Table of contents",
+    "The general budget",
+    "1 Overview",
+    "1.1 How this volume is organised",
+    "1.2 Related topics"
+   ]
+  },
   "en/cash-transfers/_cash_transfers.html": {
    "empreinte": "5fbf63dca42c6b23a75e08653498ed0a28625f99",
    "empreinte_cellules": "ddff6b954913ce816514ebf76a3d10508cd91611",
@@ -98,12 +162,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "a226ab953e08e135a684af513475905e94fb0fe6",
-   "empreinte_cellules": "4ba1ddda1c78524bba2e2546258e35eb941e14ae",
+   "empreinte": "290887167a5ddfef02c3fa56541c9baea50e2f12",
+   "empreinte_cellules": "7b1b56756bc8b8a4051c292bf828803ae67af411",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
-   "figures": 0,
-   "mots_prose": 6535,
-   "n_cellules": 404,
+   "figures": 1,
+   "mots_prose": 6985,
+   "n_cellules": 499,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -190,12 +254,12 @@
    ]
   },
   "en/framework/index.html": {
-   "empreinte": "68a9de46267f2dd8a0d98314e437e35c7224b038",
-   "empreinte_cellules": "1e3e78cfe51b58dc1b829b87336b81d4f27ed1e6",
+   "empreinte": "78bd4409c61956a7198bec0b795f6ae64c066182",
+   "empreinte_cellules": "13731eafc28e6ec74fde1dfe49d6203d399e91a7",
    "empreinte_titres": "4308487747c8166a76de394c13a1024457bc71d9",
    "figures": 0,
    "mots_prose": 252,
-   "n_cellules": 10,
+   "n_cellules": 12,
    "titres": [
     "Table of contents",
     "Framework",
@@ -455,7 +519,7 @@
    "empreinte_cellules": "8ec2700ece1ce3e9af785e3faca28a56ad51f7c0",
    "empreinte_titres": "5aad7c5ae98420f05b24f7e476bf7e96ef4b1077",
    "figures": 6,
-   "mots_prose": 13181,
+   "mots_prose": 13280,
    "n_cellules": 5368,
    "titres": [
     "Table of contents",

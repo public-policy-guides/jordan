@@ -261,35 +261,21 @@ Two families of figures measure the tax, and they are kept apart: the receipts r
 
 The budget laws record the tax on companies under article 1112 of their revenue tables, "companies and other enterprises", whose single sub-line is that of public shareholding companies; only the column of actual receipts is kept here [table 8, in @jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]. Actual receipts go from 396.4 million JD in 2007 to 1,229.7 million JD in 2024, in current dinars (@tbl-cit-yield). The national contribution has its own article, 1113, from 2020: 65.8 million JD that year and 173.9 million JD in 2024; it covers natural and legal persons, which the budget does not separate. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020]. Receipts are aggregates, shown as shares of tax revenue [table 6 of the same laws] and of GDP at current prices, base 2023 [@dos-national-accounts-databank-2024, table 1], and not in constant dinars.
 
+{{< include _gen/cit-yield-rendement.md >}}
+
 {{< include _gen/cit-yield-tableau-series.md >}}
 
-Receipts of article 1112 are multiplied by about three between 2007 and 2024 (calculated). They fall from 585.2 million JD in 2009 to 472.3 million JD in 2010, the first year of the temporary law, then rise to 785.8 million JD in 2019, the first year of Law No. 38 of 2018. They stay at that level in 2020 and 2021 (773.8 and 802.8 million JD), then reach 1,094.6 million JD in 2022 and 1,276.6 million JD in 2023, before 1,229.7 million JD in 2024. Their share of tax revenue moves between 14.3 % (2021) and 20.6 % (2023), and their share of GDP between 2.0 % (2013) and 3.2 % (2023) over 2008-2024. The national contribution of article 1113 adds 1.3 % of tax revenue in 2020 and 2.7 % in 2024 (@tbl-cit-yield).
+Receipts of article 1112 are multiplied by about three between 2007 and 2024 (calculated). They fall from 585.2 million JD in 2009 to 472.3 million JD in 2010, the first year of the temporary law, then rise to 785.8 million JD in 2019, the first year of Law No. 38 of 2018. They stay at that level in 2020 and 2021 (773.8 and 802.8 million JD), then reach 1,094.6 million JD in 2022 and 1,276.6 million JD in 2023, before 1,229.7 million JD in 2024. Their share of tax revenue moves between 14.3 % (2021) and 20.6 % (2023), and their share of GDP between 2.0 % (2013) and 3.2 % (2023) over 2008-2024 (@fig-cit-yield). The national contribution of article 1113 adds 1.3 % of tax revenue in 2020 and 2.7 % in 2024 (@tbl-cit-yield).
 
 The Central Bank's statistical database [@cbj-statistical-database-node-103], a separate source of the same budgetary family, gives the same receipts for the tax on companies, to within 0.1 million JD, each year from 2009 to 2024.
-
-<!-- TODO (données) bloc rendement riche (plan-macro.yml : rattachement corporate-tax posé) à substituer au tableau ; figure avec réformes de 2010, 2015 et 2019 marquées et rupture 2018-2019 -->
 
 <!-- TODO (données) article 1113 : valeurs rondes 100,0 (2021) et 125,0 (2023) — vérifier qu'il s'agit bien de la colonne « réalisé » -->
 
 ### What the preferential regimes cost {#sec-cit-tax-expenditures}
 
-The Ministry of Finance publishes an estimate of the [tax expenditures](#g-tax-expenditure) of the corporate income tax for 2019 and 2020, a study figure distinct from the budget receipts of article 1112 [@mof-tax-expenditures-2022, pp. 2-5]. It measures the gap between the tax that would be due at a benchmark and the tax collected. For the corporate income tax, the benchmark is "20 % for all taxable income", with no sector at a preferential rate; the rates above 20 % and the national contribution are therefore not counted as negative expenditures [@mof-tax-expenditures-2022, pp. 3-4]. The estimates for 2019 were redone from the returns of 2021 [@mof-tax-expenditures-2022, p. 5].
+The Ministry of Finance publishes an estimate of the [tax expenditures](#g-tax-expenditure) of the corporate income tax for 2019 and 2020, a study figure distinct from the budget receipts of article 1112 [@mof-tax-expenditures-2022, pp. 2-5]. It measures the gap between the tax that would be due at a benchmark and the tax collected. For the corporate income tax, the benchmark is "20 % for all taxable income", with no sector at a preferential rate; the rates above 20 % and the national contribution are therefore not counted as negative expenditures [@mof-tax-expenditures-2022, pp. 3-4]. The estimates for 2019 were redone from the returns of 2021; the figures by line are those of @tbl-cit-tax-expenditures [@mof-tax-expenditures-2022, p. 5].
 
-| Line | 2019<br>(million JD) | 2020<br>(million JD) |
-|---|---|---|
-| Corporate income tax, total | 122.0 | 119.2 |
-| Industrial sector | 17.0 | 14.8 |
-| Agricultural sector | 77.6 | 80.7 |
-| Development zones | 13.3 | 12.8 |
-| of which manufacturing activities | 11.4 | 11.3 |
-| of which other activities | 1.9 | 1.5 |
-| Petra region | 0.7 | 0.0 |
-| Investment incentives (Law No. 30 of 2014, art. 5; regulation of the least developed areas; regulation No. 18 of 2020 on industry) | 13.4 | 10.9 |
-
-: Tax expenditures of the corporate income tax estimated by the Ministry of Finance, 2019 and 2020 (millions of current JD) {#tbl-cit-tax-expenditures .tableau-prose}
-
-Source: [@mof-tax-expenditures-2022, p. 5]. Estimates of the Ministry of Finance against a benchmark of 20 % on all taxable income; the five lines industrial sector, agricultural sector, development zones, Petra region and investment incentives add up to the total. Two years only: the figures are not a series and are not comparable with the receipts of @tbl-cit-yield.
+{{< include _gen/cit-tax-expenditures-tableau-series.md >}}
 
 Agriculture accounts for 77.6 of the 122.0 million JD of 2019, nearly two thirds of the total (calculated). The table does not name the provision behind the agricultural line; the law exempts the first 50,000 JD of the net agricultural income of a legal person (@sec-cit-how-it-works). The report does not say which part of the industrial line comes from the reduction of art. 11 C, and it does not cover the Aqaba Special Economic Zone.
 
-<!-- TODO (données) instantané des dépenses fiscales IS 2019-2020 par ligne (source mof-tax-expenditures-2022) à verser au cache et au catalogue -->

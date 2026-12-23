@@ -126,3 +126,9 @@ la capture Wayback de 4649 du 2016-08-21).
     Requêtes : `التدفئة`, `الشتوية`, `الكهرباء` (0 pertinent) ; couverture : corpus NAF au 2026-12-22.
   - `JO-NAF-003` : base juridique et budget de l'alimentation scolaire (ministère de l'Éducation). Requêtes :
     `التغذية المدرسية` (0), `school feeding` (0) ; web : PAM/ONU seulement.
+- **Budget général** (fiches de la note `budget-research-note.md`, § 9 ; ancres `RECHERCHE` du chapitre `site/en/budget/_budget.qmd`) :
+  - `budget-dette-modificatif` : loi modifiant la loi 26/2001 sur la dette publique et plafonds en vigueur (60/60/80 %
+    dans la copie anglaise du MoF, 40/40/60 % ailleurs). Requêtes du 2026-12-23 : « قانون معدل لقانون الدين العام وإدارته »
+    (0), « قانون الدين العام وإدارته رقم 26 لسنة 2001 الجريدة الرسمية عدد … » (0 pertinent), « Jordan debt law 26 2001
+    amended … Official Gazette No. » (0 pertinent) ; couverture : web ouvert, aucun fascicule du JO lu ; `mof.gov.jo`
+    bloqué, texte arabe officiel non lu. Restent : JO de la loi 26/2001 ; Wayback du PDF arabe du MoF.
