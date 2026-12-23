@@ -91,6 +91,8 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-dette-interieure-brute-cbj", "2019", 17738.1),    # CBJ bulletin, sheet si_19, Gross Domestic Debt
     ("jo-dette-interieure-brute-cbj", "1998", 1152.0),     # idem, last column (1998)
     ("jo-dette-totale-mof", "2025", 36559.9),              # MoF bulletin Oct. 2026, table 34, PDF p. 46
+    ("jo-dette-totale-mof", "2019", 23958.5),              # MoF half-yearly report 2020, PDF p. 12 (image)
+    ("jo-dette-exterieure-mof", "2019", 11970.4),          # same page (image)
     ("jo-dette-interieure-garantie-mof", "2022", 2553.1),    # MoF bulletin Oct. 2026, table 37, PDF p. 49 (image)
     ("jo-dette-interieure-garantie-mof", "2025", 3934.0),    # same page (image)
     ("jo-dette-interieure-budgetaire-mof", "2025", 12163.5), # table 36, PDF p. 48

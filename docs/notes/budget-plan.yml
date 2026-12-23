@@ -44,7 +44,7 @@ sections:
         2007-2024, before and after grants (balance series); (2) grants weigh on the balance
         (gap between the two balances); (3) within current expenditure, compensation of employees,
         interest and social benefits are the three largest groups in 2015-2024; (4) the debt is
-        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2020-2025).
+        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2019-2025).
       - >-
         Plan of the chapter with its @sec- references; one sentence: revenue by tax and the
         subsidy and transfer lines of the budget are in the framework volume
@@ -357,7 +357,7 @@ sections:
     etablit: >-
       The outstanding public debt in two sources of different scope: CBJ bulletin (external debt
       budget and guaranteed 1990-2019; domestic debt of the central government and own-budget
-      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2020-2025),
+      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2019-2025),
       as shares of GDP; never added or spliced.
     prose:
       - >-
@@ -416,7 +416,7 @@ sections:
         label: tbl-bud-debt-mof
         riche: true
         graphique: pib
-        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2020-2025, Ministry of Finance"
+        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2019-2025 (domestic from 2020), Ministry of Finance"
         unite: millions of current JD
         pib: jo-pib-courant
         series:
@@ -432,7 +432,7 @@ sections:
           bulletin (2022-2025), which add up to the domestic debt (checked). Scope differs from the CBJ tables (which include the
           holdings of the SSIF): not linked. GDP of 2024 and 2025 provisional.
     todo:
-      - "(données) série MoF hors SSIF avant 2020 : rapports semestriels 2017-2020 (fin 2019 : intérieure hors SSIF non imprimée)"
+      - "(données) série MoF hors SSIF avant 2019 : indécidable depuis le corpus (rapports semestriels 2017-2019 sans « SSIF ») ; bulletins mensuels MoF 2017-2020 à capturer (mof.gov.jo) ; fin 2019 : totale et extérieure écrites, intérieure hors SSIF non imprimée"
       - "(données) dette garantie intérieure avant 2022 : absente du corpus (bulletins MoF nov. 2020, janv. 2021 à capturer)"
       - "(documentaliste) loi sur la dette publique (gestion, plafond) visée par 38/2018 art. 11 G : numéro, date et plafond non lus"
   - id: tax-revenue

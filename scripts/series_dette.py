@@ -26,10 +26,11 @@ Sources (corpus ``corpus/jordanie``, not versioned):
   ``jo-dette-interieure-budgetaire-mof`` and ``jo-dette-interieure-garantie-mof``. Controls: table
   38 = table 36 + table 37, and table 38 = domestic debt of table 34 (the MoF domestic debt
   includes the guaranteed debt). Values of table 37 checked on the page image (PDF p. 49).
-- Ministry of Finance, half-yearly reports 2021 and 2022 (``mof-rapport-semestriel-<year>-ar.pdf``),
+- Ministry of Finance, half-yearly reports 2020, 2021 and 2022 (``mof-rapport-semestriel-<year>-ar.pdf``),
   section « المديونية الخارجية والداخلية » (found by « SSIF » + the external and domestic debt headings; the 2021 text layer garbles the title): the paragraphs give
   the end-June balance and, as comparative, the END-OF-YEAR balance of the previous year, excluding
-  SSIF, so end-2020 (2021 report) and end-2021 (2022 report), appended to the table-34 series.
+  SSIF, so end-2019 (2020 report: total and external only, the domestic paragraph being the gross
+  debt with SSIF), end-2020 (2021 report) and end-2021 (2022 report), appended to the table-34 series.
   SCOPE: the CBJ series above INCLUDE the SSIF holdings (end-2019 external 12 338.2 = « including »
   figure of the 2020 report; excluding SSIF: 11 970.4), the MoF series EXCLUDE them; they are
   different scopes and must not be joined (see docs/notes/budget-dette-2020-2021.md). The 2020-2021
@@ -158,6 +159,10 @@ def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
 LU_A_L_IMAGE = {2022: {"total": (29160.3, 28763.1), "exterieure": (15261.6, 15137.5),
                        "interieure": (13898.8, 13625.6)}}
 _GLYPHES = str.maketrans("468", "519")
+# Half-yearly report 2020, PDF p. 12 (image checked): end-2019 total 23,958.5 and external 11,970.4
+# excluding SSIF; its domestic paragraph gives the gross domestic debt of the central government
+# (end-June 2020: 19,073.5, with SSIF), so no domestic debt excluding SSIF is written for 2019.
+SANS_INTERIEURE = {2020}
 
 
 def _fausse_couche(nombre: str) -> str:
@@ -278,13 +283,20 @@ def main(argv: list[str] | None = None) -> int:
     # end-2020 and end-2021, excluding SSIF, from the half-yearly reports (comparatives)
     ids34 = {"total": "jo-dette-totale-mof", "interieure": "jo-dette-interieure-mof",
              "exterieure": "jo-dette-exterieure-mof"}
-    for rapport in (2021, 2022):
+    for rapport in (2020, 2021, 2022):
         r, pg = rapport_semestriel(a.corpus, rapport)
         an = rapport - 1
-        tot, itr, ext = r["total"][1], r["interieure"][1], r["exterieure"][1]
-        ecart = abs(tot - itr - ext)
-        incoh = ecart > arrondi(tot) + arrondi(itr) + arrondi(ext) + 1e-9
+        if rapport in SANS_INTERIEURE:
+            # the domestic paragraph gives the gross domestic debt (with SSIF): not this scope
+            r.pop("interieure")
+            ecart, incoh = 0.0, False
+        else:
+            tot, itr, ext = r["total"][1], r["interieure"][1], r["exterieure"][1]
+            ecart = abs(tot - itr - ext)
+            incoh = ecart > arrondi(tot) + arrondi(itr) + arrondi(ext) + 1e-9
         for nom, sid in ids34.items():
+            if nom not in r:
+                continue
             sortie.setdefault(sid, []).append({
                 "periode": an, "valeur": r[nom][1],
                 "base": "publication inconsistency: total != domestic + external" if incoh else "",
