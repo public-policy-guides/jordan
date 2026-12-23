@@ -32,6 +32,7 @@ site/.figcache/
 /site/en/*/_glossaire.qmd
 /site/en/*/_glossaire.infobulles.html
 /site/precis*.csl
+/site/guide*.csl
 
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json
