@@ -316,7 +316,7 @@ entries:
         support of the World Food Programme.
       synonymes: [Healthy Meals]
     ar:
-      terme: null
+      terme: null   # non attesté dans le corpus
 
   - id: poverty-pockets
     acronyme: null
@@ -579,7 +579,7 @@ entries:
     source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 f.1), Official Gazette p. 7293"}
     source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 F.1, p. 14"}
     references: [jo-income-tax-law-34-2014]
-    voir_aussi: [taxable-income]
+    voir_aussi: [taxable-income, corporate-income-tax]
     en:
       terme: National solidarity contribution
       definition: >-
@@ -755,6 +755,251 @@ entries:
       synonymes: []
     ar:
       terme: النفقات الضريبية
+
+  # --- Volume corporate-tax (notions de la note documentaire du 2026-12-23, §10) ---------------------
+
+  - id: corporate-income-tax
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; définition à relire sur l'arabe
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 b), Official Gazette p. 7292"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 B"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [legal-person, taxable-income, national-solidarity-contribution, tax-expenditure]
+    en:
+      terme: Corporate income tax
+      definition: >-
+        The income tax on legal persons, charged at a general rate of 20 % and at higher rates for banks,
+        insurance, telecommunications and other listed sectors (art. 11 B).
+      synonymes: [Tax on legal persons]
+    ar:
+      terme: ضريبة الدخل على الشخص الاعتباري
+
+  - id: legal-person
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; définition de l'art. 2 non relue
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 2, pp. 1-3"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax, resident-natural-person]
+    en:
+      terme: Legal person
+      definition: >-
+        The taxpayer category, distinct from the natural person, to which the corporate rates of art. 11 B
+        of the income tax law apply.
+      synonymes: [Juristic person]
+    ar:
+      terme: الشخص الاعتباري
+
+  - id: basic-telecommunications-companies
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 b), Official Gazette p. 7292"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 B.2"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax, national-solidarity-contribution]
+    en:
+      terme: Main telecommunication companies
+      definition: >-
+        A sector taxed at 24 % under art. 11 B, with a national solidarity contribution of 2 % of taxable
+        income.
+      synonymes: []
+    ar:
+      terme: شركات الاتصالات الأساسية   # English term from the note; the ISTD translation wording is to be checked
+
+  - id: basic-mining-companies
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 b), Official Gazette p. 7292"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 B.2"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax, national-solidarity-contribution]
+    en:
+      terme: Basic mining material companies
+      definition: >-
+        A sector taxed at 24 % under art. 11 B, with a national solidarity contribution of 7 % of taxable
+        income.
+      synonymes: [Mining of basic materials]
+    ar:
+      terme: شركات تعدين المواد الأساسية
+
+  - id: financial-intermediaries
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; deux termes arabes liés
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 b), Official Gazette p. 7292"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 B.2"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [financial-leasing, corporate-income-tax, national-solidarity-contribution]
+    en:
+      terme: Financial intermediaries
+      definition: >-
+        Financial intermediation and financial companies, taxed at 24 % under art. 11 B and at 4 % of
+        taxable income for the national solidarity contribution, together with financial leasing.
+      synonymes: [Financial companies]
+    ar:
+      terme: شركات الوساطة المالية   # الشركات المالية = « financial companies » ; à séparer si le volume les distingue
+
+  - id: financial-leasing
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 b), Official Gazette p. 7292"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 B.2"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [financial-intermediaries, corporate-income-tax]
+    en:
+      terme: Financial leasing
+      definition: >-
+        An activity grouped with financial intermediaries and financial companies for the corporate rate
+        of 24 % and the 4 % national solidarity contribution.
+      synonymes: []
+    ar:
+      terme: التأجير التمويلي
+
+  - id: industrial-tax-reduction
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; intitulé analytique, sans terme officiel
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 c-d), Official Gazette pp. 7292-7293"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 C-D, pp. 13-14"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax]
+    en:
+      terme: Industrial tax reduction
+      definition: >-
+        A reduction of the tax due on industrial activity for no more than five years from 2019: 25 %,
+        20 %, 15 %, 10 % and 5 % of the tax due (50 %, 30 %, 20 %, 10 %, 5 % for medicines and clothing).
+      synonymes: []
+    ar:
+      terme: null   # pas de terme arabe défini : le texte dit « تخفض النسب … من الضريبة المستحقة على النشاط الصناعي »
+
+  - id: development-zone
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
+    references: [jo-income-tax-law-38-2018]
+    voir_aussi: [free-zone, registered-institution, corporate-income-tax]
+    en:
+      terme: Development zone
+      definition: >-
+        A zone under the investment law in which a registered institution pays income tax at 5 % on
+        value-added manufacturing and 10 % on other activities (income tax law, art. 11 I).
+      synonymes: []
+    ar:
+      terme: المنطقة التنموية   # définition de l'art. 2 de la loi 30/2014 non relue
+
+  - id: free-zone
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 14"}
+    references: [jo-income-tax-law-38-2018]
+    voir_aussi: [development-zone, registered-institution]
+    en:
+      terme: Free zone
+      definition: >-
+        A zone under the investment law in which profits from exports, transit and sales or services
+        inside the zone are exempt (art. 14).
+      synonymes: []
+    ar:
+      terme: المنطقة الحرة   # définition de l'art. 2 de la loi 30/2014 non relue
+
+  - id: registered-institution
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
+    references: [jo-income-tax-law-38-2018]
+    voir_aussi: [development-zone, free-zone]
+    en:
+      terme: Registered institution
+      definition: >-
+        The enterprise registered under the investment law whose income from a development zone is taxed
+        at the rates of art. 11 I.
+      synonymes: []
+    ar:
+      terme: المؤسسة المسجلة   # définition de l'art. 2 non relue
+
+  - id: less-developed-areas
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 5"}
+    references: []
+    voir_aussi: [development-zone, corporate-income-tax]
+    en:
+      terme: Less developed areas
+      definition: >-
+        Regions in which industrial and craft activities receive a reduction of the tax due of at least
+        30 % under art. 5, the detail being set by regulation.
+      synonymes: []
+    ar:
+      terme: المناطق الأقل نموا
+
+  - id: final-tax
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; deux formes arabes dans la note, art. 12 C non relu
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 12"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [withholding-tax]
+    en:
+      terme: Final tax
+      definition: >-
+        A withholding that settles the tax on the income concerned, instead of being credited against
+        the tax due.
+      synonymes: []
+    ar:
+      terme: ضريبة قطعية / نهائية
+
+  - id: carried-forward-loss
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 8, p. 11"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income]
+    en:
+      terme: Carried-forward loss
+      definition: >-
+        A loss that the taxpayer deducts from the profits of the following five periods.
+      synonymes: []
+    ar:
+      terme: الخسارة المدورة
+
+  - id: accrual-basis
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; art. 14 (art. 13-16 lus p. 17-18 EN)
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 14, pp. 17-18"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax, taxable-income]
+    en:
+      terme: Accrual basis
+      definition: >-
+        The accounting method on which taxable income is computed, as opposed to the cash basis.
+      synonymes: [Cash basis]
+    ar:
+      terme: أساس الاستحقاق   # الأساس النقدي = base de caisse ; à scinder si le texte les distingue
+
+  - id: related-persons
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; limite 3:1 art. 6 B.2 ; prix de transfert art. 20
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 6 B.2, pp. 9-10"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax]
+    en:
+      terme: Related persons
+      definition: >-
+        Persons linked to each other, for whom interest on debt is deductible only up to three times paid-up
+        capital and whose transactions the administration may adjust to the arm's-length price.
+      synonymes: [Thin capitalisation]
+    ar:
+      terme: الأشخاص ذوو العلاقة
+
+  - id: investment-council
+    acronyme: null
+    statut: provisoire   # note corporate-tax 2026-12-23 ; comité des incitations (21/2022 art. 8, 12) non repris : clé 21/2022 absente
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
+    references: []
+    voir_aussi: [development-zone]
+    en:
+      terme: Investment Council
+      definition: >-
+        The body that proposes to the Council of Ministers additional investment incentives (art. 8).
+      synonymes: []
+    ar:
+      terme: مجلس الاستثمار
 
   # --- Volume social-security --------------------------------------------------------------------
 
@@ -1321,3 +1566,120 @@ entries:
       synonymes: []
     ar:
       terme: null   # non attesté dans le corpus
+
+  # --- Volume corporate-tax, passe 1 (termes) : définitions à rédiger en passe 2, après la prose.
+  - id: corporate-income-tax
+    acronyme: null
+    statut: provisoire   # passe 1 ; définition à rédiger après la prose
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 B"}
+    references: [jo-income-tax-law-34-2014, jo-income-tax-law-38-2018]
+    voir_aussi: [taxable-income, legal-person, national-solidarity-contribution]
+    en:
+      terme: Corporate income tax
+      definition: >-
+        The income tax charged on the taxable income of legal persons, at a rate that depends on the
+        sector of activity.
+      synonymes: [Tax on legal persons]
+    ar:
+      terme: ضريبة الدخل على الشخص الاعتباري
+
+  - id: legal-person
+    acronyme: null
+    statut: provisoire   # passe 1
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 2"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax]
+    en:
+      terme: Legal person
+      definition: >-
+        An entity other than a natural person that the income tax law makes liable to tax in its own name.
+      synonymes: [Juristic person]
+    ar:
+      terme: الشخص الاعتباري
+
+  - id: carried-forward-loss
+    acronyme: null
+    statut: provisoire   # passe 1
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 8"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income, corporate-income-tax]
+    en:
+      terme: Carried-forward loss
+      definition: >-
+        A loss of a tax year that the law allows to be set against the taxable income of later years.
+      synonymes: []
+    ar:
+      terme: الخسارة المدورة
+
+  - id: related-persons
+    acronyme: null
+    statut: provisoire   # passe 1 ; art. 6 B.2 et art. 20 non relus pour la définition
+    source_definition: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 6 B.2, art. 20"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [corporate-income-tax]
+    en:
+      terme: Related persons
+      definition: >-
+        Persons linked to the taxpayer in the way the law defines, whose transactions with it are
+        tested at market value and whose loans are subject to a debt-to-equity limit.
+      synonymes: []
+    ar:
+      terme: الأشخاص ذوو العلاقة
+
+  - id: development-zone
+    acronyme: null
+    statut: provisoire   # passe 1 ; clé jo-investment-law-30-2014 dans site/en/sales-tax ; à verser au volume
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
+    references: []
+    voir_aussi: [free-zone, registered-institution, less-developed-areas]
+    en:
+      terme: Development zone
+      definition: >-
+        A geographic area designated under the investment law in which registered institutions
+        receive tax and customs incentives.
+      synonymes: []
+    ar:
+      terme: المنطقة التنموية
+
+  - id: free-zone
+    acronyme: null
+    statut: provisoire   # passe 1
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
+    references: []
+    voir_aussi: [development-zone, registered-institution]
+    en:
+      terme: Free zone
+      definition: >-
+        A zone designated under the investment law in which registered institutions operate under a
+        special tax and customs regime.
+      synonymes: []
+    ar:
+      terme: المنطقة الحرة
+
+  - id: registered-institution
+    acronyme: null
+    statut: provisoire   # passe 1
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
+    references: []
+    voir_aussi: [development-zone, free-zone]
+    en:
+      terme: Registered institution
+      definition: >-
+        An enterprise registered under the investment law, which entitles it to the incentives the law grants.
+      synonymes: []
+    ar:
+      terme: المؤسسة المسجلة
+
+  - id: less-developed-areas
+    acronyme: null
+    statut: provisoire   # passe 1
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 5"}
+    references: []
+    voir_aussi: [development-zone]
+    en:
+      terme: Less developed areas
+      definition: >-
+        Areas the investment law singles out for more favourable incentives.
+      synonymes: []
+    ar:
+      terme: المناطق الأقل نموا
