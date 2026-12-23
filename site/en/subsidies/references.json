@@ -1007,5 +1007,114 @@
    ]
   },
   "note": "presse reprenant le ministère de l'Industrie et du Commerce ; 176,475 JD/t ; blé aux minoteries 143,258 JD/t ; corpus mena factjo-farine-2026-01.html ; source primaire à récupérer (registre mena, « presse sur le pain et la farine »)"
+ },
+ {
+  "id": "pm-cabinet-bread-prices-2022-10",
+  "type": "webpage",
+  "title": "مجلس الوزراء يقرِّر تثبيت أسعار الخبز حتى نهاية عام 2023 (The Council of Ministers decides to fix bread prices until the end of 2023)",
+  "container-title": "رئاسة الوزراء (Prime Ministry of Jordan)",
+  "author": [
+   {
+    "literal": "رئاسة الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.pm.gov.jo/Ar/NewsDetails/مجلس_الوزراء_يقرِّر_تثبيت_أسعار_الخبز_حتى_نهاية_عام_2023",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "communiqué officiel du Conseil des ministres ; 320/400/350 fils jusqu'au 31/12/2023 ; corpus mena pm-conseil-ministres-pain-2022-10-ar.html"
+ },
+ {
+  "id": "petra-cabinet-bread-2025-11",
+  "type": "article-newspaper",
+  "title": "قرارات مجلس الوزراء: تمديد العمل بقرار تثبيت أسعار الخبز حتى 31/12/2026 (Decisions of the Council of Ministers: extension of the fixing of bread prices to 31/12/2026)",
+  "container-title": "وكالة الأنباء الأردنية بترا (Jordan News Agency, Petra)",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     23
+    ]
+   ]
+  },
+  "URL": "https://petra.gov.jo/Include/InnerPage.jsp?name=news&ID=332559&lang=ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "agence officielle, communiqué du Conseil des ministres du 23/11/2025 ; copie Wayback 20251123234246 ; 109 M sur 171 M JD, blé 252/139/113 JD/t ; corpus mena petra-conseil-ministres-pain-2025-11-23-ar.html"
+ },
+ {
+  "id": "petra-flour-price-2024-12",
+  "type": "article-newspaper",
+  "title": "مخزون القمح يغطي استهلاك المملكة 10 أشهر (Wheat stocks cover ten months of consumption)",
+  "container-title": "وكالة الأنباء الأردنية بترا (Jordan News Agency, Petra)",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     14
+    ]
+   ]
+  },
+  "URL": "https://www.petra.gov.jo/ar/news/مخزون-القمح-يغطي-استهلاك-المملكة-10-أشهر",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "agence officielle, déclaration du porte-parole du ministère de l'Industrie, du Commerce et de l'Approvisionnement ; farine 172,743 JD/t ; règle « عند أي تعديل على أسعار المحروقات » ; décision du Conseil de 2019 ; corpus mena petra-ble-stock-10-mois-farine-2024-12-ar.html"
+ },
+ {
+  "id": "petra-flour-price-2026-01",
+  "type": "article-newspaper",
+  "title": "الصناعة: رفع سعر دقيق القمح الموحد لن يؤثر على أسعار الخبز (Ministry of Industry: raising the price of unified wheat flour will not affect bread prices)",
+  "container-title": "وكالة الأنباء الأردنية بترا (Jordan News Agency, Petra)",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     9
+    ]
+   ]
+  },
+  "URL": "https://petra.gov.jo/Include/InnerPage.jsp?ID=39595&lang=ar&name=economic_news",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "agence officielle, communiqué du ministère ; copie Wayback 20260109221159 ; farine 176,475 JD/t, blé 143,258, décision n° 1 de 2026 ; corpus mena petra-farine-2026-01-ar.html"
  }
 ]
