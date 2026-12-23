@@ -20,6 +20,17 @@ Sources (corpus ``corpus/jordanie``, not versioned):
   table 34 « main debt indicators » (found by its title): debt outstanding of the government
   excluding the holdings of the Social Security Investment Fund (SSIF), total, domestic and external,
   end of 2022-2025. Control: total = domestic + external (printed).
+- Ministry of Finance, half-yearly reports 2021 and 2022 (``mof-rapport-semestriel-<year>-ar.pdf``),
+  section « المديونية الخارجية والداخلية » (found by « SSIF » + the external and domestic debt headings; the 2021 text layer garbles the title): the paragraphs give
+  the end-June balance and, as comparative, the END-OF-YEAR balance of the previous year, excluding
+  SSIF, so end-2020 (2021 report) and end-2021 (2022 report), appended to the table-34 series.
+  SCOPE: the CBJ series above INCLUDE the SSIF holdings (end-2019 external 12 338.2 = « including »
+  figure of the 2020 report; excluding SSIF: 11 970.4), the MoF series EXCLUDE them; they are
+  different scopes and must not be joined (see docs/notes/budget-dette-2020-2021.md). The 2020-2021
+  points share the scope of table 34 (same wording; the comparatives of the 2024 and 2025 reports
+  equal the table-34 values of 2023 and 2024). End-2021 fails the control (printed total 29 713.1
+  against 15 137.5 + 13 125.1): written as read, flagged in ``base``, kept as a publication
+  inconsistency.
 
 Usage: ``uv run python scripts/series_dette.py [--corpus ...] [--sortie ...]``
 """
@@ -107,6 +118,32 @@ def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
     return out, f"PDF p. {trouvees[0] + 1}"
 
 
+def rapport_semestriel(corpus: Path, annee: int) -> tuple[dict, str]:
+    """End-of-year balances of year-1 (excluding SSIF) read in the half-yearly report of ``annee``.
+
+    The page is found by « SSIF » + the external and domestic debt headings; the 2021 text layer garbles the title. Per paragraph (total, external, domestic) the
+    first amount before « مليون » is end-June, the second the end of the previous year."""
+    toutes = pages(corpus / f"mof-rapport-semestriel-{annee}-ar.pdf")
+    tr = [i for i, p in enumerate(toutes)
+          if any("SSIF" in ln for ln in p) and any("الدين الخار" in ln for ln in p)
+          and any("الدين الداخ" in ln for ln in p) and any("حزيران" in ln for ln in p)]
+    if len(tr) != 1:
+        raise ValueError(f"rapport {annee} : section dette en pages {tr}")
+    t = "\n".join(toutes[tr[0]])
+    i1, i2 = t.index("الدين الخار", t.index("SSIF")), t.rindex("الدين الداخ")
+    i1 = t.rfind("\n", 0, i1)
+    i2 = t.rfind("\n", 0, i2)
+    out = {}
+    for nom, bloc in (("total", t[:i1]), ("exterieure", t[i1:i2]), ("interieure", t[i2:])):
+        m = re.findall(r"(\d+(?:\.\d+)?)\s*مليون", bloc)
+        if len(m) < 2:
+            raise ValueError(f"rapport {annee} : montants de {nom} introuvables")
+        out[nom] = (float(m[0]), float(m[1]))          # (end-June year, end year-1)
+    imprime = [ln.strip() for ln in toutes[tr[0]] if re.fullmatch(r"\d{1,2}", ln.strip())]
+    return out, f"PDF p. {tr[0] + 1}" + (f" (printed p. {imprime[-1]})" if imprime
+                                         else " (no page number printed)")
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--corpus", type=Path, default=CORPUS)
@@ -166,6 +203,24 @@ def main(argv: list[str] | None = None) -> int:
                                        f"table 34 « main debt indicators », {page}, line "
                                        f"« {nom} debt excluding SSIF », end-year {y}")}
                            for y, v in sorted(mof[nom].items())]
+    # end-2020 and end-2021, excluding SSIF, from the half-yearly reports (comparatives)
+    ids34 = {"total": "jo-dette-totale-mof", "interieure": "jo-dette-interieure-mof",
+             "exterieure": "jo-dette-exterieure-mof"}
+    for rapport in (2021, 2022):
+        r, pg = rapport_semestriel(a.corpus, rapport)
+        an = rapport - 1
+        tot, itr, ext = r["total"][1], r["interieure"][1], r["exterieure"][1]
+        ecart = abs(tot - itr - ext)
+        incoh = ecart > arrondi(tot) + arrondi(itr) + arrondi(ext) + 1e-9
+        for nom, sid in ids34.items():
+            sortie.setdefault(sid, []).append({
+                "periode": an, "valeur": r[nom][1],
+                "base": "publication inconsistency: total != domestic + external" if incoh else "",
+                "source": (f"Ministry of Finance, half-yearly report {rapport}, section 6 "
+                           f"« external and domestic debt », {pg}, paragraph « {nom} debt excluding "
+                           f"SSIF », comparative end-{an}" + (f"; gap {ecart:.1f}" if incoh else ""))})
+    for sid in sortie:
+        sortie[sid].sort(key=lambda d: d["periode"])
     if erreurs:
         print("[series_dette] ÉCHEC des contrôles :")
         for e in erreurs[:30]:

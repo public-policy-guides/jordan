@@ -1,4 +1,6 @@
 periode,valeur,base,source
+2020,13715.2,,"Ministry of Finance, half-yearly report 2021, section 6 « external and domestic debt », PDF p. 12 (printed p. 11), paragraph « exterieure debt excluding SSIF », comparative end-2020"
+2021,15137.5,publication inconsistency: total != domestic + external,"Ministry of Finance, half-yearly report 2022, section 6 « external and domestic debt », PDF p. 10 (printed p. 9), paragraph « exterieure debt excluding SSIF », comparative end-2021; gap 1450.5"
 2022,16488.9,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « exterieure debt excluding SSIF », end-year 2022"
 2023,18207.9,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « exterieure debt excluding SSIF », end-year 2023"
 2024,19335.0,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « exterieure debt excluding SSIF », end-year 2024"
