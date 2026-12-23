@@ -555,5 +555,51 @@
   "URL": "https://royanews.tv/news/24346",
   "note": "presse ; décision du Conseil des ministres publiée au JO, non lue",
   "title-short": "Roya News, 17 December 2014"
+ },
+ {
+  "id": "mof-half-year-report-2021",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2021)",
+  "title-short": "Half-year report 2021",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 23 septembre 2021, 30 p. ; mof-rapport-semestriel-2021-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2022",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2022)",
+  "title-short": "Half-year report 2022",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 1er septembre 2022, 26 p. ; mof-rapport-semestriel-2022-ar.pdf ; couche texte de la p. 10 fautive (4→5, 6→1, 8→9), valeurs lues à l'image"
  }
 ]

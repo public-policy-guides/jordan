@@ -44,7 +44,7 @@ sections:
         2007-2024, before and after grants (balance series); (2) grants weigh on the balance
         (gap between the two balances); (3) within current expenditure, compensation of employees,
         interest and social benefits are the three largest groups in 2015-2024; (4) the debt is
-        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2022-2025).
+        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2020-2025).
       - >-
         Plan of the chapter with its @sec- references; one sentence: revenue by tax and the
         subsidy and transfer lines of the budget are in the framework volume
@@ -159,6 +159,72 @@ sections:
           sign is reversed here (negative = deficit). Shares of GDP from 2008 (base 2023). From
           2019 the general budget includes 29 public units that the actual of 2018 leaves out.
     sous_sections:
+      - id: balance-financing
+        titre: The financing of the deficit, 2007-2024
+        type: autre
+        etablit: >-
+          The financing budget « موازنة التمويل » of table 6 of each budget law, actual (year
+          N-2): its sources (domestic and external borrowing, bond issues) and its uses (the
+          deficit after grants, amortisation and repayment of debt), 2007-2024.
+        prose:
+          - >-
+            The table is balanced by construction (sources = uses) and its line « تسديد عجز
+            الموازنة » is the deficit after grants of tbl-bud-balance: the deficit is one use
+            among others, the gross financing need adds the debt falling due.
+          - >-
+            One series per printed label; the bond lines change labels (2016-2017, 2021-2023):
+            not linked. Actual only; law N (2025-2026) in the prose, re-estimates not shown;
+            the law N+1 revises the voted figures of law N (not taken up).
+        blocs:
+          - type: tableau_series
+            label: tbl-bud-financing-sources
+            riche: true
+            legende: "Sources of the financing budget, actual, budget laws, 2007-2024"
+            unite: millions of current JD
+            pib: jo-pib-courant
+            series:
+              - {serie: jo-budget-fin-src-emprunts-interieurs-reel, libelle: "Domestic borrowing"}
+              - {serie: jo-budget-fin-src-emprunts-ext-appui-budget-reel, libelle: "Loans of international institutions for budget support"}
+              - {serie: jo-budget-fin-src-emprunts-ext-projets-reel, libelle: "External loans for capital projects"}
+              - {serie: jo-budget-fin-src-emprunts-ext-autres-reel, libelle: "Other loans, incl. Eurobond issuance (2011-2015)"}
+              - {serie: jo-budget-fin-src-eurobonds-et-obligations-dollar-emission-reel, libelle: "Eurobonds and domestic dollar bonds issued (2016-2020)"}
+              - {serie: jo-budget-fin-src-eurobonds-emission-reel, libelle: "Eurobonds issued (from 2021)"}
+              - {serie: jo-budget-fin-src-obligations-locales-dollar-emission-reel, libelle: "Domestic dollar bonds issued (from 2021)"}
+              - {serie: jo-budget-fin-src-privatisation-reel, libelle: "Privatisation proceeds"}
+              - {serie: jo-budget-fin-src-ext-reechelonne-principal-reel, libelle: "Rescheduled principal of external loans"}
+              - {serie: jo-budget-fin-src-ext-reechelonne-interets-reel, libelle: "Rescheduled interest of external loans"}
+              - {serie: jo-budget-fin-src-autres-sources-reel, libelle: "Other sources"}
+              - {serie: jo-budget-fin-total-sources-reel, libelle: "Total sources"}
+            note: >-
+              Table 6 of the budget laws, section « موازنة التمويل », column « actual » (year
+              N-2). One line per printed label: a change of label is a separate line. Shares of
+              GDP from 2008 (base 2023).
+          - type: tableau_series
+            label: tbl-bud-financing-uses
+            riche: true
+            legende: "Uses of the financing budget, actual, budget laws, 2007-2024"
+            unite: millions of current JD
+            pib: jo-pib-courant
+            series:
+              - {serie: jo-budget-fin-emp-deficit-reel, libelle: "Deficit after grants"}
+              - {serie: jo-budget-fin-emp-amort-interieur-reel, libelle: "Amortisation of domestic debt"}
+              - {serie: jo-budget-fin-emp-remb-ext-reel, libelle: "Repayment of external loans due"}
+              - {serie: jo-budget-fin-emp-eurobonds-amortissement-reel, libelle: "Eurobonds amortised"}
+              - {serie: jo-budget-fin-emp-eurobonds-et-obligations-dollar-amortissement-reel, libelle: "Eurobonds and domestic dollar bonds amortised (2017-2020)"}
+              - {serie: jo-budget-fin-emp-obligations-locales-dollar-amortissement-reel, libelle: "Domestic dollar bonds amortised"}
+              - {serie: jo-budget-fin-emp-remb-locaux-dollar-reel, libelle: "Domestic loans in dollars repaid"}
+              - {serie: jo-budget-fin-emp-sukuk-remb-reel, libelle: "Payments to the Islamic sukuk company"}
+              - {serie: jo-budget-fin-emp-rachat-club-de-paris-reel, libelle: "Buy-back of Paris Club debt"}
+              - {serie: jo-budget-fin-emp-amort-obligations-bcj-reel, libelle: "Debt bonds of the Central Bank amortised"}
+              - {serie: jo-budget-fin-emp-remb-interieur-reel, libelle: "Repayment of domestic loans due"}
+              - {serie: jo-budget-fin-emp-avances-eau-reel, libelle: "Advances to the Water Authority"}
+              - {serie: jo-budget-fin-emp-remb-interieur-eau-reel, libelle: "Domestic loans of the Water Authority repaid"}
+              - {serie: jo-budget-fin-emp-arrieres-gouvernementaux-reel, libelle: "Loans for settling government arrears"}
+              - {serie: jo-budget-fin-emp-autres-utilisations-reel, libelle: "Other uses"}
+              - {serie: jo-budget-fin-total-emplois-reel, libelle: "Total uses"}
+            note: >-
+              Same table. The deficit after grants is equal to the balance after grants of
+              tbl-bud-balance with the opposite sign. Shares of GDP from 2008 (base 2023).
       - id: balance-long-period
         titre: The balance over the long period, 1967-2020
         type: autre
@@ -187,7 +253,7 @@ sections:
               1967-1992); 2010-2012 include the supplementary budgets. Shares of GDP base 1994,
               1976-2009 only; not linked to the base 2023.
     todo:
-      - "(données) financement du déficit (emprunts intérieurs et extérieurs, amortissements) : tableau « موازنة التمويل » des lois, non extrait (backlog chantier D)"
+      - "(données) révisions de la loi N par la loi N+1 (46 écarts > 0,5 M JD) et lois rectificatives 2010, 2012 : non publiées"
   - id: current-expenditure
     type: autre
     titre: Current expenditure by economic nature, 2015-2024
@@ -247,7 +313,7 @@ sections:
     etablit: >-
       The outstanding public debt in two sources of different scope: CBJ bulletin (external debt
       budget and guaranteed 1990-2019; domestic debt of the central government and own-budget
-      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2022-2025),
+      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2020-2025),
       as shares of GDP; never added or spliced.
     prose:
       - >-
@@ -260,8 +326,8 @@ sections:
         two scopes differ (catalog.yml). The edition in the corpus stops in 2019.
       - >-
         MoF family: total, domestic and external debt excluding the holdings of the Social
-        Security Investment Fund, end of 2022-2025; the total is printed. Different scope from
-        the CBJ: no link across 2019-2022; the years 2020-2021 are a gap (say it once).
+        Security Investment Fund, end of 2020-2025; the total is printed. Different scope from
+        the CBJ (with SSIF): no link across 2019-2020 (say it once).
       - >-
         Shares of GDP: CBJ table from 2008 only (base 2023); before 2008 no share is shown
         (base 1994 not linked). Legal ceiling: the Income Tax Law (38/2018, art. 11 G) refers to
@@ -286,7 +352,7 @@ sections:
       - type: tableau_series
         label: tbl-bud-debt-mof
         riche: true
-        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2022-2025, Ministry of Finance"
+        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2020-2025, Ministry of Finance"
         unite: millions of current JD
         pib: jo-pib-courant
         series:
@@ -295,10 +361,11 @@ sections:
           - {serie: jo-dette-exterieure-mof, libelle: External debt}
         note: >-
           Ministry of Finance, monthly bulletin of October 2026, table 34 « main debt
-          indicators ». Scope differs from the CBJ tables: not linked. GDP of 2024 and 2025
-          provisional.
+          indicators » (2022-2025); half-yearly reports of 2021 and 2022, balance at the end of
+          the previous year (2020, 2021). Scope differs from the CBJ tables (which include the
+          holdings of the SSIF): not linked. GDP of 2024 and 2025 provisional.
     todo:
-      - "(données) dette 2020-2021 et série MoF avant 2022 : rapports semestriels MoF 2017-2026 au corpus, non exploités (backlog chantier D)"
+      - "(données) série MoF hors SSIF avant 2020 : rapports semestriels 2017-2020 (fin 2019 : intérieure hors SSIF non imprimée)"
       - "(données) parts du PIB de la dette CBJ 1990-2007 : PIB base 1994 non utilisable dans le même bloc (tableau_series n'accepte qu'un PIB) ; option socle (pib par segments) ou second bloc — à trancher"
       - "(données) intérêts payés (groupe 24) avant 2015 et dette garantie intérieure : non extraits"
       - "(documentaliste) loi sur la dette publique (gestion, plafond) visée par 38/2018 art. 11 G : numéro, date et plafond non lus"

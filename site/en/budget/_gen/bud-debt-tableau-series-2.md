@@ -120,6 +120,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px">Domestic debt — % of GDP</th>
       <th style="border:1px solid #ddd;padding:8px">External debt — % of GDP</th>
     </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">26499.3</td><td style="border:1px solid #ddd;padding:8px">12784.0</td><td style="border:1px solid #ddd;padding:8px">13715.2</td><td style="border:1px solid #ddd;padding:8px">77.8668</td><td style="border:1px solid #ddd;padding:8px">37.5651</td><td style="border:1px solid #ddd;padding:8px">40.3014</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">28763.1</td><td style="border:1px solid #ddd;padding:8px">13625.6</td><td style="border:1px solid #ddd;padding:8px">15137.5</td><td style="border:1px solid #ddd;padding:8px">79.8995</td><td style="border:1px solid #ddd;padding:8px">37.8498</td><td style="border:1px solid #ddd;padding:8px">42.0497</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">30667.6</td><td style="border:1px solid #ddd;padding:8px">14178.7</td><td style="border:1px solid #ddd;padding:8px">16488.9</td><td style="border:1px solid #ddd;padding:8px">80.7105</td><td style="border:1px solid #ddd;padding:8px">37.3153</td><td style="border:1px solid #ddd;padding:8px">43.3952</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">32289.3</td><td style="border:1px solid #ddd;padding:8px">14081.4</td><td style="border:1px solid #ddd;padding:8px">18207.9</td><td style="border:1px solid #ddd;padding:8px">81.0318</td><td style="border:1px solid #ddd;padding:8px">35.3381</td><td style="border:1px solid #ddd;padding:8px">45.6938</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">34178.4</td><td style="border:1px solid #ddd;padding:8px">14843.4</td><td style="border:1px solid #ddd;padding:8px">19335.0</td><td style="border:1px solid #ddd;padding:8px">82.1220</td><td style="border:1px solid #ddd;padding:8px">35.6649</td><td style="border:1px solid #ddd;padding:8px">46.4571</td></tr>
@@ -137,7 +139,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2, 3, 4, 5, 6]}],
-          "data_json": "[[\"2022\", [\"30667.6\", 30667.6], [\"14178.7\", 14178.7], [\"16488.9\", 16488.9], [\"80.7105\", 80.7105], [\"37.3153\", 37.3153], [\"43.3952\", 43.3952]], [\"2023\", [\"32289.3\", 32289.3], [\"14081.4\", 14081.4], [\"18207.9\", 18207.9], [\"81.0318\", 81.0318], [\"35.3381\", 35.3381], [\"45.6938\", 45.6938]], [\"2024\", [\"34178.4\", 34178.4], [\"14843.4\", 14843.4], [\"19335.0\", 19335.0], [\"82.1220\", 82.122], [\"35.6649\", 35.6649], [\"46.4571\", 46.4571]], [\"2025\", [\"36559.9\", 36559.9], [\"16097.4\", 16097.4], [\"20462.5\", 20462.5], [\"83.5789\", 83.5789], [\"36.7999\", 36.7999], [\"46.7789\", 46.7789]]]",
+          "data_json": "[[\"2020\", [\"26499.3\", 26499.3], [\"12784.0\", 12784.0], [\"13715.2\", 13715.2], [\"77.8668\", 77.8668], [\"37.5651\", 37.5651], [\"40.3014\", 40.3014]], [\"2021\", [\"28763.1\", 28763.1], [\"13625.6\", 13625.6], [\"15137.5\", 15137.5], [\"79.8995\", 79.8995], [\"37.8498\", 37.8498], [\"42.0497\", 42.0497]], [\"2022\", [\"30667.6\", 30667.6], [\"14178.7\", 14178.7], [\"16488.9\", 16488.9], [\"80.7105\", 80.7105], [\"37.3153\", 37.3153], [\"43.3952\", 43.3952]], [\"2023\", [\"32289.3\", 32289.3], [\"14081.4\", 14081.4], [\"18207.9\", 18207.9], [\"81.0318\", 81.0318], [\"35.3381\", 35.3381], [\"45.6938\", 45.6938]], [\"2024\", [\"34178.4\", 34178.4], [\"14843.4\", 14843.4], [\"19335.0\", 19335.0], [\"82.1220\", 82.122], [\"35.6649\", 35.6649], [\"46.4571\", 46.4571]], [\"2025\", [\"36559.9\", 36559.9], [\"16097.4\", 16097.4], [\"20462.5\", 20462.5], [\"83.5789\", 83.5789], [\"36.7999\", 36.7999], [\"46.7789\", 46.7789]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
           "order": [],
@@ -158,22 +160,28 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 
 
 ::: {.callout-note appearance="simple" icon=true title="How to read this figure"}
-Ministry of Finance, monthly bulletin of October 2026, table 34 « main debt indicators ». Scope differs from the CBJ tables: not linked. GDP of 2024 and 2025 provisional.
+Ministry of Finance, monthly bulletin of October 2026, table 34 « main debt indicators » (2022-2025); half-yearly reports of 2021 and 2022, balance at the end of the previous year (2020, 2021). Scope differs from the CBJ tables (which include the holdings of the SSIF): not linked. GDP of 2024 and 2025 provisional.
 :::
 
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
+- Ministry of Finance, half-yearly report 2021, section 6 « external and domestic debt », PDF p. 12 (printed p. 11), paragraph « total debt excluding SSIF », comparative end-2020 (years 2020)
+- Ministry of Finance, half-yearly report 2022, section 6 « external and domestic debt », PDF p. 10 (printed p. 9), paragraph « total debt excluding SSIF », comparative end-2021; read at the page image (faulty text layer) (years 2021)
 - Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « total debt excluding SSIF », end-year … (years 2022-2025)
-- Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « interieure debt excluding SSIF », end-year … (years 2022-2025)
-- Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « exterieure debt excluding SSIF », end-year … (years 2022-2025)
+- Ministry of Finance, half-yearly report 2021, section 6 « external and domestic debt », PDF p. 12 (printed p. 11), paragraph « domestic debt excluding SSIF », comparative end-2020 (years 2020)
+- Ministry of Finance, half-yearly report 2022, section 6 « external and domestic debt », PDF p. 10 (printed p. 9), paragraph « domestic debt excluding SSIF », comparative end-2021; read at the page image (faulty text layer) (years 2021)
+- Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « domestic debt excluding SSIF », end-year … (years 2022-2025)
+- Ministry of Finance, half-yearly report 2021, section 6 « external and domestic debt », PDF p. 12 (printed p. 11), paragraph « external debt excluding SSIF », comparative end-2020 (years 2020)
+- Ministry of Finance, half-yearly report 2022, section 6 « external and domestic debt », PDF p. 10 (printed p. 9), paragraph « external debt excluding SSIF », comparative end-2021; read at the page image (faulty text layer) (years 2021)
+- Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « external debt excluding SSIF », end-year … (years 2022-2025)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 - Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) (years 2025)
 :::
 
 :::
 
-Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2022-2025, Ministry of Finance (millions of current JD)
+Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2020-2025, Ministry of Finance (millions of current JD)
 
 :::
 
