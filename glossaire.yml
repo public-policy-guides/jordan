@@ -75,7 +75,7 @@ entries:
     statut: valide
     source_definition: {ref: imf-cr-12-119-2012, locator: "note 5, p. 11"}
     references: []
-    voir_aussi: [cost-recovery-price, fuel-compensation]
+    voir_aussi: [cost-recovery-price, fuel-compensation, fuel-pricing-committee, fixed-fuel-tax]
     en:
       terme: Automatic fuel pricing mechanism
       definition: >-
@@ -106,7 +106,7 @@ entries:
     statut: valide
     source_definition: {ref: imf-cr-12-120-2012, locator: "chap. I, ¶ 1, p. 3"}
     references: []
-    voir_aussi: [cost-recovery-price]
+    voir_aussi: [cost-recovery-price, fuel-pricing-committee, fixed-fuel-tax]
     en:
       terme: Liquefied petroleum gas
       definition: >-
@@ -444,85 +444,96 @@ entries:
 
   - id: fuel-pricing-committee
     acronyme: null
-    statut: provisoire   # candidate memr-fuel-pricing-committee-communique (année non lue)
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide
+    source_definition: {ref: jo-petroleum-pricing-regulation-2019, locator: "art. 2 and 3"}
     references: []
     voir_aussi: [automatic-fuel-pricing-mechanism, liquefied-petroleum-gas, fixed-fuel-tax]
     en:
       terme: Fuel Pricing Committee
       definition: >-
-        The committee of the Ministry of Energy and Mineral Resources that announces each month the prices of petroleum products and of the LPG cylinder.
-      synonymes: [Petroleum products pricing committee]
+        The committee set up by the Regulation on the pricing of petroleum products of 2019 in the
+        Ministry of Energy and Mineral Resources; it meets on the last day of each month and sets
+        the sale price of each petroleum product.
+      synonymes: []
     ar:
-      terme: لجنة تسعير المشتقات النفطية
+      terme: لجنة تسعير المشتقات البترولية
 
   - id: fixed-fuel-tax
     acronyme: null
-    statut: provisoire   # libellé arabe complet à confirmer ; lois de budget 2023-25 non relues pour l'article
-    source_definition: {ref: jo-budget-law-2025}
-    references: []
-    voir_aussi: [special-tax, fuel-pricing-committee]
+    statut: valide
+    source_definition: {ref: jo-special-tax-amending-regulation-2019, locator: "art. 2"}
+    references: [memr-fixed-fuel-tax-2019]
+    voir_aussi: [special-tax, fuel-pricing-committee, automatic-fuel-pricing-mechanism, liquefied-petroleum-gas]
     en:
-      terme: Lump-sum fuel tax
+      terme: Fixed special tax on fuels
       definition: >-
-        The specific tax, charged by amount rather than by percentage, on petroleum products, set in the budget laws.
-      synonymes: [Fixed tax on petroleum products]
+        The special tax on petroleum products since 2019, charged as an amount per litre or per
+        tonne instead of a percentage of the price, so that it does not change when world prices
+        change.
+      synonymes: [Fixed tax, Lump-sum fuel tax]
     ar:
-      terme: الضريبة المقطوعة
+      terme: الضريبة المقطوعة   # intitulé de colonne de la page du ministère ; le règlement dit « الضريبة الخاصة »
 
   - id: subsidised-household-tariff
     acronyme: null
-    statut: provisoire   # candidate emrc-retail-tariff-2022 ; seuils non lus ; non subventionnée : التعريفة الكهربائية غير المدعومة
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide
+    source_definition: {ref: emrc-retail-tariff-2022, locator: "§ 6, pp. 6-7"}
     references: []
-    voir_aussi: [electricity-subsidy-platform, fuel-adjustment-clause]
+    voir_aussi: [electricity-subsidy-platform, fixed-cash-subsidy, fuel-adjustment-clause]
     en:
-      terme: Subsidised household tariff
+      terme: Subsidised tariff
       definition: >-
-        The lower electricity tariff for household consumption below a threshold; consumption above it pays the unsubsidised tariff.
-      synonymes: [Unsubsidised household tariff]
+        The lower household electricity tariff in force since 1 April 2022 (50, 100 and 200 fils
+        per kWh by block), which applies to the households registered on the electricity subsidy
+        platform; the other households pay the unsubsidised tariff.
+      synonymes: [Subsidised household tariff]
     ar:
       terme: التعريفة الكهربائية المدعومة
 
   - id: electricity-subsidy-platform
     acronyme: null
-    statut: provisoire   # candidate emrc-retail-tariff-2022
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide
+    source_definition: {ref: emrc-retail-tariff-2022, locator: "§ 6, pp. 6-7"}
     references: []
     voir_aussi: [subsidised-household-tariff, fixed-cash-subsidy]
     en:
       terme: Electricity subsidy platform
       definition: >-
-        The platform through which eligible households receive the fixed cash subsidy on their electricity bill.
+        The online platform on which eligible households register, for one meter, to receive the
+        subsidised electricity tariff; the decision on eligibility is taken on the platform, not
+        by the distribution companies.
       synonymes: []
     ar:
       terme: منصة دعم الكهرباء
 
   - id: fixed-cash-subsidy
     acronyme: null
-    statut: provisoire   # candidate emrc-retail-tariff-2022 ; brochure § 6 ثالثاً ج
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide
+    source_definition: {ref: emrc-retail-tariff-2022, locator: "§ 6, p. 8"}
     references: []
-    voir_aussi: [electricity-subsidy-platform]
+    voir_aussi: [electricity-subsidy-platform, subsidised-household-tariff]
     en:
       terme: Fixed cash subsidy
       definition: >-
-        The fixed amount credited on the electricity bill of eligible households.
-      synonymes: []
+        The fixed amount deducted from the monthly bill of the households that benefit from the
+        subsidised tariff: 2.50 JD for a consumption of 51 to 200 kWh, 2.00 JD for 201 to 600 kWh.
+      synonymes: [Fixed amount of subsidy]
     ar:
       terme: الدعم النقدي الثابت
 
   - id: fuel-adjustment-clause
     acronyme: null
-    statut: provisoire   # candidate emrc-retail-tariff-2022 ; brochure § 2
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide
+    source_definition: {ref: emrc-retail-tariff-2022, locator: "II, p. 13 of the English text"}
     references: []
-    voir_aussi: [subsidised-household-tariff]
+    voir_aussi: [subsidised-household-tariff, automatic-fuel-pricing-mechanism]
     en:
       terme: Fuel adjustment clause
       definition: >-
-        The tariff item that passes the difference in the price of fuel used for power generation on to electricity bills.
-      synonymes: [Fuel price difference tariff]
+        The amount in fils per kWh that the council of commissioners of the regulator sets every
+        month, on the moving average of the Brent price over the three previous months, and that
+        is added to the bills of all consumers.
+      synonymes: [Fuel clause tariff]
     ar:
       terme: تعريفة بند فرق أسعار الوقود
 
@@ -685,7 +696,7 @@ entries:
     source_definition: {ref: istd-gst-law-6-1994-consolidated-2022-ar, locator: "art. 2 and 6 b"}
     source_traduction: {ref: istd-gst-law-6-1994-consolidated-2023-en, locator: "art. 2"}
     references: [jo-gst-law-6-1994]
-    voir_aussi: [general-sales-tax]
+    voir_aussi: [general-sales-tax, fixed-fuel-tax]
     en:
       terme: Special tax
       definition: >-
@@ -975,28 +986,32 @@ entries:
 
   - id: civil-retirement-law
     acronyme: null
-    statut: provisoire   # loi non lue ; date de fermeture à établir ; candidate mof-civil-retirement-law-34-1959
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
-    references: []
+    statut: valide   # lue sur copies privées (JO non vu)
+    source_definition: {ref: jo-civil-retirement-law-34-1959, locator: "art. 8 and 19"}
+    references: [jo-civil-retirement-amending-law-34-2018]
     voir_aussi: [military-retirement-law, pension-bill]
     en:
       terme: Civil Retirement Law
       definition: >-
-        The law No. 34 of 1959 that governs the pensions of civil servants, closed to new entrants and replaced by social security for them.
-      synonymes: [Closed to new entrants]
+        Law No. 34 of 1959, which pays civil servants a pension from the government, computed on
+        the last salary and the months of service, against a deduction of 7 % of salary; Law
+        No. 34 of 2018 excludes employees appointed after its entry into force.
+      synonymes: []
     ar:
       terme: قانون التقاعد المدني
 
   - id: military-retirement-law
     acronyme: null
-    statut: provisoire   # numéro et date non établis ; non lue
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide   # lue sur copie privée consolidée (JO non vu)
+    source_definition: {ref: jo-military-retirement-law-33-1959, locator: "art. 3 (f), 5 and 9"}
     references: []
     voir_aussi: [civil-retirement-law, pension-bill]
     en:
       terme: Military Retirement Law
       definition: >-
-        The law that governs the pensions of military personnel, closed to new entrants in 2003.
+        Law No. 33 of 1959, which pays officers and other ranks of the armed forces and security
+        services a pension computed on the last salary and the months of service; it does not
+        apply to those who joined after 1 January 2003.
       synonymes: []
     ar:
       terme: قانون التقاعد العسكري

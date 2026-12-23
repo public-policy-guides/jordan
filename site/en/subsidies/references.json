@@ -798,7 +798,7 @@
  {
   "id": "jo-petroleum-pricing-regulation-2019",
   "type": "legislation",
-  "title": "نظام تسعير المشتقات البترولية وعمولات المرخص له وتعرفته لسنة 2019 (Regulation on the pricing of petroleum products, licensee commissions and tariff, 2019)",
+  "title": "نظام تسعير المشتقات البترولية وعمولات المرخص له وتعرفته رقم (122) لسنة 2019 (Regulation No. 122 of 2019 on the pricing of petroleum products, licensee commissions and tariff)",
   "authority": "المملكة الأردنية الهاشمية",
   "issued": {
    "date-parts": [
@@ -809,12 +809,13 @@
   },
   "container-title": "الجريدة الرسمية",
   "URL": "https://jordanianlaw.com/الأنظمة/نظام-تسعير-المشتقات-البترولية-وعمولا/",
-  "note": "texte lu sur une copie privée (jordanianlaw.com) ; numéro et date du JO non vus : annonce ; corpus mena jordanianlaw-reglement-prix-derives-petroliers-2019-ar.html"
+  "note": "texte lu sur une copie privée (jordanianlaw.com) ; n° 122 de 2019 d'après le rapport annuel 2024 du MEMR (p. « Oil derivatives prices ») ; numéro et date du JO non vus : annonce ; corpus mena jordanianlaw-reglement-prix-derives-petroliers-2019-ar.html",
+  "number": "122"
  },
  {
   "id": "jo-special-tax-amending-regulation-2019",
   "type": "legislation",
-  "title": "نظام معدل لنظام الضريبة الخاصة لسنة 2019 (Regulation amending the special tax regulation No. 80 of 2000, 2019)",
+  "title": "نظام معدل لنظام الضريبة الخاصة رقم (107) لسنة 2019 (Regulation No. 107 of 2019 amending the special tax regulation No. 80 of 2000)",
   "authority": "المملكة الأردنية الهاشمية",
   "issued": {
    "date-parts": [
@@ -825,8 +826,82 @@
     ]
    ]
   },
-  "container-title": "الجريدة الرسمية",
+  "container-title": "الجريدة الرسمية، العدد 5578",
   "URL": "https://jordan-lawyer.com/2019/07/01/special-tax-rules-year-2019/",
-  "note": "texte lu sur une copie privée (jordan-lawyer.com, signé le 24/4/2019) ; publication au JO le 2/6/2019 d'après la presse (Jo24, Ammon), numéro non vu : annonce ; corpus mena jordanlawyer-reglement-taxe-speciale-modif-2019-ar.html"
+  "note": "texte lu sur une copie privée (jordan-lawyer.com, signé le 24/4/2019) ; n° 107 et JO n° 5578 du 2/6/2019 d'après la liste du numéro publiée par Zad al-Urdun (4/6/2019, jordanzad.com id=335097) et un avis des douanes (بلاغ 22/2019) ; page non vue : annonce ; corpus mena jordanlawyer-reglement-taxe-speciale-modif-2019-ar.html",
+  "number": "107"
+ },
+ {
+  "id": "imf-fad-expenditure-review-2018",
+  "type": "report",
+  "title": "Jordan: Public Expenditure Review and Rationalization — Issues and Reform Options (technical assistance report)",
+  "author": [
+   {
+    "literal": "International Monetary Fund, Fiscal Affairs Department"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5
+    ]
+   ]
+  },
+  "publisher": "Ministry of Finance, Jordan",
+  "URL": "https://mof.gov.jo/ebv4.0/root_storage/en/eb_list_page/public_expenditure_review_and_rationalization_-_issues_and_reform_options.pdf",
+  "note": "mission du 20/2 au 5/3/2018, publiée par le ministère des Finances ; copie Wayback du 16/6/2024 ; corpus mena mof-public-expenditure-review-rationalization-en.pdf (63 p., sha256 444d5b49…) ; § 30-31 et tableau 4, p. 22 du PDF"
+ },
+ {
+  "id": "bbc-arabic-bread-2018",
+  "type": "article-newspaper",
+  "title": "الحكومة الأردنية تضاعف أسعار الخبز (The Jordanian government doubles bread prices)",
+  "container-title": "BBC News عربي",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.bbc.com/arabic/middleeast-42844152",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse ; prix plafonds du pain avant et après la décision du gouvernement (décision non vue)"
+ },
+ {
+  "id": "roya-lpg-subsidy-2026",
+  "type": "article-newspaper",
+  "title": "وزارة الطاقة: 5 دنانير دعم حكومي لكل اسطوانة غاز منزلي (Ministry of Energy: 5 JD of government support for each household gas cylinder)",
+  "container-title": "رؤيا الإخباري (Roya News)",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     3
+    ]
+   ]
+  },
+  "URL": "https://royanews.tv/news/384255",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse rapportant une déclaration du ministère de l'Énergie ; le coût de 12 JD est déduit par le journal (7 + 5)"
  }
 ]

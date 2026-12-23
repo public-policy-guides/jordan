@@ -833,5 +833,103 @@
   },
   "URL": "https://files.cdn-files-a.com/uploads/3837866/normal_61d2b57db9cf2.pdf",
   "note": "JO n° 5730 du 18/7/2021 d'après l'index de Workers House (annonce : numéro non imprimé sur les pages reproduites), p. 3024 (pages vues) ; pris sur البند (ثامناً) de l'ordre 24 ; signé le 15/7/2021 ; image du JO reproduite par Workers House (source non officielle) ; lu en image le 2026-12-23 ; sha256 94d29d0b19e4d504b03a6d7e262a2c2b687fb665e52cd2f6afc993c7fccce347 ; 345 474 o ; corpus workershouse-communique-41-2021-ar.pdf"
+ },
+ {
+  "id": "jo-budget-law-2026",
+  "type": "legislation",
+  "title": "قانون رقم (16) لسنة 2025 — قانون الموازنة العامة للسنة المالية 2026",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2026-articles-ar.pdf (couche texte) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2026-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/2.pdf",
+  "title-short": "General Budget Law 2026"
+ },
+ {
+  "id": "jo-civil-retirement-law-34-1959",
+  "type": "legislation",
+  "title": "قانون التقاعد المدني رقم (34) لسنة 1959 (Civil Retirement Law No. 34 of 1959)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     1959
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "number": "34",
+  "URL": "https://jordanlegalcenter.blogspot.com/2016/06/34-1959.html",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "texte lu sur une copie privée (jordanlegalcenter.blogspot.com, 2016), version antérieure à la loi modificative 34/2018 ; JO non vu : annonce ; corpus mena jordanlegalcenter-loi-retraite-civile-34-1959-ar.html"
+ },
+ {
+  "id": "jo-civil-retirement-amending-law-34-2018",
+  "type": "legislation",
+  "title": "قانون معدل لقانون التقاعد المدني رقم (34) لسنة 2018 (Law No. 34 of 2018 amending the Civil Retirement Law)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     10,
+     1
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية، العدد 5535",
+  "page": "6057",
+  "number": "34",
+  "URL": "https://www.adaleh.info/Art.aspx?Typ=2&Id=1212",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "texte lu sur une copie privée (adaleh.info) dont l'en-tête cite la page 6057 du JO n° 5535 du 1/10/2018 ; JO non vu : annonce ; corpus mena adaleh-loi-modificative-retraite-civile-34-2018-ar.html"
+ },
+ {
+  "id": "jo-military-retirement-law-33-1959",
+  "type": "legislation",
+  "title": "قانون التقاعد العسكري رقم (33) لسنة 1959 وتعديلاته (Military Retirement Law No. 33 of 1959, as amended)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     1959
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "number": "33",
+  "URL": "https://jordanianlaw.com/القوانين/قانون-التقاعد-العسكري/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "texte consolidé lu sur une copie privée (jordanianlaw.com), à jour après la loi 1/2014 ; lois modificatives (dont celle qui insère l'art. 3 و) non identifiées ; JO non vu : annonce ; corpus mena jordanianlaw-loi-retraite-militaire-33-1959-ar.html"
  }
 ]

@@ -1,0 +1,5 @@
+series: [emrc-household-tariff]
+sources: []
+fiches: []
+caveats: ["Bills and average prices are calculated values, before the fuel adjustment clause and the minimum monthly bill; the rate of each block applies to the kWh consumed within that block."]
+generated: 2026-12-23

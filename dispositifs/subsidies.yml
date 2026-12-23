@@ -76,7 +76,10 @@ etapes:
       The general budget law for 2018 cuts article 253 (subsidies on goods) to 20 million JD a
       year in its estimates, against 177.5 million JD in the 2017 budget, and creates article 255
       (social safety net / cash support to the eligible), 171 million JD a year. The decision on
-      bread prices is not seen.
+      bread prices is not seen; according to the press, the ceiling price of large Arabic bread
+      rose from 16 to 32 piastres a kilogram on 27 January 2018, and according to an IMF
+      technical assistance report the compensation paid 27 JD per person (33 JD for National Aid
+      Fund beneficiaries) to families with an income up to 12,000 JD a year.
     statut: annonce
     ce_que_cherche:
       citation: شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه
@@ -92,6 +95,8 @@ etapes:
       - titre: General budget laws for 2020 to 2022, economic classification of expenditure
         article: art. 256
       - titre: Government decision on bread (text not seen; reference forthcoming)
+      - titre: IMF, Public Expenditure Review and Rationalization (May 2018), ¶ 30-31 and table 4
+      - titre: BBC Arabic, 27 January 2018 (press)
 
   - id: food-2020
     regime: food
