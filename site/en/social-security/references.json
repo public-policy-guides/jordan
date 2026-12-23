@@ -1029,5 +1029,31 @@
    ]
   },
   "note": "agence officielle, 16/1/2022 : règlement modificatif de 2022 « يقرأ مع النظام الاصلي رقم 83 لسنة 2004 », publié au JO le même jour (numéro du JO non donné) ; groupes de bénéficiaires, 5, 10 et 15 JD par mois ; capture Wayback 20220116181317 ; corpus mena petra-201057-civil-health-ar.html (sha256 f998fbfc…)"
+ },
+ {
+  "id": "addustour-cabinet-cash-support-2018-01",
+  "type": "article-newspaper",
+  "title": "الحكومة تقر آلية الدعم النقدي للمواطنين وتدعو للتسجيل (The government approves the mechanism of cash support to citizens and calls for registration)",
+  "container-title": "الدستور (Addustour)",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.addustour.com/articles/993680",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "presse ; rapporte la décision du Conseil des ministres de la séance du lundi 15/1/2018 : revenu ≤ 12 000 JD (ménage) ou 6 000 JD (personne seule), « 27 دينارا كدعم سنوي », 33 JD par membre des ménages du NAF (~344 000), 171 M JD au budget, ~6,2 millions de bénéficiaires ; rappelle aussi la décision d'étendre l'assurance maladie aux plus de 60 ans au début de 2018 (après les plus de 80 puis de 70 ans, et les enfants de moins de six ans) ; texte de la décision non vu ; corpus mena addustour-conseil-ministres-soutien-pain-2018-01-15-ar.html (sha256 5b5ae696…) ; lu le 2026-12-24"
  }
 ]
