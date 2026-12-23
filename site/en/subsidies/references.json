@@ -928,7 +928,7 @@
     ]
    ]
   },
-  "note": "presse reprenant la décision mensuelle du ministère de l'Industrie et du Commerce ; cite la décision de 2019 (−10 JD/t au 1/2/2019) ; capture en attente (/tmp/jordan-pending, sha256 2eb8b722…)"
+  "note": "presse reprenant la décision mensuelle du ministère de l'Industrie et du Commerce ; cite la décision de 2019 (−10 JD/t au 1/2/2019) ; corpus mena alghad-farine-2024-12.html ; source primaire à récupérer (registre mena, « presse sur le pain et la farine »)"
  },
  {
   "id": "jfranews-bread-prices-2022",
@@ -980,7 +980,7 @@
     ]
    ]
   },
-  "note": "presse reprenant la décision du Conseil des ministres du 23/11/2025 ; 109 M JD, blé 252/139/113 JD/t ; capture en attente (/tmp/jordan-pending, sha256 731da36d…)"
+  "note": "presse reprenant la décision du Conseil des ministres du 23/11/2025 ; 109 M JD, blé 252/139/113 JD/t ; corpus mena factjo-pain-prix-fixes-2026-cabinet-2025-11.html ; source primaire à récupérer (registre mena, « presse sur le pain et la farine »)"
  },
  {
   "id": "factjo-flour-price-2026-01",
@@ -1006,6 +1006,6 @@
     ]
    ]
   },
-  "note": "presse reprenant le ministère de l'Industrie et du Commerce ; 176,475 JD/t ; blé aux minoteries 143,258 JD/t ; capture en attente (/tmp/jordan-pending, sha256 6826d934…)"
+  "note": "presse reprenant le ministère de l'Industrie et du Commerce ; 176,475 JD/t ; blé aux minoteries 143,258 JD/t ; corpus mena factjo-farine-2026-01.html ; source primaire à récupérer (registre mena, « presse sur le pain et la farine »)"
  }
 ]
