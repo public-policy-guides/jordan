@@ -1134,10 +1134,12 @@
   sources:
     - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
       url: https://www.mof.gov.jo
+    - nom: Ministry of Finance, monthly bulletins January 2021 (vol. 22 no. 12; tables 9, 13) and February 2022 (vol. 24 no. 1, data to January 2022; tables 37, 41), Wayback copies of mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/
+      url: https://www.mof.gov.jo
   caveats:
-    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). 2020 et 2021 : rapports semestriels du MoF 2021 et 2022, comparatif de fin d'année précédente imprimé dans le texte (section « المديونية الخارجية والداخلية »), même périmètre hors SSIF ; recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (rupture 2019/2020)."
-    - "Fin 2019 (totale et extérieure seulement) : rapport semestriel 2020, PDF p. 12 (p. 11 imprimée), lu à l'image : totale 23 958,5, extérieure 11 970,4, hors SSIF. Le paragraphe de la dette intérieure de ce rapport donne la dette brute avec SSIF (19 073,5 fin juin 2020) : pas d'intérieure hors SSIF pour 2019 (la différence 11 988,1 n'est pas écrite). Même année que la dernière de la série CBJ (avec SSIF : extérieure 12 338,2) : périmètres différents, non raccordés."
-    - "Fin 2021 (rapport semestriel 2022, PDF p. 10) lue à l'image : la couche texte de cette page imprime 4 pour 5, 6 pour 1 et 8 pour 9 (total lu 29 713,1 pour 28 763,1 ; intérieure 13 125,1 pour 13 625,6) ; le script vérifie que les valeurs de l'image, passées par cette substitution, redonnent la couche texte. Total = intérieure + extérieure exactement. Voir docs/notes/budget-dette-2020-2021.md."
+    - "2016-2021 : bulletins mensuels du MoF de janvier 2021 (fins 2016-2017 ; tableau 9 « أهم مؤشرات الدين », PDF p. 37) et de février 2022 (données à fin janvier 2022, fichier -2022-01 ; fins 2018-2021 ; tableau 37, PDF p. 60), publication la plus récente pour chaque année ; valeurs lues à l'image (300 dpi) et vérifiées contre la couche texte. Fin 2018 révisée entre les deux bulletins (détention du SSIF 5 428,3 → 5 194,0 : totale 22 649,0 → 22 883,3, intérieure 10 792,4 → 11 026,7) ; la valeur la plus récente est écrite. Contrôles : totale = intérieure + extérieure ; intérieure du tableau des indicateurs = intérieure du tableau de la dette intérieure (13 / 41). Les comparatifs des rapports semestriels 2020-2022 (fins 2019-2021) recoupent le bulletin de février 2022 à 0,1 près (contrôle du script). Fin 2015 hors SSIF : non imprimée dans les bulletins capturés (2016-12 et 2018-12 sans champ hors SSIF)."
+    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). Rapports semestriels du MoF (comparatif de fin d'année précédente) : recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (les deux séries se recouvrent en 2016-2019 sans se raccorder)."
+    - "Le rapport semestriel 2022 (fin 2021) a une couche texte fautive (4 pour 5, 6 pour 1, 8 pour 9) : son comparatif n'est plus qu'un recoupement. Voir docs/notes/budget-dette-2020-2021.md."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure (lignes imprimées) à l'arrondi (0,05 par valeur)."
 
 - id: jo-dette-interieure-mof
@@ -1147,9 +1149,12 @@
   sources:
     - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
       url: https://www.mof.gov.jo
+    - nom: Ministry of Finance, monthly bulletins January 2021 (vol. 22 no. 12; tables 9, 13) and February 2022 (vol. 24 no. 1, data to January 2022; tables 37, 41), Wayback copies of mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/
+      url: https://www.mof.gov.jo
   caveats:
-    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). 2020 et 2021 : rapports semestriels du MoF 2021 et 2022, comparatif de fin d'année précédente imprimé dans le texte (section « المديونية الخارجية والداخلية »), même périmètre hors SSIF ; recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (rupture 2019/2020)."
-    - "Fin 2021 (rapport semestriel 2022, PDF p. 10) lue à l'image : la couche texte de cette page imprime 4 pour 5, 6 pour 1 et 8 pour 9 (total lu 29 713,1 pour 28 763,1 ; intérieure 13 125,1 pour 13 625,6) ; le script vérifie que les valeurs de l'image, passées par cette substitution, redonnent la couche texte. Total = intérieure + extérieure exactement. Voir docs/notes/budget-dette-2020-2021.md."
+    - "2016-2021 : bulletins mensuels du MoF de janvier 2021 (fins 2016-2017 ; tableau 9 « أهم مؤشرات الدين », PDF p. 37) et de février 2022 (données à fin janvier 2022, fichier -2022-01 ; fins 2018-2021 ; tableau 37, PDF p. 60), publication la plus récente pour chaque année ; valeurs lues à l'image (300 dpi) et vérifiées contre la couche texte. Fin 2018 révisée entre les deux bulletins (détention du SSIF 5 428,3 → 5 194,0 : totale 22 649,0 → 22 883,3, intérieure 10 792,4 → 11 026,7) ; la valeur la plus récente est écrite. Contrôles : totale = intérieure + extérieure ; intérieure du tableau des indicateurs = intérieure du tableau de la dette intérieure (13 / 41). Les comparatifs des rapports semestriels 2020-2022 (fins 2019-2021) recoupent le bulletin de février 2022 à 0,1 près (contrôle du script). Fin 2015 hors SSIF : non imprimée dans les bulletins capturés (2016-12 et 2018-12 sans champ hors SSIF)."
+    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). Rapports semestriels du MoF (comparatif de fin d'année précédente) : recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (les deux séries se recouvrent en 2016-2019 sans se raccorder)."
+    - "Le rapport semestriel 2022 (fin 2021) a une couche texte fautive (4 pour 5, 6 pour 1, 8 pour 9) : son comparatif n'est plus qu'un recoupement. Voir docs/notes/budget-dette-2020-2021.md."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
 
 - id: jo-dette-interieure-budgetaire-mof
@@ -1159,8 +1164,11 @@
   sources:
     - nom: Ministry of Finance, monthly bulletin October 2026, table 36 « domestic debt / budgetary »
       url: https://www.mof.gov.jo
+    - nom: Ministry of Finance, monthly bulletins January 2021 (vol. 22 no. 12; tables 9, 13) and February 2022 (vol. 24 no. 1, data to January 2022; tables 37, 41), Wayback copies of mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/
+      url: https://www.mof.gov.jo
   caveats:
-    - "Fins 2022-2025, colonnes annuelles du tableau 36 (colonnes mensuelles non lues), ligne « Domestic debt excluding the debt holding by SSIF ». Partie budgétaire de jo-dette-interieure-mof."
+    - "2016-2021 : bulletins mensuels du MoF de janvier 2021 (fins 2016-2017 ; tableau 13 « الدين الداخلي للحكومة (موازنة ومكفول) », PDF p. 42, ligne « 1- ضمن الموازنة العامة » pour la budgétaire ; tableau 9, PDF p. 37, ligne « Guaranteed debt / domestic debt excluding SSIF » pour la garantie) et de février 2022 (données à fin janvier 2022, fichier -2022-01 ; fins 2018-2021 ; tableau 41, PDF p. 65 ; garantie aussi au tableau 37, PDF p. 60, identique) ; valeurs lues à l'image et vérifiées contre la couche texte. Contrôle : intérieure = budgétaire + garantie à l'arrondi, chaque année."
+    - "2022-2025 : fins d'année, colonnes annuelles du tableau 36 (colonnes mensuelles non lues), ligne « Domestic debt excluding the debt holding by SSIF ». Partie budgétaire de jo-dette-interieure-mof."
     - "Contrôles (scripts/series_dette.py) : tableau 38 (budgétaire et garantie) = tableau 36 + tableau 37, et tableau 38 = dette intérieure du tableau 34 (jo-dette-interieure-mof), à l'arrondi (0,05 par valeur), les quatre années."
 
 - id: jo-dette-interieure-garantie-mof
@@ -1170,9 +1178,12 @@
   sources:
     - nom: Ministry of Finance, monthly bulletin October 2026, table 37 « domestic guaranteed debt » (الدين الداخلي المكفول)
       url: https://www.mof.gov.jo
+    - nom: Ministry of Finance, monthly bulletins January 2021 (vol. 22 no. 12; tables 9, 13) and February 2022 (vol. 24 no. 1, data to January 2022; tables 37, 41), Wayback copies of mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/
+      url: https://www.mof.gov.jo
   caveats:
-    - "Fins 2022-2025, colonnes annuelles du tableau 37 (PDF p. 49, valeurs lues à l'image : 2 553,1 ; 2 771,1 ; 3 171,9 ; 3 934,0), ligne « Debt excluding the debt holding by SSIF » : emprunts obligataires et prêts bancaires garantis par l'État, hors part détenue par le SSIF. Comprise dans la dette intérieure du tableau 34 (jo-dette-interieure-mof) : un « dont », jamais à ajouter."
-    - "Avant 2022 : absente du corpus (bulletin CBJ, tableau 19 : dette intérieure sans garanties ; tableau 18 : garanties extérieures seulement). Les bulletins MoF de novembre 2020 et janvier 2021 (mof.gov.jo) pourraient remonter la série : non capturés."
+    - "2016-2021 : bulletins mensuels du MoF de janvier 2021 (fins 2016-2017 ; tableau 13 « الدين الداخلي للحكومة (موازنة ومكفول) », PDF p. 42, ligne « 1- ضمن الموازنة العامة » pour la budgétaire ; tableau 9, PDF p. 37, ligne « Guaranteed debt / domestic debt excluding SSIF » pour la garantie) et de février 2022 (données à fin janvier 2022, fichier -2022-01 ; fins 2018-2021 ; tableau 41, PDF p. 65 ; garantie aussi au tableau 37, PDF p. 60, identique) ; valeurs lues à l'image et vérifiées contre la couche texte. Contrôle : intérieure = budgétaire + garantie à l'arrondi, chaque année."
+    - "2022-2025 : fins d'année, colonnes annuelles du tableau 37 (PDF p. 49, valeurs lues à l'image : 2 553,1 ; 2 771,1 ; 3 171,9 ; 3 934,0), ligne « Debt excluding the debt holding by SSIF » : emprunts obligataires et prêts bancaires garantis par l'État, hors part détenue par le SSIF. Comprise dans la dette intérieure du tableau 34 (jo-dette-interieure-mof) : un « dont », jamais à ajouter."
+    - "Avant 2016 : non imprimée hors SSIF dans les bulletins capturés (les bulletins 2016-12 et 2018-12 donnent une dette « autonome / garantie » tous détenteurs, autre champ : non écrite)."
     - "Contrôles : tableau 38 = 36 + 37 ; tableau 38 = dette intérieure du tableau 34 (voir jo-dette-interieure-budgetaire-mof)."
 
 - id: jo-dette-exterieure-mof
@@ -1182,10 +1193,12 @@
   sources:
     - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
       url: https://www.mof.gov.jo
+    - nom: Ministry of Finance, monthly bulletins January 2021 (vol. 22 no. 12; tables 9, 13) and February 2022 (vol. 24 no. 1, data to January 2022; tables 37, 41), Wayback copies of mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/
+      url: https://www.mof.gov.jo
   caveats:
-    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). 2020 et 2021 : rapports semestriels du MoF 2021 et 2022, comparatif de fin d'année précédente imprimé dans le texte (section « المديونية الخارجية والداخلية »), même périmètre hors SSIF ; recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (rupture 2019/2020)."
-    - "Fin 2019 (totale et extérieure seulement) : rapport semestriel 2020, PDF p. 12 (p. 11 imprimée), lu à l'image : totale 23 958,5, extérieure 11 970,4, hors SSIF. Le paragraphe de la dette intérieure de ce rapport donne la dette brute avec SSIF (19 073,5 fin juin 2020) : pas d'intérieure hors SSIF pour 2019 (la différence 11 988,1 n'est pas écrite). Même année que la dernière de la série CBJ (avec SSIF : extérieure 12 338,2) : périmètres différents, non raccordés."
-    - "Fin 2021 (rapport semestriel 2022, PDF p. 10) lue à l'image : la couche texte de cette page imprime 4 pour 5, 6 pour 1 et 8 pour 9 (total lu 29 713,1 pour 28 763,1 ; intérieure 13 125,1 pour 13 625,6) ; le script vérifie que les valeurs de l'image, passées par cette substitution, redonnent la couche texte. Total = intérieure + extérieure exactement. Voir docs/notes/budget-dette-2020-2021.md."
+    - "2016-2021 : bulletins mensuels du MoF de janvier 2021 (fins 2016-2017 ; tableau 9 « أهم مؤشرات الدين », PDF p. 37) et de février 2022 (données à fin janvier 2022, fichier -2022-01 ; fins 2018-2021 ; tableau 37, PDF p. 60), publication la plus récente pour chaque année ; valeurs lues à l'image (300 dpi) et vérifiées contre la couche texte. Fin 2018 révisée entre les deux bulletins (détention du SSIF 5 428,3 → 5 194,0 : totale 22 649,0 → 22 883,3, intérieure 10 792,4 → 11 026,7) ; la valeur la plus récente est écrite. Contrôles : totale = intérieure + extérieure ; intérieure du tableau des indicateurs = intérieure du tableau de la dette intérieure (13 / 41). Les comparatifs des rapports semestriels 2020-2022 (fins 2019-2021) recoupent le bulletin de février 2022 à 0,1 près (contrôle du script). Fin 2015 hors SSIF : non imprimée dans les bulletins capturés (2016-12 et 2018-12 sans champ hors SSIF)."
+    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). Rapports semestriels du MoF (comparatif de fin d'année précédente) : recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (les deux séries se recouvrent en 2016-2019 sans se raccorder)."
+    - "Le rapport semestriel 2022 (fin 2021) a une couche texte fautive (4 pour 5, 6 pour 1, 8 pour 9) : son comparatif n'est plus qu'un recoupement. Voir docs/notes/budget-dette-2020-2021.md."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
 
 # Dépenses fiscales de l'impôt sur les sociétés (scripts/series_mof_tax_expenditures.py) : étude du MoF,

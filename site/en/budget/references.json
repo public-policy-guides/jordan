@@ -345,6 +345,46 @@
   "note": "mof-bulletin-mensuel-2026-10-ar.pdf"
  },
  {
+  "id": "mof-ggf-bulletin-2021-01",
+  "type": "report",
+  "title": "نشرة مالية الحكومة العامة، المجلد 22، العدد 12 (كانون الثاني 2021)",
+  "author": [
+   {
+    "literal": "وزارة المالية، مديرية الدراسات والسياسات الاقتصادية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/arabic_jan2021_final_compressed.pdf",
+  "note": "données à fin décembre 2020 ; copie Wayback 20240702003423 ; mof-bulletin-mensuel-2021-01-ar.pdf"
+ },
+ {
+  "id": "mof-ggf-bulletin-2022-02",
+  "type": "report",
+  "title": "نشرة مالية الحكومة العامة، المجلد 24، العدد 1 (شباط 2022)",
+  "author": [
+   {
+    "literal": "وزارة المالية، مديرية الدراسات والسياسات الاقتصادية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/arbic_pdfjanuary-2022.pdf",
+  "note": "données à fin janvier 2022 ; copie Wayback 20220630123123 ; mof-bulletin-mensuel-2022-01-ar.pdf"
+ },
+ {
   "id": "dos-statistical-yearbook-2025",
   "type": "report",
   "title": "Statistical Yearbook of Jordan 2025",

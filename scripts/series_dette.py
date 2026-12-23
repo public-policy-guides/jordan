@@ -26,18 +26,19 @@ Sources (corpus ``corpus/jordanie``, not versioned):
   ``jo-dette-interieure-budgetaire-mof`` and ``jo-dette-interieure-garantie-mof``. Controls: table
   38 = table 36 + table 37, and table 38 = domestic debt of table 34 (the MoF domestic debt
   includes the guaranteed debt). Values of table 37 checked on the page image (PDF p. 49).
-- Ministry of Finance, half-yearly reports 2020, 2021 and 2022 (``mof-rapport-semestriel-<year>-ar.pdf``),
-  section « المديونية الخارجية والداخلية » (found by « SSIF » + the external and domestic debt headings; the 2021 text layer garbles the title): the paragraphs give
-  the end-June balance and, as comparative, the END-OF-YEAR balance of the previous year, excluding
-  SSIF, so end-2019 (2020 report: total and external only, the domestic paragraph being the gross
-  debt with SSIF), end-2020 (2021 report) and end-2021 (2022 report), appended to the table-34 series.
+- Ministry of Finance, monthly bulletins of January 2021 (data to December 2020) and February 2022
+  (data to January 2022) (``mof-bulletin-mensuel-2021-01-ar.pdf``, ``-2022-01-ar.pdf``, Wayback copies): « main debt
+  indicators » (table 9 / 37) for the total, domestic, external and guaranteed domestic debt
+  excluding SSIF, and « domestic debt of the government (budgetary and guaranteed) » (table 13 / 41)
+  for the budgetary domestic debt, end of 2016-2017 (January 2021) and 2018-2021 (February 2022,
+  the most recent publication; end-2018 revised). Values read at the page image and checked
+  against the text layer (``BULLETINS``). Controls: total = domestic + external; domestic =
+  budgetary + guaranteed; domestic in both tables equal.
+- Ministry of Finance, half-yearly reports 2020, 2021 and 2022: the comparatives of end-2019 (total
+  and external), end-2020 and end-2021 are only a cross-check of the February 2022 bulletin (0.1).
   SCOPE: the CBJ series above INCLUDE the SSIF holdings (end-2019 external 12 338.2 = « including »
   figure of the 2020 report; excluding SSIF: 11 970.4), the MoF series EXCLUDE them; they are
-  different scopes and must not be joined (see docs/notes/budget-dette-2020-2021.md). The 2020-2021
-  points share the scope of table 34 (same wording; the comparatives of the 2024 and 2025 reports
-  equal the table-34 values of 2023 and 2024). End-2021 fails the control (printed total 29 713.1
-  against 15 137.5 + 13 125.1): written as read, flagged in ``base``, kept as a publication
-  inconsistency.
+  different scopes and must not be joined (see docs/notes/budget-dette-2020-2021.md).
 
 Usage: ``uv run python scripts/series_dette.py [--corpus ...] [--sortie ...]``
 """
@@ -48,7 +49,7 @@ import re
 import sys
 from pathlib import Path
 
-from series_budget import CORPUS, SORTIE, pages
+from series_budget import CORPUS, SORTIE, cle, pages
 
 XLSX = "cbj-bulletin-statistique-annuel-en-ar.xlsx"
 MOF = "mof-bulletin-mensuel-2026-10-ar.pdf"
@@ -151,6 +152,79 @@ def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
         else:
             erreurs.append(f"MoF table 34 : ligne {nom} introuvable")
     return out, f"PDF p. {trouvees[0] + 1}"
+
+
+# MoF monthly bulletins of January 2021 and February 2022 (data to January 2022; corpus file
+# ``-2022-01``), Wayback copies. The values were
+# read at the page image (300 dpi crops, 2026-12-24) and are checked against the text layer: the
+# last amounts of the line found by its Arabic label (n-th line starting with it and carrying
+# amounts) must be these values, in the printed order (years descending).
+# (file, table, PDF page, series name, Arabic label, occurrence, {year: image value})
+BULLETINS = (
+    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "total", "رصيد دين الحكومة بعد استثناء", 0,
+     {2019: 23958.6, 2018: 22649.0, 2017: 22306.5, 2016: 21887.5}),
+    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "interieure", "الدين الداخلي بعد استثناء", 0,
+     {2019: 11988.2, 2018: 10792.4, 2017: 10483.4, 2016: 11632.5}),
+    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "exterieure", "الدين الخارجي", 0,
+     {2019: 11970.4, 2018: 11856.5, 2017: 11823.2, 2016: 10255.0}),
+    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "garantie", "الدين الداخلي بعد استثناء", 1,
+     {2019: 2423.5, 2018: 2743.5, 2017: 2726.6, 2016: 2542.7}),
+    ("mof-bulletin-mensuel-2021-01-ar.pdf", 13, 42, "interieure13", "الدين الداخلي للحكومة بعد استثناء", 0,
+     {2019: 11988.1, 2018: 10792.4, 2017: 10483.4, 2016: 11632.5}),
+    ("mof-bulletin-mensuel-2021-01-ar.pdf", 13, 42, "budgetaire", "ضمن الموازنة العامة", 0,
+     {2019: 9564.6, 2018: 8049.0, 2017: 7756.8, 2016: 9089.8}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 37, 60, "total", "رصيد دين الحكومة بعد استثناء", 0,
+     {2021: 28763.1, 2020: 26499.3, 2019: 23958.5, 2018: 22883.3}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 37, 60, "interieure", "الدين الداخلي بعد استثناء", 0,
+     {2021: 13625.6, 2020: 12784.0, 2019: 11988.1, 2018: 11026.7}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 37, 60, "exterieure", "الدين الخارجي", 0,
+     {2021: 15137.5, 2020: 13715.2, 2019: 11970.4, 2018: 11856.5}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 37, 60, "garantie", "الدين الداخلي بعد استثناء", 1,
+     {2021: 2272.8, 2020: 2328.5, 2019: 2423.5, 2018: 2743.5}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 41, 65, "interieure13", "الدين الداخلي للحكومة بعد استثناء", 0,
+     {2021: 13625.6, 2020: 12784.0, 2019: 11988.1, 2018: 11026.8}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 41, 65, "budgetaire", "ضمن الموازنة العامة", 0,
+     {2021: 11352.8, 2020: 10455.6, 2019: 9564.6, 2018: 8283.3}),
+    ("mof-bulletin-mensuel-2022-01-ar.pdf", 41, 65, "garantie41", "الدين الداخلي المكفول", 0,
+     {2021: 2272.8, 2020: 2328.5, 2019: 2423.5, 2018: 2743.5}),
+)
+# Years taken from each bulletin (the most recent publication for each year): 2016-2017 from
+# January 2021, 2018-2021 from February 2022 (2018 revised: SSIF holdings 5,428.3 -> 5,194.0).
+ANNEES_BULLETIN = {"mof-bulletin-mensuel-2021-01-ar.pdf": (2016, 2017),
+                   "mof-bulletin-mensuel-2022-01-ar.pdf": (2018, 2019, 2020, 2021)}
+# issue dates printed on the covers (the corpus file name of the second gives its data month)
+MOIS = {"mof-bulletin-mensuel-2021-01-ar.pdf": "January 2021 (vol. 22, no. 12, data to December 2020)",
+        "mof-bulletin-mensuel-2022-01-ar.pdf": "February 2022 (vol. 24, no. 1, data to January 2022)"}
+_ARABE = re.compile(r"[\u0600-\u06FF]")
+_MARQUES = re.compile("[\u200e\u200f\u202a-\u202e]")
+
+
+def imprime(v: float) -> str:
+    return f"{v:,.1f}"
+
+
+def bulletin_image(corpus: Path, fichier: str, page: int, libelle: str, occ: int,
+                   valeurs: dict[int, float], erreurs: list[str]) -> bool:
+    """Check the image values against the text layer of ``page`` (see BULLETINS)."""
+    lignes = pages(corpus / fichier)[page - 1]
+    cand = []
+    for ln in lignes:
+        ln = _MARQUES.sub(" ", ln)
+        m = _ARABE.search(ln)
+        if not m or not cle(ln[m.start():]).startswith(cle(libelle)):
+            continue
+        toks = [t for t in ln[:m.start()].split() if re.fullmatch(r"[\d,]*\.\d?", t)]
+        if len(toks) >= len(valeurs):
+            cand.append(toks)
+    attendu = [imprime(valeurs[y]) for y in sorted(valeurs, reverse=True)]
+    if len(cand) <= occ:
+        erreurs.append(f"{fichier} p. {page} : ligne « {libelle} » n° {occ + 1} introuvable")
+        return False
+    if cand[occ][-len(attendu):] != attendu:
+        erreurs.append(f"{fichier} p. {page} « {libelle} » : couche texte {cand[occ][-len(attendu):]}, "
+                       f"image {attendu}")
+        return False
+    return True
 
 
 # Half-yearly report 2022, PDF p. 10: its text layer prints 4 as 5, 6 as 1 and 8 as 9 (seen on the
@@ -280,31 +354,57 @@ def main(argv: list[str] | None = None) -> int:
                                            f"table {n} « {titre} », {t[n][1]}, line « debt excluding "
                                            f"the debt holding by SSIF », end-year {y}")}
                                for y, v in sorted(t[n][0].items())]
-    # end-2020 and end-2021, excluding SSIF, from the half-yearly reports (comparatives)
-    ids34 = {"total": "jo-dette-totale-mof", "interieure": "jo-dette-interieure-mof",
-             "exterieure": "jo-dette-exterieure-mof"}
-    for rapport in (2020, 2021, 2022):
-        r, pg = rapport_semestriel(a.corpus, rapport)
-        an = rapport - 1
-        if rapport in SANS_INTERIEURE:
-            # the domestic paragraph gives the gross domestic debt (with SSIF): not this scope
-            r.pop("interieure")
-            ecart, incoh = 0.0, False
-        else:
-            tot, itr, ext = r["total"][1], r["interieure"][1], r["exterieure"][1]
-            ecart = abs(tot - itr - ext)
-            incoh = ecart > arrondi(tot) + arrondi(itr) + arrondi(ext) + 1e-9
-        for nom, sid in ids34.items():
-            if nom not in r:
-                continue
-            sortie.setdefault(sid, []).append({
-                "periode": an, "valeur": r[nom][1],
-                "base": "publication inconsistency: total != domestic + external" if incoh else "",
-                "source": (f"Ministry of Finance, half-yearly report {rapport}, section 6 "
-                           f"« external and domestic debt », {pg}, paragraph « {EN[nom]} debt excluding "
-                           f"SSIF », comparative end-{an}"
-                           + ("; read at the page image (faulty text layer)" if rapport in LU_A_L_IMAGE else "")
-                           + (f"; gap {ecart:.1f}" if incoh else ""))})
+    # end-2016 to end-2021, excluding SSIF, from the monthly bulletins of January 2021 and 2022
+    # (values read at the image, checked against the text layer)
+    lu: dict[tuple[str, str], dict[int, float]] = {}
+    ref: dict[tuple[str, str], str] = {}
+    for f, tab, pg, nom, lib, occ, vals in BULLETINS:
+        if bulletin_image(a.corpus, f, pg, lib, occ, vals, erreurs):
+            lu[f, nom] = vals
+            ref[f, nom] = f"table {tab}, PDF p. {pg}"
+    if len(lu) == len(BULLETINS):
+        for f in ANNEES_BULLETIN:
+            g = {k: v for (ff, k), v in lu.items() if ff == f}
+            verifie(f"{f} : total = intérieure + extérieure", g["total"],
+                    [g["interieure"], g["exterieure"]], erreurs)
+            verifie(f"{f} : intérieure = budgétaire + garantie", g["interieure13"],
+                    [g["budgetaire"], g["garantie"]], erreurs)
+            verifie(f"{f} : intérieure (indicateurs) = intérieure (dette intérieure)",
+                    g["interieure13"], [g["interieure"]], erreurs)
+            if "garantie41" in g:
+                verifie(f"{f} : garantie (indicateurs) = garantie (dette intérieure)",
+                        g["garantie41"], [g["garantie"]], erreurs)
+        TITRES = {"total": ("main debt indicators", "debt outstanding excluding the debt holding by SSIF"),
+                  "interieure": ("main debt indicators", "domestic debt excluding SSIF"),
+                  "exterieure": ("main debt indicators", "external debt excluding SSIF"),
+                  "garantie": ("main debt indicators", "guaranteed debt / domestic debt excluding SSIF"),
+                  "budgetaire": ("domestic debt of the government (budgetary and guaranteed)",
+                                 "1- within the general budget")}
+        cible = {"total": "jo-dette-totale-mof", "interieure": "jo-dette-interieure-mof",
+                 "exterieure": "jo-dette-exterieure-mof",
+                 "garantie": "jo-dette-interieure-garantie-mof",
+                 "budgetaire": "jo-dette-interieure-budgetaire-mof"}
+        for f, ans in ANNEES_BULLETIN.items():
+            for nom, sid in cible.items():
+                titre, ligne_ = TITRES[nom]
+                for y in ans:
+                    sortie.setdefault(sid, []).append({
+                        "periode": y, "valeur": lu[f, nom][y],
+                        "source": (f"Ministry of Finance, monthly bulletin {MOIS[f]}, "
+                                   f"{ref[f, nom]} « {titre} », line « {ligne_} », end-year {y} "
+                                   f"(text layer checked at the page image)")})
+        # cross-check: the comparatives of the half-yearly reports 2020-2022 (end-2019 to 2021)
+        recent = {k: v for (ff, k), v in lu.items() if ff == "mof-bulletin-mensuel-2022-01-ar.pdf"}
+        for rapport in (2020, 2021, 2022):
+            r, _ = rapport_semestriel(a.corpus, rapport)
+            an = rapport - 1
+            for nom in ("total", "exterieure", "interieure"):
+                if nom == "interieure" and rapport in SANS_INTERIEURE:
+                    continue      # gross domestic debt (with SSIF): not this scope
+                v = recent[nom][an]
+                if abs(r[nom][1] - v) > 0.1 + 1e-9:
+                    erreurs.append(f"rapport semestriel {rapport} : {nom} fin {an} = {r[nom][1]}, "
+                                   f"bulletin février 2022 = {v}")
     for sid in sortie:
         sortie[sid].sort(key=lambda d: d["periode"])
     if erreurs:

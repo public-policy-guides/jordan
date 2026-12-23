@@ -3,12 +3,12 @@
  "n_pages": 26,
  "pages": {
   "en/budget/_budget.html": {
-   "empreinte": "72414d7e7231c053b12b7442c96e50c89aed8cb9",
-   "empreinte_cellules": "8d15040f5e9333ccbc463cc2cd495dcc8e538f59",
+   "empreinte": "fd7d1fb90bff0b7907a975a2298b0206b3290ce4",
+   "empreinte_cellules": "392d27af0901172d705e6681cfdebd6ea3095277",
    "empreinte_titres": "9aebf9ece856e19723bdac9dde3661cc1ff30ebf",
    "figures": 5,
-   "mots_prose": 17430,
-   "n_cellules": 3403,
+   "mots_prose": 17769,
+   "n_cellules": 3436,
    "titres": [
     "Table of contents",
     "2 The general budget",

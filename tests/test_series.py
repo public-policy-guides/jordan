@@ -123,9 +123,17 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-budget-fin-emp-remb-ext-reel", "2022", 575.122396),
     ("jo-budget-fin-emp-deficit-loi", "2024", 2068.685),                # same page, column « 2024 estimated »
     ("jo-budget-fin-total-sources-loi", "2024", 7498.744),
-    ("jo-dette-totale-mof", "2020", 26499.3),              # MoF half-yearly report 2021, PDF p. 12, comparative end-2020
-    ("jo-dette-totale-mof", "2021", 28763.1),              # half-yearly report 2022, PDF p. 10 (image; text layer garbled)
+    ("jo-dette-totale-mof", "2020", 26499.3),              # MoF bulletin Jan. 2022, table 37, PDF p. 60 (image) = half-yearly report 2021
+    ("jo-dette-totale-mof", "2021", 28763.1),              # same page (image)
     ("jo-dette-interieure-mof", "2021", 13625.6),
+    ("jo-dette-interieure-mof", "2019", 11988.1),          # same page (image), read, not derived
+    ("jo-dette-totale-mof", "2018", 22883.3),              # same page (image), revised value
+    ("jo-dette-totale-mof", "2016", 21887.5),              # MoF bulletin Jan. 2021, table 9, PDF p. 37 (image)
+    ("jo-dette-exterieure-mof", "2017", 11823.2),          # same page (image)
+    ("jo-dette-interieure-garantie-mof", "2016", 2542.7),  # same page (image)
+    ("jo-dette-interieure-budgetaire-mof", "2017", 7756.8),  # bulletin Jan. 2021, table 13, PDF p. 42 (image)
+    ("jo-dette-interieure-budgetaire-mof", "2018", 8283.3),  # bulletin Jan. 2022, table 41, PDF p. 65 (image)
+    ("jo-dette-interieure-garantie-mof", "2021", 2272.8),  # same page (image)
     ("mof-subv-produits-mensuel", "2025-12", 93.0),
     ("mof-subv-produits-mensuel", "2026-09", 29.9),
     ("mof-subv-produits-2003-2007", "2005", 600.1),

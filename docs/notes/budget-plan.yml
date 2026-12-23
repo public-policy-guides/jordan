@@ -44,7 +44,7 @@ sections:
         2007-2024, before and after grants (balance series); (2) grants weigh on the balance
         (gap between the two balances); (3) within current expenditure, compensation of employees,
         interest and social benefits are the three largest groups in 2015-2024; (4) the debt is
-        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2019-2025).
+        published in two scopes that cannot be added up (CBJ 1990-2019, MoF 2016-2025).
       - >-
         Plan of the chapter with its @sec- references; one sentence: revenue by tax and the
         subsidy and transfer lines of the budget are in the framework volume
@@ -70,7 +70,7 @@ sections:
       - >-
         The Central Bank of Jordan annual statistical bulletin, table 17 (final accounts,
         1967-2020, source Ministry of Finance); tables 18 and 19 (debt, to 2019). The Ministry of
-        Finance monthly bulletin of October 2026, table 34 (debt indicators, 2022-2025). Each is a
+        Finance monthly bulletins of January 2021, January 2022 and October 2026 (debt indicators, 2016-2025). Each is a
         budgetary source but with its own scope: never spliced.
       - >-
         Accounting basis: one sentence and a link to sec-fw-public-revenue, where the gap of 2007
@@ -418,7 +418,7 @@ sections:
     etablit: >-
       The outstanding public debt in two sources of different scope: CBJ bulletin (external debt
       budget and guaranteed 1990-2019; domestic debt of the central government and own-budget
-      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2019-2025),
+      agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2016-2025),
       as shares of GDP; never added or spliced.
     prose:
       - >-
@@ -431,8 +431,8 @@ sections:
         two scopes differ (catalog.yml). The edition in the corpus stops in 2019.
       - >-
         MoF family: total, domestic and external debt excluding the holdings of the Social
-        Security Investment Fund, end of 2020-2025; the total is printed. Different scope from
-        the CBJ (with SSIF): no link across 2019-2020 (say it once).
+        Security Investment Fund, end of 2016-2025; the total is printed. Different scope from
+        the CBJ (with SSIF): the two overlap in 2016-2019 and are never linked (say it once).
       - >-
         Shares of GDP: CBJ table from 2008 only (base 2023); before 2008 no share is shown
         (base 1994 not linked). Legal ceiling: the Income Tax Law (38/2018, art. 11 G) refers to
@@ -477,24 +477,23 @@ sections:
         label: tbl-bud-debt-mof
         riche: true
         graphique: pib
-        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2019-2025 (domestic from 2020), Ministry of Finance"
+        legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2016-2025, Ministry of Finance"
         unite: millions of current JD
         pib: jo-pib-courant
         series:
           - {serie: jo-dette-totale-mof, libelle: Total debt}
           - {serie: jo-dette-interieure-mof, libelle: Domestic debt}
-          - {serie: jo-dette-interieure-budgetaire-mof, libelle: "of which budgetary (2022-2025)"}
-          - {serie: jo-dette-interieure-garantie-mof, libelle: "of which guaranteed (2022-2025)"}
+          - {serie: jo-dette-interieure-budgetaire-mof, libelle: "of which budgetary"}
+          - {serie: jo-dette-interieure-garantie-mof, libelle: "of which guaranteed"}
           - {serie: jo-dette-exterieure-mof, libelle: External debt}
         note: >-
-          Ministry of Finance, monthly bulletin of October 2026, table 34 « main debt
-          indicators » (2022-2025); half-yearly reports of 2021 and 2022, balance at the end of
-          the previous year (2020, 2021). Budgetary and guaranteed domestic debt: tables 36 and 37 of the same
-          bulletin (2022-2025), which add up to the domestic debt (checked). Scope differs from the CBJ tables (which include the
+          Ministry of Finance, monthly bulletins of January 2021 (2016-2017, tables 9 and 13),
+          January 2022 (2018-2021, tables 37 and 41; 2018 revised) and October 2026 (2022-2025,
+          tables 34, 36 and 37), table « main debt indicators » and table of the domestic debt
+          (budgetary and guaranteed), which add up to the domestic debt (checked). Scope differs from the CBJ tables (which include the
           holdings of the SSIF): not linked. GDP of 2024 and 2025 provisional.
     todo:
-      - "(données) série MoF hors SSIF avant 2019 : indécidable depuis le corpus (rapports semestriels 2017-2019 sans « SSIF ») ; bulletins mensuels MoF 2017-2020 à capturer (mof.gov.jo) ; fin 2019 : totale et extérieure écrites, intérieure hors SSIF non imprimée"
-      - "(données) dette garantie intérieure avant 2022 : absente du corpus (bulletins MoF nov. 2020, janv. 2021 à capturer)"
+      - "(données) MoF hors SSIF fin 2015 et avant : non imprimée dans les bulletins capturés (2016-12, 2018-12 sans champ hors SSIF) ; chercher un bulletin de début 2020 ou antérieur (colonnes 2015-2019)"
       - "(documentaliste) loi sur la dette publique (gestion, plafond) visée par 38/2018 art. 11 G : numéro, date et plafond non lus"
   - id: tax-revenue
     type: autre
