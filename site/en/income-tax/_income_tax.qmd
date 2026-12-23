@@ -172,9 +172,7 @@ On 1 January 2020, the tax on the income of an individual follows the schedule o
 
 : Schedule of the personal income tax, 2019 onwards {#tbl-it-schedule-2020 .tableau-prose}
 
-Since 2020, the English translation of the law published by the ISTD and an Arabic consolidation republished as amended up to 2026 give the same text of arts. 9 and 11 [@istd-income-tax-law-34-2014-consolidated-en, art. 9 and 11, pp. 11-13]. No law amending the schedule or the exemptions between 2020 and 2025 is identified in the sources consulted; the schedule and the exemptions of 1 January 2020 therefore remain, in the state of the texts identified, those of Law No. 38 of 2018, a continuity that is announced, not established on the Official Gazette.
-
-<!-- TODO (bibliographe) : consolidation arabe de jordan-lawyer.com (« jusqu'à 2026 ») sans clé ; verser une clé (statut annonce) pour la citer ici -->
+Since 2020, the English translation of the law published by the ISTD and an Arabic consolidation republished as amended up to 2026 give the same text of arts. 9 and 11 [@istd-income-tax-law-34-2014-consolidated-en, art. 9 and 11, pp. 11-13; @jordanlawyer-income-tax-law-34-2014-consolidated-2026, art. 9 and 11]; the latter, which describes itself as updated "with all amendments from 2018 to 2026", names no amending law later than Law No. 38 of 2018. No law amending the schedule or the exemptions between 2020 and 2025 is identified in the sources consulted; the schedule and the exemptions of 1 January 2020 therefore remain, in the state of the texts identified, those of Law No. 38 of 2018, a continuity that is announced, not established on the Official Gazette.
 
 <!-- RECHERCHE JO-IR-001 : lois, règlements ou instructions modifiant le barème ou l'art. 9 de la loi 34/2014 entre 2020 et 2025, fiche it-amendements-2020-2025 (voir docs/notes/introuvables.md) -->
 
