@@ -68,3 +68,5 @@ site/*/contribute_files/
 data/diagnostics/
 .pi/ghost-autocomplete/
 **/.render-times.json
+figures-denominateurs.csv
+figures-denominateurs.csv.lock

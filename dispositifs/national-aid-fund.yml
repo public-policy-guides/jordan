@@ -50,7 +50,11 @@ etapes:
       - titre: Instructions on financial aid for the protection of needy families of 2019
         article: art. 1, 18, 36, 38, 39 and 42
 
-  - periode: 2020-2021
+  # Étape scindée le 2026-12-24 (plan cash-transfers 2026-12-22, § 3) : Takaful-1 a son étape propre
+  # (takaful1-2019) ; celle-ci ne porte que les transferts d'urgence de 2020-2021.
+  - id: emergency-2020-2021
+    periode: 2020-2021
+    date_effet: "2020"
     nature: >
       Temporary emergency cash transfers: Takaful-2 reaches 241,332 households in 2020 and
       Takaful-3 155,376 households in 2021. In 2021 the emergency transfer pays 136 dinars a month
