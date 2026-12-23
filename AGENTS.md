@@ -14,6 +14,19 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
   ne jamais éditer les fichiers générés. Modèles les moins coûteux d'abord ; pas d'agent opus
   (architecte, rédacteur) sans accord de l'humain.
 
+## Mode par défaut pour enrichir le guide (consigne de l'humain, 2026-12-23)
+
+Quand la session ajoute des éléments au guide (plan d'ajouts, nouvelles sections, sources, figures) :
+**mode handoff et autonomie maximale** (règle « Mode handoff autonome » des consignes utilisateur).
+- Enchaîner sans demander tout ce qui ne requiert pas de décision ; déléguer recherche, extraction et
+  vérification à des **sous-agents** bornés (temps, critère d'arrêt), vérifier leur travail avant de le
+  reprendre.
+- **Rassembler les questions à la fin** : chaque décision (push, classement d'un texte, choix de fond)
+  est notée avec options, avantages, inconvénients et recommandation, sans bloquer le reste.
+- À chaque point d'arrêt : backlog et `.claude/reprise.md` à jour, puis `handoff` pour repartir seul.
+- L'autonomie n'élargit aucune autorisation : push et publication restent soumis à accord explicite ;
+  pas d'agent opus (architecte, rédacteur) sans accord.
+
 ## Invariants
 
 - Toujours `uv run` pour Python.
