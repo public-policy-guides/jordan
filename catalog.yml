@@ -285,7 +285,7 @@
   sources: *lois
   caveats:
     - "Réalisés 2008-2024 (lois 2010-2026)."
-    - "Rupture de périmètre 2018-2019 : 29 unités passées au budget général en 2019 (note de la loi 2020) ; le réalisé 2018 (122.5 M JD) est en ancien périmètre, 2019 (21.1 M JD) en nouveau : ne pas raccorder."
+    - "Rupture de périmètre 2018-2019 : 29 unités passées au budget général en 2019 (note de la loi 2020) ; le réalisé 2018 (122.5 M JD) est en ancien périmètre, 2019 (21.1 M JD) en nouveau : ne pas raccorder. Même grandeur que l'article 263 (jo-budget-eco-g26) : la baisse est le soutien courant aux unités devenues chapitres du budget général (vérifié, docs/notes/budget-g26-explication.md)."
     - "Rupture 2014 : la note de la loi 2016 indique que la « معونة نقدية متكررة » était classée dans le soutien aux unités en 2014 (réalisé 2014 = 205.8 M JD, avec l'aide du Fonds, imprimée à 0 sous sa propre ligne) ; probablement aussi 2012 (non confirmé)."
 - id: jo-budget-naf-aide-recurrente
   titre: National Aid Fund recurrent cash aid, المعونة النقدية المتكررة (actual)
@@ -762,7 +762,7 @@
       url: https://www.gbd.gov.jo
   caveats:
     - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
-    - "Chute du réalisé 2018 à 2019 (122,5 à 21,1 millions de JD) : rupture non expliquée par le document (le réalisé 2018 exclut les 29 unités publiques passées au budget en 2019) ; ne pas raccorder 2018-2019. Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Chute du réalisé 2018 à 2019 (122,5 à 21,1 millions de JD) : effet de périmètre, vérifié à l'image (2026-12-24, docs/notes/budget-g26-explication.md). L'article 263, seul article du groupe, est égal au total « جاري » du soutien de l'État par unité (loi des budgets des unités 2019, tableau 17, p. 20) : 109 963 (réalisé 2017), 128 000 (estimé 2018), 118 378 (réestimé 2018), 21 463 (estimé 2019) milliers de JD. Sur le réestimé 2018, 95,6 M vont à des unités parmi les 29 passées au budget général en 2019 (art. 18, loi 1/2019) ; en 2019 restent la radio-télévision, la commission électorale et la cour constitutionnelle. Ne pas raccorder 2018-2019."
     - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
 
 - id: jo-budget-eco-g27

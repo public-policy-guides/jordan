@@ -111,7 +111,7 @@ Valeurs lues (milliers de JD sauf mention ; **valeurs de lois** différentes, un
 
 **Groupe 27 et ligne « retraites » du tableau 6** (plan § 5, point 5) : l'article 271 s'appelle « التقاعد والتعويضات » ; l'inclusion de la ligne « retraites » du tableau 6 dans le 271 n'est pas dite. Le tableau 6 donne-t-il un total de « retraites » ? À rapprocher ligne à ligne (même loi) : fiche à ouvrir.
 
-Statut : contenu **vérifié** ; chute **indécidable** (aucune source publiée) ; lecture « effet du périmètre » : inférence signalée.
+Statut : contenu **vérifié** ; chute **expliquée le 2026-12-24** : art. 263 = soutien courant aux unités du tableau 17 de la loi des unités 2019 (égalité dans 4 colonnes, image) ; détail dans `budget-g26-explication.md`.
 
 ## 5. Classification économique : date d'adoption
 
