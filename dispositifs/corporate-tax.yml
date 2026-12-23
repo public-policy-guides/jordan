@@ -3,6 +3,7 @@
 # site/en/corporate-tax/_corporate_tax.qmd. Texte publié : en anglais.
 # Source unique : docs/notes/corporate-tax-research-note.md (§1-4, §7 ; corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie).
 # statut : verifie (texte lu) | annonce (connu par un autre texte ou non vu).
+# Classement (portee, rupture_de, regime, avant/apres) : plan de l'architecte, docs/notes/corporate-tax-plan.md.
 # Les numéros d'édition du Journal officiel n'ont pas été lus : seules les pages sont données.
 
 id: corporate-tax
@@ -19,8 +20,13 @@ etapes:
       shareholding industrial, health and education companies (38 per cent if private), 38 per
       cent for other public shareholding companies and 40 per cent for the others.
     portee: rupture
-    rupture: true
     statut: verifie
+    regime: General law (Income Tax Law)
+    avant: >
+      Company rates of the earlier income tax laws (1933, 1951, 1954, 1964) not identified here.
+    apres: >
+      Schedule of natural persons with a progression ceiling by category of company (35 to 55 per
+      cent).
     textes:
       - titre: Income Tax Law No. 57 of 1985
         article: art. 17 A and C
@@ -36,6 +42,7 @@ etapes:
     portee: etape
     rupture_de: loi-1985
     statut: annonce
+    regime: General law (Income Tax Law)
     textes:
       - titre: Income Tax Law No. 57 of 1985 (consolidated text)
         article: art. 16 B
@@ -49,6 +56,7 @@ etapes:
       are exempt.
     portee: etape
     statut: verifie
+    regime: Aqaba Special Economic Zone
     textes:
       - titre: Aqaba Special Economic Zone Authority Law No. 32 of 2000 (consolidated text)
         article: art. 30, 32 A, B and F
@@ -62,8 +70,12 @@ etapes:
       banks, 24 per cent for basic telecommunications, insurance, financial brokerage, financial
       and exchange companies and financial lessors, and 14 per cent for all other companies.
     portee: rupture
-    rupture: true
     statut: verifie
+    regime: General law (Income Tax Law)
+    avant: >
+      Progression ceilings by company category (1985); flat rates of 15, 25 and 35 per cent in the
+      consolidated text of Law No. 57 of 1985, by an amendment not dated.
+    apres: Three flat rates by sector, 30, 24 and 14 per cent.
     textes:
       - titre: Temporary Income Tax Law No. 28 of 2009
         article: art. 11 B
@@ -77,8 +89,13 @@ etapes:
       reduction of at least 30 per cent of the tax due in the least developed areas; a regulation
       sets it at 100, 80, 60 or 40 per cent by category of area for twenty years from 2016, the
       tax after reduction not falling below 5 per cent of taxable income.
-    portee: etape
+    portee: rupture
     statut: verifie
+    regime: Development and free zones, least developed areas
+    avant: No earlier regime of the zones identified here.
+    apres: >
+      5 per cent in development zones, exemption of export, transit and in-zone income in free
+      zones, reduction of at least 30 per cent in the least developed areas.
     textes:
       - titre: Investment Law No. 30 of 2014
         article: art. 5, 11, 14
@@ -96,8 +113,12 @@ etapes:
       distribution, basic mining, financial intermediation, financial companies and leasing,
       14 per cent for industry and 20 per cent for the others.
     portee: rupture
-    rupture: true
     statut: verifie
+    regime: General law (Income Tax Law)
+    avant: 30, 24 and 14 per cent (Law No. 28 of 2009).
+    apres: >
+      35, 24, 14 and 20 per cent; electricity and basic mining move to 24 per cent; the general
+      rate (other companies) is 20 per cent.
     textes:
       - titre: Income Tax Law No. 34 of 2014
         article: art. 11 B
@@ -116,8 +137,14 @@ etapes:
       manufacturing with at least 30 per cent local value added in development zones is taxed at
       5 per cent, other zone income at 10 per cent.
     portee: rupture
-    rupture: true
     statut: verifie
+    regime: General law (Income Tax Law)
+    avant: >
+      35, 24, 14 and 20 per cent (Law No. 34 of 2014); no national contribution.
+    apres: >
+      Industry at the general rate of 20 per cent less a falling reduction of the tax due (2019 to
+      2023); national contribution of 1 to 7 per cent of taxable income; 5 or 10 per cent in
+      development zones.
     textes:
       - titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
         article: art. 8 (replacing art. 11 B, C, F, I of the law)
@@ -132,6 +159,8 @@ etapes:
       under the former law are kept until their term, or for seven years.
     portee: etape
     statut: verifie
+    regime: Development and free zones, least developed areas
+    rupture_de: loi-investissement-2014
     textes:
       - titre: Investment Environment Law No. 21 of 2022
         article: art. 10, 16, 29 B, 31, 52 A (English translation of the Ministry of Investment)

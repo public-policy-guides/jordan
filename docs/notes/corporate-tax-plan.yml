@@ -1,0 +1,354 @@
+# Plan du chapitre « Corporate income tax » (volume corporate-tax), édition anglaise.
+# Architecte, 2026-12-23. Matériau : docs/notes/corporate-tax-research-note.md (seule source factuelle),
+# dispositifs/corporate-tax.yml (classement porté par le dispositif), catalog.yml (séries 1112/1113).
+# Fiche : docs/notes/corporate-tax-plan.md. Aucun fait ajouté.
+dispositif: dispositifs/corporate-tax.yml
+chapitre:
+  titre: Corporate income tax
+  ancre: sec-corporate-tax
+  prefixe: cit
+qmd: site/en/corporate-tax/_corporate_tax.qmd
+date_etat: "2024-01-01"
+base_legislative: false
+sections:
+  - id: overview
+    type: en_bref
+    titre: Overview
+    etablit: >-
+      The income tax on legal persons, levied under the Income Tax Law at rates set by sector
+      (35 % banks, 24 % telecommunications, insurance, electricity, basic mining and finance,
+      20 % the others), to which Law No. 38 of 2018 adds a national contribution of 1 to 7 % of
+      taxable income assigned to repaying the public debt; four breaks (1985, 2009, 2014, 2018);
+      about 1.23 billion JD in 2024 (article 1112).
+    prose:
+      - >-
+        Opening (r. 16.0): the tax on the income of legal persons is part of the Income Tax Law,
+        which also taxes natural persons (see the income-tax volume); its rates are set by
+        sector, not by a schedule, since Temporary Law No. 28 of 2009 (art. 11 B). Laws are
+        authoritative in Arabic; the ISTD English is an aid only.
+      - >-
+        Breaks table tbl-cit-breaks, four columns (Date and text | What the law seeks, in its
+        own words | Before → after | What it creates): 57/1985 art. 17 (progression ceilings by
+        category); temporary 28/2009 art. 11 B (three flat rates 30/24/14 %); 34/2014 art. 11 B
+        (35/24/14/20 %, electricity and mining at 24 %); 38/2018 art. 8 replacing art. 11 (industry
+        to 20 % less a falling reduction, national contribution, 5/10 % in development zones).
+        Column « what the law seeks »: « purpose not recorded » except the assignment of the
+        contribution to repaying the public debt (art. 11 F.1).
+      - >-
+        Two to four points in bold, economic first: (1) the rate depends on the sector, and the
+        sectors taxed above 20 % (banks, telecommunications, insurance, electricity, mining,
+        finance) also bear the highest contribution; (2) industry, at 14 % in 2015-2018, is
+        brought back to the general rate by 2024; (3) zones (development, free, Aqaba) and the
+        least developed areas carry reduced rates or exemptions, whose recorded cost was
+        122.0 million JD in 2019 (MoF study, family apart); (4) weight: article 1112 actual,
+        1,229.7 million JD in 2024, with the share of tax revenue and of GDP from the yield
+        component (never computed in the prose).
+      - >-
+        Plan of the chapter with its @sec- references.
+    todo:
+      - "(rédacteur) le poids (part des recettes fiscales et du PIB) se lit dans le composant du rendement ; ne pas recalculer dans la prose"
+  - id: origins
+    type: mise_en_place
+    titre: "Origins: companies under the progressive schedule of 1985"
+    etablit: >-
+      Law No. 57 of 1985 taxes companies on the schedule of natural persons, the progression
+      stopping at a ceiling set by category of company; earlier regimes (1933-1964, 1982) are
+      known but not read.
+    prose:
+      - >-
+        Antecedent: the Income Tax Laws of 1933, 50/1951, 12/1954, 25/1964 and temporary 34/1982
+        precede it (lineage given by art. 79 A of the consolidated 34/2014, EN p. 43); their
+        company rates are not extracted. Say it in one sentence, without research narrative.
+      - >-
+        Architecture of 1985 (art. 17 A and C, JO p. 1411): schedule of natural persons (5 to
+        55 %), then a ceiling by category: 50 % (public shareholding banks, financial, insurance,
+        exchange, brokerage), 55 % (same, private shareholding, financial/exchange/brokerage),
+        35 % / 38 % (industrial, health, education, public / private shareholding), 38 % (other
+        public shareholding), 40 % (others). The legal form (public or private shareholding)
+        weighs as much as the sector: say it, it is what 2009 removes.
+      - >-
+        A consolidated text of 57/1985 (art. 16 B) shows flat rates of 15, 25 and 35 %; the
+        amending law and its date are not established: one sentence, no date.
+    blocs:
+      - type: registre
+        titre: "Income tax laws applied to companies, 1933-2009: texts, periods of application and Official Gazette reference"
+        regime: General law (Income Tax Law)
+        ancres: false   # rédacteur 2026-12-23 : ancres #r- déjà posées par le registre des réformes (ids en double sinon)
+    todo:
+      - "(documentaliste) taux des sociétés de 1933, 50/1951, 12/1954, 25/1964 : à lire sur images ; loi temporaire 34/1982 : aucun fichier"
+      - "(documentaliste) loi modificative de 57/1985 (taux 15/25/35 %) : numéro et date inconnus"
+      - "(relecteur arabophone) 57/1985 art. 17 C.3 : « الشركات المادية غير المقيمة » (non résidentes ?) — lecture non confirmée, ne pas trancher dans la prose"
+  - id: how-it-works
+    type: calcul
+    titre: How the tax is calculated
+    etablit: >-
+      From accounting profit to tax: taxable income of Jordanian source, deductions, losses,
+      the rate of the sector, then the national contribution on the same taxable income;
+      withholding as advance or final tax.
+    prose:
+      - >-
+        Object in one sentence: the tax due by a legal person is the rate of its sector applied
+        to its taxable income (34/2014 as amended by 38/2018, art. 11 B), plus the national
+        contribution on that same taxable income (art. 11 F.1).
+      - >-
+        Liquidation chain in numbered steps, each tied to its article (EN consolidated, arabic
+        re-read only for art. 5, 11, 12): (1) income of Jordanian source, art. 3 (foreign
+        branches of Jordanian companies at 10 %, art. 3 C); (2) exempt income, art. 4 (dividends
+        of resident companies, except for banks, telecoms, mining, insurance, finance; first
+        50,000 JD of agricultural income, art. 5 B); (3) deductible expenses, art. 6 (interest to
+        related persons capped by a 3-to-1 debt/capital ratio; depreciation by regulation),
+        non-deductible, art. 7; (4) losses carried forward five years, art. 8; (5) rate of the
+        sector, art. 11 B, minus the industrial reduction in 2019-2023, art. 11 C; (6) national
+        contribution, art. 11 F.1; minimum tax of 500 JD for partnerships without accounts,
+        art. 11 H. Formula in symbols: T = t_s × Y + c_s × Y, Y taxable income, t_s rate and
+        c_s contribution of sector s; values as dated equalities.
+      - >-
+        Short table tbl-cit-rates (not folded, law in force): sector | rate (art. 11 B) |
+        national contribution (art. 11 F.1). No column summing the two: the sum is not written
+        in the law (r. 11b).
+      - >-
+        Two to four points: the base is broad (Jordanian source, e-commerce included); the
+        sectoral rate is what commands receipts; the 10 % ceiling on intragroup dividends
+        (art. 11 J) is given as « interpretation to be confirmed ».
+    sous_sections:
+      - id: withholding
+        titre: Withholding at source
+        type: autre
+        etablit: >-
+          Tax withheld by the payer, an advance on the tax of the period (or the next four)
+          unless it is final: 5 % on fees, 5 % (persons) or 7 % (legal persons) on deposit
+          interest, 10 % on payments to non-residents, 2 % on imports.
+        prose:
+          - >-
+            Rates in force (38/2018 art. 9, JO p. 7295; EN p. 15-16) and common rules (art. 12
+            C-F: advance imputable over the period and four following ones, payment within 30
+            days, payer liable by default).
+          - >-
+            Rates by law (1985, 2009, 2014, 2018) in a folded table titled « Withholding rates on
+            fees, deposit interest, non-residents and prizes, by Income Tax Law, 1985-2019 ».
+        todo:
+          - "(rédacteur) divergence AR/EN « customs brokers » (supprimés par 38/2018 art. 9 dans l'arabe, conservés dans l'EN) : suivre l'arabe, signaler l'écart en note"
+          - "(documentaliste) 7 % sur dépôts des personnes morales : s'applique-t-il aux banques bénéficiaires ? non vérifié"
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    etablit: >-
+      Three reforms after 1985: temporary Law No. 28 of 2009 replaces ceilings by three flat
+      sectoral rates; Law No. 34 of 2014 sets four rates and the general 20 %; Law No. 38 of
+      2018 brings industry to the general rate and creates the national contribution.
+    prose:
+      - >-
+        Object: the reforms by date, each linked to its register anchor (#r-loi-2009,
+        #r-loi-2014, #r-loi-2018).
+      - >-
+        28/2009 (in force 1 January 2010, art. 11 B): 30 % banks; 24 % basic telecommunications,
+        insurance, financial brokerage, financial and exchange companies, financial lessors; 14 %
+        the others. Legal form no longer matters. Art. 11 C allows the Council of Ministers to
+        lower rates by one point a year: no decision read, say only that the power exists.
+        Purpose not recorded; context: no source of the time.
+      - >-
+        34/2014 (1 January 2015, art. 11 B, JO p. 7403): 35 % banks; 24 % telecommunications,
+        insurance and reinsurance, electricity, basic mining, financial intermediaries,
+        financial companies, leasing; 14 % industry; 20 % the others. Cite the Arabic for 20 %:
+        the ISTD English (p. 17) reads 22 %, an error — say once in a note that the English is
+        not followed. Same law: development zones and incentives reshaped by Investment Law
+        No. 30 of 2014 → refer to @sec-cit-zones, do not tell it here.
+      - >-
+        38/2018 (1 January 2019, art. 8 replacing art. 11, JO p. 7291-7295): (a) industry to the
+        general rate of 20 % with a reduction of the tax due, 25 % in 2019 falling to 5 % in
+        2023 (50 % to 5 % for medicines and clothing), the law's own table tbl-cit-industry —
+        say the law sets reductions of the tax, not rates of 15 to 19 %; (b) national
+        contribution → @sec-cit-contribution (one line here: born of this law); (c) development
+        zones 5 % / 10 % (art. 11 I) → @sec-cit-zones. Simultaneous births announced together,
+        one line each, with reference.
+      - >-
+        Between reforms: after 2019 no amendment of the rates of art. 11 is established; one
+        sentence, refer to the register.
+    blocs:
+      - type: reformes
+        regime: General law (Income Tax Law)
+      - type: registre
+        titre: "Corporate income tax under the Income Tax Laws, 1985-2019: texts, date of effect and rates by sector"
+        regime: General law (Income Tax Law)
+        ancres: true
+    todo:
+      - "(données) figure en escalier des taux par secteur 1985-2024 (banques, 24 %, industrie, autres) : paramètres de taux à saisir dans le dispositif (tableau_valeurs, escalier: true, echelle 100) ; taux : aucune vue rapportée"
+      - "(documentaliste) contexte et objet de 28/2009, 34/2014, 38/2018 : aucune source d'époque ni exposé des motifs au corpus"
+      - "(documentaliste) règlement de l'art. 11 D (activités industrielles couvertes) et règlement 18/2020 : non trouvés ; applicabilité en 2024 non lue"
+      - "(documentaliste) modifications de l'IS 2019-2026 : non établies (fiche jo-is-modif-2019-2026)"
+      - "(documentaliste) n° et dates du JO de 57/1985, 28/2009, 34/2014, 38/2018 : non lus ; date de 34/2014 annoncée par un blog"
+  - id: law-in-force
+    type: etat_du_droit
+    titre: The law in force
+    etablit: >-
+      On 1 January 2024: Law No. 34 of 2014 as amended by Law No. 38 of 2018, industry at the
+      general rate once the reduction has run out, national contribution in force.
+    prose:
+      - >-
+        State of the law on 1 January 2024, said by its date and with its limit: no later
+        amendment established (the 2026 consolidation of a law firm is not re-read). Refer to
+        tbl-cit-rates, do not repeat it.
+      - >-
+        Population covered (number of legal persons filing, by sector): no figure in the
+        material; TODO.
+      - >-
+        Transitional rule: preferential treatment granted before 1 January 2010 kept to its
+        term (art. 74); twelve laws of exemption kept and ASEZA and the investment law reserved
+        (art. 78 A-B): bridge to the secondary sections.
+    blocs:
+      - type: etat_du_droit
+        date: "2024-01-01"
+        regime: General law (Income Tax Law)
+    todo:
+      - "(données) nombre de personnes morales déclarantes, par secteur : aucune source"
+  - id: contribution
+    type: secondaire
+    titre: The national contribution
+    etablit: >-
+      Born of Law No. 38 of 2018 (art. 11 F): a levy of 1 to 7 % of taxable income by sector,
+      collected by the Department under the rules of the tax and assigned to repaying the public
+      debt; recorded in the budget as article 1113.
+    prose:
+      - >-
+        Born of 38/2018 (renvoi @sec-cit-reforms). Name: « national contribution », after the
+        Arabic « حساب المساهمة الوطنية » (art. 11 F); the ISTD English says « National
+        Solidarity Account »: say it once.
+      - >-
+        Mechanism: rates by sector (3 % banks and electricity, 7 % basic mining, 4 % financial
+        intermediaries, financial companies and leasing, 2 % telecommunications and insurance,
+        1 % others; natural persons above 200,000 JD, renvoi income-tax volume); base: taxable
+        income, not the reduced tax (F.1.e); assignment to the public debt (F.1); collection,
+        audit and appeal as for the tax (F.2). These rates appear in tbl-cit-rates: do not
+        repeat them as a second table.
+      - >-
+        Extinction (art. 11 G): the levy ceases when the public debt reaches the ceiling of the
+        public debt law. Scope (whole paragraph F, companies included, or natural persons
+        only) to be written as « according to the Arabic text, pending confirmation ».
+      - >-
+        Own evolution: article 1113 actual from 2020 (zeros printed for 2018-2019), persons and
+        companies not separated; refer to @sec-cit-yield.
+    todo:
+      - "(relecteur arabophone) 38/2018 art. 11 G : portée de l'extinction (« الفقرة (و) » = tout l'alinéa F ?) — une seule lecture"
+      - "(humain) intitulé : « national contribution » retenu (recommandation de la note, à défaut de choix humain) ; terme du glossaire national-solidarity-contribution à renommer ensuite"
+  - id: zones
+    type: secondaire
+    titre: Development zones, free zones and the least developed areas
+    etablit: >-
+      Reduced rates and exemptions by place of activity: Investment Law No. 30 of 2014 (5 % in
+      development zones, exemptions in free zones, reductions of 40 to 100 % in the least
+      developed areas), reshaped by Law No. 38 of 2018 (5 % / 10 %) and replaced by Investment
+      Environment Law No. 21 of 2022.
+    prose:
+      - >-
+        Antecedent: not read (one sentence). Investment Law No. 30 of 2014 (art. 5, 11, 14, JO
+        p. 6026-6032): development zones at 5 % of the income of registered institutions, with
+        sectors excluded (banks, telecoms, finance, insurance, mining, electricity, pipelines);
+        free zones exempt export, transit and in-zone income and non-Jordanian wages; least
+        developed areas: reduction of at least 30 % of the tax, set by regulation at 100 / 80 /
+        60 / 40 % by category A-D for twenty years from 2016, the tax not below 5 % of taxable
+        income.
+      - >-
+        38/2018 art. 11 I, « notwithstanding » the investment law: 5 % for manufacturing with
+        ≥ 30 % local value added, 10 % for other activities; in free zones, in-zone sales taxed
+        at the sectoral rate, export and transit exemptions untouched. Say the tension with the
+        single 5 % of 30/2014 and that the income tax law prevails by its own words.
+      - >-
+        21/2022 (OG No. 5821, 16 October 2022; in force 90 days later): exemption or reduction
+        of at least 30 % for up to five years (least developed areas or ≥ 250 Jordanians
+        employed); advantages of 30/2014 kept to term or seven years; free-zone exemption
+        repeated (art. 31); excluded sectors repeated (art. 29 B). Read only in the Ministry's
+        English translation: say so.
+      - >-
+        Short table tbl-cit-zones (not folded): place | treatment | text. The categories A-D of
+        the least developed areas in a folded block.
+    blocs:
+      - type: reformes
+        regime: Development and free zones, least developed areas
+      - type: registre
+        titre: "Income tax in development zones, free zones and the least developed areas, 2014-2023: texts and treatment"
+        regime: Development and free zones, least developed areas
+        ancres: true
+    todo:
+      - "(documentaliste) antécédent des zones de développement et franches avant 2014 : non lu"
+      - "(documentaliste) texte arabe officiel de 21/2022 : non versé (traduction du ministère seulement)"
+      - "(documentaliste) n° et année des règlements des zones moins développées et des zones de développement : non lus ; formule de répartition des frais communs à relire"
+      - "(documentaliste) 21/2022 laisse-t-elle intact 38/2018 art. 11 I ? à confirmer par la consolidée de l'IS"
+  - id: aqaba
+    type: secondaire
+    titre: The Aqaba Special Economic Zone
+    etablit: >-
+      Law No. 32 of 2000 taxes registered enterprises in the zone at 5 % of their total income,
+      banks, financial institutions, insurance and land transport remaining under the general
+      law; the income tax law and the 2022 investment law reserve the zone.
+    prose:
+      - >-
+        Born of Law No. 32 of 2000 (OG No. 4453, 31 August 2000, p. 3423), art. 30 (exemption
+        « unless otherwise provided »), 32 A (5 % of total income), 32 B (general law for banks,
+        financial institutions, insurance, land transport), 32 F (capital gains and agricultural
+        income exempt), art. 31 (prior advantages kept).
+      - >-
+        Its place: 34/2014 art. 78 B refers to it for taxation and exemption; 21/2022 art. 50
+        does not apply to it. Text read in a consolidation of the customs portal, date of
+        consolidation not read: say so.
+    blocs:
+      - type: registre
+        titre: "Income tax in the Aqaba Special Economic Zone: Law No. 32 of 2000 and its articles on income tax"
+        regime: Aqaba Special Economic Zone
+        ancres: true
+    todo:
+      - "(documentaliste) JO 4453 (édition officielle) non vu ; amendements de 32/2000 et date de la consolidation non lus"
+      - "(données) coût fiscal de l'ASEZA : absent du rapport MoF"
+  - id: yield
+    type: rendement
+    titre: What the tax yields
+    etablit: >-
+      Actual receipts of article 1112 (companies and other enterprises), 2007-2024, and of
+      article 1113 (national contribution, persons and companies), 2020-2024, as shares of tax
+      revenue and of GDP (aggregates: no constant dinars); the cost of preferential regimes as a
+      separate family.
+    prose:
+      - >-
+        Budgetary family first: article 1112 of the revenue tables of the budget laws, actual
+        column, one sub-line (public shareholding companies); 396.4 million JD in 2007, 1,229.7
+        million in 2024. Article 1113 from 2020 (65.8 million JD) to 2024 (173.9 million),
+        persons and companies together. Break 2018-2019 (29 public units into the general
+        budget) said in words. Reforms 2010, 2015, 2019 marked on the figure.
+      - >-
+        Same family, another source: the CBJ statistical database (node 103) matches article
+        1112 within 0.1 million JD over 2009-2024; say it in one sentence, no second figure.
+    blocs:
+      - type: tableau_series
+        label: tbl-cit-yield
+        legende: "Receipts of the corporate income tax (article 1112) and of the national contribution account (article 1113), actual, budget laws"
+        unite: millions of current JD
+        riche: true
+        pib: jo-pib-courant
+        total: jo-budget-recettes-fiscales
+        total_libelle: tax revenue
+        series:
+          - {serie: jo-budget-ir-societes, libelle: "Companies and other enterprises (art. 1112)"}
+          - {serie: jo-budget-contribution-nationale, libelle: "National contribution account (art. 1113)"}
+        note: >-
+          Aggregates: shares of tax revenue and of GDP, no constant dinars. The actual of 2018
+          excludes the 29 public units brought into the general budget in 2019. Article 1113
+          covers natural and legal persons.
+    sous_sections:
+      - id: tax-expenditures
+        titre: What the preferential regimes cost
+        type: autre
+        etablit: >-
+          Study family (MoF, tax expenditures): 122.0 million JD in 2019 and 119.2 million in
+          2020 against a benchmark of 20 % on all taxable income, of which agriculture 77.6 and
+          80.7 million.
+        prose:
+          - >-
+            Method in one sentence (gap between tax at the 20 % benchmark and tax collected;
+            rates above 20 % and the contribution are not counted as negative expenditures);
+            lines: industry, agriculture, development zones (manufacturing / other), Petra,
+            investment incentives; ASEZA absent. Two years only, undated report: a short table,
+            never mixed with article 1112.
+        todo:
+          - "(données) instantané des dépenses fiscales IS 2019-2020 par ligne (source mof-tax-expenditures-2022) à verser au cache et au catalogue"
+    todo:
+      - "(données) plan-macro.yml : rattachement corporate-tax (serie_rendement jo-budget-ir-societes, D.51), puis remplacer le tableau par le bloc rendement riche"
+      - "(données) article 1113 : valeurs rondes 100,0 (2021) et 125,0 (2023) — vérifier qu'il s'agit bien de la colonne « réalisé »"

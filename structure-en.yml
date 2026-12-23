@@ -107,6 +107,22 @@ parties:
     - {topic: The social security contributions levied on wages, volume: social-security}
     - {topic: The general sales tax, volume: sales-tax}
     - {topic: GDP and the tax revenue of the general budget, volume: framework}
+  - slug: corporate-tax
+    titre: Corporate income tax
+    resume: 'The income tax on legal persons: the rates by sector of activity, the industrial
+      reduction of 2019-2023, the national contribution, the development zones and the Aqaba
+      special zone, and the lineage of the income tax laws since 1985.'
+    chapitres:
+    - index.qmd
+    - _corporate_tax.qmd
+    annexes:
+    - _glossaire.qmd
+    policies: [corporate-tax]
+    weight: {ref: corporate-tax, label: fig-corporate-tax-weight, caption: 'What the corporate income tax weighs: actual receipts of article 1112 as a share of GDP, of tax revenue and of general revenue'}
+    adjacent_topics:
+    - {topic: The personal income tax, volume: income-tax}
+    - {topic: The general sales tax, volume: sales-tax}
+    - {topic: GDP and the tax revenue of the general budget, volume: framework}
   - slug: social-security
     titre: Social security
     resume: 'Contributions to the Social Security Corporation and the pensions they finance: rates

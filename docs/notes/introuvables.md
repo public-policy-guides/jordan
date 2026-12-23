@@ -56,6 +56,23 @@ la capture Wayback de 4649 du 2016-08-21).
   - `JO-IR-002` : référence au JO des instructions exécutives 2/2019 (retenue à la source, art. 12 F) et du
     règlement 59/2015 modifié (déclarations), et dates de ses modifications ; textes lus sur Sarh et
     jordan-lawyer.com seulement.
+- **Impôt sur les sociétés** (fiches de la note `corporate-tax-research-note.md`, § 12 et compléments ;
+  ancres `RECHERCHE` du chapitre `site/en/corporate-tax/_corporate_tax.qmd`, 2026-12-23) :
+  - `JO-IS-001` (fiche `jo-is-modif-2019-2026`) : loi modifiant l'IR après 38/2018 (taux, contribution,
+    incitations). Requêtes du 2026-12-23 : « قانون معدل لقانون ضريبة الدخل 2024/2025 … 34 لسنة 2014 الأشخاص
+    الاعتباريين », « Jordan corporate income tax rates 2025 … amendments » : résultats = 34/2014 + 38/2018
+    seulement. Couverture : web seulement ; JO 2019-2026 non lu ; consolidée jordanlawyer 2026 non relue.
+  - `JO-IS-002` (fiche `jo-is-reglement-18-2020`) : règlement 18/2020 d'incitations de l'IS au secteur
+    industriel (intitulé : rapport MoF p. 5) et règlement de l'art. 11 D. ISTD : délai dépassé en direct, 404 sur
+    Wayback ; copies de cabinets disparues. Rejouer depuis le poste de l'humain ; lire aussi
+    `istd-reglement-incitations-investissement-modif-ar.pdf`.
+  - `JO-IS-003` (fiche `jo-57-1985-modif-taux`) : loi(s) ayant fixé 15/25/35 % dans la 57/1985 (consolidée,
+    art. 16 B). Requête web « Jordan income tax law 1985 amended temporary law 2001 corporate rate 15 % » :
+    sans numéro de loi. Rejouer : Wayback ISTD, Qistas, lois temporaires 2001-2008.
+  - `JO-IS-004` (fiche `jo-21-2022-texte-officiel`) : texte arabe officiel de la loi 21/2022 (JO 5821) ;
+    traduction du ministère versée (Wayback) ; articulation de son art. 31 avec 38/2018 art. 11 I.4 à établir.
+  - `JO-IS-005` (fiche `jo-aseza-is`) : édition officielle du JO 4453 (loi 32/2000), amendements et date de la
+    consolidation `customs-loi-32-2000-aseza-modifiee-ar.pdf`.
 - **Sécurité sociale** : valeur courante du plafond indexé ; taux de la branche santé ; JO des lois
   1/2014 et 11/2023 et des règlements 45 et 74/2024 (45/2024 : JO n° 5942 du 1/8/2024 d'après des circulaires de
   chambres de commerce, page non vue) ; recettes de

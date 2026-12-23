@@ -1,0 +1,295 @@
+---
+# Lois de budget 2010-2025 : citées en forme abrégée dans le texte, gardées dans la bibliographie.
+nocite: |
+  @jo-budget-law-2010, @jo-budget-law-2011, @jo-budget-law-2012, @jo-budget-law-2013, @jo-budget-law-2014, @jo-budget-law-2015, @jo-budget-law-2016, @jo-budget-law-2017, @jo-budget-law-2018, @jo-budget-law-2019, @jo-budget-law-2021, @jo-budget-law-2022, @jo-budget-law-2023, @jo-budget-law-2024, @jo-budget-law-2025
+---
+
+# Corporate income tax {#sec-corporate-tax}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte (docs/notes/corporate-tax-plan.yml) ; prose du rédacteur, 2026-12-23. Seule source factuelle : docs/notes/corporate-tax-research-note.md et dispositifs/corporate-tax.yml. Les blocs _gen/ se régénèrent par ppg-generate. -->
+
+This chapter covers the [corporate income tax](#g-corporate-income-tax), the income tax due by [legal persons](#g-legal-person). Jordan has no separate company tax law: the same Income Tax Law taxes natural persons, whose schedule is presented in the [Income tax volume](../income-tax/_income_tax.html#sec-income-tax), and legal persons. Since temporary Law No. 28 of 2009, the tax on companies is no longer a progressive schedule but a set of flat rates fixed by sector of activity [@jo-income-tax-temp-law-28-2009, art. 11 B]. The law in force is Income Tax Law No. 34 of 2014 [@jo-income-tax-law-34-2014], as amended by Law No. 38 of 2018 [@jo-income-tax-law-38-2018]. It taxes banks at 35 %, a group of telecommunications, insurance, electricity, mining and financial companies at 24 %, and all other legal persons at 20 %, and it adds a national contribution of 1 to 7 % of taxable income, assigned to repaying the public debt [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7292-7293]. The laws are authoritative in Arabic; the English translations published by the Income and Sales Tax Department (ISTD) are unofficial and are cited here as an aid only.
+
+## Overview {#sec-cit-overview}
+
+The tax falls on the taxable income of Jordanian source of companies and other legal persons, and its rate depends on the sector in which the company operates. Four laws have broken it since 1985 (@tbl-cit-breaks). The first ties the tax on companies to the schedule of natural persons; the three others set, then reset, rates by sector.
+
+| Date and text | What the law seeks, in its own words | Before → after | What it creates |
+|---|---|---|---|
+| [1985](#r-loi-1985), Income Tax Law No. 57 of 1985 [@jo-income-tax-law-57-1985, art. 17, Official Gazette p. 1411] | Purpose not recorded | Company rates of the earlier laws not identified here → schedule of natural persons (5 to 55 %) whose progression stops at a ceiling set by category of company, from 35 to 55 % | A tax on companies that depends on their legal form (public or private shareholding) as much as on their activity |
+| [1 January 2010](#r-loi-2009), temporary Income Tax Law No. 28 of 2009 [@jo-income-tax-temp-law-28-2009, art. 11 B] | Purpose not recorded | Ceilings by category of company (flat rates of 15, 25 and 35 % in the consolidated text of 1985, by an undated amendment) → three flat rates: 30 % for banks, 24 % for listed telecommunications, insurance and financial companies, 14 % for the others | Rates by sector, whatever the legal form; a power of the Council of Ministers to lower the rates (art. 11 C) |
+| [1 January 2015](#r-loi-2014), Income Tax Law No. 34 of 2014 [@jo-income-tax-law-34-2014, art. 11 B, Official Gazette p. 7403] | Purpose not recorded | 30, 24 and 14 % → 35 % for banks, 24 % (electricity and basic mining added), 14 % for industry, 20 % for the others | A general rate of 20 %, distinct from the rate of industry |
+| [1 January 2019](#r-loi-2018), Law No. 38 of 2018 amending Law No. 34 of 2014 [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7291-7295] | For the national contribution, "the repayment of the public debt" (art. 11 F.1); otherwise purpose not recorded | Industry at 14 % → general rate of 20 % less a reduction of the tax due, falling from 25 % in 2019 to 5 % in 2023; no contribution → contribution of 1 to 7 % of taxable income | The national contribution (@sec-cit-contribution); rates of 5 and 10 % in development zones (@sec-cit-zones) |
+
+: The four breaks of the corporate income tax, 1985-2019 {#tbl-cit-breaks}
+
+- **The rate depends on the sector, and so does the contribution.** Banks pay 35 % of their taxable income and a contribution of 3 %. Telecommunications, insurance, electricity, basic mining and financial companies pay 24 % and a contribution of 2 to 7 %. All other legal persons pay 20 % and 1 % (@tbl-cit-rates).
+- **Industry has been brought back to the general rate.** Taxed at 14 % from 2015 to 2018, industry has been taxed since 2019 at the general rate of 20 %, less a reduction of the tax due that fell each year until it ended in 2023 (@tbl-cit-industry).
+- **The place of activity changes the rate.** Development zones (5 or 10 %), free zones (exemptions), the Aqaba Special Economic Zone (5 % of total income) and the least developed areas (reductions of the tax due) have regimes of their own. The Ministry of Finance estimates the revenue forgone through all the preferential regimes of the tax at 122.0 million JD in 2019, of which 13.3 million for development zones and 77.6 million for agriculture [@mof-tax-expenditures-2022, p. 5].
+- **The tax weighs about 3 % of GDP.** Actual receipts of article 1112 of the budget laws, the tax on companies and other enterprises, reach 1,229.7 million JD in 2024: 19.2 % of tax revenue and 3.0 % of GDP at current prices, base 2023 (@tbl-cit-yield).
+
+The chapter first traces the origins of the tax, when companies were taxed on the schedule of natural persons (@sec-cit-origins), then sets out how the tax is calculated and withheld at source (@sec-cit-how-it-works, @sec-cit-withholding). It presents the three reforms of 2010, 2015 and 2019 (@sec-cit-reforms) and the law on 1 January 2024 (@sec-cit-law-in-force). Three sections then deal with the regimes that come on top of the tax or replace it: the national contribution (@sec-cit-contribution), the development zones, free zones and least developed areas (@sec-cit-zones), and the Aqaba Special Economic Zone (@sec-cit-aqaba). The chapter ends with what the tax yields and what its preferential regimes cost (@sec-cit-yield, @sec-cit-tax-expenditures).
+
+## Origins: companies under the progressive schedule of 1985 {#sec-cit-origins}
+
+Before 1985, Jordan taxed income under the income tax law of 1933, then under Laws No. 50 of 1951, No. 12 of 1954 and No. 25 of 1964, and, for the incomes of 1982 to 1984, under temporary Law No. 34 of 1982 [@jo-income-tax-law-1933; @jo-income-tax-law-50-1951; @jo-income-tax-law-12-1954; @jo-income-tax-law-25-1964; @istd-income-tax-law-34-2014-consolidated-en, art. 79 A, p. 43]. The rates these laws applied to companies are not identified here; the first regime presented is that of 1985.
+
+Income Tax Law No. 57 of 1985 applies from its publication in the Official Gazette, and governs the incomes of 1985 to 2009 [@jo-income-tax-law-57-1985; @istd-income-tax-law-34-2014-consolidated-en, art. 79 A.3, p. 43]. It gives companies no rates of their own. Art. 17 A first applies to them the schedule of natural persons, from 5 to 55 %; art. 17 C then stops the progression of the tax at a ceiling set by category of company [@jo-income-tax-law-57-1985, art. 17 A and C, Official Gazette p. 1411]. The ceiling is 50 % for public shareholding companies in banking, finance, insurance, exchange and brokerage, and 55 % for private shareholding companies in finance, exchange and brokerage. It is 35 % for public shareholding companies in industry, health and education, and 38 % for private shareholding companies in the same activities. Other public shareholding companies stop at 38 %, and the remaining companies listed in art. 17 C.3 at 40 %.
+
+In this architecture the legal form of the company weighs as much as its activity. A private shareholding company reaches a higher ceiling than a public shareholding company in the same line of business: 55 against 50 % in finance, 38 against 35 % in industry. It is this distinction that the temporary law of 2009 removes (@sec-cit-reforms).
+
+<!-- TODO (relecteur arabophone) : 57/1985 art. 17 C.3 — « الشركات المادية غير المقيمة » (sociétés ordinaires non résidentes ?) ; lecture non confirmée par un arabophone ; la prose ne tranche pas (« the remaining companies listed in art. 17 C.3 »). -->
+
+A consolidated version of Law No. 57 of 1985 replaces these ceilings with flat rates: 35 % for banks and financial companies; 25 % for insurance, telecommunications, exchange and brokerage, services, trade and other companies; 15 % for mining, industry, hotels, hospitals, transport and construction [@jo-income-tax-law-57-1985, art. 16 B]. The amending law that introduced these rates, and its date, are not identified here.
+
+<!-- RECHERCHE JO-IS-003 : loi modificative de 57/1985 ayant fixé les taux de 15, 25 et 35 % (voir docs/notes/introuvables.md) -->
+
+{{< include _gen/cit-origins-registre.md >}}
+
+<!-- TODO (documentaliste) taux des sociétés de 1933, 50/1951, 12/1954, 25/1964 : à lire sur images ; loi temporaire 34/1982 : aucun fichier -->
+
+<!-- TODO (documentaliste) loi modificative de 57/1985 (taux 15/25/35 %) : numéro et date inconnus -->
+
+## How the tax is calculated {#sec-cit-how-it-works}
+
+The tax due by a legal person is the rate of its sector applied to its taxable income, to which is added the national contribution computed on the same taxable income [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7292-7293; @istd-income-tax-law-34-2014-consolidated-en, art. 11 B and F.1, pp. 13-14]. The steps below follow Law No. 34 of 2014 as amended by Law No. 38 of 2018, with the article numbers of the ISTD consolidated translation [@istd-income-tax-law-34-2014-consolidated-en, pp. 4-15]; the Arabic text is cited for articles 5, 11 and 12, which Law No. 38 of 2018 rewrote.
+
+1. *Income of Jordanian source.* The tax reaches all income arising in or from the Kingdom, wherever it is paid, electronic commerce included (art. 3 A-D). Foreign-source income of a resident person drawn from funds or deposits in the Kingdom, and the net income of the foreign branches of Jordanian companies, are taxed at 10 %, with no deduction (art. 3 C) [@istd-income-tax-law-34-2014-consolidated-en, art. 3, pp. 4-5].
+2. *Exempt income.* Dividends from resident companies are exempt, except when they are received by banks, telecommunications, mining, insurance and reinsurance companies, financial intermediaries, financial companies and financial leasing companies. Also exempt are capital gains (other than on depreciable assets and on shares sold by legal persons), the income of venture capital companies, and income covered by a double taxation convention (art. 4 A); exports of goods and services of local origin may be exempted in whole or in part by regulation (art. 4 E) [@istd-income-tax-law-34-2014-consolidated-en, art. 4, pp. 5-8]. A legal person deducts the first 50,000 JD of its net agricultural income (art. 5 B) [@jo-income-tax-law-38-2018, art. 5, Official Gazette p. 7289].
+3. *Deductible and non-deductible charges.* Interest is deductible without limit when paid to unrelated lenders; between [related persons](#g-related-persons), it is deductible only up to a ratio of 3 to 1 between total debt and paid-up capital or average equity. Provisions of banks under the banking law, provisions for doubtful debts, taxes, the employer's social security contributions, and marketing, research and training expenses are deductible, as is the depreciation of fixed and intangible assets at rates and by methods set by regulation, land excepted (art. 6). The tax itself, penalties, the cost of fixed assets, charges relating to exempt income or to income taxed by a final withholding, and the share of head-office expenses of the branch of a foreign entity above 5 % of the branch's taxable income are not deductible (art. 7) [@istd-income-tax-law-34-2014-consolidated-en, art. 6-7, pp. 9-11].
+4. *Losses.* A loss is set against the profits of other activities of the same period, then [carried forward](#g-carried-forward-loss) over the five following periods; losses of a foreign activity are set only against foreign income (art. 8) [@istd-income-tax-law-34-2014-consolidated-en, art. 8, p. 11]. The resulting amount is the [taxable income](#g-taxable-income).
+5. *Rate of the sector.* The rate of art. 11 B is applied to taxable income; from 2019 to 2023, the tax of an industrial company is then reduced by the share of the tax due that art. 11 C grants.
+6. *National contribution.* The rate of art. 11 F.1 for the sector is applied to the same taxable income.
+
+General and limited partnerships that keep no accounts pay a minimum tax of 500 JD a year (art. 11 H) [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7294]. The tax period is the calendar year, or a shifted financial year after notice; income is computed on the [accrual basis](#g-accrual-basis), contracts lasting more than six months by percentage of completion (art. 13-16) [@istd-income-tax-law-34-2014-consolidated-en, art. 13-16, pp. 17-18].
+
+### Rates by sector and the national contribution {#sec-cit-rates-by-sector}
+
+Once taxable income is known, two rates apply to it, both set by sector, as the following formula and @tbl-cit-rates set out.
+
+::: {.callout-note appearance="simple" title="Tax due by a legal person: formula and values from 1 January 2019"}
+Let $Y$ be the taxable income of a legal person of sector $s$, $t_s$ the rate of art. 11 B for that sector and $c_s$ the rate of the national contribution of art. 11 F.1. The tax and the contribution due are
+$$T = t_s\,Y + c_s\,Y .$$
+For an industrial company in a year $a$ from 2019 to 2023, the first term is reduced by the share $\rho_a$ of the tax due granted by art. 11 C, while the contribution remains computed on taxable income (art. 11 F.1.e):
+$$T = (1-\rho_a)\,t_s\,Y + c_s\,Y .$$
+Values from 1 January 2019: $t_{\text{banks}} = 35\,\%$ and $c_{\text{banks}} = 3\,\%$; $t_{\text{basic mining}} = 24\,\%$ and $c_{\text{basic mining}} = 7\,\%$; $t_{\text{other}} = 20\,\%$ and $c_{\text{other}} = 1\,\%$; for industry, $\rho_{2019} = 25\,\%$ and $\rho_{2023} = 5\,\%$. The values of $\rho_a$ apply only from 2019 to 2023 (@tbl-cit-industry); the other values are those of the law on 1 January 2024 (@sec-cit-law-in-force). Sources: [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7292-7293].
+:::
+
+| Sector | Rate of the tax<br>(% of taxable income, art. 11 B) | National contribution<br>(% of taxable income, art. 11 F.1) |
+|---|---|---|
+| Banks | 35 | 3 |
+| Electricity generation and distribution | 24 | 3 |
+| [Basic mining companies](#g-basic-mining-companies) | 24 | 7 |
+| [Financial intermediaries](#g-financial-intermediaries), financial companies, [financial leasing](#g-financial-leasing) | 24 | 4 |
+| [Basic telecommunications companies](#g-basic-telecommunications-companies); insurance and reinsurance | 24 | 2 |
+| Industrial activity | 20, less a reduction of the tax due in 2019-2023 (art. 11 C) | 1 |
+| Other legal persons | 20 | 1 |
+
+: Rates of the corporate income tax and of the national contribution by sector, 2019 onwards {#tbl-cit-rates .tableau-prose}
+
+Source: [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7292-7293; @istd-income-tax-law-34-2014-consolidated-en, art. 11 B and F.1, pp. 13-14]. Both rates apply to the same taxable income and are shown separately, as the law writes them. Natural persons pay a contribution of 1 % of their taxable income above 200,000 JD (art. 11 F.1.f; [Income tax volume](../income-tax/_income_tax.html#sec-it-solidarity)).
+
+Three features of this calculation govern what the tax brings in. The base is broad: it reaches every income arising in or from the Kingdom, electronic commerce included, and the income of the foreign branches of Jordanian companies (art. 3). The rate is flat within each sector, so that the sector in which a company operates, and not the size of its profit, sets the tax on each dinar of taxable income. Finally, when a company holds at least 10 % of another, the tax on the profits it draws from that subsidiary may not exceed 10 % of them (art. 11 J); this reading of the Arabic text remains an interpretation to be confirmed [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7295; @istd-income-tax-law-34-2014-consolidated-en, art. 11 J, p. 15].
+
+### Withholding at source {#sec-cit-withholding}
+
+Part of the tax is collected by the payer before the return is filed. The [withholding tax](#g-withholding-tax) of art. 12 is either an advance, credited against the tax of the period or of the four following periods, or a [final tax](#g-final-tax), which settles the tax on the income concerned. The payer pays the sum over within 30 days of the payment, and a payer who fails to withhold becomes liable for the tax [@istd-income-tax-law-34-2014-consolidated-en, art. 12 C-F, p. 16].
+
+Since 1 January 2019, the payer withholds 5 % of the fees and service payments that a resident legal person pays to a resident (doctors, lawyers, engineers, accountants, agents, brokers and others). Banks and financial companies withhold, on interest, commissions and profits of deposits, 5 % for natural persons and 7 % for legal persons, the withholding being final for non-residents. Income paid to a non-resident bears 10 %, and prizes above 1,000 JD 15 %, final [@jo-income-tax-law-38-2018, art. 9, Official Gazette p. 7295; @istd-income-tax-law-34-2014-consolidated-en, art. 12, pp. 15-16]. Importers pay an advance of 2 % of the value of their imports (art. 19) [@istd-income-tax-law-34-2014-consolidated-en, art. 19]. In the list of fees, Law No. 38 of 2018 strikes customs brokers out of the Arabic text of art. 12, while the ISTD consolidated translation still names them; the Arabic text is followed here [@jo-income-tax-law-38-2018, art. 9, Official Gazette p. 7295].
+
+::: {.chronologie-repliable titre="Withholding rates on fees, deposit interest, non-residents and prizes, by Income Tax Law, 1985-2019"}
+
+| Income | Law No. 57 of 1985<br>(consolidated text) | Temporary Law No. 28 of 2009 | Law No. 34 of 2014 | Law No. 38 of 2018<br>(from 2019) |
+|---|---|---|---|---|
+| Fees and services paid by a resident legal person to a resident | 2 %, advance | 5 % | 5 % | 5 % |
+| Interest, commissions and profits of deposits | 5 %, final for depositors other than companies | 5 %, final for non-residents and natural persons | 5 %, final for non-residents and natural persons | 5 % for natural persons, 7 % for legal persons; final for non-residents |
+| Income paid to a non-resident | 10 % | 7 %, final | 10 %, final | 10 % |
+| Prizes above 1,000 JD | No rate identified | 10 %, final | 15 %, final | 15 %, final |
+| Rent paid by a tenant other than a natural person | No rate identified | 5 % | Not listed | Not listed |
+| Imports | Advance (art. 18 A.3) | 2 % of the value (art. 19 A) | 2 % of the value (art. 19) | 2 % of the value (art. 19) |
+
+Sources: [@jo-income-tax-law-57-1985, art. 17-18; @jo-income-tax-temp-law-28-2009, art. 12 and 19; @jo-income-tax-law-34-2014, art. 12, Official Gazette p. 7403; @istd-income-tax-law-34-2014-en, art. 12, pp. 17-19; @jo-income-tax-law-38-2018, art. 9, Official Gazette p. 7295]. Under Law No. 34 of 2014, the withholding on non-residents may be made final by instructions (art. 12 B.2).
+:::
+
+<!-- TODO (documentaliste) 7 % sur dépôts des personnes morales : s'applique-t-il aux banques bénéficiaires ? non vérifié -->
+
+## The major reforms {#sec-cit-reforms}
+
+After 1985 the tax on companies was rewritten three times, by laws in force on [1 January 2010](#r-loi-2009), [1 January 2015](#r-loi-2014) and [1 January 2019](#r-loi-2018). Each of them sets the rates by sector in art. 11 B; the table below gives, for each break, the text, the change and the purpose. The original laws carry no statement of reasons, and no source of the time identified here sets out the budgetary or political context in which they were adopted.
+
+{{< include _gen/cit-reforms-reformes.md >}}
+
+**Temporary Law No. 28 of 2009.** The temporary Income Tax Law No. 28 of 2009 enters into force on [1 January 2010](#r-loi-2009) and governs the incomes of 2010 to 2014 [@istd-income-tax-law-34-2014-consolidated-en, art. 79 A.4, p. 43]. It replaces the ceilings by category with three flat rates [@jo-income-tax-temp-law-28-2009, art. 11 B]: 30 % for banks; 24 % for basic telecommunications companies, insurance companies, financial brokerage companies, financial companies including exchange companies, and financial lessors; 14 % for all other companies. Electricity and mining, which the law does not name, fall in the last group. The legal form no longer counts: a public and a private shareholding company in the same activity now pay the same rate. Art. 11 C allows the Council of Ministers, one year after the entry into force, to lower the rates by at most one point a year, without going below 10 % for the general rate of companies and 20 % for the rates of 24 and 30 % [@jo-income-tax-temp-law-28-2009, art. 11 C]. No decision taken under this power is identified here.
+
+<!-- TODO (documentaliste) décisions d'abaissement des taux prises en vertu de 28/2009 art. 11 C : non trouvées -->
+
+Between the temporary law of 2009 and the law of 2014, no other text changing the rates of companies is identified here.
+
+**Law No. 34 of 2014.** Income Tax Law No. 34 of 2014 enters into force on [1 January 2015](#r-loi-2014) and repeals the temporary law (art. 79) [@istd-income-tax-law-34-2014-consolidated-en, art. 79, p. 43]. Its art. 11 B sets four rates [@jo-income-tax-law-34-2014, art. 11 B, Official Gazette p. 7403]: 35 % for banks; 24 % for telecommunications, insurance and reinsurance, electricity generation and distribution, basic mining, financial intermediaries, financial companies and financial leasing; 14 % for the industrial sector; and 20 % for all other legal persons.[^cit-22] Three changes follow from the comparison with 2010. Banks rise from 30 to 35 %. Electricity and basic mining leave the general group and join the group at 24 %. Industry keeps the 14 % of 2010, while the other companies, in services and trade, move to a general rate of 20 %.
+
+[^cit-22]: The rate of 20 % is that of the Arabic text published in the Official Gazette [@jo-income-tax-law-34-2014, art. 11 B, Official Gazette p. 7403]. The English translation of the original law published by the ISTD reads 22 % [@istd-income-tax-law-34-2014-en, art. 11, p. 17]; it is not followed here.
+
+The same year, Investment Law No. 30 of 2014 reorganised the tax treatment of development zones, free zones and the least developed areas; it is presented with them in @sec-cit-zones.
+
+Between 2015 and 2019 the four rates of Law No. 34 of 2014 remain unchanged in the texts identified here.
+
+**Law No. 38 of 2018.** Law No. 38 of 2018 enters into force on [1 January 2019](#r-loi-2018). It amends Law No. 34 of 2014 without replacing it, but its art. 8 rewrites the whole of art. 11 [@jo-income-tax-law-38-2018, art. 1 and 8, Official Gazette pp. 7285 and 7291-7295]. It keeps the rate of 35 % for banks and that of 24 % for the listed sectors, and makes three changes at once.
+
+Industry joins the general rate of 20 %. The move is spread over five years, not by intermediate rates but by an [industrial tax reduction](#g-industrial-tax-reduction): art. 11 C reduces "the tax due on industrial activity", for no more than five years from the entry into force of the amending law, by percentages that fall each year (@tbl-cit-industry) [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7292-7293; @istd-income-tax-law-34-2014-consolidated-en, art. 11 C, pp. 13-14]. The law thus sets shares of the tax due, not rates: 25 % of the tax in 2019, falling to 5 % in 2023, and, for medicines and clothing, 50 % in 2019, falling to 5 %. The industrial activities covered, and the procedures and conditions of the reduction, are left to a regulation (art. 11 D). The Ministry of Finance names a Regulation No. 18 of 2020 on income tax incentives for the industrial sector [@mof-tax-expenditures-2022, p. 5]; its text is not identified here.
+
+<!-- RECHERCHE JO-IS-002 : règlement 18/2020 d'incitations de l'IS au secteur industriel et règlement de l'art. 11 D (voir docs/notes/introuvables.md) -->
+
+| Year | Industrial activity, except medicines and clothing<br>(reduction, % of the tax due) | Medicines and clothing<br>(reduction, % of the tax due) |
+|---|---|---|
+| 2019 | 25 | 50 |
+| 2020 | 20 | 30 |
+| 2021 | 15 | 20 |
+| 2022 | 10 | 10 |
+| 2023 | 5 | 5 |
+
+: Reduction of the tax due on industrial activity, by year, 2019-2023 {#tbl-cit-industry .tableau-prose}
+
+Source: [@jo-income-tax-law-38-2018, art. 8 (art. 11 C of the law), Official Gazette pp. 7292-7293]. The law sets the share of the tax due by which the tax is reduced; the tax before reduction is computed at the general rate of 20 % of art. 11 B.
+
+The same article creates the national contribution, a levy of 1 to 7 % of taxable income by sector assigned to repaying the public debt (@sec-cit-contribution). It also sets the tax on registered institutions in development zones at 5 % for manufacturing with at least 30 % of local value added and at 10 % for other activities (art. 11 I; @sec-cit-zones).
+
+Since 2019 the rates of art. 11 have not changed in the texts identified here (@sec-cit-law-in-force).
+
+{{< include _gen/cit-reforms-registre.md >}}
+
+<!-- TODO (données) figure en escalier des taux par secteur 1985-2024 (banques, 24 %, industrie, autres) : paramètres de taux à saisir dans le dispositif (tableau_valeurs, escalier: true, echelle 100) ; taux : aucune vue rapportée -->
+
+<!-- TODO (documentaliste) contexte et objet de 28/2009, 34/2014, 38/2018 : aucune source d'époque ni exposé des motifs au corpus -->
+
+<!-- TODO (documentaliste) règlement de l'art. 11 D (activités industrielles couvertes) et règlement 18/2020 : non trouvés ; applicabilité en 2024 non lue -->
+
+<!-- TODO (documentaliste) n° et dates du JO de 57/1985, 28/2009, 34/2014, 38/2018 : non lus ; date de 34/2014 annoncée par un blog -->
+
+## The law in force {#sec-cit-law-in-force}
+
+On 1 January 2024, the tax on legal persons follows Law No. 34 of 2014 as amended by Law No. 38 of 2018: the rates of art. 11 B and of the national contribution of art. 11 F.1 are those of @tbl-cit-rates. The reductions that art. 11 C grants to industry run from 2019 to 2023 and are limited by the law to five years; industrial activity is therefore taxed in 2024 at the general rate of 20 %, without reduction, unless the implementing regulation of art. 11 D provides otherwise, which is not established here. No law amending art. 11 after Law No. 38 of 2018 is identified; the rates of 2019 therefore remain, in the state of the texts identified, those of the law in force.
+
+<!-- RECHERCHE JO-IS-001 : loi modifiant l'IS (taux, contribution, incitations) après 38/2018, 2019-2026 (voir docs/notes/introuvables.md) -->
+
+{{< include _gen/cit-law-in-force-etat-du-droit.md >}}
+
+<!-- TODO (données) nombre de personnes morales déclarantes, par secteur : aucune source ; paragraphe « population couverte » à écrire quand une source existera -->
+
+Two provisions of the law link the general regime to the special regimes presented in the following sections. Art. 74 lets those who enjoyed a preferential tax treatment under legislation prior to 1 January 2010 keep it until its term, and art. 78 C provides that no exemption is to be maintained after the entry into force of the amended law [@istd-income-tax-law-34-2014-consolidated-en, art. 74 and 78 C, pp. 42-43]. Art. 78 A keeps twelve laws of exemption, among them the Zakat Fund Law No. 8 of 1988 and the King Hussein Cancer Foundation Law No. 7 of 1988; art. 78 B provides that the law of the Aqaba Special Economic Zone and the investment law apply for taxation and exemption [@istd-income-tax-law-34-2014-consolidated-en, art. 78 A-B, pp. 42-43]. The national contribution, the zones and Aqaba are taken in turn below.
+
+## The national contribution {#sec-cit-contribution}
+
+Law No. 38 of 2018 (@sec-cit-reforms) adds to the tax a levy of its own. Its art. 8, which rewrites art. 11, creates in paragraph F an account that the Arabic text calls *hisab al-musahama al-wataniyya* (حساب المساهمة الوطنية), the national contribution account; the ISTD translation renders it as "National Solidarity Account" [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7293; @istd-income-tax-law-34-2014-consolidated-en, art. 11 F, p. 14]. This chapter calls the levy the [national contribution](#g-national-solidarity-contribution), after the Arabic.
+
+<!-- TODO (humain) intitulé : « national contribution » retenu (recommandation de la note, à défaut de choix humain) ; le glossaire affiche encore « National solidarity contribution » (id national-solidarity-contribution, inchangé) : renommage du terme affiché à décider -->
+
+The contribution is a percentage of taxable income, fixed by sector (@tbl-cit-rates): 3 % for banks and for companies generating and distributing electricity; 7 % for basic mining companies; 4 % for financial intermediaries, financial companies and financial leasing; 2 % for telecommunications companies and for insurance and reinsurance companies; 1 % for other legal persons (art. 11 F.1.a-e). Natural persons pay 1 % of their taxable income above 200,000 JD (art. 11 F.1.f), as the [Income tax volume](../income-tax/_income_tax.html#sec-it-solidarity) explains. The base of the contribution is the taxable income, not the tax: an industrial company that enjoyed the reduction of art. 11 C paid the contribution on its whole taxable income (art. 11 F.1.e). The minister enters the assets of the account in the general budget "for the repayment of the public debt" (art. 11 F.1), and the Department assesses and collects the contribution under the rules of the income tax, including audit, assessment, appeal and the penalty for late payment (art. 11 F.2) [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7293].
+
+The levy is not meant to be permanent. Art. 11 G ends it when the public debt reaches the ceiling set by the public debt law [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7294]. According to the Arabic text, which refers to "paragraph (F) of this article", the end applies to the whole contribution, companies included, and not only to that of natural persons; this reading remains to be confirmed. The ISTD translation refers to "Paragraph (f)" [@istd-income-tax-law-34-2014-consolidated-en, art. 11 G, p. 15].
+
+<!-- TODO (relecteur arabophone) : 38/2018 art. 11 G (JO p. 7294) — portée de l'extinction (« الفقرة (و) من هذه المادة » = tout l'alinéa F, sociétés comprises, ou F.1.f seul ?) ; une seule lecture, à confirmer ; la prose écrit « according to the Arabic text … remains to be confirmed ». -->
+
+In the budget laws the contribution has an article of its own, article 1113, "national contribution account", next to article 1112 for the tax on companies. The actual receipts of article 1113 are printed as zero for 2018 and 2019 and begin in 2020 at 65.8 million JD; they reach 173.9 million JD in 2024 (@tbl-cit-yield). The article covers natural and legal persons together, which the budget laws do not separate (@sec-cit-yield).
+
+## Development zones, free zones and the least developed areas {#sec-cit-zones}
+
+The rate of the tax also depends on where a company operates. Three kinds of place carry a reduced rate or an exemption: [development zones](#g-development-zone), [free zones](#g-free-zone) and the [less developed areas](#g-less-developed-areas). Their regime is set by the investment law rather than by the income tax law, although the latter also fixes the rate in development zones. No regime of these zones earlier than 2014 is identified here.
+
+Investment Law No. 30 of 2014, in force from its publication, sets the regime that Law No. 38 of 2018 later reshapes ([2014](#r-loi-investissement-2014)) [@jo-investment-law-30-2014, art. 1]. In a development zone, a [registered institution](#g-registered-institution) pays 5 % of its taxable income from its activity in the zone, and the industrial sector 5 % as well (art. 11 A-B). Banks, telecommunications companies with an individual licence, financial intermediaries and financial companies, exchange, financing and leasing, consulting and audit, transport, insurance and reinsurance, basic mining and extractive industries, electricity generation and distribution, and the transport of water, gas and petroleum products by pipeline are excluded (art. 11 E) [@jo-investment-law-30-2014, art. 11, Official Gazette p. 6029]. In a free zone, the profits from exporting goods and services, from transit, from selling goods in the zone and from supplying services in the zone are exempt, as are the wages and allowances of non-Jordanian employees (art. 14) [@jo-investment-law-30-2014, art. 14, Official Gazette p. 6032]. In the less developed areas, industrial and craft activities receive a reduction of at least 30 % of the tax due, the detail being left to a regulation (art. 5) [@jo-investment-law-30-2014, art. 5, Official Gazette p. 6026]. That regulation classes the areas in four categories, A to D, and reduces the tax by 100, 80, 60 or 40 % for twenty years from 1 January 2016, the tax after reduction not falling below 5 % of taxable income [@jo-regulation-income-tax-less-developed-areas-2015, art. 4-5, Official Gazette p. 2116]. Activities that enjoyed earlier advantages keep them until their term (art. 10) [@jo-investment-law-30-2014, art. 10].
+
+{{< include _gen/cit-zones-reformes.md >}}
+
+Law No. 38 of 2018 reshapes the regime of development zones from within the income tax law. Its art. 11 I applies "notwithstanding" art. 78 B of the income tax law and arts. 11, 14 and 44 of the investment law [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7294-7295; @istd-income-tax-law-34-2014-consolidated-en, art. 11 I, p. 15]. A registered institution in a development zone pays 5 % on its income from manufacturing with at least 30 % of local value added, and 10 % on other projects and activities (art. 11 I.1-2). The Council of Ministers, on a proposal of the [Investment Council](#g-investment-council), may lower these rates by regulation, according to the region, employment and value added, including for projects registered before the law (art. 11 I.3). In free zones, the income of an institution from an industrial activity, or from selling, disposing of or importing goods and services inside the zone, is taxed at the rate of art. 11 B for its activity, while the exemptions of art. 14 of the investment law for exports and transit are left untouched (art. 11 I.4). The single rate of 5 % of the investment law and the two rates of the income tax law thus stand in two texts; the income tax law asserts its own precedence by the word "notwithstanding". The Ministry of Finance summarises these measures as 5 % for manufacturing, 10 % for other activities and 10 % in the Petra region [@mof-tax-expenditures-2022, p. 4].
+
+Investment Environment Law No. 21 of 2022, published in the Official Gazette No. 5821 of 16 October 2022 and in force ninety days after its publication, repeals Law No. 30 of 2014 ([2023](#r-loi-investissement-2022)) [@jo-investment-environment-law-21-2022, p. 1; @jo-investment-environment-law-21-2022, art. 1; @jo-investment-environment-law-21-2022, art. 52 A, p. 25]. "Notwithstanding" the income tax law, it grants an exemption or a reduction of at least 30 % of the income tax, for no more than five years from actual operation, to activities in the least developed areas and to projects employing at least 250 Jordanians, the detail being left to a regulation (art. 10) [@jo-investment-environment-law-21-2022, art. 10, p. 7]. Advantages granted under the former law are kept until their term, or for seven years from the entry into force when no term was set (art. 16). The law repeats the exclusion of banks, telecommunications, finance, insurance, basic mining, electricity and pipelines from the rates of development zones (art. 29 B), and the free-zone exemption of exports of services, transit, sales of goods and supplies of services inside the zone and of the wages of non-Jordanians (art. 31) [@jo-investment-environment-law-21-2022, art. 16; @jo-investment-environment-law-21-2022, art. 29 B and 31, pp. 16-17]. Art. 31 thus restates an exemption of sales inside the zone that art. 11 I.4 of the income tax law submits to the ordinary rates; how the two provisions combine is not fixed by any text identified, nor whether the law of 2022 leaves art. 11 I unchanged. The law of 2022 is cited here in the English translation of the Ministry of Investment; its Arabic text is not identified here.
+
+<!-- RECHERCHE JO-IS-004 : texte arabe officiel de la loi 21/2022 et articulation avec 38/2018 art. 11 I (voir docs/notes/introuvables.md) -->
+
+| Place and activity | Treatment of income | Text |
+|---|---|---|
+| Development zone: manufacturing with at least 30 % of local value added | 5 % of taxable income | Income Tax Law, art. 11 I.1 (Law No. 38 of 2018) |
+| Development zone: other projects and activities | 10 % of taxable income | Income Tax Law, art. 11 I.2 |
+| Development zone: banks, telecommunications, finance, insurance, basic mining, electricity, pipelines | Ordinary rates of art. 11 B | Law No. 21 of 2022, art. 29 B (Law No. 30 of 2014, art. 11 E) |
+| Free zone: exports and transit | Exempt | Law No. 30 of 2014, art. 14; Law No. 21 of 2022, art. 31 |
+| Free zone: sales of goods and services inside the zone | Rate of art. 11 B (Income Tax Law, art. 11 I.4); exempt under Law No. 21 of 2022, art. 31 | Both texts |
+| Free zone: wages of non-Jordanian employees | Exempt | Law No. 30 of 2014, art. 14; Law No. 21 of 2022, art. 31 |
+| Least developed areas: activities admitted under Law No. 30 of 2014 | Reduction of 40 to 100 % of the tax due by category of area, for twenty years from 2016; tax not below 5 % of taxable income | Regulation under art. 5 of Law No. 30 of 2014, art. 4-5; Law No. 21 of 2022, art. 16 |
+| Least developed areas, or projects employing at least 250 Jordanians, under Law No. 21 of 2022 | Exemption or reduction of at least 30 % of the tax due, for five years at most | Law No. 21 of 2022, art. 10 |
+| Aqaba Special Economic Zone | 5 % of total income (@sec-cit-aqaba) | Law No. 32 of 2000, art. 32 A |
+
+: Income tax of legal persons by place of activity, 2023 onwards {#tbl-cit-zones .tableau-prose}
+
+Sources: [@jo-income-tax-law-38-2018, art. 8, Official Gazette pp. 7294-7295; @jo-investment-law-30-2014, art. 11 and 14, Official Gazette pp. 6029 and 6032; @jo-regulation-income-tax-less-developed-areas-2015, art. 4-5, Official Gazette p. 2116; @jo-investment-environment-law-21-2022, art. 10, 16, 29 B and 31; @jo-aqaba-special-economic-zone-law-32-2000, art. 32 A]. A reduction is a share of the tax due, not a rate. The relation between art. 11 I.4 of the income tax law and art. 31 of Law No. 21 of 2022 is not settled by the texts identified.
+
+::: {.chronologie-repliable titre="Less developed areas: categories A to D and reduction of the tax due, for twenty years from 1 January 2016 (regulation under art. 5 of Law No. 30 of 2014)"}
+
+| Category | Areas | Reduction of the tax due<br>(%) |
+|---|---|---|
+| A | Northern Ghor, Deir Alla, Southern Shouneh, Southern Ghor, Ruweished, northern and north-western Badia, Azraq, Jizeh and Muwaqqar outside municipal boundaries, Aqaba outside the Aqaba Special Economic Zone | 100 |
+| B | Maan, Tafilah, Karak, Ajloun | 80 |
+| C | Jerash, Mafraq, Irbid outside Greater Irbid | 60 |
+| D | Madaba, Balqa, Amman outside Greater Amman, Zarqa outside the cities of Zarqa and Russeifa | 40 |
+
+Source: [@jo-regulation-income-tax-less-developed-areas-2015, art. 4-5, Official Gazette p. 2116]. The tax due after reduction may not fall below 5 % of taxable income (art. 5 C). The number and year of the regulation are not identified here.
+:::
+
+{{< include _gen/cit-zones-registre.md >}}
+
+<!-- TODO (documentaliste) antécédent des zones de développement et franches avant 2014 : non lu -->
+
+<!-- TODO (documentaliste) n° et année des règlements des zones moins développées et des zones de développement : non lus ; formule de répartition des frais communs à relire -->
+
+<!-- TODO (documentaliste) 30/2014 art. 10 (droits acquis) : lu sur OCR seulement, page à reprendre sur image -->
+
+## The Aqaba Special Economic Zone {#sec-cit-aqaba}
+
+The Aqaba Special Economic Zone has an income tax regime of its own, set by Law No. 32 of 2000 on the Aqaba Special Economic Zone Authority, published in the Official Gazette No. 4453 of 31 August 2000 ([2000](#r-aseza-2000)) [@jo-aqaba-special-economic-zone-law-32-2000, p. 3423]. A registered enterprise in the zone is exempt from income tax "unless otherwise provided" (art. 30), and pays instead 5 % of its total income from its activity in the zone, or drawn directly from that activity outside the Kingdom, the base being set by regulation (art. 32 A). Banks, financial institutions, insurance companies and land transport remain under the general law (art. 32 B); capital gains and agricultural income are exempt (art. 32 F); enterprises that enjoyed advantages before the law keep them (art. 31) [@jo-aqaba-special-economic-zone-law-32-2000, art. 30-32].
+
+The general law leaves the zone to its own text. Art. 78 B of Law No. 34 of 2014 refers to Law No. 32 of 2000 for taxation and exemption in the zone [@istd-income-tax-law-34-2014-consolidated-en, art. 78 B, p. 43], and Law No. 21 of 2022 does not apply to it (art. 50) [@jo-investment-environment-law-21-2022, art. 50]. Law No. 32 of 2000 is cited here in a consolidated version published by the customs portal; the date of that consolidation, and the amendments it incorporates, are not identified here.
+
+<!-- RECHERCHE JO-IS-005 : JO 4453 (édition officielle) de la loi 32/2000, amendements et date de la consolidation du portail des douanes (voir docs/notes/introuvables.md) -->
+
+{{< include _gen/cit-aqaba-registre.md >}}
+
+<!-- TODO (données) coût fiscal de l'ASEZA : absent du rapport MoF -->
+
+## What the tax yields {#sec-cit-yield}
+
+Two families of figures measure the tax, and they are kept apart: the receipts recorded by the budget laws, a budgetary figure observed each year, and the tax expenditures estimated by the Ministry of Finance, a study figure available for two years only.
+
+### Receipts in the budget laws, articles 1112 and 1113, 2007-2024 {#sec-cit-yield-budget}
+
+The budget laws record the tax on companies under article 1112 of their revenue tables, "companies and other enterprises", whose single sub-line is that of public shareholding companies; only the column of actual receipts is kept here [table 8, in @jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]. Actual receipts go from 396.4 million JD in 2007 to 1,229.7 million JD in 2024, in current dinars (@tbl-cit-yield). The national contribution has its own article, 1113, from 2020: 65.8 million JD that year and 173.9 million JD in 2024; it covers natural and legal persons, which the budget does not separate. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020]. Receipts are aggregates, shown as shares of tax revenue [table 6 of the same laws] and of GDP at current prices, base 2023 [@dos-national-accounts-databank-2024, table 1], and not in constant dinars.
+
+{{< include _gen/cit-yield-tableau-series.md >}}
+
+Receipts of article 1112 are multiplied by about three between 2007 and 2024 (calculated). They fall from 585.2 million JD in 2009 to 472.3 million JD in 2010, the first year of the temporary law, then rise to 785.8 million JD in 2019, the first year of Law No. 38 of 2018. They stay at that level in 2020 and 2021 (773.8 and 802.8 million JD), then reach 1,094.6 million JD in 2022 and 1,276.6 million JD in 2023, before 1,229.7 million JD in 2024. Their share of tax revenue moves between 14.3 % (2021) and 20.6 % (2023), and their share of GDP between 2.0 % (2013) and 3.2 % (2023) over 2008-2024. The national contribution of article 1113 adds 1.3 % of tax revenue in 2020 and 2.7 % in 2024 (@tbl-cit-yield).
+
+The Central Bank's statistical database [@cbj-statistical-database-node-103], a separate source of the same budgetary family, gives the same receipts for the tax on companies, to within 0.1 million JD, each year from 2009 to 2024.
+
+<!-- TODO (données) bloc rendement riche (plan-macro.yml : rattachement corporate-tax posé) à substituer au tableau ; figure avec réformes de 2010, 2015 et 2019 marquées et rupture 2018-2019 -->
+
+<!-- TODO (données) article 1113 : valeurs rondes 100,0 (2021) et 125,0 (2023) — vérifier qu'il s'agit bien de la colonne « réalisé » -->
+
+### What the preferential regimes cost {#sec-cit-tax-expenditures}
+
+The Ministry of Finance publishes an estimate of the [tax expenditures](#g-tax-expenditure) of the corporate income tax for 2019 and 2020, a study figure distinct from the budget receipts of article 1112 [@mof-tax-expenditures-2022, pp. 2-5]. It measures the gap between the tax that would be due at a benchmark and the tax collected. For the corporate income tax, the benchmark is "20 % for all taxable income", with no sector at a preferential rate; the rates above 20 % and the national contribution are therefore not counted as negative expenditures [@mof-tax-expenditures-2022, pp. 3-4]. The estimates for 2019 were redone from the returns of 2021 [@mof-tax-expenditures-2022, p. 5].
+
+| Line | 2019<br>(million JD) | 2020<br>(million JD) |
+|---|---|---|
+| Corporate income tax, total | 122.0 | 119.2 |
+| Industrial sector | 17.0 | 14.8 |
+| Agricultural sector | 77.6 | 80.7 |
+| Development zones | 13.3 | 12.8 |
+| of which manufacturing activities | 11.4 | 11.3 |
+| of which other activities | 1.9 | 1.5 |
+| Petra region | 0.7 | 0.0 |
+| Investment incentives (Law No. 30 of 2014, art. 5; regulation of the least developed areas; regulation No. 18 of 2020 on industry) | 13.4 | 10.9 |
+
+: Tax expenditures of the corporate income tax estimated by the Ministry of Finance, 2019 and 2020 (millions of current JD) {#tbl-cit-tax-expenditures .tableau-prose}
+
+Source: [@mof-tax-expenditures-2022, p. 5]. Estimates of the Ministry of Finance against a benchmark of 20 % on all taxable income; the five lines industrial sector, agricultural sector, development zones, Petra region and investment incentives add up to the total. Two years only: the figures are not a series and are not comparable with the receipts of @tbl-cit-yield.
+
+Agriculture accounts for 77.6 of the 122.0 million JD of 2019, nearly two thirds of the total (calculated). The table does not name the provision behind the agricultural line; the law exempts the first 50,000 JD of the net agricultural income of a legal person (@sec-cit-how-it-works). The report does not say which part of the industrial line comes from the reduction of art. 11 C, and it does not cover the Aqaba Special Economic Zone.
+
+<!-- TODO (données) instantané des dépenses fiscales IS 2019-2020 par ligne (source mof-tax-expenditures-2022) à verser au cache et au catalogue -->

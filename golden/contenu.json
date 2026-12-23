@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 20,
+ "n_pages": 23,
  "pages": {
   "en/cash-transfers/_cash_transfers.html": {
    "empreinte": "5fbf63dca42c6b23a75e08653498ed0a28625f99",
@@ -79,11 +79,11 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "fabbbcf471ffb2dcafa28fdb955264e241421a44",
+   "empreinte": "35eda0e78f9f0aad555fbd0016a693102f9ee868",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "81f0c8f62bfe5c28a4d56cbbb00fe9f530bab815",
+   "empreinte_titres": "16ff7009006421b43297fe9f4fd63d5a84a53f9e",
    "figures": 0,
-   "mots_prose": 438,
+   "mots_prose": 425,
    "n_cellules": 0,
    "titres": [
     "Contribute",
@@ -92,9 +92,82 @@
     "General sales tax",
     "Price subsidies (foodstuffs, fuels, electricity)",
     "Personal income tax",
+    "Corporate income tax",
     "Social security: contributions, benefits and pensions",
-    "Cash transfers of the National Aid Fund",
-    "Corporate income tax"
+    "Cash transfers of the National Aid Fund"
+   ]
+  },
+  "en/corporate-tax/_corporate_tax.html": {
+   "empreinte": "a226ab953e08e135a684af513475905e94fb0fe6",
+   "empreinte_cellules": "4ba1ddda1c78524bba2e2546258e35eb941e14ae",
+   "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
+   "figures": 0,
+   "mots_prose": 6535,
+   "n_cellules": 404,
+   "titres": [
+    "Table of contents",
+    "1 Corporate income tax",
+    "1.1 Overview",
+    "1.2 Origins: companies under the progressive schedule of 1985",
+    "1.3 How the tax is calculated",
+    "1.3.1 Rates by sector and the national contribution",
+    "1.3.2 Withholding at source",
+    "1.4 The major reforms",
+    "1.5 The law in force",
+    "1.6 The national contribution",
+    "1.7 Development zones, free zones and the least developed areas",
+    "1.8 The Aqaba Special Economic Zone",
+    "1.9 What the tax yields",
+    "1.9.1 Receipts in the budget laws, articles 1112 and 1113, 2007-2024",
+    "1.9.2 What the preferential regimes cost"
+   ]
+  },
+  "en/corporate-tax/_glossaire.html": {
+   "empreinte": "257164557fe66c0e4ada78d4408fab852f9005f3",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c3bd3cc34aa2bd9fc8c77c989bd549f1c4c519fc",
+   "figures": 0,
+   "mots_prose": 1276,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Accrual basis",
+    "Basic mining material companies",
+    "Carried-forward loss",
+    "Corporate income tax",
+    "Development zone",
+    "Final tax",
+    "Financial intermediaries",
+    "Financial leasing",
+    "Free zone",
+    "Industrial tax reduction",
+    "Investment Council",
+    "Legal person",
+    "Less developed areas",
+    "Main telecommunication companies",
+    "National solidarity contribution",
+    "Registered institution",
+    "Related persons",
+    "Tax expenditure",
+    "Taxable income",
+    "Withholding tax"
+   ]
+  },
+  "en/corporate-tax/index.html": {
+   "empreinte": "c40383074365a944b6d0b277f395f73afe545209",
+   "empreinte_cellules": "6155bb52a90c5417d16077058cbc7f9790b96948",
+   "empreinte_titres": "02e25d5dcf718621f07d027cfb996dfa19ad1216",
+   "figures": 1,
+   "mots_prose": 604,
+   "n_cellules": 111,
+   "titres": [
+    "Table of contents",
+    "Corporate income tax",
+    "Overview",
+    "Policies and their founding texts",
+    "How this volume is organised",
+    "Related topics"
    ]
   },
   "en/framework/_framework.html": {

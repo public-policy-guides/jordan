@@ -31,6 +31,19 @@ rattachements:
     chapitre: _income_tax
     ancre: sec-it-yield
 
+  - ref: corporate-tax
+    libelle: Corporate income tax (article 1112)
+    operation: D.51
+    libelle_operation: taxes on income
+    ligne_tofe: Tax revenue
+    serie_rendement: jo-budget-ir-societes
+    denominateurs: [recettes_fiscales, recettes_publiques]
+    ruptures:
+      2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
+    volume: corporate-tax
+    chapitre: _corporate_tax
+    ancre: sec-cit-yield
+
   - ref: sales-tax
     libelle: General sales tax (article 1141)
     operation: D.211

@@ -48,6 +48,10 @@ Current taxes on income and social contributions: what households and firms pay,
 
   The personal income tax: its schedule, allowances and exemptions, and its lineage through successive income tax laws, from the Mandate period to the law of 2014 and its 2018 amendment.
 
+- [Corporate income tax](./corporate-tax/)
+
+  The income tax on legal persons: the rates by sector of activity, the industrial reduction of 2019-2023, the national contribution, the development zones and the Aqaba special zone, and the lineage of the income tax laws since 1985.
+
 - [Social security](./social-security/)
 
   Contributions to the Social Security Corporation and the pensions they finance: rates by branch, wage ceiling, reductions for young workers, and the old-age and early pensions.

@@ -1,0 +1,43 @@
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: en
+book:
+  title: Corporate income tax
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+      · [All countries](https://tax-benefit.org/)'
+  chapters:
+  - index.qmd
+  - _corporate_tax.qmd
+  appendices:
+  - _glossaire.qmd
+bibliography:
+- references.json
+csl: _socle_guide-en.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - _socle_theme.scss
+    include-after-body:
+    - _socle_infobulles.html
+    include-before-body:
+    - _socle_fil.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: Figure
+  tbl-title: Table
+  fig-prefix: figure
+  tbl-prefix: table
+  title-delim:  —
+execute:
+  echo: false
+  warning: false
+  freeze: auto

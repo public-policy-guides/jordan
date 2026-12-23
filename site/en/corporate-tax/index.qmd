@@ -1,0 +1,15 @@
+# Overview {#sec-corporate-tax-presentation .unnumbered}
+
+This volume documents Jordan's corporate income tax, the income tax due by legal persons under the same Income Tax Law that taxes natural persons. It sets out the rates by sector of activity, the reduction granted to industry from 2019 to 2023, the national contribution added by Law No. 38 of 2018, the regimes of the development zones, free zones, least developed areas and Aqaba Special Economic Zone, and the lineage of the income tax laws since 1985. The tax is governed today by Income Tax Law No. 34 of 2014, amended by Law No. 38 of 2018.
+
+{{< include _gen/overview-policies.md >}}
+
+{{< include _gen/overview-weight.md >}}
+
+## How this volume is organised {#sec-corporate-tax-plan}
+
+- @sec-corporate-tax — The tax on the income of legal persons, from the progressive schedule with ceilings by category of company of Law No. 57 of 1985 to Law No. 34 of 2014 as amended by Law No. 38 of 2018. The chapter dates the four breaks — ceilings by category in 1985, three flat rates by sector from 1 January 2010, four rates and a general rate of 20 % from 1 January 2015, industry brought to the general rate and the national contribution from 1 January 2019 — and sets out the law on 1 January 2024, the zones and the Aqaba regime. It follows actual receipts of article 1112 from 2007 to 2024, 1,229.7 million JD and 3.0 % of GDP in 2024, and the tax expenditures estimated by the Ministry of Finance for 2019 and 2020.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
