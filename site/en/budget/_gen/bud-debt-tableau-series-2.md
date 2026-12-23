@@ -6,6 +6,10 @@ Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 
 ::: {.panel-tabset}
 
+## 📈 Chart
+
+![](_gen/fig/bud-debt-mof.png){fig-alt="Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2020-2025, Ministry of Finance (% of GDP)"}
+
 ## 📊 Data
 
 [⬇️ Download the data (with sources)](_gen/figdata/bud-debt-mof.csv){download=""}

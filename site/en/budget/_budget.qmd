@@ -69,8 +69,6 @@ Shares of GDP use the GDP of the national accounts in base 2023 and exist from 2
 
 The bulletin of the Central Bank of Jordan gives the same aggregates, on the basis of final accounts, from 1967; its table is in the [framework volume](../framework/_framework.html#tbl-fw-cbj-budget), and the balance over the long period is in @sec-bud-balance-long-period.
 
-<!-- TODO (données) figure riche des recettes et dépenses en part du PIB (deux courbes) : le tableau_series riche porte l'onglet Données ; une figure dédiée demanderait un rattachement ou un bloc serie — à décider avec le rédacteur -->
-
 ## The budget balance {#sec-bud-balance}
 
 ### The balance in the budget laws, 2007-2024 {#sec-bud-balance-budget-laws}
@@ -139,7 +137,7 @@ The public debt is the stock outstanding at the end of the year that the deficit
 
 **The Ministry of Finance series.** The Ministry of Finance gives the total, domestic and external government debt excluding the holdings of the Social Security Investment Fund at the end of each year. The total is printed: 26,499.3 million JD at the end of 2020 (77.9 % of GDP), 30,667.6 million JD at the end of 2022 (80.7 %) and 36,559.9 million JD at the end of 2025 (83.6 %), the domestic part going from 12,784.0 to 16,097.4 million JD and the external part from 13,715.2 to 20,462.5 million JD. The years 2022-2025 come from table 34 of the monthly bulletin; the ends of 2020 and 2021 from the half-yearly reports of 2021 and 2022, which print the balance at the end of the previous year next to that of June, on the same scope (« بعد استثناء ما يحمله صندوق استثمار أموال الضمان الاجتماعي »). The report of 2021 states that this debt includes that of the National Electric Power Company and of the Water Authority, about 7.9 billion JD. The shares of GDP given here use the GDP of base 2023 and are lower than those printed by the reports (85.4 % at the end of 2020). The Central Bank series includes the holdings of the Fund, so that the two series are not linked across 2019-2020. The GDP of 2024 and 2025 is provisional.
 
-**Shares of GDP.** The share of the Central Bank table exists from 2008 only, because the GDP of base 2023 does; before 2008 no share is shown and the base 1994 is not linked.
+**Shares of GDP.** The Central Bank table gives the shares in the two bases of the national accounts, side by side and not linked: the base 1994 for 1990-2009 and the base 2023 from 2008. In base 1994 the external debt falls from 183.4 % of GDP in 1990 to 95.1 % in 1998 and 43.3 % in 2007, and the domestic debt rises from 20.5 % in 1998 to 30.5 % in 2007. In 2008 and 2009 both bases are shown, and the share in base 2023 is lower, because that base gives a higher GDP: the domestic debt of 2008 is 36.9 % of GDP in base 1994 and 31.6 % in base 2023.
 
 **The legal [ceiling](#g-public-debt-ceiling).** Public Debt Management Law No. 26 of 2001 fixes limits in per cent of GDP at current prices. In the English translation published by the Ministry of Finance, art. 21 limits the outstanding domestic public debt to 60 % of GDP, art. 22 the external debt to 60 % and art. 23 the total outstanding public debt to 80 %; art. 24 provides that arts. 22 and 23 enter into force on the date approved by the Council of Ministers [@jo-public-debt-law-26-2001, arts. 21-24]. Another published version gives other figures, 40 % for each component and 60 % for the total [@imf-pima-jordan-2017, para. 20], and the official Arabic text has not been seen. The press reports a decision of the Council of Ministers suspending arts. 22 and 23 for three years from 26 November 2014 [@roya-debt-law-suspension-2014], and the International Monetary Fund a decision of April 2017 postponing their application to the end of 2024 [@imf-pima-jordan-2017, para. 20]. The Income Tax Law refers to this ceiling: the national contribution ends when the public debt reaches the level the debt law permits (art. 11 G of Law No. 38 of 2018), without giving a percentage; the contribution is presented in the [corporate income tax volume](../corporate-tax/_corporate_tax.html#sec-cit-contribution).
 
@@ -148,8 +146,6 @@ The public debt is the stock outstanding at the end of the year that the deficit
 <!-- RECHERCHE budget-dette-modificatif : loi modifiant la loi 26/2001 et plafonds en vigueur (voir docs/notes/introuvables.md) -->
 
 <!-- TODO (données) série MoF hors SSIF avant 2020 : rapports semestriels 2017-2020 (fin 2019 hors SSIF : total 23 958,5, extérieure 11 970,4 ; intérieure non imprimée) -->
-
-<!-- TODO (données) parts du PIB de la dette CBJ 1990-2007 : PIB base 1994 non utilisable dans le même bloc (tableau_series n'accepte qu'un PIB) ; option socle (pib par segments) ou second bloc — à trancher -->
 
 <!-- TODO (données) intérêts payés (groupe 24) avant 2015 et dette garantie intérieure : non extraits -->
 

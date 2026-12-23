@@ -6,6 +6,10 @@ Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 
 ::: {.panel-tabset}
 
+## 📈 Chart
+
+![](_gen/fig/bud-balance.png){fig-alt="Balance of the general budget before and after grants, actual, budget laws, 2007-2024 (% of GDP)"}
+
 ## 📊 Data
 
 [⬇️ Download the data (with sources)](_gen/figdata/bud-balance.csv){download=""}

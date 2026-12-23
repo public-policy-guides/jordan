@@ -3,12 +3,12 @@
  "n_pages": 26,
  "pages": {
   "en/budget/_budget.html": {
-   "empreinte": "80406c8833a70d4cd2ccd561c3106e3c589439f1",
-   "empreinte_cellules": "18046add1f6dcab54b5bcb68ef851c0be17954c2",
+   "empreinte": "7c031ffb6437ea4d9b7b43c076a1806a2ebf715c",
+   "empreinte_cellules": "c89309ee7e9c06068ca6aa3677f6f8a36ed9f38d",
    "empreinte_titres": "7566a33a034f761de81a09702ce5936d970ed400",
-   "figures": 0,
-   "mots_prose": 11826,
-   "n_cellules": 2342,
+   "figures": 4,
+   "mots_prose": 11949,
+   "n_cellules": 2466,
    "titres": [
     "Table of contents",
     "2 The general budget",
@@ -29,7 +29,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "d7b44b014f2a5c0b74496041a12e83b2d951a941",
    "figures": 0,
-   "mots_prose": 910,
+   "mots_prose": 933,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -57,7 +57,7 @@
    "empreinte_cellules": "831c645180ef4b97dbbcedad7da01053d4590e3c",
    "empreinte_titres": "0e1dc930d197e7230815a27331fcda82a695bc3e",
    "figures": 0,
-   "mots_prose": 275,
+   "mots_prose": 295,
    "n_cellules": 10,
    "titres": [
     "Table of contents",

@@ -6,6 +6,10 @@ Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 
 ::: {.panel-tabset}
 
+## 📈 Chart
+
+![](_gen/fig/bud-totals.png){fig-alt="General budget of the central government, revenue and expenditure, actual, budget laws, 2007-2024 (% of GDP)"}
+
 ## 📊 Data
 
 [⬇️ Download the data (with sources)](_gen/figdata/bud-totals.csv){download=""}

@@ -109,6 +109,7 @@ sections:
       - type: tableau_series
         label: tbl-bud-totals
         riche: true
+        graphique: pib
         legende: "General budget of the central government, revenue and expenditure, actual, budget laws, 2007-2024"
         unite: millions of current JD
         pib: jo-pib-courant
@@ -123,8 +124,6 @@ sections:
           Aggregates: shares of GDP (base 2023, from 2008), no constant dinars. Actual column of
           the budget law of year N + 2, table 6. From 2019 the general budget includes 29 public
           units that the actual of 2018 leaves out.
-    todo:
-      - "(données) figure riche des recettes et dépenses en part du PIB (deux courbes) : le tableau_series riche porte l'onglet Données ; une figure dédiée demanderait un rattachement ou un bloc serie — à décider avec le rédacteur"
   - id: balance
     type: autre
     titre: The budget balance
@@ -148,6 +147,7 @@ sections:
       - type: tableau_series
         label: tbl-bud-balance
         riche: true
+        graphique: pib
         legende: "Balance of the general budget before and after grants, actual, budget laws, 2007-2024"
         unite: millions of current JD (negative = deficit)
         pib: jo-pib-courant
@@ -336,9 +336,12 @@ sections:
       - type: tableau_series
         label: tbl-bud-debt-cbj
         riche: true
+        graphique: pib
         legende: "Outstanding public debt, external (1990-2019) and domestic (1998-2019), end of year, CBJ annual statistical bulletin"
         unite: millions of current JD
-        pib: jo-pib-courant
+        pib:
+          - {serie: jo-pib-courant-base1994, libelle: "base 1994"}
+          - {serie: jo-pib-courant, libelle: "base 2023"}
         series:
           - {serie: jo-dette-exterieure-cbj, libelle: "External debt, budget and guaranteed (incl. Brady bonds)"}
           - {serie: jo-dette-interieure-brute-cbj, libelle: Gross domestic debt}
@@ -348,10 +351,12 @@ sections:
           Central Bank of Jordan, annual statistical bulletin, tables 18 and 19 (source Ministry
           of Finance). External and domestic debt have different scopes (guaranteed debt in the
           external, own-budget agencies in the domestic): no total is printed or computed.
-          Shares of GDP from 2008 (base 2023).
+          Shares of GDP in two bases, not linked: base 1994 (1976-2009) and base 2023 (from
+          2008); in 2008-2009 both are shown.
       - type: tableau_series
         label: tbl-bud-debt-mof
         riche: true
+        graphique: pib
         legende: "Government debt outstanding excluding the holdings of the Social Security Investment Fund, end of year, 2020-2025, Ministry of Finance"
         unite: millions of current JD
         pib: jo-pib-courant
@@ -366,7 +371,6 @@ sections:
           holdings of the SSIF): not linked. GDP of 2024 and 2025 provisional.
     todo:
       - "(données) série MoF hors SSIF avant 2020 : rapports semestriels 2017-2020 (fin 2019 : intérieure hors SSIF non imprimée)"
-      - "(données) parts du PIB de la dette CBJ 1990-2007 : PIB base 1994 non utilisable dans le même bloc (tableau_series n'accepte qu'un PIB) ; option socle (pib par segments) ou second bloc — à trancher"
       - "(données) intérêts payés (groupe 24) avant 2015 et dette garantie intérieure : non extraits"
       - "(documentaliste) loi sur la dette publique (gestion, plafond) visée par 38/2018 art. 11 G : numéro, date et plafond non lus"
   - id: tax-revenue
