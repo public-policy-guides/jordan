@@ -123,7 +123,7 @@ Group 26 falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, 0.36 % 
 
 <!-- TODO (documentaliste) contenu du groupe 27 (prestations sociales) : comprend-il les retraites civiles et militaires de la ligne « التقاعد والتعويضات » du tableau 6 ? non établi (le groupe 27 comprend l'article 271 « التقاعد والتعويضات » et 272 « مساعدات اجتماعية », note § 4) ; ne pas rapprocher les deux dans la prose ; NAF reclassé entre groupes dès 2012 (note du tableau 14, loi 2012) : à lire avant et après -->
 
-<!-- TODO (données) classification économique avant 2015 (lois 2009-2016) : tableau absent ou non repéré ; à vérifier -->
+<!-- TODO (données) classification économique avant 2015 : la loi 2016 ne donne que l'estimé 2016 par groupe (tableau 14, « خلاصة التصنيف الاقتصادي للنفقات العامة المقدرة ») et le réalisé du seul appareil civil (tableau 15) ; pas de réalisé par groupe pour 2007-2014 dans les lois 2009-2016 (2014 : couche texte illisible, à voir à l'image) ; source alternative : comptes finals / bulletin MoF -->
 
 <!-- TODO (données) dépenses en capital par nature ou par fonction : non extraites -->
 
