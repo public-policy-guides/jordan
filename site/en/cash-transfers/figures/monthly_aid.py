@@ -157,6 +157,10 @@ def _tracer(df: pd.DataFrame):
         ax.spines[["top", "right"]].set_visible(False)
     ax2.legend(frameon=False, loc="lower left", bbox_to_anchor=(0, 0.14), fontsize=8)
     fig.tight_layout()
+    # Denominator rule: a monthly flow observed in December is not an annual aggregate; the
+    # annual cash aid of the Fund as a share of GDP and of expenditure is in fig-ct-yield.
+    fig.denominateur_exempt = ("monthly flow paid in December, not an annual aggregate; annual "
+                               "cash aid of the Fund as a share of GDP in fig-ct-yield")
     return fig
 
 

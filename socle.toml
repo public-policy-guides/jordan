@@ -28,7 +28,7 @@ pays = "jordanie"
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
 working_notes_blocking = true
 editorial_bloquant = true
-# Clés citées (glossaire engendré compris) présentes dans la bibliographie du volume (socle, 2026-12-24).
+# Clés citées (glossaire engendré compris) présentes dans la bibliographie du volume (socle, 2026-12-23).
 citations_bloquant = true
 
 [publication]

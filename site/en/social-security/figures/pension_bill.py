@@ -57,14 +57,22 @@ def _tracer(df: pd.DataFrame):
     ax1.set_ylim(0, None)
     ax1.set_ylabel("Million JD, current prices")
     g = df.dropna(subset=["pct_gdp"])
-    ax2.plot(g["year"], g["pct_gdp"], marker="o", color="#1f4e79", label="Share of GDP")
+    l1 = ax2.plot(g["year"], g["pct_gdp"], marker="o", color="#1f4e79", label="Share of GDP (left)")
+    ax3 = ax2.twinx()
+    l2 = []
     for seg in (df[df["year"] <= RUPTURE], df[df["year"] > RUPTURE]):
-        ax2.plot(seg["year"], seg["pct_current_exp"], marker="s", ls="--", color="#c55a11",
-                 label="Share of current expenditure" if seg["year"].min() < RUPTURE else None)
+        l2 += ax3.plot(seg["year"], seg["pct_current_exp"], marker="s", ls="--", color="#c55a11",
+                       label=("Share of current expenditure (right)"
+                              if seg["year"].min() < RUPTURE else None))
     ax2.axvline(RUPTURE + 0.5, color="#999999", lw=0.8, ls=":")
     ax2.set_ylim(0, None)
-    ax2.set_ylabel("Per cent")
-    ax2.legend(frameon=False, fontsize=8, loc="center right")
+    ax3.set_ylim(0, None)
+    ax2.set_ylabel("Share of GDP (%)", color="#1f4e79")
+    ax3.set_ylabel("Share of current expenditure (%)", color="#c55a11")
+    ax3.spines[["top"]].set_visible(False)
+    lignes = l1 + [x for x in l2 if not x.get_label().startswith("_")]
+    ax2.legend(lignes, [x.get_label() for x in lignes], frameon=False, fontsize=8,
+               loc="center right")
     for ax in (ax1, ax2):
         ax.set_xticks(range(2008, 2025, 4))
         ax.tick_params(axis="x", labelsize=8)
