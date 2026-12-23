@@ -50,7 +50,10 @@ donnees/
 *.tif
 *.tiff
 .claude/settings.local.json
-/.claude/
+# .claude/ : seuls les agents engendrés par ppg-agents sont suivis (gabarit du socle) ;
+# relais, correctifs et notes locales restent ignorés
+/.claude/*
+!/.claude/agents/
 
 # Rendu assemblé et sorties de livres
 local_site/
