@@ -1116,5 +1116,31 @@
    ]
   },
   "note": "agence officielle, communiqué du ministère ; copie Wayback 20260109221159 ; farine 176,475 JD/t, blé 143,258, décision n° 1 de 2026 ; corpus mena petra-farine-2026-01-ar.html"
+ },
+ {
+  "id": "petra-mof-lpg-support-2025-11",
+  "type": "article-newspaper",
+  "title": "وزير المالية: زيادة دعم أسطوانة الغاز ليصل الى 80 مليون دينار (Finance Minister: support for the gas cylinder raised to 80 million JD)",
+  "container-title": "وكالة الأنباء الأردنية بترا (Jordan News Agency, Petra)",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.petra.gov.jo/Include/InnerPage.jsp?ID=331479&lang=ar&name=news",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "agence officielle, 11/11/2025 10:38 ; capture Wayback 20251111081253 : titre et date seulement, corps de la dépêche absent (même chose chez jfranews 518620) ; année de la dépense non dite dans le titre ; corpus mena petra-331479-lpg-ar.html (sha256 36829ee0…)"
  }
 ]
