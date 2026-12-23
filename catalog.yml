@@ -67,6 +67,20 @@
   caveats:
     - "Somme des sous-lignes de l'article 1111 (tableau 8) : individus (001) et salariés (002) ; en 2007 (loi 2009), aussi la taxe des services sociaux (003, 9,0 millions de JD)."
     - "Rupture 2018-2019 : le réalisé 2018 exclut les 29 unités publiques passées au budget général en 2019."
+- id: jo-budget-ir-societes
+  titre: Income taxes of companies and other enterprises, article 1112 (actual)
+  unite: millions de JD courants
+  sources: *lois
+  caveats:
+    - "Somme des sous-lignes de l'article 1112 (tableau 8) : une seule sous-ligne, sociétés anonymes (001 « الشركات المساهمة »), dans toutes les lois 2009-2026."
+    - "Contrôle : chapitre 111 = articles 1111 + 1112 + 1113, à l'arrondi, pour chaque loi. Recoupement non bloquant : = jo-cbjdb-ir-societes à 0,1 M JD près sur 2009-2024 (sources distinctes, non raccordées)."
+    - "Rupture 2018-2019 : le réalisé 2018 exclut les 29 unités publiques passées au budget général en 2019."
+- id: jo-budget-contribution-nationale
+  titre: National contribution account, article 1113 (actual)
+  unite: millions de JD courants
+  sources: *lois
+  caveats:
+    - "Article 1113 « حساب المساهمة الوطنية » (loi 38/2018) : zéros imprimés pour 2018-2019 (lois 2020-2021), série à partir de 2020. Couvre personnes physiques et sociétés, sans ventilation."
 - id: jo-budget-impots-biens-services
   titre: Taxes on goods and services, chapter 114 (actual)
   unite: millions de JD courants

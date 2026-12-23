@@ -57,6 +57,9 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("mof-subv-produits-mensuel", "2025-12", 93.0),
     ("mof-subv-produits-mensuel", "2026-09", 29.9),
     ("mof-subv-produits-2003-2007", "2005", 600.1),
+    ("jo-budget-ir-societes", "2007", 396.358),          # law 2009, table 8, art. 1112
+    ("jo-budget-ir-societes", "2024", 1229.691951),      # law 2026, table 8, art. 1112
+    ("jo-budget-contribution-nationale", "2024", 173.863098),  # law 2026, art. 1113
     ("mof-subv-denrees-2003-2007", "2007", 200.4),
     ("mof-subv-petrole-2003-2007", "2005", 530.8),
     ("imf-cr13130-subv-carburants", "2011", 567.0),

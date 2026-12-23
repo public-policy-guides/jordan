@@ -3,7 +3,7 @@
 Writes the snapshots ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source) that
 the volumes read through ``socle.plan`` (yield of a scheme). Values are read, never computed,
 except: the unit (thousands of JD, then JD, are written in millions of JD; see catalog.yml),
-the GDP deflator of 2025 (current over constant GDP) and articles 1111 and 1141 (sums of their sub-lines),
+the GDP deflator of 2025 (current over constant GDP) and articles 1111, 1112, 1113 and 1141 (sums of their sub-lines),
 stated in the source column. 2024 and 2025 GDP are provisional (catalog.yml).
 
 Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
@@ -227,6 +227,32 @@ class Loi:
             elif re.search(r"(?<!\d)1111(?!\d)", ln) and cle("الدخل من الافراد") in cle(ln):
                 dedans = True
             elif dedans and len(ns := nombres(ln)) == 6:
+                m = re.search(r"(?<!\d)(00\d)(?=\s*[\u0600-\u06FF])", ln)
+                if m:
+                    out[m.group(1)] = ns[-1]
+        return out
+
+    def article_suivant(self, code: str) -> dict[str, int]:
+        """{sub-line: actual} of article ``code`` (1112 companies, 1113 national contribution
+        account), table 8: the lines with 6 numbers between its heading and the next heading
+        (another article 11xx, a chapter 11x) or the line « المجموع » of chapter 111. The heading
+        is searched after article 1111 only (the code alone, the label being garbled in 2009)."""
+        out: dict[str, int] = {}
+        apres_1111 = dedans = False
+        for ln in self.lignes[self.fin6:]:
+            ns = nombres(ln)
+            entete = len(ns) < 6
+            if not apres_1111:
+                apres_1111 = bool(re.search(r"(?<!\d)1111(?!\d)", ln)
+                                  and cle("الدخل من الافراد") in cle(ln))
+            elif not dedans:
+                if entete and re.search(rf"(?<!\d){code}(?!\d)", ln):
+                    dedans = True
+                elif entete and re.search(r"(?<!\d)11[2-9]\d?(?!\d)", ln):
+                    break      # chapter 111 left: the article is absent from this law
+            elif cle("المجموع") in cle(ln) or (entete and re.search(r"(?<!\d)11\d\d?(?!\d)", ln)):
+                break
+            elif not entete:
                 m = re.search(r"(?<!\d)(00\d)(?=\s*[\u0600-\u06FF])", ln)
                 if m:
                     out[m.group(1)] = ns[-1]
@@ -547,6 +573,24 @@ def main(argv: list[str] | None = None) -> int:
                  "source": source_loi(loi, "table 8, article 1111, sum of its sub-lines")})
             if sorted(a1111) != ["001", "002"]:
                 infos.append(f"{n} : article 1111, sous-lignes {sorted(a1111)}")
+        a1112 = loi.article_suivant("1112")
+        a1113 = loi.article_suivant("1113")
+        if not a1112:
+            erreurs.append(f"{n} : article 1112 introuvable")
+        else:
+            series.setdefault("jo-budget-ir-societes", []).append(
+                {"periode": annee - 2, "valeur": round(loi.en_millions(sum(a1112.values())), 6),
+                 "source": source_loi(loi, "table 8, article 1112, sum of its sub-lines")})
+            if sorted(a1112) != ["001"]:
+                infos.append(f"{n} : article 1112, sous-lignes {sorted(a1112)}")
+        if a1113 and sum(a1113.values()):     # printed zeros in 2018-2019: series starts in 2020
+            series.setdefault("jo-budget-contribution-nationale", []).append(
+                {"periode": annee - 2, "valeur": round(loi.en_millions(sum(a1113.values())), 6),
+                 "source": source_loi(loi, "table 8, article 1113, sum of its sub-lines")})
+        if a1111 and a1112 and "111" in ch:
+            termes = list(a1111.values()) + list(a1112.values()) + list(a1113.values())
+            controle(f"{n} : chapitre 111 = articles 1111 + 1112 + 1113", ch["111"], termes,
+                     erreurs)
         sl = loi.sous_lignes_1141()
         if len(sl) != 4:
             erreurs.append(f"{n} : sous-lignes 001-004 de l'article 1141 : {sorted(sl)}")
