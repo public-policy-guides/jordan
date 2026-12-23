@@ -335,15 +335,17 @@ entries:
 
   - id: civil-health-insurance
     acronyme: null
-    statut: provisoire   # texte du système 83/2004 non lu ; candidate jo-civil-health-insurance-regulation-83-2004
-    source_definition: null   # clé à fournir (voir candidates du compte rendu)
+    statut: valide   # texte d'origine 2004 lu (reproduction de presse) ; JO non vu
+    source_definition: {ref: jo-civil-health-insurance-regulation-83-2004, locator: "art. 2, 5 and 7"}
     references: []
     voir_aussi: [national-aid-fund, health-insurance-branch]
     en:
       terme: Civil health insurance
       definition: >-
-        The government health insurance scheme under Regulation No. 83 of 2004, which covers public
-        employees and other categories, including those the state treats as non-affluent.
+        The government health insurance of Regulation No. 83 of 2004: compulsory for civil
+        servants and civil retirees, among others, against a contribution of 3 % of salary capped
+        at 30 JD a month; it also gives a card to low-income Jordanians and to households aided
+        by the National Aid Fund.
       synonymes: [Civil Health Insurance Fund]
     ar:
       terme: التأمين الصحي المدني

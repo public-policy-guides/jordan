@@ -931,5 +931,57 @@
    ]
   },
   "note": "texte consolidé lu sur une copie privée (jordanianlaw.com), à jour après la loi 1/2014 ; lois modificatives (dont celle qui insère l'art. 3 و) non identifiées ; JO non vu : annonce ; corpus mena jordanianlaw-loi-retraite-militaire-33-1959-ar.html"
+ },
+ {
+  "id": "jo-civil-health-insurance-regulation-83-2004",
+  "type": "legislation",
+  "title": "نظام التأمين الصحي المدني رقم (83) لسنة 2004 (Civil Health Insurance Regulation No. 83 of 2004)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "number": "83",
+  "URL": "https://www.addustour.com/articles/787187",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "texte d'origine lu dans sa reproduction par Addustour (« صدور الارادة الملكية بالموافقة على نظام التأمين الصحي المدني لسنة 2004 ») ; modifications ultérieures non lues (règlement 9/2022 annoncé) ; JO non vu : annonce ; capture non faite"
+ },
+ {
+  "id": "alghad-ssc-health-2024",
+  "type": "article-newspaper",
+  "title": "لماذا لا تطبق «الضمان الاجتماعي» التأمين الصحي؟ (Why does the Social Security Corporation not apply health insurance?)",
+  "container-title": "الغد (Alghad)",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     30
+    ]
+   ]
+  },
+  "URL": "https://alghad.com/Section-199/الغد-الأردني/لماذا-لا-تطبق-الضمان-الاجتماعي-التأمين-الصحي-1749669",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse ; « هذا التأمين لم يتم تفعيله لغاية الآن »"
  }
 ]
