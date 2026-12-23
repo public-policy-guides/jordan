@@ -99,6 +99,12 @@ la capture Wayback de 4649 du 2016-08-21).
     corpus au 2026-12-22. Pistes : naf.gov.jo `EB_List_Page`, Wayback CDX, JO, lob.gov.jo.
     **Trouvé en partie (2026-12-23)** : instructions n° 8 de 2019, barème lu et cité (naf-instructions-takaful1-2019).
     Restent : modifications 2020-2021 ; base juridique de Takaful-2/3 ; JO.
+    **Wayback épuisé pour naf.gov.jo (2026-12-23)** : CDX complet des PDF (collapse urlkey) — aucun PDF Takaful-2/3
+    ni instruction modificative de Takaful-1 jamais archivé ; les deux copies « 14- » et « 14-2_ » des instructions
+    Takaful-1 (22 et 30/6/2022) ont le SHA-256 du corpus ; NAF_AR_FINAL.pdf = rapport de référence UNICEF de
+    juillet 2020 sur Takaful, sans base juridique (non versé). pm.gov.jo 2020 : réponse CDX tronquée, rien de
+    pertinent ; doc.pm.gov.jo injoignable. Presse : Takaful-2 « صدرت بموافقة رئيس الوزراء » (Petra 20/4/2020).
+    Restent : JO d'avril 2020 (hors ligne) ; Qistas (payant) ; lob.gov.jo (injoignable).
   - `JO-NAF-002` : instructions de l'aide d'hiver ; aide au chauffage en nature ; aide d'électricité du Fonds.
     Requêtes : `التدفئة`, `الشتوية`, `الكهرباء` (0 pertinent) ; couverture : corpus NAF au 2026-12-22.
   - `JO-NAF-003` : base juridique et budget de l'alimentation scolaire (ministère de l'Éducation). Requêtes :
