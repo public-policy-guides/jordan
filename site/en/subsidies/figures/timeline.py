@@ -63,8 +63,12 @@ COURT = {
     "fuel-2012": "subsidy removed, except LPG",
     "fuel-2012-transfer": "cash transfer to families",
     "fuel-2013": "monthly adjustment resumes",
+    "fuel-2019-tax": "fixed special tax",
+    "fuel-2019-pricing": "pricing regulation, committee",
     "electricity-2015": "regulator renamed (EMRC)",
     "electricity-2016": "tariff adjustment mechanism",
+    "electricity-2017": "monthly fuel clause",
+    "electricity-2022": "subsidised tariff for registered households",
 }
 # label position of each mark: (level, alignment); level ±1 or ±2 above/below the lane,
 # alignment "l" (text starts at the mark) or "r" (text ends at it). Chosen by eye, no data.
@@ -74,7 +78,9 @@ POSITION = {
     "food-2021": (1, "l"), "food-2024": (-1, "l"),
     "fuel-2005": (1, "r"), "fuel-2008": (-1, "r"), "fuel-2011": (1, "l"),
     "fuel-2012": (-1, "l"), "fuel-2013": (2, "l"), "fuel-2012-transfer": (-2, "l"),
+    "fuel-2019-tax": (1, "l"), "fuel-2019-pricing": (-1, "l"),
     "electricity-2015": (1, "l"), "electricity-2016": (-1, "l"),
+    "electricity-2017": (2, "l"), "electricity-2022": (1, "r"),
     "jo-budget-subv-denrees:2007": (2, "r"), "jo-budget-subv-denrees-carburants:2009": (1, "l"),
     "jo-budget-subv-denrees:2013": (-1, "l"), "jo-budget-subv-fourrage:2018": (1, "l"),
     "jo-budget-subv-ble-fourrage:2021": (2, "l"), "jo-budget-subv-produits:2023": (-1, "l"),

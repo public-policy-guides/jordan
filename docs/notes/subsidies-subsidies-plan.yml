@@ -172,7 +172,7 @@ sections:
         regime: food
         ancres: true
       - type: registre
-        titre: "Fuel subsidies and fuel prices, 2005-2015: decisions, budget lines and reports, date by date"
+        titre: "Fuel subsidies and fuel prices, 2005-2019: decisions, regulations, budget lines and reports, date by date"
         regime: fuel
         ancres: true
     todo:
@@ -390,7 +390,7 @@ sections:
         expenditure); no tariff or implicit subsidy documented.
     blocs:
       - type: registre
-        titre: "Electricity outside the budget, 2015-2016: regulator and tariff mechanism, date by date"
+        titre: "Electricity outside the budget, 2015-2022: regulator, tariff mechanism and household tariff, date by date"
         regime: electricity
         ancres: true
     todo:

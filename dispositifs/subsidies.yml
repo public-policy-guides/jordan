@@ -246,13 +246,52 @@ etapes:
     rupture_de: fuel-2012
     nature: The monthly fuel price adjustment suspended in early 2011 resumes on 1 January 2013.
     apres: >-
-      monthly adjustment of fuel prices (last regime documented, by the IMF in 2013; its
-      application in 2026 not verified)
+      monthly adjustment of fuel prices, written into the pricing regulation of 2019
     statut: annonce
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF, Country Report 13/130
         article: ¶ 9
+
+  - id: fuel-2019-tax
+    regime: fuel
+    periode: June 2019
+    date_effet: "2019-06-02"
+    portee: ajustement
+    # JO du 2/6/2019 d'après la presse (Jo24, Ammon) ; n° non vu ; texte lu sur copie privée.
+    nature: >
+      The special tax on fuels becomes a fixed amount: 370 fils a litre on gasoline 90, 575 on
+      gasoline 95, 700 on gasoline 98, 165 on diesel and kerosene, 60 JD a tonne on liquefied
+      petroleum gas, in place of percentage rates.
+    statut: annonce
+    avant: special tax on fuels in percentage of the price
+    apres: fixed special tax per litre or tonne, the same amounts in the ministry's formula of 2026
+    textes:
+      - titre: Regulation amending the special tax regulation No. 80 of 2000, 2019 (Gazette of
+          2 June 2019 according to the press; issue number not seen)
+        article: art. 2 (art. 3, item 9, of the regulation of 2000)
+      - titre: Ministry of Energy and Mineral Resources, communiqué « الحكومة تثبت الضريبة على المحروقات »
+
+  - id: fuel-2019-pricing
+    regime: fuel
+    periode: "2019"
+    date_effet: "2019"
+    portee: etape
+    rupture_de: fuel-2012
+    # Date de publication non vue (en vigueur à la publication, art. 1) ; texte lu sur copie privée.
+    nature: >
+      A regulation sets up the Fuel Pricing Committee in the Ministry of Energy and Mineral
+      Resources, meeting on the last day of each month, and writes the formula: average Platts
+      price of each product over the 30 days before the announcement, plus the costs of supply
+      and the special tax.
+    statut: annonce
+    apres: >-
+      monthly prices set by the Fuel Pricing Committee under the regulation of 2019; cylinder of
+      liquefied petroleum gas at 7 JD on the first of every month since January 2016
+    textes:
+      - titre: Regulation on the pricing of petroleum products, licensee commissions and tariff,
+          2019 (Gazette issue not seen)
+        article: art. 3, 5-7, 10-11
 
   # --- Électricité (hors budget général) -----------------------------------------------------
   - id: electricity-2015
@@ -282,3 +321,55 @@ etapes:
       - titre: Tariff decision (text not seen; reference forthcoming)
       - titre: IMF, end-of-mission statement, first review of the Extended Fund Facility
         article: 14 November 2016
+
+  - id: electricity-2017
+    regime: electricity
+    periode: January 2017
+    date_effet: "2017-01-01"
+    portee: etape
+    rupture_de: electricity-2016
+    nature: >
+      A fuel adjustment clause, in fils per kWh, is added every month to the bills of all
+      categories of consumers; the council of commissioners of the Energy and Minerals Regulatory
+      Commission sets it on the moving average of Brent prices over the three previous months.
+    statut: verifie
+    # Date lue dans la version anglaise de la brochure de 2022 (II. Fuel Clause Tariff) ; la
+    # décision de 2016-2017 elle-même n'est pas vue.
+    textes:
+      - titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), 2022
+        article: II. Fuel Clause Tariff, p. 13 (English)
+
+  - id: electricity-2022
+    regime: electricity
+    periode: April 2022
+    date_effet: "2022-04-01"
+    # Classé « etape » en attendant la décision humaine : une rupture (nouvelle population, tarif
+    # subventionné réservé aux inscrits de la plateforme) changerait tbl-sub-breaks et le test figé
+    # tests/test_timeline.py (cinq tournants). Décision lue dans la brochure de l'EMRC, JO non donné.
+    portee: etape
+    nature: >
+      The seven-block household tariff (33 to 265 fils per kWh, unchanged since 1 January 2016)
+      is replaced by two schedules: a subsidised tariff (50, 100 and 200 fils per kWh for 1-300,
+      301-600 and more than 600 kWh a month) for households registered on the electricity
+      subsidy platform, and an unsubsidised tariff (120 and 150 fils per kWh, below and above
+      1,000 kWh) for the others. Registration is open to Jordanian heads of family, for one
+      meter, and to three assimilated groups; beneficiaries of the National Aid Fund, of
+      Takaful 1 and 3 and of the Royal Grace receive the subsidised tariff without applying. A
+      fixed cash subsidy of 2.50 JD a month (51-200 kWh) or 2.00 JD (201-600 kWh) is deducted
+      from the bill.
+    statut: verifie
+    ce_que_cherche:
+      citation: المسجلين في منصة دعم الكهرباء
+      texte: EMRC, retail tariff, § 6
+    avant: >-
+      one household schedule of seven blocks, 33 to 265 fils per kWh, for all households
+      (1 January 2016 - 31 March 2022)
+    apres: >-
+      subsidised schedule (50/100/200 fils per kWh) for households registered on the platform,
+      unsubsidised schedule (120/150 fils per kWh) for the others; in force “until the council
+      of commissioners decides otherwise” (its application in 2026 not verified)
+    textes:
+      - titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), decision
+          of the council of commissioners under arts. 7 (b), 9 (b) and 47 of the General
+          Electricity Law 64/2002 (Gazette number not given)
+        article: § 6 and 13; table p. 16

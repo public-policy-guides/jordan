@@ -693,5 +693,140 @@
   },
   "URL": "https://dosweb.dos.gov.jo/wp-content/uploads/2017/08/Household2013-2014.pdf",
   "note": "dos-heis-rapport-2013-2014-en.pdf (282 p., bilingue, couverture « تشرين أول 2015 ») ; sha256 5cf365f8dd38216ec4626d4a2650f8832690106fdd373a87864cfe04f71824d5 ; tab. 5.1 p. PDF 208 (impr. 198)"
+ },
+ {
+  "id": "emrc-retail-tariff-2022",
+  "type": "legislation",
+  "title": "التعريفة الكهربائية (تعريفة التجزئة) / Electricity Tariff (Retail Tariff)",
+  "authority": "هيئة تنظيم قطاع الطاقة والمعادن (Energy and Minerals Regulatory Commission)",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     4,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.nepco.com.jo/assets/doc/tariff.pdf",
+  "note": "brochure bilingue arabe-anglais, 36 p., PDF créé le 17/1/2023 ; décision du conseil des commissaires, loi 64/2002 art. 7/b, 9/b, 47 ; en vigueur le 1/4/2022 ; n° du JO non donné (annonce) ; corpus mena emrc-tarif-detail-2022-ar-en.pdf, sha256 ea59129c…"
+ },
+ {
+  "id": "memr-fuel-prices-annual",
+  "type": "dataset",
+  "title": "أسعار البيع المحلية للمحروقات بأنواعها (Domestic retail prices of fuels), annual tables 2008-2026",
+  "author": [
+   {
+    "literal": "وزارة الطاقة والثروة المعدنية (Ministry of Energy and Mineral Resources)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://memr.gov.jo/AR/List/أسعار_البيع_المحلية_للمحروقات_بأنواعها",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "un PDF d'une page par année ; corpus mena memr-prix-carburants-AAAA-ar.pdf (SHA256SUMS)"
+ },
+ {
+  "id": "memr-fixed-fuel-tax-2019",
+  "type": "webpage",
+  "title": "الحكومة تثبت الضريبة على المحروقات (The government fixes the tax on fuels)",
+  "author": [
+   {
+    "literal": "وزارة الطاقة والثروة المعدنية (Ministry of Energy and Mineral Resources)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "URL": "https://www.memr.gov.jo/Ar/NewsDetails/الحكومة_تثبت_الضريبة_على_المحروقات",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "communiqué non daté sur la page (2019 d'après le contenu) ; corpus mena memr-taxe-fixe-carburants-2019-ar.html"
+ },
+ {
+  "id": "memr-fuel-pricing-formula-2026",
+  "type": "document",
+  "title": "معادلة تسعير المشتقات النفطية (Petroleum products pricing formula)",
+  "author": [
+   {
+    "literal": "وزارة الطاقة والثروة المعدنية (Ministry of Energy and Mineral Resources)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://memr.gov.jo/EBV4.0/Root_Storage/AR/EB_Info_Page/odpen2026.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "tableau d'une page ; corpus mena memr-formule-prix-derives-2026-ar.pdf"
+ },
+ {
+  "id": "jo-petroleum-pricing-regulation-2019",
+  "type": "legislation",
+  "title": "نظام تسعير المشتقات البترولية وعمولات المرخص له وتعرفته لسنة 2019 (Regulation on the pricing of petroleum products, licensee commissions and tariff, 2019)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://jordanianlaw.com/الأنظمة/نظام-تسعير-المشتقات-البترولية-وعمولا/",
+  "note": "texte lu sur une copie privée (jordanianlaw.com) ; numéro et date du JO non vus : annonce ; corpus mena jordanianlaw-reglement-prix-derives-petroliers-2019-ar.html"
+ },
+ {
+  "id": "jo-special-tax-amending-regulation-2019",
+  "type": "legislation",
+  "title": "نظام معدل لنظام الضريبة الخاصة لسنة 2019 (Regulation amending the special tax regulation No. 80 of 2000, 2019)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     2
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://jordan-lawyer.com/2019/07/01/special-tax-rules-year-2019/",
+  "note": "texte lu sur une copie privée (jordan-lawyer.com, signé le 24/4/2019) ; publication au JO le 2/6/2019 d'après la presse (Jo24, Ammon), numéro non vu : annonce ; corpus mena jordanlawyer-reglement-taxe-speciale-modif-2019-ar.html"
  }
 ]

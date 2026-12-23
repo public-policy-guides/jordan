@@ -1,4 +1,4 @@
-# Figure data, generated on 2026-12-22
+# Figure data, generated on 2026-12-23
 # series : subsidies-timeline
 # sources (citation) : 
 # source notes : 
@@ -19,8 +19,12 @@ fuel,step,2011-01,,prices frozen,text not seen,step fuel-2011
 fuel,rupture,2012-11-14,,"subsidy removed, except LPG",text not seen,step fuel-2012
 fuel,step,2012-11-14,,cash transfer to families,text not seen,step fuel-2012-transfer
 fuel,step,2013-01-01,,monthly adjustment resumes,text not seen,step fuel-2013
+fuel,adjustment,2019-06-02,,fixed special tax,text not seen,step fuel-2019-tax
+fuel,step,2019,,"pricing regulation, committee",text not seen,step fuel-2019-pricing
 electricity,adjustment,2015,,regulator renamed (EMRC),read,step electricity-2015
 electricity,step,2016-11,,tariff adjustment mechanism,text not seen,step electricity-2016
+electricity,step,2017-01-01,,monthly fuel clause,read,step electricity-2017
+electricity,step,2022-04-01,,subsidised tariff for registered households,read,step electricity-2022
 goods,budget heading,2007,2008,Staple foodstuffs,read,series jo-budget-subv-denrees
 goods,budget heading,2013,2017,Staple foodstuffs,read,series jo-budget-subv-denrees
 goods,budget heading,2009,2012,Foodstuffs and fuels,read,series jo-budget-subv-denrees-carburants

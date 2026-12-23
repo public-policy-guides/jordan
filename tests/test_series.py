@@ -24,6 +24,8 @@ SCRIPTS = {
                         "mof-subv-petrole-2003-2007"],
     "series_imf_2013": ["imf-cr13130-subv-carburants", "imf-cr13130-subv-carburants-programme",
                         "imf-cr13130-subv-alimentaires", "imf-cr13130-subv-alimentaires-programme"],
+    "series_memr_fuel": ["memr-prix-essence-90", "memr-prix-essence-95", "memr-prix-diesel",
+                         "memr-prix-kerosene", "memr-prix-gpl-12kg"],
 }
 
 
@@ -60,6 +62,31 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("imf-cr13130-subv-carburants", "2011", 567.0),
     ("imf-cr13130-subv-carburants-programme", "2013", 166.0),
     ("imf-cr13130-subv-alimentaires", "2016", 203.0),
+    ("memr-prix-essence-90", "2008-01", 430.0),
+    ("memr-prix-essence-90", "2008-12", 370.0),   # column 12/14-1 (image 2008)
+    ("memr-prix-gpl-12kg", "2008-01", 4.25),
+    ("memr-prix-essence-90", "2011-01", 655.0),   # column 1/11-1/1
+    ("memr-prix-gpl-12kg", "2012-12", 10.0),
+    ("memr-prix-diesel", "2015-12", 400.0),
+    ("memr-prix-gpl-12kg", "2015-12", 7.5),       # 1 Dec; 7.00 from 7 Dec
+    ("memr-prix-essence-90", "2016-06", 560.0),   # 6/22-1 column
+    ("memr-prix-essence-90", "2018-06", 860.0),   # one-day column 6/1; 815 from 2 June
+    ("memr-prix-essence-90", "2019-01", 695.0),
+    ("memr-prix-essence-95", "2019-01", 905.0),
+    ("memr-prix-diesel", "2019-01", 560.0),
+    ("memr-prix-kerosene", "2019-01", 560.0),
+    ("memr-prix-gpl-12kg", "2019-01", 7.0),
+    ("memr-prix-essence-90", "2019-06", 750.0),   # 780 from 11 June
+    ("memr-prix-diesel", "2020-12", 470.0),
+    ("memr-prix-kerosene", "2023-01", 785.0),     # 620 from 3 January
+    ("memr-prix-essence-90", "2024-12", 860.0),
+    ("memr-prix-essence-95", "2024-12", 1105.0),
+    ("memr-prix-diesel", "2024-12", 680.0),
+    ("memr-prix-kerosene", "2024-12", 620.0),
+    ("memr-prix-essence-90", "2026-05", 1000.0),
+    ("memr-prix-essence-95", "2026-05", 1310.0),
+    ("memr-prix-diesel", "2026-05", 790.0),
+    ("memr-prix-kerosene", "2026-05", 550.0),
 ])
 def test_valeurs_relues_a_l_image(serie, periode, valeur):
     v = lire(CACHE / f"{serie}.csv")[periode][0]

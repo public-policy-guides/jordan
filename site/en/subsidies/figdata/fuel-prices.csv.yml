@@ -1,0 +1,5 @@
+series: [memr-fuel-prices]
+sources: []
+fiches: []
+caveats: ["Price in force on the 1st of each month; changes within a month not drawn. Constant prices of 2025: calculated values (annual consumer price index, 2018 = 100), not shown for 2026."]
+generated: 2026-12-23
