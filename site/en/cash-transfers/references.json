@@ -735,5 +735,36 @@
    ]
   },
   "note": "texte d'origine lu dans sa reproduction par Addustour (« صدور الارادة الملكية بالموافقة على نظام التأمين الصحي المدني لسنة 2004 ») ; modifications ultérieures non lues (règlement 9/2022 annoncé) ; JO n° 4666 du 1/7/2004, p. 3257, d'après le texte consolidé de narc.gov.jo (annoncé par une recherche, PDF en timeout, non vu : annonce) ; capture non faite"
+ },
+ {
+  "id": "petra-mosd-takaful-3-2020-12",
+  "type": "article-newspaper",
+  "title": "وزير التنمية: زيادة عدد المستهدفين من برنامج الدعم التكميلي وإطلاق برنامج تكافل 3 (Minister of Social Development: more households targeted by the complementary support programme, launch of Takaful-3)",
+  "container-title": "وكالة الأنباء الأردنية بترا (Jordan News Agency, Petra)",
+  "author": [
+   {
+    "literal": "حاتم الظاظا"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     3
+    ]
+   ]
+  },
+  "URL": "https://www.petra.gov.jo/Include/InnerPage.jsp?lang=ar&ID=160998&name=news",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "agence officielle, déclaration du ministre du Développement social Ayman Al-Mufleh du 3/12/2020 ; Takaful-3 : 100 000 ménages, 100 M JD d'aide extérieure, un an, « وتتراوح قيمة المبلغ من 70 دينارًا الى 136 دينارا », 57 indicateurs ; annonce avant paiement, pas de barème par taille ; corpus mena petra-mosd-takaful-3-2020-12-03-ar.html (sha256 968d9f11…)"
  }
 ]
