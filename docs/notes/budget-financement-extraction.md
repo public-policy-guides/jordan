@@ -43,3 +43,8 @@ idem côté amortissements. « اطفاء سندات اليورو » et « …ا
 - Les indicatifs N+1/N+2 et la « loi N-1 votée » sont lus mais non publiés.
 - Tableaux des unités gouvernementales (« موازنة التمويل / المصادر المقدرة للوحدات الحكومية », fichiers `unites`) : non traités (autre périmètre).
 - 2009 : loi 2009 seule du lot sans page imprimée sur la page 5 → « no page number printed ».
+
+## Sondage sur image (2026-12-24)
+Pages rendues à 170 dpi et relues à l'œil, toutes les lignes de la section « موازنة التمويل » dans les colonnes « loi N » et
+« réel N-2 » : loi 2011 (PDF p. 6, réel 2009), loi 2016 (PDF p. 6, réel 2014), loi 2019 (p. 8, réel 2017) ; avec la loi 2024
+déjà relue (p. 9). 60 valeurs, aucun écart avec les séries. Un point par loi figé dans `tests/test_series.py`.

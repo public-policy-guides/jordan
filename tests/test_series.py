@@ -122,6 +122,9 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-budget-fin-emp-amort-interieur-reel", "2022", 3685.971),
     ("jo-budget-fin-emp-remb-ext-reel", "2022", 575.122396),
     ("jo-budget-fin-emp-deficit-loi", "2024", 2068.685),                # same page, column « 2024 estimated »
+    ("jo-budget-fin-src-emprunts-interieurs-loi", "2011", 5053.158),    # law 2011, table 6, PDF p. 6 (image, thousands of JD)
+    ("jo-budget-fin-emp-autres-utilisations-reel", "2014", 1773.06),    # law 2016, table 6, PDF p. 6 (image)
+    ("jo-budget-fin-emp-remb-ext-reel", "2017", 709.221),               # law 2019, table 6, p. 8 (image)
     ("jo-budget-fin-total-sources-loi", "2024", 7498.744),
     ("jo-dette-totale-mof", "2020", 26499.3),              # MoF bulletin Jan. 2022, table 37, PDF p. 60 (image) = half-yearly report 2021
     ("jo-dette-totale-mof", "2021", 28763.1),              # same page (image)
