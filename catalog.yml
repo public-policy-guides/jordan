@@ -210,6 +210,46 @@
       url: https://www.mof.gov.jo
   caveats:
     - "Sous-ligne de mof-subv-produits-2003-2007 (toute la subvention en 2003-2004). Budget 2008 (160,0) non écrit."
+- id: imf-cr13130-subv-carburants
+  titre: "Subventions aux carburants, Fuel subsidies, FMI CR 13/130, tableau 2a, 2011-2016"
+  unite: millions de JD courants
+  cle: "imf-cr-13-130-2013, table 2a"
+  frequence: A
+  sources:
+    - nom: "IMF, Country Report 13/130 (April 2013), table 2a « Jordanian Central Government: Summary of Fiscal Operations, 2011–18 », line « Fuel subsidies »"
+      url: https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf
+  caveats:
+    - "Millésime d'avril 2013 : 2011 (sans mention), 2012 préliminaire, 2013 programme révisé, 2014-2016 projections ; 2017-2018 (projections) non écrits. Les colonnes « Prog. » 2012 et 2013 sont dans la série -programme. Lu par scripts/series_imf_2013.py (PDF p. 37 = p. imprimée 35)."
+- id: imf-cr13130-subv-carburants-programme
+  titre: "Subventions aux carburants, Fuel subsidies, FMI CR 13/130, tableau 2a, colonnes programme 2012-2013"
+  unite: millions de JD courants
+  cle: "imf-cr-13-130-2013, table 2a"
+  frequence: A
+  sources:
+    - nom: "IMF, Country Report 13/130 (April 2013), table 2a « Jordanian Central Government: Summary of Fiscal Operations, 2011–18 », line « Fuel subsidies »"
+      url: https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf
+  caveats:
+    - "Colonnes « Prog. » 2012 et « Prog. 1/ » 2013 du tableau 2a (programme initial), à ne pas lire comme des réalisés."
+- id: imf-cr13130-subv-alimentaires
+  titre: "Subvention alimentaire, Food subsidy, FMI CR 13/130, tableau 2a, 2011-2016"
+  unite: millions de JD courants
+  cle: "imf-cr-13-130-2013, table 2a"
+  frequence: A
+  sources:
+    - nom: "IMF, Country Report 13/130 (April 2013), table 2a « Jordanian Central Government: Summary of Fiscal Operations, 2011–18 », line « Food subsidy »"
+      url: https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf
+  caveats:
+    - "Millésime d'avril 2013 : 2011 (sans mention), 2012 préliminaire, 2013 programme révisé, 2014-2016 projections ; 2017-2018 (projections) non écrits. Les colonnes « Prog. » 2012 et 2013 sont dans la série -programme. Lu par scripts/series_imf_2013.py (PDF p. 37 = p. imprimée 35)."
+- id: imf-cr13130-subv-alimentaires-programme
+  titre: "Subvention alimentaire, Food subsidy, FMI CR 13/130, tableau 2a, colonnes programme 2012-2013"
+  unite: millions de JD courants
+  cle: "imf-cr-13-130-2013, table 2a"
+  frequence: A
+  sources:
+    - nom: "IMF, Country Report 13/130 (April 2013), table 2a « Jordanian Central Government: Summary of Fiscal Operations, 2011–18 », line « Food subsidy »"
+      url: https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf
+  caveats:
+    - "Colonnes « Prog. » 2012 et « Prog. 1/ » 2013 du tableau 2a (programme initial), à ne pas lire comme des réalisés."
 - id: jo-budget-soutien-institutions
   titre: Support to government institutions, دعم المؤسسات الحكومية (actual)
   unite: millions de JD courants

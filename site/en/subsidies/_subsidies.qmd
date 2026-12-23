@@ -260,16 +260,8 @@ The actual of 2015 equals the staple foodstuffs heading of table 6 of the law fo
 
 **The IMF's tables give fuel and food subsidies separately for the years of the 2012 reform.** In its first review of the Stand-By Arrangement [@imf-cr-13-130-2013, table 2a], the IMF prints the fuel subsidy at 567 million JD in 2011 and, as a preliminary figure, 674 million JD in 2012, then zero from 2013 in its revised programme; the food subsidy stays between 203 and 227 million JD from 2011 to 2016 (@tbl-sub-imf). The sum of the two lines, 784 million JD in 2011 and 884 million JD in 2012, is close to the combined heading of foodstuffs and fuels of the budget laws, 778.2 and 889.3 million JD; the two families are set side by side, and the closeness does not establish that they cover the same expenditure.
 
-| Line | 2011<br>(actual) | 2012<br>(programme) | 2012<br>(preliminary) | 2013<br>(programme) | 2013<br>(revised) | 2014<br>(projection) | 2015<br>(projection) | 2016<br>(projection) |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fuel subsidies | 567 | 626 | 674 | 166 | 0 | 0 | 0 | 0 |
-| Food subsidy | 217 | 185 | 210 | 225 | 225 | 227 | 223 | 203 |
+{{< include _gen/sub-cost-imf-tableau-series.md >}}
 
-: Fuel and food subsidies in the IMF's table of central government operations, 2011-2016 (million JD) {#tbl-sub-imf .tableau-prose}
-
-Source: [@imf-cr-13-130-2013, table 2a, “Jordanian Central Government: Summary of Fiscal Operations, 2011–18”, p. 37 of the PDF file]; values transcribed from the report for this table. Programme, revised and projection columns are forecasts made in early 2013, not outcomes.
-
-<!-- TODO (donnees) nouvelles séries imf-subv-carburants-2011-2016 et imf-subv-denrees-2011-2016 (famille rapport extérieur, prévisions marquées) -->
 
 ## Who gains from fuel subsidies: the IMF assessment of 2012 {#sec-sub-who-gains}
 

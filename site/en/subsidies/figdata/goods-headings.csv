@@ -1,8 +1,8 @@
-# Figure data, generated on 2026-12-19
+# Figure data, generated on 2026-12-22
 # series : jo-subv-produits-intitules
 # sources (citation) : 
-# fiches : 
-# méthode/hypothèses : Shares are calculated, not observed. Headings are not linked; none is printed for 2019-2020.
+# source notes : 
+# method/assumptions : Shares are calculated, not observed. Headings are not linked; none is printed for 2019-2020.
 # note : Subsidies on goods by heading of the budget laws, actual, 2008-2024: % of general expenditure and % of GDP
 year,heading,jd_current,pct_expenditure,pct_gdp
 2008,Staple foodstuffs,221.0,4.07,1.21

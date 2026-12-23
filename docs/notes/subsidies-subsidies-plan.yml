@@ -563,8 +563,24 @@ sections:
             225-203), statuses of columns (actual, preliminary, programme). One sentence placing
             the two IMF lines beside the budget heading (784 / 778.2 in 2011; 884 / 889.3 in
             2012) without asserting the perimeters are the same.
-        todo:
-          - "(donnees) nouvelles séries imf-subv-carburants-2011-2016 et imf-subv-denrees-2011-2016 (famille rapport extérieur, prévisions marquées)"
+        blocs:
+          - type: tableau_series
+            label: tbl-sub-imf
+            riche: true
+            legende: >-
+              Fuel and food subsidies in the IMF's table of central government operations,
+              2011-2016
+            unite: million JD
+            series:
+              - {serie: imf-cr13130-subv-carburants, libelle: Fuel subsidies}
+              - {serie: imf-cr13130-subv-carburants-programme, libelle: "Fuel subsidies, programme"}
+              - {serie: imf-cr13130-subv-alimentaires, libelle: Food subsidy}
+              - {serie: imf-cr13130-subv-alimentaires-programme, libelle: "Food subsidy, programme"}
+            note: >-
+              One vintage, April 2013. 2011 as printed; 2012 preliminary; 2013 revised programme;
+              2014-2016 projections. The programme columns are those printed for 2012 and 2013
+              beside the preliminary and revised figures: they are targets, not outcomes. No share
+              of GDP or of expenditure is computed: most points are projections.
 
   - id: who-gains
     type: autre

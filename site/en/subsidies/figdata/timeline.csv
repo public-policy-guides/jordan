@@ -1,8 +1,8 @@
-# Figure data, generated on 2026-12-14
+# Figure data, generated on 2026-12-22
 # series : subsidies-timeline
 # sources (citation) : 
-# fiches : 
-# méthode/hypothèses : Hollow markers: steps whose Jordanian text is not seen (known from the IMF, another secondary source or a budget law only). Bars: years with a non-zero actual; no budget heading before 2007 in the series, and no actual after 2024.
+# source notes : 
+# method/assumptions : Hollow markers: steps whose Jordanian text is not seen (known from the IMF, another secondary source or a budget law only). Bars: years with a non-zero actual; no budget heading before 2007 in the series, and no actual after 2024.
 # note : Price subsidies, 1988-2026: steps of the scheme by component and years with an actual under each budget heading
 lane,kind,start,end,label,status,evidence
 food,candidate rupture,1988,,open-ended food subsidies,text not seen,step food-1988

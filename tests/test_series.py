@@ -22,6 +22,8 @@ SCRIPTS = {
     "series_mof": ["mof-subv-produits-mensuel"],
     "series_mof_2008": ["mof-subv-produits-2003-2007", "mof-subv-denrees-2003-2007",
                         "mof-subv-petrole-2003-2007"],
+    "series_imf_2013": ["imf-cr13130-subv-carburants", "imf-cr13130-subv-carburants-programme",
+                        "imf-cr13130-subv-alimentaires", "imf-cr13130-subv-alimentaires-programme"],
 }
 
 
@@ -55,6 +57,9 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("mof-subv-produits-2003-2007", "2005", 600.1),
     ("mof-subv-denrees-2003-2007", "2007", 200.4),
     ("mof-subv-petrole-2003-2007", "2005", 530.8),
+    ("imf-cr13130-subv-carburants", "2011", 567.0),
+    ("imf-cr13130-subv-carburants-programme", "2013", 166.0),
+    ("imf-cr13130-subv-alimentaires", "2016", 203.0),
 ])
 def test_valeurs_relues_a_l_image(serie, periode, valeur):
     v = lire(CACHE / f"{serie}.csv")[periode][0]

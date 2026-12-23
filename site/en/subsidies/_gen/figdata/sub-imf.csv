@@ -1,0 +1,13 @@
+# Figure data — generated on 2026-12-22
+# series : imf-cr13130-subv-carburants, imf-cr13130-subv-carburants-programme, imf-cr13130-subv-alimentaires, imf-cr13130-subv-alimentaires-programme
+# sources (citation) : [@imf-cr-13-130-2013, table 2a]
+# source notes : 
+# method/assumptions : 
+# note : Fuel and food subsidies in the IMF's table of central government operations, 2011-2016 (million JD)
+Year,Fuel subsidies,"Fuel subsidies, programme",Food subsidy,"Food subsidy, programme"
+2011,567.0,,217.0,
+2012,674.0,626.0,210.0,185.0
+2013,0.0,166.0,225.0,225.0
+2014,0.0,,227.0,
+2015,0.0,,223.0,
+2016,0.0,,203.0,
