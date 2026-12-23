@@ -19,6 +19,13 @@ sys.path.insert(0, str(RACINE / "scripts"))
 
 SCRIPTS = {
     "series_budget": ["jo-budget-art-253", "jo-budget-art-253-estime"],
+    "series_budget_finances": ["jo-budget-eco-g21", "jo-budget-eco-g22", "jo-budget-eco-g24",
+                               "jo-budget-eco-g25", "jo-budget-eco-g26", "jo-budget-eco-g27",
+                               "jo-budget-eco-g28", "jo-budget-eco-g31",
+                               "jo-budget-solde-avant-dons", "jo-budget-solde-apres-dons"],
+    "series_dette": ["jo-dette-exterieure-cbj", "jo-dette-interieure-brute-cbj",
+                     "jo-dette-interieure-gouv-central-cbj", "jo-dette-interieure-unites-cbj",
+                     "jo-dette-totale-mof", "jo-dette-interieure-mof", "jo-dette-exterieure-mof"],
     "series_mof": ["mof-subv-produits-mensuel"],
     "series_mof_2008": ["mof-subv-produits-2003-2007", "mof-subv-denrees-2003-2007",
                         "mof-subv-petrole-2003-2007"],
@@ -54,6 +61,17 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-budget-art-253", "2024", 217.6),
     ("jo-budget-art-253-estime", "2017", 180.0),
     ("jo-budget-art-253-estime", "2026", 251.0),
+    ("jo-budget-eco-g21", "2023", 4739.72781),    # law 2025, table 15, PDF p. 28 (image): 4,739,727,810
+    ("jo-budget-eco-g22", "2023", 607.063319),    # same page, group 22 total
+    ("jo-budget-eco-g24", "2022", 1427.67117),    # law 2024, table 15, PDF p. 28, group 24 total
+    ("jo-budget-solde-apres-dons", "2022", -1552.555899),  # law 2024, table 6: 1,552,555,899-
+    ("jo-budget-solde-avant-dons", "2022", -2344.734463),  # law 2024, table 6: 2,344,734,463-
+    ("jo-budget-solde-apres-dons", "2007", -615.114),      # law 2009, table 6: deficit printed +615,114 (thousand JD), sign reversed
+    ("jo-dette-exterieure-cbj", "2019", 12338.2),          # CBJ bulletin, sheet si_18, last line, first column
+    ("jo-dette-interieure-brute-cbj", "2019", 17738.1),    # CBJ bulletin, sheet si_19, Gross Domestic Debt
+    ("jo-dette-interieure-brute-cbj", "1998", 1152.0),     # idem, last column (1998)
+    ("jo-dette-totale-mof", "2025", 36559.9),              # MoF bulletin Oct. 2026, table 34, PDF p. 46
+    ("jo-dette-exterieure-mof", "2022", 16488.9),          # idem
     ("mof-subv-produits-mensuel", "2025-12", 93.0),
     ("mof-subv-produits-mensuel", "2026-09", 29.9),
     ("mof-subv-produits-2003-2007", "2005", 600.1),

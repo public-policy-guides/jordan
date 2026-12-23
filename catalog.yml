@@ -696,3 +696,195 @@
     - "Prix en vigueur au 1er du mois (période AAAA-MM), lu à la colonne imprimée qui commence au plus tard le 1er ; aucune moyenne. Les changements en cours de mois (nombreux en 2008-2010 : colonnes de 2 à 3 semaines ; puis 2011, 2012, déc. 2015, juin 2016, janv. et juin 2018, juin 2019, janv. 2023) sont listés dans data/diagnostics/memr-fuel-changements-intra-mensuels.csv. Exemple : au 1er juin 2018 le prix est celui d'un seul jour (colonne « 6/1 »)."
     - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus jordanie, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
     - "Prix de détail officiels, avant subvention ou taxe : ne mesure pas le coût de la subvention. Essence 98, gazoles de bateaux et d'électricité, GPL de 50 kg non retenus."
+- id: jo-budget-eco-g21
+  titre: "Current expenditure, economic group 21, Compensation of employees (تعويضات العاملين) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 21
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 21 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g22
+  titre: "Current expenditure, economic group 22, Use of goods and services (استخدام السلع والخدمات) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 22
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 22 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g24
+  titre: "Current expenditure, economic group 24, Interest (الفوائد) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 24
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 24 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g25
+  titre: "Current expenditure, economic group 25, Subsidies (الإعانات) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 25
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 25 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Le total du groupe 25 de la loi 2019 (réalisé 2017) est imprimé alors que les articles 253 et 255 ne le sont pas (exception expliquée, voir jo-budget-art-253) : la valeur 2017 est le total imprimé du groupe. Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g26
+  titre: "Current expenditure, economic group 26, Support / grants (to government units) (الدعم /المنح) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 26
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 26 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Chute du réalisé 2018 à 2019 (122,5 à 21,1 millions de JD) : rupture non expliquée par le document (le réalisé 2018 exclut les 29 unités publiques passées au budget en 2019) ; ne pas raccorder 2018-2019. Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g27
+  titre: "Current expenditure, economic group 27, Social benefits (المنافع الاجتماعية) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 27
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 27 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g28
+  titre: "Current expenditure, economic group 28, Other expenses (نفقات أخرى) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 28
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 28 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-eco-g31
+  titre: "Current expenditure, economic group 31, Non-financial assets (اصول غير مالية) (actual)"
+  unite: millions de JD courants
+  perimetre: budget général (central government), classification économique, groupe 31
+  sources:
+    - nom: General Budget Department, budget laws 2017-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », line « المجموع » of group 31 (column « actual »)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Réalisés 2015-2024 (lois 2017-2026, colonne « فعلي » = année N-2), tableau repéré par son titre, une seule page par loi (PDF p. 18, 18, 24, 25, 27, 28, 28, 28, 28, 29). Milliers de JD (lois 2017-2019) puis JD, écrits en millions. Code et libellé du groupe tels qu'imprimés, identiques dans les dix lois (aucun changement de libellé : pas de coupure). La colonne source de chaque valeur donne la loi, la page et le libellé."
+    - "Rupture 2018-2019 : le réalisé 2018 (loi 2020) exclut les 29 unités publiques passées au budget général en 2019 ; ne pas raccorder à travers cette date."
+    - "Contrôles (scripts/series_budget_finances.py, six colonnes de chaque loi) : total du groupe = somme de ses articles ; total général = somme des groupes ; total général = « النفقات الجارية » du tableau 6 de la même loi (jo-budget-depenses-courantes) : écart nul à l'arrondi dans les dix lois, pas de différence de périmètre. Le groupe 31 (actifs non financiers) est inclus dans les dépenses courantes. Pas de groupe 23 imprimé."
+
+- id: jo-budget-solde-avant-dons
+  titre: Overall balance of the general budget before grants, العجز/الوفر قبل المنح (actual; negative = deficit)
+  unite: millions de JD courants
+  perimetre: budget général (central government)
+  sources: *lois
+  caveats:
+    - "Ligne imprimée du tableau 6, réalisés 2007-2024 (lois 2009-2026). Jusqu'à la loi 2016 la ligne est intitulée « العجز » et imprimée positive pour un déficit ; depuis la loi 2017, « العجز/الوفر » et négative pour un déficit. Série écrite négative = déficit ; le signe des lois 2009-2016 (réalisés 2007-2014) est inversé, mention dans la colonne source. Aucune valeur calculée."
+    - "Contrôle (scripts/series_budget_finances.py, six colonnes de chaque loi) : solde = recettes intérieures - dépenses publiques, à l'arrondi ; la convention de signe est ainsi vérifiée loi par loi."
+    - "Rupture 2018-2019 : le réalisé 2018 exclut les 29 unités publiques passées au budget général en 2019."
+- id: jo-budget-solde-apres-dons
+  titre: Overall balance of the general budget after grants, العجز/الوفر بعد المنح (actual; negative = deficit)
+  unite: millions de JD courants
+  perimetre: budget général (central government)
+  sources: *lois
+  caveats:
+    - "Ligne imprimée du tableau 6, réalisés 2007-2024 (lois 2009-2026) ; mêmes conventions de signe que jo-budget-solde-avant-dons (signe inversé pour les lois 2009-2016)."
+    - "Contrôles (six colonnes de chaque loi) : solde = recettes publiques - dépenses publiques, à l'arrondi ; ligne de financement « تسديد عجز الموازنة » (tableau « موازنة التمويل ») = déficit après dons (0 quand le solde est un excédent, colonnes indicatives des lois 2017-2018). Les autres lignes de financement (emprunts, amortissements) ne sont pas extraites."
+    - "Rupture 2018-2019 : le réalisé 2018 exclut les 29 unités publiques passées au budget général en 2019."
+
+- id: jo-dette-exterieure-cbj
+  titre: "External public debt outstanding (budget and guaranteed), including collateralized Brady bonds, end of year"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Central Bank of Jordan, annual statistical bulletin (xlsx), si_18 (table 18), source Ministry of Finance
+      url: https://www.cbj.gov.jo
+  caveats:
+    - "Contrôles (scripts/series_dette.py) : encours = prêts à long terme + court terme + obligations + crédit-bail + titres publics (hors Brady) ; prêts à long terme = leurs cinq groupes de prêteurs ; avec Brady = hors Brady + Brady. Aucun total de dette publique n'est imprimé par le bulletin CBJ : aucune somme intérieure + extérieure n'est écrite (champs différents : l'extérieur comprend la dette garantie, l'intérieur les unités à budget propre mais pas les garanties intérieures)."
+    - "Fin de période, 1998-2019 ou 1990-2019 selon la série : l'édition du bulletin au corpus s'arrête à 2019 dans ces tableaux (le tableau 17 va jusqu'à 2020). Valeurs en millions de JD entiers avant 2007 environ."
+    - "Encours décaissé moins remboursements, 1990-2019 (nouvelle méthodologie, rien avant 1990). Les obligations d'État en dollars et eurobonds sont dans la ligne « Government Bonds »."
+
+- id: jo-dette-interieure-brute-cbj
+  titre: "Gross domestic debt of the central government (budgetary central government and own-budget agencies), end of year"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Central Bank of Jordan, annual statistical bulletin (xlsx), si_19 (table 19), source Ministry of Finance
+      url: https://www.cbj.gov.jo
+  caveats:
+    - "Contrôles (scripts/series_dette.py) : dette intérieure brute = gouvernement central (budget) + unités à budget propre. Aucun total de dette publique n'est imprimé par le bulletin CBJ : aucune somme intérieure + extérieure n'est écrite (champs différents : l'extérieur comprend la dette garantie, l'intérieur les unités à budget propre mais pas les garanties intérieures)."
+    - "Fin de période, 1998-2019 ou 1990-2019 selon la série : l'édition du bulletin au corpus s'arrête à 2019 dans ces tableaux (le tableau 17 va jusqu'à 2020). Valeurs en millions de JD entiers avant 2007 environ."
+
+- id: jo-dette-interieure-gouv-central-cbj
+  titre: "Gross domestic debt of the budgetary central government, end of year"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Central Bank of Jordan, annual statistical bulletin (xlsx), si_19 (table 19), source Ministry of Finance
+      url: https://www.cbj.gov.jo
+  caveats:
+    - "Contrôles (scripts/series_dette.py) : = bons et obligations du Trésor + obligations de développement + prêts et avances. Aucun total de dette publique n'est imprimé par le bulletin CBJ : aucune somme intérieure + extérieure n'est écrite (champs différents : l'extérieur comprend la dette garantie, l'intérieur les unités à budget propre mais pas les garanties intérieures)."
+    - "Fin de période, 1998-2019 ou 1990-2019 selon la série : l'édition du bulletin au corpus s'arrête à 2019 dans ces tableaux (le tableau 17 va jusqu'à 2020). Valeurs en millions de JD entiers avant 2007 environ."
+
+- id: jo-dette-interieure-unites-cbj
+  titre: "Gross domestic debt of own-budget government agencies, end of year"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Central Bank of Jordan, annual statistical bulletin (xlsx), si_19 (table 19), source Ministry of Finance
+      url: https://www.cbj.gov.jo
+  caveats:
+    - "Contrôles (scripts/series_dette.py) : fait partie de la dette intérieure brute (voir jo-dette-interieure-brute-cbj). Aucun total de dette publique n'est imprimé par le bulletin CBJ : aucune somme intérieure + extérieure n'est écrite (champs différents : l'extérieur comprend la dette garantie, l'intérieur les unités à budget propre mais pas les garanties intérieures)."
+    - "Fin de période, 1998-2019 ou 1990-2019 selon la série : l'édition du bulletin au corpus s'arrête à 2019 dans ces tableaux (le tableau 17 va jusqu'à 2020). Valeurs en millions de JD entiers avant 2007 environ."
+
+- id: jo-dette-totale-mof
+  titre: "Government debt outstanding excluding SSIF holdings, total, end of year (MoF bulletin)"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
+      url: https://www.mof.gov.jo
+  caveats:
+    - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
+    - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure (lignes imprimées) à l'arrondi (0,05 par valeur)."
+
+- id: jo-dette-interieure-mof
+  titre: "Government domestic debt excluding SSIF holdings, end of year (MoF bulletin)"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
+      url: https://www.mof.gov.jo
+  caveats:
+    - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
+    - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
+
+- id: jo-dette-exterieure-mof
+  titre: "Government external debt excluding SSIF holdings, end of year (MoF bulletin)"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
+      url: https://www.mof.gov.jo
+  caveats:
+    - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
+    - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
