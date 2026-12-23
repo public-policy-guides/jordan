@@ -709,5 +709,31 @@
   },
   "URL": "https://documents1.worldbank.org/curated/en/560551617132436893/pdf/Hashemite-Kingdom-of-Jordan-Social-Security-Corporation-SSC-Toward-Coverage-Expansion-and-a-More-Adequate-Equitable-and-Sustainable-Pension-System.pdf",
   "note": "Source non nationale. Année à vérifier sur la page de garde (chemin d'URL ~mars 2021)."
+ },
+ {
+  "id": "jo-civil-health-insurance-regulation-83-2004",
+  "type": "legislation",
+  "title": "نظام التأمين الصحي المدني رقم (83) لسنة 2004 (Civil Health Insurance Regulation No. 83 of 2004)",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "number": "83",
+  "URL": "https://www.addustour.com/articles/787187",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "texte d'origine lu dans sa reproduction par Addustour (« صدور الارادة الملكية بالموافقة على نظام التأمين الصحي المدني لسنة 2004 ») ; modifications ultérieures non lues (règlement 9/2022 annoncé) ; JO non vu : annonce ; capture non faite"
  }
 ]
