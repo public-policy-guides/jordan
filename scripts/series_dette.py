@@ -20,6 +20,12 @@ Sources (corpus ``corpus/jordanie``, not versioned):
   table 34 « main debt indicators » (found by its title): debt outstanding of the government
   excluding the holdings of the Social Security Investment Fund (SSIF), total, domestic and external,
   end of 2022-2025. Control: total = domestic + external (printed).
+  Same bulletin, tables 36 « domestic debt / budgetary », 37 « domestic guaranteed debt » and 38
+  « domestic debt (budgetary and guaranteed) », line « ... excluding the debt holding by SSIF »,
+  the four end-year columns 2022-2025 (the monthly columns are not read):
+  ``jo-dette-interieure-budgetaire-mof`` and ``jo-dette-interieure-garantie-mof``. Controls: table
+  38 = table 36 + table 37, and table 38 = domestic debt of table 34 (the MoF domestic debt
+  includes the guaranteed debt). Values of table 37 checked on the page image (PDF p. 49).
 - Ministry of Finance, half-yearly reports 2021 and 2022 (``mof-rapport-semestriel-<year>-ar.pdf``),
   section « المديونية الخارجية والداخلية » (found by « SSIF » + the external and domestic debt headings; the 2021 text layer garbles the title): the paragraphs give
   the end-June balance and, as comparative, the END-OF-YEAR balance of the previous year, excluding
@@ -92,6 +98,34 @@ def verifie(nom: str, total: dict, parts: list[dict], erreurs: list[str]):
         s = sum((d[y] or 0.0) for d in parts)
         if abs(total[y] - s) > arrondi(total[y]) + sum(arrondi(d[y]) for d in parts) + 1e-9:
             erreurs.append(f"{nom} {y} : total {total[y]}, somme {s:.2f}")
+
+
+_MN_TOUS = re.compile(r"(?<![\d,.])\d{1,3}(?:,\d{3})*\.\d(?![\d])")
+# Tables 36-38 of the MoF bulletin: line read (English label, letters only, prefix) -> series id.
+MOF_36_38 = {36: ("Domesticdebtexcludingthedebtholding", "jo-dette-interieure-budgetaire-mof"),
+             37: ("DebtexcludingthedebtholdingbySSIF", "jo-dette-interieure-garantie-mof"),
+             38: ("DomesticdebtofDebtexcludingthedebt", None)}
+
+
+def mof_annuel(corpus: Path, table: int, prefixe: str, erreurs: list[str]) -> tuple[dict, str]:
+    """{year: value} of the four end-year columns (the last four amounts of the line, years read
+    in the header line that ends with four years) of table ``table`` of the MoF bulletin."""
+    toutes = pages(corpus / MOF)
+    for i, p in enumerate(toutes):
+        if not any(re.search(rf"Table \({table}\)", ln, re.I) for ln in p):
+            continue
+        annees_ = None
+        for ln in p:
+            ys = re.findall(r"(?<!\d)20\d\d(?!\d)", ln)
+            if len(ys) >= 4 and annees_ is None and re.search(r"20\d\d\s*$", ln.strip()):
+                annees_ = [int(y) for y in ys[-4:]]
+            if re.sub(r"[^A-Za-z]", "", ln).startswith(prefixe):
+                m = _MN_TOUS.findall(ln)
+                if len(m) >= 17 and annees_:
+                    return (dict(zip(annees_, [float(x.replace(",", "")) for x in m[-4:]])),
+                            f"PDF p. {i + 1}")
+    erreurs.append(f"MoF table {table} : ligne {prefixe} introuvable")
+    return {}, "?"
 
 
 def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
@@ -225,6 +259,22 @@ def main(argv: list[str] | None = None) -> int:
                                        f"table 34 « main debt indicators », {page}, line "
                                        f"« {EN[nom]} debt excluding SSIF », end-year {y}")}
                            for y, v in sorted(mof[nom].items())]
+    # tables 36-38: budgetary and guaranteed domestic debt, end of 2022-2025
+    t: dict[int, tuple[dict, str]] = {n: mof_annuel(a.corpus, n, pre, erreurs)
+                                      for n, (pre, _) in MOF_36_38.items()}
+    if all(t[n][0] for n in MOF_36_38):
+        verifie("MoF table 38 = 36 + 37", t[38][0], [t[36][0], t[37][0]], erreurs)
+        if len(mof) == 3:
+            verifie("MoF table 38 = domestic debt of table 34", t[38][0], [mof["interieure"]],
+                    erreurs)
+        for n, (_, sid) in MOF_36_38.items():
+            if sid:
+                titre = {36: "domestic debt / budgetary", 37: "domestic guaranteed debt"}[n]
+                sortie[sid] = [{"periode": y, "valeur": v,
+                                "source": (f"Ministry of Finance, monthly bulletin October 2026, "
+                                           f"table {n} « {titre} », {t[n][1]}, line « debt excluding "
+                                           f"the debt holding by SSIF », end-year {y}")}
+                               for y, v in sorted(t[n][0].items())]
     # end-2020 and end-2021, excluding SSIF, from the half-yearly reports (comparatives)
     ids34 = {"total": "jo-dette-totale-mof", "interieure": "jo-dette-interieure-mof",
              "exterieure": "jo-dette-exterieure-mof"}

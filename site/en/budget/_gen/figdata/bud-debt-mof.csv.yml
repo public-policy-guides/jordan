@@ -1,4 +1,4 @@
-series: [jo-dette-totale-mof, jo-dette-interieure-mof, jo-dette-exterieure-mof, jo-pib-courant]
+series: [jo-dette-totale-mof, jo-dette-interieure-mof, jo-dette-interieure-budgetaire-mof, jo-dette-interieure-garantie-mof, jo-dette-exterieure-mof, jo-pib-courant]
 sources: []
 fiches: []
 caveats: []

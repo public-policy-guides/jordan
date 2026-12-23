@@ -123,7 +123,17 @@ Group 26 falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, 0.36 % 
 
 <!-- TODO (données) classification économique avant 2015 : la loi 2016 ne donne que l'estimé 2016 par groupe (tableau 14, « خلاصة التصنيف الاقتصادي للنفقات العامة المقدرة ») et le réalisé du seul appareil civil (tableau 15) ; pas de réalisé par groupe pour 2007-2014 dans les lois 2009-2016 (2014 : couche texte illisible, à voir à l'image) ; source alternative : comptes finals / bulletin MoF -->
 
-<!-- TODO (données) dépenses en capital par nature ou par fonction : non extraites -->
+<!-- TODO (données) dépenses par fonction (COFOG) : le réalisé est imprimé dans le tableau « خلاصة التصنيف الوظيفي للنفقات العامة المقدرة » des lois 2017-2026 (pages repérées, non lues) ; non extrait -->
+
+## Capital expenditure by economic nature, 2008-2024 {#sec-bud-capital-expenditure}
+
+Capital expenditure has its own summary table in the budget laws, « خلاصة النفقات الرأسمالية » up to the law of 2016 and « خلاصة التصنيف الاقتصادي للنفقات الرأسمالية » from the law of 2017, with the same group codes as current expenditure. Its actual column gives the years 2008-2024; the law of 2009 prints no actual column, so that 2007 is missing. Non-financial assets (group 31) are the largest group in every year, and within them the works and constructions of article 508 (أشغال وانشاءات); the transfers to governmental units and to public corporations (groups 26 and 25) come next (@tbl-bud-capital).
+
+{{< include _gen/bud-capital-expenditure-tableau-series.md >}}
+
+Non-financial assets come to 617.0 million JD in 2008, 64.4 % of capital expenditure, of which 432.2 million JD of works and constructions (45.1 %), and to 556.5 million JD in 2024, 47.6 %, of which 325.6 million JD of works (27.8 %). The use of goods and services rises from 149.8 million JD in 2008 (15.6 %) to 659.9 million JD in 2022 (43.6 %) and 309.9 million JD in 2024 (26.5 %). Capital expenditure as a whole is 958.5 million JD in 2008, 5.3 % of GDP, reaches 1,444.6 million JD in 2009, 7.4 %, and is 1,169.6 million JD in 2024, 2.8 % of GDP. In each law the groups add up to the capital expenditure of table 6.
+
+A reclassification crosses the table. From the actual of 2016 (law of 2018) part of article 509, support to governmental units for capital purposes (group 26, « الدعم لوحدات حكومية عامة / رأسمالية »), is printed under a new article 520, subsidies to non-financial public corporations for capital purposes (group 25, « إعانات المؤسسات العامة غير المالية / رأسمالية »). Group 26 falls from 251.7 million JD in 2015 to 44.5 million JD in 2016, and group 25 appears with 186.5 million JD. The two parts of group 26 are shown as separate lines and are not linked. The same break of 2018-2019 as for the other series applies (@sec-bud-sources); the total shows no visible jump (947.7 million JD in 2018, 915.5 million JD in 2019).
 
 ## Public debt {#sec-bud-debt}
 
@@ -131,11 +141,17 @@ The public debt is the stock outstanding at the end of the year that the deficit
 
 {{< include _gen/bud-debt-tableau-series.md >}}
 
+**The cost of the debt.** Table 6 of each budget law prints the interest on the public debt, « فوائد الدين العام », with an actual column for 2007-2024 (@tbl-bud-interest). Over 2015-2024 the line equals, in every column of the laws, the interest group 24 of current expenditure (@sec-bud-current-expenditure), so that it carries that group back to 2007. Interest is 367.4 million JD in 2007, 8.0 % of general expenditure, 583.0 million JD in 2012, 2.4 % of GDP, and 2,078.1 million JD in 2024, 18.0 % of general expenditure and 5.0 % of GDP.
+
 {{< include _gen/bud-debt-tableau-series-2.md >}}
+
+{{< include _gen/bud-debt-tableau-series-3.md >}}
 
 **The Central Bank series.** The external debt of the Central Bank bulletin includes guaranteed debt and the collateralized Brady bonds; the domestic debt is that of the budgetary central government plus that of the agencies with a budget of their own, without domestic guarantees. The external debt, from 1990, is 5,064.3 million JD in 1990 and 12,338.2 million JD in 2019, 35.7 % of GDP; the domestic debt, from 1998, is 1,152.0 million JD in 1998 and 17,738.1 million JD in 2019, 51.4 % of GDP, of which 15,216.2 million JD for the central government (44.1 %) and 2,521.8 million JD for the agencies (7.3 %). The bulletin prints no total, and the two scopes differ: no total is shown here. The edition used stops in 2019 for these tables.
 
 **The Ministry of Finance series.** The Ministry of Finance gives the total, domestic and external government debt excluding the holdings of the Social Security Investment Fund at the end of each year. The total is printed: 26,499.3 million JD at the end of 2020 (77.9 % of GDP), 30,667.6 million JD at the end of 2022 (80.7 %) and 36,559.9 million JD at the end of 2025 (83.6 %), the domestic part going from 12,784.0 to 16,097.4 million JD and the external part from 13,715.2 to 20,462.5 million JD. The years 2022-2025 come from table 34 of the monthly bulletin; the ends of 2020 and 2021 from the half-yearly reports of 2021 and 2022, which print the balance at the end of the previous year next to that of June, on the same scope (« بعد استثناء ما يحمله صندوق استثمار أموال الضمان الاجتماعي »). The report of 2021 states that this debt includes that of the National Electric Power Company and of the Water Authority, about 7.9 billion JD. The shares of GDP given here use the GDP of base 2023 and are lower than those printed by the reports (85.4 % at the end of 2020). The Central Bank series includes the holdings of the Fund, so that the two series are not linked across 2019-2020. The GDP of 2024 and 2025 is provisional.
+
+**Guaranteed domestic debt.** Tables 36 and 37 of the same bulletin split the domestic debt into the budgetary debt and the debt guaranteed by the government (الدين الداخلي المكفول), made of corporate bonds and loans from banks, both excluding the holdings of the Fund; the two add up to the domestic debt of table 34. The guaranteed debt is 2,553.1 million JD at the end of 2022, 18.0 % of the domestic debt, and 3,934.0 million JD at the end of 2025, 24.4 % of the domestic debt and 9.0 % of GDP. The corpus gives it for 2022-2025 only; the Central Bank tables leave the domestic guarantees out.
 
 **Shares of GDP.** The Central Bank table gives the shares in the two bases of the national accounts, side by side and not linked: the base 1994 for 1990-2009 and the base 2023 from 2008. In base 1994 the external debt falls from 183.4 % of GDP in 1990 to 95.1 % in 1998 and 43.3 % in 2007, and the domestic debt rises from 20.5 % in 1998 to 30.5 % in 2007. In 2008 and 2009 both bases are shown, and the share in base 2023 is lower, because that base gives a higher GDP: the domestic debt of 2008 is 36.9 % of GDP in base 1994 and 31.6 % in base 2023.
 
@@ -147,7 +163,7 @@ The public debt is the stock outstanding at the end of the year that the deficit
 
 <!-- TODO (données) série MoF hors SSIF avant 2020 : rapports semestriels 2017-2020 (fin 2019 hors SSIF : total 23 958,5, extérieure 11 970,4 ; intérieure non imprimée) -->
 
-<!-- TODO (données) intérêts payés (groupe 24) avant 2015 et dette garantie intérieure : non extraits -->
+<!-- TODO (données) dette garantie intérieure avant 2022 : absente du corpus ; bulletins MoF de novembre 2020 et janvier 2021 (mof.gov.jo) à capturer -->
 
 ## Tax revenue, by type and by volume {#sec-bud-tax-revenue}
 

@@ -10,7 +10,8 @@ Values are read, never computed (unit conversion apart; sign convention below).
   printed label changes between laws is never linked: the series is cut (id suffix, see below).
   Controls (all six columns): group = its articles (the shared checks of ``series_budget``, with
   the known exception of the law 2019, group 25), grand total = groups, grand total = current
-  expenditure of table 6 of the same law (``jo-budget-depenses-courantes``).
+  expenditure of table 6 of the same law (``jo-budget-depenses-courantes``), group 24 = the
+  table-6 line « فوائد الدين العام » (``jo-budget-interets``, written by ``series_budget``).
 - ``jo-budget-solde-avant-dons`` / ``jo-budget-solde-apres-dons``: lines « العجز/الوفر قبل / بعد
   المنح » (balance before / after grants) printed in table 6, laws 2009-2026 (actual 2007-2024).
   Until the law 2016 the line is labelled « العجز » (deficit) and printed as a positive number
@@ -84,6 +85,13 @@ def lire_groupes(lois: dict[int, Loi], corpus: Path, erreurs: list[str], infos: 
             for j in range(6):
                 controle(f"{n} : total général = dépenses courantes du tableau 6 (col. {j + 1})",
                          ce.total[j], [t6[j]], erreurs)
+        interets = loi.ligne_t6_colonnes("فوائد الدين العام")
+        if "24" not in ce.groupes or interets is None:
+            erreurs.append(f"{n} : groupe 24 ou ligne « فوائد الدين العام » introuvable")
+        else:
+            for j in range(6):
+                controle(f"{n} : groupe 24 = « فوائد الدين العام » du tableau 6 (col. {j + 1})",
+                         ce.groupes["24"][j], [interets[j]], erreurs)
         libs = libelles_groupes(pdf, ce)
         page = (f"p. {ce.page_imprimee} (PDF p. {ce.page_pdf})" if ce.page_imprimee
                 else f"PDF p. {ce.page_pdf} (no page number printed)")

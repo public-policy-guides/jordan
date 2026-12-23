@@ -11,8 +11,11 @@ Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
 - budget laws, table 6 « خلاصة الموازنة العامة » (summary of the general budget) and table 7
   « الإيرادات العامة » (revenue by chapter): the column « فعلي » (actual) of the law of year N
   is the outturn of year N-2. Only actual figures are kept (no estimate, no projection).
-  Thousands of JD up to the law of 2019, JD from the law of 2020. Laws 2010-2013 and 2015 are
-  scans (no text layer): years 2008-2011 and 2013 are missing.
+  Thousands of JD up to the law of 2019, JD from the law of 2020. For the laws 2010-2013 and 2015
+  the tables are the separate file « tableaux-principaux » (TABLEAUX_3), with a text layer: the
+  series run 2007-2024. Table 6 also gives the interest on the public debt (« فوائد الدين العام »,
+  ``jo-budget-interets``), equal to economic group 24 over 2015-2024 (control in
+  series_budget_finances.py).
 - DoS national accounts databank (PX-Web, base 2023, ISIC 4), annual tables 1 (GDP and net taxes
   on products at current prices), 6 (GDP at constant 2023 prices) and 13 (implicit GDP deflator, 2023 = 100), 2008-2024 (2024
   provisional): CSV captured by sources-mena (``dos-pxweb-cn-tableau-<n>-en.csv``).
@@ -94,6 +97,9 @@ TABLEAU_6 = {
     "jo-budget-depenses-courantes": "النفقات الجارية",
     "jo-budget-depenses-capital": "النفقات الرأسمالية",
     "jo-budget-depenses-publiques": "النفقات العامة",
+    # Interest on the public debt; equals the total of economic group 24 « الفوائد » of the same
+    # law for 2015-2024 (control in series_budget_finances.py).
+    "jo-budget-interets": "فوائد الدين العام",
 }
 # Subsidy and transfer lines of table 6: one series per printed label (a change of label is a
 # break of scope, never linked). Only non-zero actuals are kept: a printed 0 is the sign of a

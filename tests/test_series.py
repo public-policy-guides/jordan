@@ -18,14 +18,18 @@ CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
 sys.path.insert(0, str(RACINE / "scripts"))
 
 SCRIPTS = {
-    "series_budget": ["jo-budget-art-253", "jo-budget-art-253-estime"],
+    "series_budget": ["jo-budget-art-253", "jo-budget-art-253-estime", "jo-budget-interets"],
     "series_budget_finances": ["jo-budget-eco-g21", "jo-budget-eco-g22", "jo-budget-eco-g24",
                                "jo-budget-eco-g25", "jo-budget-eco-g26", "jo-budget-eco-g27",
                                "jo-budget-eco-g28", "jo-budget-eco-g31",
                                "jo-budget-solde-avant-dons", "jo-budget-solde-apres-dons"],
+    "series_budget_capital": ["jo-budget-cap-g21", "jo-budget-cap-g22", "jo-budget-cap-g25",
+                              "jo-budget-cap-g26", "jo-budget-cap-g26-2018", "jo-budget-cap-g28",
+                              "jo-budget-cap-g31", "jo-budget-cap-a508"],
     "series_dette": ["jo-dette-exterieure-cbj", "jo-dette-interieure-brute-cbj",
                      "jo-dette-interieure-gouv-central-cbj", "jo-dette-interieure-unites-cbj",
-                     "jo-dette-totale-mof", "jo-dette-interieure-mof", "jo-dette-exterieure-mof"],
+                     "jo-dette-totale-mof", "jo-dette-interieure-mof", "jo-dette-exterieure-mof",
+                     "jo-dette-interieure-budgetaire-mof", "jo-dette-interieure-garantie-mof"],
     "series_budget_financement": ["jo-budget-fin-total-sources-reel", "jo-budget-fin-total-emplois-reel",
                                   "jo-budget-fin-emp-deficit-reel", "jo-budget-fin-emp-amort-interieur-reel",
                                   "jo-budget-fin-emp-remb-ext-reel", "jo-budget-fin-src-emprunts-interieurs-reel",
@@ -70,6 +74,16 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-budget-eco-g21", "2023", 4739.72781),    # law 2025, table 15, PDF p. 28 (image): 4,739,727,810
     ("jo-budget-eco-g22", "2023", 607.063319),    # same page, group 22 total
     ("jo-budget-eco-g24", "2022", 1427.67117),    # law 2024, table 15, PDF p. 28, group 24 total
+    ("jo-budget-cap-g21", "2008", 42.292758),     # law 2010, table 16, PDF p. 19 (image): 42292758 JD
+    ("jo-budget-cap-g31", "2015", 678.633),       # law 2017, table 17, PDF p. 21 (image): 678,633 thousand JD
+    ("jo-budget-cap-g26", "2015", 251.719),       # same page, last year before the 509 -> 520 reclassification
+    ("jo-budget-cap-g26", "2014", 249.845753),    # law 2016, table 16, PDF p. 20 (image): 249,845,753 JD
+    ("jo-budget-cap-g31", "2014", 659.537904),    # same page
+    ("jo-budget-interets", "2007", 367.406),      # law 2009, table 6 (image): 367,406 thousand JD
+    ("jo-budget-interets", "2014", 925.99),       # law 2016, table 6, PDF p. 6 (image): 925,990
+    ("jo-budget-interets", "2024", 2078.134706),  # law 2026, table 6 = group 24 of table 15
+    ("jo-budget-cap-g22", "2024", 309.885975),    # law 2026, table 17, PDF p. 32 (image): 309,885,975 JD
+    ("jo-budget-cap-g25", "2024", 269.07355),     # same page
     ("jo-budget-solde-apres-dons", "2022", -1552.555899),  # law 2024, table 6: 1,552,555,899-
     ("jo-budget-solde-avant-dons", "2022", -2344.734463),  # law 2024, table 6: 2,344,734,463-
     ("jo-budget-solde-apres-dons", "2007", -615.114),      # law 2009, table 6: deficit printed +615,114 (thousand JD), sign reversed
@@ -77,7 +91,10 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-dette-interieure-brute-cbj", "2019", 17738.1),    # CBJ bulletin, sheet si_19, Gross Domestic Debt
     ("jo-dette-interieure-brute-cbj", "1998", 1152.0),     # idem, last column (1998)
     ("jo-dette-totale-mof", "2025", 36559.9),              # MoF bulletin Oct. 2026, table 34, PDF p. 46
-    ("jo-dette-exterieure-mof", "2022", 16488.9),          # idem
+    ("jo-dette-interieure-garantie-mof", "2022", 2553.1),    # MoF bulletin Oct. 2026, table 37, PDF p. 49 (image)
+    ("jo-dette-interieure-garantie-mof", "2025", 3934.0),    # same page (image)
+    ("jo-dette-interieure-budgetaire-mof", "2025", 12163.5), # table 36, PDF p. 48
+    ("jo-dette-exterieure-mof", "2022", 16488.9),          # table 34, PDF p. 46
     ("jo-budget-fin-total-sources-reel", "2022", 8707.216702),        # law 2024, table 6, financing, PDF p. 9 (image)
     ("jo-budget-fin-src-emprunts-interieurs-reel", "2022", 4902.449831),
     ("jo-budget-fin-src-emprunts-ext-appui-budget-reel", "2022", 1874.666903),

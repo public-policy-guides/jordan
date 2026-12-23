@@ -306,7 +306,51 @@ sections:
       - "(données) classification économique avant 2015 : loi 2016 = estimé 2016 seul (tableau 14) et réalisé de l'appareil civil seul (tableau 15) ; pas de réalisé par groupe dans les lois ≤ 2016 ; chercher comptes finals / bulletin MoF"
       - "(documentaliste) contenu du groupe 27 (prestations sociales) : comprend-il les retraites civiles et militaires de la ligne « التقاعد والتعويضات » du tableau 6 ? non établi ; ne pas rapprocher les deux dans la prose"
       - "(documentaliste) chute du groupe 26 entre 2018 et 2019 (122,5 → 21,1 M JD) : explication à chercher (rapports semestriels MoF, discours du budget)"
-      - "(données) dépenses en capital par nature ou par fonction : non extraites"
+      - "(données) dépenses par fonction (COFOG) : réalisé imprimé dans le tableau « خلاصة التصنيف الوظيفي للنفقات العامة المقدرة » des lois 2017-2026 (pages repérées, non lues) ; non extrait"
+  - id: capital-expenditure
+    type: autre
+    titre: Capital expenditure by economic nature, 2008-2024
+    etablit: >-
+      The groups of the economic classification of capital expenditure (summary table of
+      capital expenditure of the laws 2010-2026), actual 2008-2024, as shares of capital
+      expenditure and of GDP.
+    prose:
+      - >-
+        One sentence: capital expenditure is dominated by non-financial assets (group 31, of
+        which works and constructions, article 508), then transfers to government units and public
+        enterprises (groups 26 and 25); read in tbl-bud-capital.
+      - >-
+        Reclassification: from the actual of 2016 part of article 509 (support to government
+        units, group 26) is printed as article 520 (subsidies to non-financial public
+        corporations, group 25, new): group 26 is cut, group 25 starts in 2016; never linked.
+      - >-
+        Same 2018-2019 break as the other budget series (29 units), no visible jump in the total.
+        The groups add up to the capital expenditure of table 6 in each law (checked).
+    blocs:
+      - type: tableau_series
+        label: tbl-bud-capital
+        riche: true
+        legende: "Capital expenditure of the general budget by economic group, actual, budget laws 2010-2026, 2008-2024"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        total: jo-budget-depenses-capital
+        total_libelle: capital expenditure
+        series:
+          - {serie: jo-budget-cap-g21, libelle: "Compensation of employees (21)"}
+          - {serie: jo-budget-cap-g22, libelle: "Use of goods and services (22)"}
+          - {serie: jo-budget-cap-g25, libelle: "Subsidies (25), from 2016"}
+          - {serie: jo-budget-cap-g26, libelle: "Support / grants to government units (26), to 2015"}
+          - {serie: jo-budget-cap-g26-2018, libelle: "Support / grants to government units (26), from 2016"}
+          - {serie: jo-budget-cap-g28, libelle: "Other expenses (28)"}
+          - {serie: jo-budget-cap-g31, libelle: "Non-financial assets (31)"}
+          - {serie: jo-budget-cap-a508, libelle: "of which works and constructions (508)"}
+        note: >-
+          Table « خلاصة النفقات الرأسمالية » (laws 2010-2016) / « خلاصة التصنيف الاقتصادي للنفقات
+          الرأسمالية » (laws 2017-2026), line « المجموع » of each group, column « actual »
+          (year N-2); the law 2009 prints no actual. From the actual of 2016 part of article 509
+          (group 26) is printed as article 520 (group 25): the two parts of group 26 are not
+          linked. From 2019 the general budget includes 29 public units that the actual of 2018
+          leaves out. Shares of capital expenditure and of GDP, no constant dinars.
   - id: debt
     type: autre
     titre: Public debt
@@ -333,6 +377,21 @@ sections:
         (base 1994 not linked). Legal ceiling: the Income Tax Law (38/2018, art. 11 G) refers to
         a ceiling set by a public debt law; link to the corporate-tax volume, no more.
     blocs:
+      - type: tableau_series
+        label: tbl-bud-interest
+        riche: true
+        graphique: pib
+        legende: "Interest on the public debt, general budget, actual, budget laws 2009-2026, 2007-2024"
+        unite: millions of current JD
+        pib: jo-pib-courant
+        total: jo-budget-depenses-publiques
+        total_libelle: general expenditure
+        series:
+          - {serie: jo-budget-interets, libelle: "Interest on the public debt (فوائد الدين العام)"}
+        note: >-
+          Table 6 of the budget laws, line « فوائد الدين العام », column « actual » (year N-2).
+          Over 2015-2024 it equals economic group 24 « الفوائد » of current expenditure
+          (tbl-bud-economic) in every column of the laws 2017-2026. Break 2018-2019 (29 units).
       - type: tableau_series
         label: tbl-bud-debt-cbj
         riche: true
@@ -363,15 +422,18 @@ sections:
         series:
           - {serie: jo-dette-totale-mof, libelle: Total debt}
           - {serie: jo-dette-interieure-mof, libelle: Domestic debt}
+          - {serie: jo-dette-interieure-budgetaire-mof, libelle: "of which budgetary (2022-2025)"}
+          - {serie: jo-dette-interieure-garantie-mof, libelle: "of which guaranteed (2022-2025)"}
           - {serie: jo-dette-exterieure-mof, libelle: External debt}
         note: >-
           Ministry of Finance, monthly bulletin of October 2026, table 34 « main debt
           indicators » (2022-2025); half-yearly reports of 2021 and 2022, balance at the end of
-          the previous year (2020, 2021). Scope differs from the CBJ tables (which include the
+          the previous year (2020, 2021). Budgetary and guaranteed domestic debt: tables 36 and 37 of the same
+          bulletin (2022-2025), which add up to the domestic debt (checked). Scope differs from the CBJ tables (which include the
           holdings of the SSIF): not linked. GDP of 2024 and 2025 provisional.
     todo:
       - "(données) série MoF hors SSIF avant 2020 : rapports semestriels 2017-2020 (fin 2019 : intérieure hors SSIF non imprimée)"
-      - "(données) intérêts payés (groupe 24) avant 2015 et dette garantie intérieure : non extraits"
+      - "(données) dette garantie intérieure avant 2022 : absente du corpus (bulletins MoF nov. 2020, janv. 2021 à capturer)"
       - "(documentaliste) loi sur la dette publique (gestion, plafond) visée par 38/2018 art. 11 G : numéro, date et plafond non lus"
   - id: tax-revenue
     type: autre
