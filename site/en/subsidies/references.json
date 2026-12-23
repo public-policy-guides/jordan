@@ -1144,6 +1144,32 @@
   "note": "agence officielle, 11/11/2025 10:38 ; capture Wayback 20251111081253 : titre et date seulement, corps de la dépêche absent (même chose chez jfranews 518620) ; année de la dépense non dite dans le titre ; corpus mena petra-331479-lpg-ar.html (sha256 36829ee0…)"
  },
  {
+  "id": "alwakeel-budget-2026-subsidies",
+  "type": "article-newspaper",
+  "title": "80 مليونا لدعم أسطوانة الغاز و170 للخبز والأعلاف العام المقبل (80 million to support the gas cylinder and 170 for bread and fodder next year)",
+  "container-title": "الوكيل الإخباري (Al-Wakeel News)",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     5
+    ]
+   ]
+  },
+  "URL": "https://www.alwakeelnews.com/article/752747",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse, 5/11/2025 21:32 ; d'après le projet de loi de finances 2026 consulté par le journal : soutien de la bouteille de gaz ~80 M JD, soutiens 655 M JD (cancer 124, protection sociale 280, pain et fourrages 170) ; ni ministre ni prix de la bouteille ; corpus mena alwakeel-752747-budget-2026-soutiens-ar.html (sha256 01e598c7…)"
+ },
+ {
   "id": "addustour-cabinet-cash-support-2018-01",
   "type": "article-newspaper",
   "title": "الحكومة تقر آلية الدعم النقدي للمواطنين وتدعو للتسجيل (The government approves the mechanism of cash support to citizens and calls for registration)",
