@@ -1142,5 +1142,31 @@
    ]
   },
   "note": "agence officielle, 11/11/2025 10:38 ; capture Wayback 20251111081253 : titre et date seulement, corps de la dépêche absent (même chose chez jfranews 518620) ; année de la dépense non dite dans le titre ; corpus mena petra-331479-lpg-ar.html (sha256 36829ee0…)"
+ },
+ {
+  "id": "addustour-cabinet-cash-support-2018-01",
+  "type": "article-newspaper",
+  "title": "الحكومة تقر آلية الدعم النقدي للمواطنين وتدعو للتسجيل (The government approves the mechanism of cash support to citizens and calls for registration)",
+  "container-title": "الدستور (Addustour)",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.addustour.com/articles/993680",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "presse ; rapporte la décision du Conseil des ministres de la séance du lundi 15/1/2018 : revenu ≤ 12 000 JD (ménage) ou 6 000 JD (personne seule), « 27 دينارا كدعم سنوي », 33 JD par membre des ménages du NAF (~344 000), 171 M JD au budget, ~6,2 millions de bénéficiaires ; texte de la décision non vu ; corpus mena addustour-conseil-ministres-soutien-pain-2018-01-15-ar.html (sha256 5b5ae696…) ; lu le 2026-12-24"
  }
 ]
