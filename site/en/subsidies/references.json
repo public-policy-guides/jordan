@@ -903,5 +903,109 @@
    ]
   },
   "note": "presse rapportant une déclaration du ministère de l'Énergie ; le coût de 12 JD est déduit par le journal (7 + 5)"
+ },
+ {
+  "id": "alghad-flour-price-2024-12",
+  "type": "article-newspaper",
+  "title": "مخزون القمح يغطي استهلاك الأردن 10 أشهر (Wheat stocks cover Jordan's consumption for 10 months)",
+  "container-title": "الغد (Alghad)",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     14
+    ]
+   ]
+  },
+  "URL": "https://alghad.com/Section-137/أخبار-محلية/مخزون-القمح-يغطي-استهلاك-الأردن-10-أشهر-1890594",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse reprenant la décision mensuelle du ministère de l'Industrie et du Commerce ; cite la décision de 2019 (−10 JD/t au 1/2/2019) ; capture en attente (/tmp/jordan-pending, sha256 2eb8b722…)"
+ },
+ {
+  "id": "jfranews-bread-prices-2022",
+  "type": "article-newspaper",
+  "title": "الحكومة تخفض سعر طن الطحين الموحد (The government lowers the price of a tonne of unified flour)",
+  "container-title": "جفرا نيوز (Jfranews)",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     2
+    ]
+   ]
+  },
+  "URL": "https://jfranews.com.jo/article/386926",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse ; seule source donnant le numéro de la décision du Conseil des ministres 2909/2019 ; prix 320/400/350 fils"
+ },
+ {
+  "id": "factjo-bread-prices-2025-11",
+  "type": "article-newspaper",
+  "title": "الحكومة تثبت أسعار الخبز حتى نهاية 2026 (The government fixes bread prices until the end of 2026)",
+  "container-title": "الحقيقة الدولية (Factjo)",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     23
+    ]
+   ]
+  },
+  "URL": "https://factjo.com/news/126121",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse reprenant la décision du Conseil des ministres du 23/11/2025 ; 109 M JD, blé 252/139/113 JD/t ; capture en attente (/tmp/jordan-pending, sha256 731da36d…)"
+ },
+ {
+  "id": "factjo-flour-price-2026-01",
+  "type": "article-newspaper",
+  "title": "الحكومة ترفع أسعار دقيق القمح والقمح مع تثبيت سعر الخبز (The government raises the prices of wheat flour and wheat while keeping the price of bread fixed)",
+  "container-title": "الحقيقة الدولية (Factjo)",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.factjo.com/news/129191",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     23
+    ]
+   ]
+  },
+  "note": "presse reprenant le ministère de l'Industrie et du Commerce ; 176,475 JD/t ; blé aux minoteries 143,258 JD/t ; capture en attente (/tmp/jordan-pending, sha256 6826d934…)"
  }
 ]
