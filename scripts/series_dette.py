@@ -118,6 +118,19 @@ def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
     return out, f"PDF p. {trouvees[0] + 1}"
 
 
+# Half-yearly report 2022, PDF p. 10: its text layer prints 4 as 5, 6 as 1 and 8 as 9 (seen on the
+# page image: end-2021 total 28,763.1 read 29,713.1; domestic 13,625.6 read 13,125.1). The map is not
+# invertible, so the values are read at the image; the text layer is only checked against them.
+LU_A_L_IMAGE = {2022: {"total": (29160.3, 28763.1), "exterieure": (15261.6, 15137.5),
+                       "interieure": (13898.8, 13625.6)}}
+_GLYPHES = str.maketrans("468", "519")
+
+
+def _fausse_couche(nombre: str) -> str:
+    """What the faulty text layer of the 2022 report prints for ``nombre``."""
+    return nombre.translate(_GLYPHES)
+
+
 def rapport_semestriel(corpus: Path, annee: int) -> tuple[dict, str]:
     """End-of-year balances of year-1 (excluding SSIF) read in the half-yearly report of ``annee``.
 
@@ -139,6 +152,14 @@ def rapport_semestriel(corpus: Path, annee: int) -> tuple[dict, str]:
         if len(m) < 2:
             raise ValueError(f"rapport {annee} : montants de {nom} introuvables")
         out[nom] = (float(m[0]), float(m[1]))          # (end-June year, end year-1)
+    if annee in LU_A_L_IMAGE:
+        # the text layer maps some glyphs to other digits: check that the image values, put
+        # through that map, give the text layer, then keep the image values
+        for nom, vals in LU_A_L_IMAGE[annee].items():
+            vus = tuple(float(_fausse_couche(f"{v:.1f}")) for v in vals)
+            if vus != out[nom]:
+                raise ValueError(f"rapport {annee} : {nom} lu {out[nom]}, attendu {vus} (image {vals})")
+            out[nom] = vals
     imprime = [ln.strip() for ln in toutes[tr[0]] if re.fullmatch(r"\d{1,2}", ln.strip())]
     return out, f"PDF p. {tr[0] + 1}" + (f" (printed p. {imprime[-1]})" if imprime
                                          else " (no page number printed)")
@@ -192,6 +213,7 @@ def main(argv: list[str] | None = None) -> int:
     for sid, d, f, t, i, lib in ids:
         sortie[sid] = [{"periode": y, "valeur": round(v, 6), "source": base.format("xlsx", f, t, i + 1, lib)}
                        for y, v in sorted(d.items()) if v is not None]
+    EN = {"total": "total", "interieure": "domestic", "exterieure": "external"}
     mof, page = mof_table_34(a.corpus, erreurs)
     if len(mof) == 3:
         verifie("MoF table 34 : total", mof["total"], [mof["interieure"], mof["exterieure"]],
@@ -201,7 +223,7 @@ def main(argv: list[str] | None = None) -> int:
             sortie[sid] = [{"periode": y, "valeur": round(v, 6),
                             "source": (f"Ministry of Finance, monthly bulletin October 2026, "
                                        f"table 34 « main debt indicators », {page}, line "
-                                       f"« {nom} debt excluding SSIF », end-year {y}")}
+                                       f"« {EN[nom]} debt excluding SSIF », end-year {y}")}
                            for y, v in sorted(mof[nom].items())]
     # end-2020 and end-2021, excluding SSIF, from the half-yearly reports (comparatives)
     ids34 = {"total": "jo-dette-totale-mof", "interieure": "jo-dette-interieure-mof",
@@ -217,8 +239,10 @@ def main(argv: list[str] | None = None) -> int:
                 "periode": an, "valeur": r[nom][1],
                 "base": "publication inconsistency: total != domestic + external" if incoh else "",
                 "source": (f"Ministry of Finance, half-yearly report {rapport}, section 6 "
-                           f"« external and domestic debt », {pg}, paragraph « {nom} debt excluding "
-                           f"SSIF », comparative end-{an}" + (f"; gap {ecart:.1f}" if incoh else ""))})
+                           f"« external and domestic debt », {pg}, paragraph « {EN[nom]} debt excluding "
+                           f"SSIF », comparative end-{an}"
+                           + ("; read at the page image (faulty text layer)" if rapport in LU_A_L_IMAGE else "")
+                           + (f"; gap {ecart:.1f}" if incoh else ""))})
     for sid in sortie:
         sortie[sid].sort(key=lambda d: d["periode"])
     if erreurs:

@@ -864,7 +864,8 @@
     - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
       url: https://www.mof.gov.jo
   caveats:
-    - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
+    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). 2020 et 2021 : rapports semestriels du MoF 2021 et 2022, comparatif de fin d'année précédente imprimé dans le texte (section « المديونية الخارجية والداخلية »), même périmètre hors SSIF ; recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (rupture 2019/2020)."
+    - "Fin 2021 (rapport semestriel 2022, PDF p. 10) lue à l'image : la couche texte de cette page imprime 4 pour 5, 6 pour 1 et 8 pour 9 (total lu 29 713,1 pour 28 763,1 ; intérieure 13 125,1 pour 13 625,6) ; le script vérifie que les valeurs de l'image, passées par cette substitution, redonnent la couche texte. Total = intérieure + extérieure exactement. Voir docs/notes/budget-dette-2020-2021.md."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure (lignes imprimées) à l'arrondi (0,05 par valeur)."
 
 - id: jo-dette-interieure-mof
@@ -875,7 +876,8 @@
     - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
       url: https://www.mof.gov.jo
   caveats:
-    - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
+    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). 2020 et 2021 : rapports semestriels du MoF 2021 et 2022, comparatif de fin d'année précédente imprimé dans le texte (section « المديونية الخارجية والداخلية »), même périmètre hors SSIF ; recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (rupture 2019/2020)."
+    - "Fin 2021 (rapport semestriel 2022, PDF p. 10) lue à l'image : la couche texte de cette page imprime 4 pour 5, 6 pour 1 et 8 pour 9 (total lu 29 713,1 pour 28 763,1 ; intérieure 13 125,1 pour 13 625,6) ; le script vérifie que les valeurs de l'image, passées par cette substitution, redonnent la couche texte. Total = intérieure + extérieure exactement. Voir docs/notes/budget-dette-2020-2021.md."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
 
 - id: jo-dette-exterieure-mof
@@ -886,7 +888,8 @@
     - nom: Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators »
       url: https://www.mof.gov.jo
   caveats:
-    - "2022-2025 seulement (fin d'année) ; le bulletin imprime aussi septembre 2026, non écrit. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ, ne pas raccorder."
+    - "2022-2025 : bulletin MoF d'octobre 2026, tableau 34 (fin d'année ; septembre 2026 non écrit). 2020 et 2021 : rapports semestriels du MoF 2021 et 2022, comparatif de fin d'année précédente imprimé dans le texte (section « المديونية الخارجية والداخلية »), même périmètre hors SSIF ; recoupement des rapports 2024 et 2025 avec le tableau 34 (fins 2023, 2024) exact. Dette brute du gouvernement central hors la part détenue par le Fonds d'investissement de la sécurité sociale (SSIF) : champ différent de la dette CBJ (avec SSIF), ne pas raccorder (rupture 2019/2020)."
+    - "Fin 2021 (rapport semestriel 2022, PDF p. 10) lue à l'image : la couche texte de cette page imprime 4 pour 5, 6 pour 1 et 8 pour 9 (total lu 29 713,1 pour 28 763,1 ; intérieure 13 125,1 pour 13 625,6) ; le script vérifie que les valeurs de l'image, passées par cette substitution, redonnent la couche texte. Total = intérieure + extérieure exactement. Voir docs/notes/budget-dette-2020-2021.md."
     - "Contrôle (scripts/series_dette.py) : totale = intérieure + extérieure à l'arrondi (0,05 par valeur)."
 
 # Dépenses fiscales de l'impôt sur les sociétés (scripts/series_mof_tax_expenditures.py) : étude du MoF,
@@ -943,3 +946,216 @@
   frequence: A
   sources: *mofde
   caveats: *mofdecav
+
+# Budget de financement « موازنة التمويل » (scripts/series_budget_financement.py), tableau 6 des lois 2009-2026.
+# Une série par libellé imprimé ; un changement de libellé (portée) est une série à part, jamais raccordée.
+# Publiées : « réel » (N-2) ; « loi » (N) déclarées pour le total et le déficit. Réestimés N-1 en cache, non déclarés.
+- id: jo-budget-fin-src-emprunts-interieurs-reel
+  titre: "Domestic borrowing («القروض الداخلية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: &finlois
+    - nom: General Budget Department, budget laws 2009-2026, table 6, section « موازنة التمويل » (financing budget)
+      url: https://www.gbd.gov.jo
+  caveats: &fincav
+    - "Lu en milliers de JD (lois 2009-2019) puis en JD (lois 2020-2026), écrit en millions de JD. Contrôles (scripts/series_budget_financement.py, 528, 0 échec) : total = somme des lignes (sources, emplois), sources = emplois, ligne « تسديد عجز الموازنة » = déficit après dons du tableau 6 ; lois 2023-2026 : tableau 6 = tableau autonome « موازنة التمويل للسنوات »."
+    - "Chaque valeur vient de la loi qui la porte (réel N-2 de la loi N, ou loi N elle-même) ; la loi N+1 réimprime la loi N « votée » avec des révisions (46 écarts > 0,5 M JD, ex. 2010 et 2012 : lois rectificatives), non reprises."
+    - "Une série par libellé ; les émissions et amortissements d'Eurobonds et d'obligations en dollars changent de libellé en 2016-2017 et 2021-2023 : séries distinctes, non raccordées."
+- id: jo-budget-fin-src-emprunts-ext-appui-budget-reel
+  titre: "Loans of international institutions for budget support («قروض مؤسسات دولية لدعم الموازنة»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-emprunts-ext-projets-reel
+  titre: "External loans for capital projects («القروض الخارجية لتمويل مشاريع رأسمالية», earlier «مسحوبات القروض الخارجية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-emprunts-ext-autres-reel
+  titre: "Other loans, incl. Eurobond issuance («قروض أخرى», 2011-2015), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-eurobonds-et-obligations-dollar-emission-reel
+  titre: "Issuance of Eurobonds and domestic dollar bonds («إصدار سندات اليورو وسندات محلية بالدولار», 2016-2020), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-eurobonds-emission-reel
+  titre: "Issuance of Eurobonds («إصدار سندات اليوروبوند», from 2021), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-obligations-locales-dollar-emission-reel
+  titre: "Issuance of domestic dollar bonds («إصدار سندات محلية بالدولار», from 2021), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-emprunts-locaux-dollar-reel
+  titre: "Domestic loans in dollars («قروض محلية بالدولار»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-emprunts-obligations-devises-autres-reel
+  titre: "Other loans and bonds in foreign currencies («قروض وسندات اخرى بعملات اجنبية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-ext-reechelonne-principal-reel
+  titre: "Rescheduled principal of external loans («المعاد جدولته من أقساط القروض الخارجية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-ext-reechelonne-interets-reel
+  titre: "Rescheduled interest of external loans («المعاد جدولته من فوائد القروض الخارجية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-privatisation-reel
+  titre: "Privatisation proceeds («عوائد التخاصية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-surplus-budget-reel
+  titre: "Budget surplus («وفر الموازنة»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-src-autres-sources-reel
+  titre: "Other sources («أخرى»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-total-sources-reel
+  titre: "Total sources of the financing budget («المجموع») (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-total-sources-loi
+  titre: "Total sources of the financing budget («المجموع») (law N, as voted)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-deficit-reel
+  titre: "Financing of the budget deficit («تسديد عجز الموازنة»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-deficit-loi
+  titre: "Financing of the budget deficit («تسديد عجز الموازنة»), financing budget (law N, as voted)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-amort-interieur-reel
+  titre: "Amortisation of domestic debt («اطفاءات الدين الداخلي»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-remb-interieur-reel
+  titre: "Repayment of domestic loans due («تسديد أقساط القروض الداخلية المستحقة»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-remb-ext-reel
+  titre: "Repayment of external loans due («تسديد أقساط القروض الخارجية المستحقة»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-amort-obligations-bcj-reel
+  titre: "Amortisation of debt bonds held by the Central Bank («إطفاء سندات دين للبنك المركزي»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-rachat-club-de-paris-reel
+  titre: "Buy-back of part of the Paris Club debt («شراء جزء من ديون نادي باريس»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-eurobonds-amortissement-reel
+  titre: "Amortisation of Eurobonds («اطفاء سندات اليورو/اليوروبوند»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-eurobonds-et-obligations-dollar-amortissement-reel
+  titre: "Amortisation of Eurobonds and domestic dollar bonds («اطفاء سندات اليورو وسندات محلية بالدولار», 2017-2020), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-obligations-locales-dollar-amortissement-reel
+  titre: "Amortisation of domestic dollar bonds («اطفاء سندات محلية بالدولار»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-obligations-devises-autres-amortissement-reel
+  titre: "Amortisation of other loans and bonds in foreign currencies («اطفاء قروض وسندات اخرى بعملات اجنبية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-remb-locaux-dollar-reel
+  titre: "Repayment of domestic loans in dollars («تسديد أقساط قروض محلية بالدولار»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-avances-eau-reel
+  titre: "Advances of the Ministry of Finance to the Water Authority («سلف وزارة المالية لسلطة المياه»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-remb-interieur-eau-reel
+  titre: "Repayment of domestic loans due by the Water Authority («تسديد أقساط القروض الداخلية المستحقة على سلطة المياه»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-arrieres-gouvernementaux-reel
+  titre: "Instalments of loans for settling government arrears («اقساط قروض معالجة المتأخرات الحكومية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-sukuk-remb-reel
+  titre: "Payments due to the Islamic sukuk company («تسديد مستحقات شركة الصكوك الاسلامية»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-emp-autres-utilisations-reel
+  titre: "Other uses («أخرى», «أخرى/وفر مصادر التمويل», «استخدامات أخرى»), financing budget (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav
+- id: jo-budget-fin-total-emplois-reel
+  titre: "Total uses of the financing budget («المجموع») (actual, year N-2 of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *fincav

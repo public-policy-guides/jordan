@@ -11,12 +11,14 @@ fin 2021 du rapport 2022 (PDF p. 10, p. 9 imprimée). Section « المديون�
 | fin d'année | total | extérieure | intérieure | contrôle |
 |---|---|---|---|---|
 | 2020 | 26 499,3 | 13 715,2 | 12 784 | somme 26 499,2 : dans l'arrondi |
-| 2021 | 29 713,1 | 15 137,5 | 13 125,1 | somme 28 262,6 : **écart 1 450,5, incohérence de la publication** |
+| 2021 | 28 763,1 | 15 137,5 | 13 625,6 | somme 28 763,1 : exacte (lu à l'image, voir ci-dessous) |
 
-Fin 2021 est écrit tel que lu, avec `base = publication inconsistency…` ; on ne sait pas lequel des trois
-nombres est faux (rien dans le corpus ne recoupe fin 2021). À traiter comme douteux. Même type d'accroc, plus
-petit, à fin juin 2022 : total 29 110,3 contre 15 211,1 + 13 999,9 = 29 211,0 (écart 100,7).
-Fin juin 2021 est cohérent (27 313,1 = 14 139,3 + 13 173,8) ; fin juin non retenu dans les séries.
+**Correction (2026-12-24)** : l'« incohérence » de fin 2021 était un défaut de la couche texte, pas de la
+publication. Sur l'image de la p. 10 du rapport 2022, fin 2021 = 28 763,1 (total), 13 625,6 (intérieure),
+15 137,5 (extérieure) ; fin juin 2022 = 29 160,3, 13 898,8, 15 261,6 ; parts 88,4 %, 89,5 %, 46,3 %, 47,1 %,
+42,2 %, 42,4 %. La couche texte de cette page substitue 4→5, 6→1, 8→9 (substitution non inversible) :
+`scripts/series_dette.py` garde les valeurs lues à l'image (`LU_A_L_IMAGE`) et vérifie qu'elles redonnent la
+couche texte par cette substitution. Fin 2020 (rapport 2021, p. 12) relue à l'image : conforme.
 
 ## Périmètre
 - Rapports 2021/2022 : « hors SSIF » (« بعد استثناء ما يحمله صندوق استثمار أموال الضمان الاجتماعي »),

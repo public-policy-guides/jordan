@@ -1,7 +1,7 @@
 periode,valeur,base,source
-2020,12784.0,,"Ministry of Finance, half-yearly report 2021, section 6 « external and domestic debt », PDF p. 12 (printed p. 11), paragraph « interieure debt excluding SSIF », comparative end-2020"
-2021,13125.1,publication inconsistency: total != domestic + external,"Ministry of Finance, half-yearly report 2022, section 6 « external and domestic debt », PDF p. 10 (printed p. 9), paragraph « interieure debt excluding SSIF », comparative end-2021; gap 1450.5"
-2022,14178.7,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « interieure debt excluding SSIF », end-year 2022"
-2023,14081.4,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « interieure debt excluding SSIF », end-year 2023"
-2024,14843.4,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « interieure debt excluding SSIF », end-year 2024"
-2025,16097.4,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « interieure debt excluding SSIF », end-year 2025"
+2020,12784.0,,"Ministry of Finance, half-yearly report 2021, section 6 « external and domestic debt », PDF p. 12 (printed p. 11), paragraph « domestic debt excluding SSIF », comparative end-2020"
+2021,13625.6,,"Ministry of Finance, half-yearly report 2022, section 6 « external and domestic debt », PDF p. 10 (printed p. 9), paragraph « domestic debt excluding SSIF », comparative end-2021; read at the page image (faulty text layer)"
+2022,14178.7,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « domestic debt excluding SSIF », end-year 2022"
+2023,14081.4,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « domestic debt excluding SSIF », end-year 2023"
+2024,14843.4,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « domestic debt excluding SSIF », end-year 2024"
+2025,16097.4,,"Ministry of Finance, monthly bulletin October 2026, table 34 « main debt indicators », PDF p. 46, line « domestic debt excluding SSIF », end-year 2025"

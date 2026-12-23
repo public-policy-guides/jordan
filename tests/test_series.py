@@ -26,6 +26,11 @@ SCRIPTS = {
     "series_dette": ["jo-dette-exterieure-cbj", "jo-dette-interieure-brute-cbj",
                      "jo-dette-interieure-gouv-central-cbj", "jo-dette-interieure-unites-cbj",
                      "jo-dette-totale-mof", "jo-dette-interieure-mof", "jo-dette-exterieure-mof"],
+    "series_budget_financement": ["jo-budget-fin-total-sources-reel", "jo-budget-fin-total-emplois-reel",
+                                  "jo-budget-fin-emp-deficit-reel", "jo-budget-fin-emp-amort-interieur-reel",
+                                  "jo-budget-fin-emp-remb-ext-reel", "jo-budget-fin-src-emprunts-interieurs-reel",
+                                  "jo-budget-fin-src-emprunts-ext-appui-budget-reel",
+                                  "jo-budget-fin-total-sources-loi", "jo-budget-fin-emp-deficit-loi"],
     "series_mof": ["mof-subv-produits-mensuel"],
     "series_mof_2008": ["mof-subv-produits-2003-2007", "mof-subv-denrees-2003-2007",
                         "mof-subv-petrole-2003-2007"],
@@ -51,7 +56,8 @@ def test_reextraction_egale_cache(module, tmp_path):
         if (CACHE / f"{s}.csv").exists():
             (tmp_path / f"{s}.csv").write_bytes((CACHE / f"{s}.csv").read_bytes())
     mod = importlib.import_module(module)
-    assert mod.main(["--corpus", str(CORPUS), "--sortie", str(tmp_path)]) == 0
+    extra = ["--diagnostics", str(tmp_path)] if module == "series_budget_financement" else []
+    assert mod.main(["--corpus", str(CORPUS), "--sortie", str(tmp_path), *extra]) == 0
     for s in series:
         assert lire(tmp_path / f"{s}.csv") == lire(CACHE / f"{s}.csv"), s
 
@@ -72,6 +78,16 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-dette-interieure-brute-cbj", "1998", 1152.0),     # idem, last column (1998)
     ("jo-dette-totale-mof", "2025", 36559.9),              # MoF bulletin Oct. 2026, table 34, PDF p. 46
     ("jo-dette-exterieure-mof", "2022", 16488.9),          # idem
+    ("jo-budget-fin-total-sources-reel", "2022", 8707.216702),        # law 2024, table 6, financing, PDF p. 9 (image)
+    ("jo-budget-fin-src-emprunts-interieurs-reel", "2022", 4902.449831),
+    ("jo-budget-fin-src-emprunts-ext-appui-budget-reel", "2022", 1874.666903),
+    ("jo-budget-fin-emp-amort-interieur-reel", "2022", 3685.971),
+    ("jo-budget-fin-emp-remb-ext-reel", "2022", 575.122396),
+    ("jo-budget-fin-emp-deficit-loi", "2024", 2068.685),                # same page, column « 2024 estimated »
+    ("jo-budget-fin-total-sources-loi", "2024", 7498.744),
+    ("jo-dette-totale-mof", "2020", 26499.3),              # MoF half-yearly report 2021, PDF p. 12, comparative end-2020
+    ("jo-dette-totale-mof", "2021", 28763.1),              # half-yearly report 2022, PDF p. 10 (image; text layer garbled)
+    ("jo-dette-interieure-mof", "2021", 13625.6),
     ("mof-subv-produits-mensuel", "2025-12", 93.0),
     ("mof-subv-produits-mensuel", "2026-09", 29.9),
     ("mof-subv-produits-2003-2007", "2005", 600.1),
