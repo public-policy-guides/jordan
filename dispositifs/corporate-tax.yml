@@ -40,6 +40,20 @@ etapes:
       - titre: Income Tax Law No. 57 of 1985 (consolidated text)
         article: art. 16 B
 
+  - id: aseza-2000
+    periode: 2000 onwards
+    nature: >
+      The Aqaba Special Economic Zone Authority Law No. 32 of 2000 taxes registered enterprises
+      in the zone at 5 per cent of their total income, banks, financial institutions, insurance
+      and land transport remaining under the general law; capital gains and agricultural income
+      are exempt.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Aqaba Special Economic Zone Authority Law No. 32 of 2000 (consolidated text)
+        article: art. 30, 32 A, B and F
+        jo: Official Gazette No. 4453, 31 August 2000, p. 3423
+
   - id: loi-2009
     periode: 2010-2014
     date_effet: "2010-01-01"
@@ -117,7 +131,8 @@ etapes:
       least developed areas or projects employing at least 250 Jordanians; advantages granted
       under the former law are kept until their term, or for seven years.
     portee: etape
-    statut: annonce
+    statut: verifie
     textes:
       - titre: Investment Environment Law No. 21 of 2022
-        article: art. 10, 16, 52
+        article: art. 10, 16, 29 B, 31, 52 A (English translation of the Ministry of Investment)
+        jo: Official Gazette No. 5821, 16 October 2022
