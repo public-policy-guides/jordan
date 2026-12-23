@@ -1,0 +1,123 @@
+# Dispositif « impôt sur le revenu des sociétés » de la Jordanie — étapes datées et textes.
+# Validé par socle.dispositif ; alimentera la chronologie et la base législative du futur chapitre
+# site/en/corporate-tax/_corporate_tax.qmd. Texte publié : en anglais.
+# Source unique : docs/notes/corporate-tax-research-note.md (§1-4, §7 ; corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie).
+# statut : verifie (texte lu) | annonce (connu par un autre texte ou non vu).
+# Les numéros d'édition du Journal officiel n'ont pas été lus : seules les pages sont données.
+
+id: corporate-tax
+titre: Corporate income tax
+etapes:
+  - id: loi-1985
+    periode: 1985-2009
+    date_effet: "1985"
+    nature: >
+      Income Tax Law No. 57 of 1985 taxes companies on the schedule of natural persons (5 to 55 per
+      cent), the progression stopping at a ceiling set by category: 50 per cent for public
+      shareholding banks, financial, insurance, exchange and brokerage companies (55 per cent for
+      private shareholding financial, exchange and brokerage companies), 35 per cent for public
+      shareholding industrial, health and education companies (38 per cent if private), 38 per
+      cent for other public shareholding companies and 40 per cent for the others.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Income Tax Law No. 57 of 1985
+        article: art. 17 A and C
+        jo: Official Gazette, p. 1411
+
+  - id: modif-1985-taux
+    periode: before 2010
+    nature: >
+      An amendment of Law No. 57 of 1985, whose number and date are not established, replaces the
+      ceilings with flat rates: 35 per cent for banks and financial companies, 25 per cent for
+      insurance, telecommunications, exchange and brokerage, services, trade and other companies,
+      15 per cent for mining, industry, hotels, hospitals, transport and construction.
+    portee: etape
+    rupture_de: loi-1985
+    statut: annonce
+    textes:
+      - titre: Income Tax Law No. 57 of 1985 (consolidated text)
+        article: art. 16 B
+
+  - id: loi-2009
+    periode: 2010-2014
+    date_effet: "2010-01-01"
+    nature: >
+      Temporary Income Tax Law No. 28 of 2009 sets three rates for companies: 30 per cent for
+      banks, 24 per cent for basic telecommunications, insurance, financial brokerage, financial
+      and exchange companies and financial lessors, and 14 per cent for all other companies.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Temporary Income Tax Law No. 28 of 2009
+        article: art. 11 B
+
+  - id: loi-investissement-2014
+    periode: 2014-2022
+    nature: >
+      Investment Law No. 30 of 2014 taxes the income of registered enterprises in development
+      zones at 5 per cent, excluding banks, telecommunications, finance, insurance, mining and
+      electricity, exempts export, transit and in-zone income in free zones, and allows a
+      reduction of at least 30 per cent of the tax due in the least developed areas; a regulation
+      sets it at 100, 80, 60 or 40 per cent by category of area for twenty years from 2016, the
+      tax after reduction not falling below 5 per cent of taxable income.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Investment Law No. 30 of 2014
+        article: art. 5, 11, 14
+        jo: Official Gazette, p. 6023
+      - titre: Regulation on the reduction of income tax in the least developed areas
+        article: art. 4-5
+        jo: Official Gazette, p. 2116
+
+  - id: loi-2014
+    periode: 2015-2018
+    date_effet: "2015-01-01"
+    nature: >
+      Income Tax Law No. 34 of 2014 sets four rates for companies: 35 per cent for banks, 24 per
+      cent for telecommunications, insurance and reinsurance, electricity generation and
+      distribution, basic mining, financial intermediation, financial companies and leasing,
+      14 per cent for industry and 20 per cent for the others.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Income Tax Law No. 34 of 2014
+        article: art. 11 B
+        jo: Official Gazette, p. 7403
+
+  - id: loi-2018
+    periode: 2019 onwards
+    date_effet: "2019-01-01"
+    nature: >
+      Law No. 38 of 2018 brings industry to the general rate of 20 per cent, with a reduction of
+      the tax due falling from 25 per cent in 2019 to 5 per cent in 2023 (from 50 to 5 per cent
+      for medicines and clothing), and adds a national contribution on taxable income, assigned
+      to repaying the public debt: 3 per cent for banks and electricity, 7 per cent for basic
+      mining, 4 per cent for financial intermediaries, financial companies and leasing, 2 per
+      cent for telecommunications and insurance, 1 per cent for the others. Income from
+      manufacturing with at least 30 per cent local value added in development zones is taxed at
+      5 per cent, other zone income at 10 per cent.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
+        article: art. 8 (replacing art. 11 B, C, F, I of the law)
+        jo: Official Gazette, p. 7291-7295
+
+  - id: loi-investissement-2022
+    periode: 2023 onwards
+    nature: >
+      Investment Environment Law No. 21 of 2022 replaces Law No. 30 of 2014: exemption or
+      reduction of at least 30 per cent of income tax for up to five years for activities in the
+      least developed areas or projects employing at least 250 Jordanians; advantages granted
+      under the former law are kept until their term, or for seven years.
+    portee: etape
+    statut: annonce
+    textes:
+      - titre: Investment Environment Law No. 21 of 2022
+        article: art. 10, 16, 52

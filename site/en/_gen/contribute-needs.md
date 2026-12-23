@@ -42,3 +42,8 @@ For each policy, the steps whose text has not been found yet, then those not yet
 ### Cash transfers of the National Aid Fund
 
 - *Official text to be found* — **since 1986** ([send a document](https://github.com/public-policy-guides/jordan/issues/new?template=document.yml&title=Document%3A+Cash+transfers+of+the+National+Aid+Fund+%E2%80%94+since+1986&interet=Text+sought+for+%22Cash+transfers+of+the+National+Aid+Fund%22%2C+since+1986.))
+
+### Corporate income tax
+
+- *Official text to be found* — **before 2010** ([send a document](https://github.com/public-policy-guides/jordan/issues/new?template=document.yml&title=Document%3A+Corporate+income+tax+%E2%80%94+before+2010&interet=Text+sought+for+%22Corporate+income+tax%22%2C+before+2010.))
+- *Official text to be found* — **2023 onwards** ([send a document](https://github.com/public-policy-guides/jordan/issues/new?template=document.yml&title=Document%3A+Corporate+income+tax+%E2%80%94+2023+onwards&interet=Text+sought+for+%22Corporate+income+tax%22%2C+2023+onwards.))
