@@ -111,6 +111,7 @@ SUBVENTIONS = {
     "jo-budget-soutien-institutions": "دعم المؤسسات الحكومية",
     "jo-budget-soutien-unites": "دعم الوحدات الحكومية",
     "jo-budget-naf-aide-recurrente": "المعونة النقدية المتكررة",
+    "jo-budget-retraites": "التقاعد والتعويضات",
 }
 # Article 253 of the economic classification of current expenditure (laws 2017-2026).
 ARTICLE_253 = "إعانات لدعم السلع"

@@ -184,11 +184,9 @@ The right may be used three times at most in a career, each new right requiring 
 
 The contribution system rests on one break, Law No. 1 of 2014, which Law No. 24 of 2019, Law No. 11 of 2023 and the regulations of 2024 then adjust. Law No. 1 of 2014 was signed on 13 January 2014 [@ssc-ss-law-1-2014-consolidated-2021-ar, after art. 110, p. 95]. It repeals Law No. 19 of 2001 [@jo-ss-law-1-2014, art. 107] and provides for the recalculation of the pensions granted under temporary Law No. 7 of 2010 [@jo-ss-law-1-2014, art. 108]. Law No. 24 of 2019 amends art. 4, 42, 45, 52, 64, 66, 71, 72, 76, 77, 78, 90 and 92, adds an art. 85 bis [@jo-ss-law-24-2019, art. 2-15, pp. 5554-5568] and enters into force on its publication [@jo-ss-law-24-2019, art. 1]. Among these changes, the new art. 90 indexes pensions each May by an equal amount capped at 20 JD (@sec-ss-pensions), and art. 52 (c) allows advance withdrawals from the unemployment account for education and care (@sec-ss-unemployment). Law No. 11 of 2023 amends Law No. 1 of 2014; the amended text allows a reduction of the employer's old-age contribution for young Jordanians [@jo-ss-law-11-2023, art. 6 (art. 59 c)] and opens the natural death pension to deaths outside service (@sec-ss-disability-death). The regulations of 2024 amend the coverage [@ssc-reg-14-2015-coverage], benefits [@ssc-reg-15-2015-benefits] and committees [@ssc-reg-16-2015-committees] regulations, reduce the employer's old-age contribution for young Jordanians [@ssc-reg-45-2024-old-age-reduction] and organise maternity protection [@ssc-reg-74-2024-maternity]. The table summarises the texts classified as breaks.
 
-
 {{< include _gen/ss-reforms-reformes.md >}}
 
 Two earlier laws are known by their relation to the law of 2014: temporary Law No. 30 of 1978 is cited [@jo-ss-law-1-2014, art. 89 (d)], and Law No. 19 of 2001 is repealed [@jo-ss-law-1-2014, art. 107].
-
 
 <!-- TODO (documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note -->
 
@@ -196,14 +194,11 @@ Two earlier laws are known by their relation to the law of 2014: temporary Law N
 
 <!-- TODO (documentaliste) JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés -->
 
-
-
 ### Law No. 1 of 2014 {#sec-ss-law-2014}
 
 Law No. 1 of 2014 [@jo-ss-law-1-2014] covers five branches: old age, disability and death, work injuries, maternity and unemployment. It raises the old-age, disability and death contribution in steps each 1 January from 2014 to 11 % for the employer and 6.5 % for the employee [@jo-ss-law-1-2014, art. 59], sets the wage ceiling [@jo-ss-law-1-2014, art. 20] and defines the old-age pension [@jo-ss-law-1-2014, art. 62] and the [early pension](#g-early-pension) [@jo-ss-law-1-2014, art. 64]. It follows temporary Law No. 30 of 1978, Law No. 19 of 2001 and temporary Law No. 7 of 2010.
 
 The same law provides for a health insurance branch that the first four insurances do not wait for: they apply on its entry into force, whereas health insurance applies only by decision of the Council of Ministers on the recommendation of the board [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 3 (b)-(e), p. 12] (@sec-ss-health). It also draws the line with the public retirement schemes: persons subject to the Civil or Military Retirement Law are excluded, and an employer already bound by a compulsory retirement scheme may join the Corporation only voluntarily [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 4 (a) 2, 4 (b) 1 and 6 (c), pp. 13-15] (@sec-ss-civil-military).
-
 
 {{< include _gen/ss-law-2014-registre.md >}}
 
@@ -222,8 +217,6 @@ Law No. 11 of 2023, published in Official Gazette No. 5851 of 16 April 2023 [@jo
 - A survivor's pension is redistributed when a daughter or sister is divorced or widowed after the death [@jo-ss-law-11-2023, art. 12 (art. 81 c)].
 - A pension, increases included, may not exceed the average wage on which it was calculated [@ssc-ss-law-1-2014-consolidated-2025-en, art. 91 (a)]. The exceptions to this cap now include a Jordanian's pension below the minimum pension, which is raised to the minimum with all the increases due, including for pensions granted earlier, and a military insured person's pension up to the last contributory wage [@jo-ss-law-11-2023, art. 15 (art. 91 b, items 2 and 4)].
 
-
-
 ::: {.callout-note}
 ## A bill under discussion, December 2026
 
@@ -236,10 +229,7 @@ According to the newspaper Al-Araby Al-Jadeed, the Labour Committee of the House
 
 On 1 September 2024, effective date of Regulation No. 56 of 2024, the contribution rates are those restated by Coverage Regulation No. 14 of 2015 as amended [@ssc-reg-14-2015-coverage, art. 12], shown in @tbl-ss-rates. The old-age and early pensions are computed as set out in @sec-ss-pensions, and the benefits of the other branches are those of @tbl-ss-benefits. The health branch is not applied at that date (@sec-ss-health). The table below lists the texts in force and what each contributes.
 
-
 {{< include _gen/ss-state-of-law-etat-du-droit.md >}}
-
-
 
 The population covered at that date, insured persons, establishments and pensioners, is given with what contributions yield (@sec-ss-yield).
 
@@ -254,7 +244,6 @@ Three measures reduce or remove the employer's old-age contribution for young wo
 | Regulation No. 45 of 2024 [@ssc-reg-45-2024-old-age-reduction, art. 3-4], from 1 August 2024 | Under 30, Jordanian, not previously insured | Firms not wholly public, on request: 25 employees or fewer, then 26 to 50 | Reduction of 40 % (25 employees or fewer) or 20 % (26 to 50) |
 
 : Reductions of the employer's old-age contribution for young workers {#tbl-ss-young}
-
 
 <!-- TODO (architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note -->
 
@@ -291,8 +280,6 @@ Defence Order No. 24, of 13 December 2020, carried the programmes into 2021: it 
 
 <!-- TODO (juriste) n° du JO des ordonnances 6, 9, 14 (5631, 5634, 5646) et des communiqués 16-17/2020 (5686 du 27/12/2020), 30 (5711), 37 (5720), 41 (5730) : d'après l'index Workers House, non imprimés sur les copies ; confirmer sur une copie officielle (doc.pm.gov.jo did=56081/56082 pour 16-17, injoignable). Communiqué 22/2021 lu (JO 5697, p. 531 : dettes, ordonnance 15 ; partie 2 : délai de l'ordonnance 18 porté au 31/12/2021, objet de l'ordonnance 18 non lu). Non lus : instructions SSC listant les secteurs les plus touchés ; ordonnance 15 (art. 2, al. 4 a, prorogé par le communiqué 41). Communiqué 52, item 7.2 : programme « Ta'afi » (réduction de 25 % des cotisations vieillesse) non documenté -->
 
-
-
 ## Health insurance {#sec-ss-health}
 
 Law No. 1 of 2014 lists health insurance among the insurances it covers, but treats it apart from the four others. The [health insurance branch](#g-health-insurance-branch) appears in art. 3 (a) 5; the first four insurances apply on the entry into force of the law (art. 3 b), whereas health insurance applies by decision of the Council of Ministers on the recommendation of the board of the Corporation. That decision sets the start date, the groups covered, the date of the first phase and of the following ones, the areas, and the categories of employers and workers in each phase (art. 3 c). The Council of Ministers may exempt firms from interest and fines for six months at most from the start of health insurance (art. 3 d). It decides the application of the insurance to beneficiaries, contributors and dependants, a special health insurance fund is created within the Corporation, and a regulation is to fix the beneficiaries, conditions, contribution rate, management of the fund and benefits (art. 3 e) [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 3, p. 12; @jo-ss-law-1-2014, art. 3].
@@ -315,11 +302,17 @@ Civil servants and military personnel who retire under the [Civil Retirement Law
 
 **The pension bill rose by about half in ten years**, from 1,115.4 million JD in 2014 to 1,660.0 million JD in 2023 (current prices), and the number of pensioners from 308,261 to 405,632, of whom 93,794 and 139,670 survivors, the heirs of deceased pensioners [@mof-half-year-report-2018, p. 13; @mof-half-year-report-2024, p. 13]. In the Ministry's own ratios, the bill fell from 5.1 % of GDP, 19.0 % of current expenditure and 17.3 % of total expenditure in 2020 to 4.6 %, 17.2 % and 15.1 % in 2023; the GDP base of these ratios is not stated [@mof-half-year-report-2024, p. 13]. The World Bank puts the cost of the old civil and military schemes at about 1.4 billion JD in 2019 and expects it to increase until around 2023 [@wb-jordan-pension-per-2021, § I.2].
 
-The budget law prints the same expenditure on one line, « التقاعد والتعويضات » (retirement and compensation): 1,693.3 million JD actually spent in 2024, and 1,820 million JD estimated for 2026 [@jo-budget-law-2026, table 6, p. 8]. Neither the bill of the Ministry nor this line is split between the civil and the military schemes.
+The budget law prints the same expenditure on one line, « التقاعد والتعويضات » (retirement and compensation): 1,693.3 million JD actually spent in 2024, and 1,820 million JD estimated for 2026 [@jo-budget-law-2026, table 6, p. 8]. The actual of 2023 printed by the law for 2025, 1,660.0 million JD, is the bill of the Ministry for that year. Neither the bill nor this line is split between the civil and the military schemes. Read in every budget law since 2009, the line more than tripled in current dinars, from 516.6 million JD in 2007 to 1,693.3 million JD in 2024 (@fig-ss-pension-bill). Measured against GDP at current prices in the base 2023 of the national accounts, it rose from 3.6 % in 2008 to 4.6 % in 2020, the year GDP fell, and stood at 4.1 % in 2024; against the current expenditure of the general budget, from 14.6 % to 18.7 % in 2020 and 16.3 % in 2024 (calculated values). The Ministry's ratio of 4.6 % of GDP in 2023 rests on a GDP whose base it does not state; the share of current expenditure, 17.2 %, is the same in both calculations.
 
-<!-- TODO (donnees) série jo-mof-pension-bill (JD millions, 2014-2023, rapports semestriels MoF, tableau des retraités) et nombre de pensionnés : entrée de catalogue + instantané ; figure fig-ss-pension-bill en part des dépenses totales et courantes (jo-cbj-depenses, jo-cbj-depenses-courantes) et du PIB (jo-pib-courant, base dite) ; remplace alors les colonnes de ratios du MoF -->
+```{python}
+#| label: fig-ss-pension-bill
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from figures import pension_bill
+pension_bill.onglets()
+```
 
-<!-- TODO (donnees) prolonger avant 2014 (bulletin MoF 2008 p. 21, rapports 2017 et antérieurs) et la ligne budgétaire « التقاعد والتعويضات » 2009-2026 (OCR) -->
+Reading note: actual expenditure on the line « التقاعد والتعويضات » of table 6 of each budget law (year N-2 of the law N). Shares of GDP (base 2023, from 2008) and of the current expenditure of the general budget are calculated values; the current expenditure breaks between 2018 and 2019, when 29 public units entered the general budget, and the two segments are not linked. Source: budget laws 2009-2026 [@jo-budget-law-2026, table 6, p. 8, for 2024] and the national accounts databank of the Department of Statistics.
 
 The line between these schemes and the Corporation is drawn by Law No. 1 of 2014. Its compulsory insurance applies to workers who are not subject to the Civil or Military Retirement Law, and it excludes those who pay retirement deductions under either law; an employer already bound by a compulsory retirement scheme may insure its staff with the Corporation only on a voluntary basis [@ssc-ss-law-1-2014-consolidated-2021-ar, art. 4 (a) 2, 4 (b) 1 and 6 (c), pp. 13-15]. Military personnel recruited since the closure of the military scheme are insured with the Corporation under rules of their own (@sec-ss-reforms-2019-2024).
 
@@ -335,10 +328,7 @@ The closure as dated by non-Jordanian sources differs for the civil scheme. Acco
 
 <!-- TODO (architecte) si les lois civile et militaire sont lues : chapitre propre (autre épine) dans ce volume ; cette section devient un renvoi -->
 
-<!-- TODO (donnees) encadré replié « Budget line 'retirement and compensation', 2010-2014 » (loi de budget 2012, tableau 6 : 744 675 ; 843 000 ; 999 000 ; 1 062 000 ; 1 133 000 milliers de JD, clé jo-budget-law-2012) : à produire en composant riche (série), un tableau Markdown brut échoue au cliquet de ppg-check-tables -->
-
 ## What contributions yield {#sec-ss-yield}
-
 
 **Insured persons grow more slowly than pensioners.** At the end of 2024, 1,458,737 persons were compulsorily insured and active with the Corporation, in 70,396 active establishments, and 359,459 pensions were in payment, cumulative since the start of the insurance [@ssc-annual-report-2024, pp. 23, 26 and 34]. Five years earlier, at the end of 2019, there were 1,274,660 insured persons, 54,806 establishments and 242,181 pensioners [@ssc-annual-report-2019, pp. 22, 24 and 31]: the insured grew by 14 % over the five years, the pensioners by 48 % (calculated). The only fall is that of 2020, the year of the Covid-19 crisis, when the insured fell to 1,253,826 [@ssc-annual-report-2020, p. 22] (@sec-ss-crisis-2020). Insured persons here are those covered compulsorily; voluntary members are excluded.
 
@@ -353,6 +343,5 @@ coverage.onglets()
 ```
 
 Reading note: left, persons compulsorily insured and active at the end of each year, and pensions in payment, cumulative at the end of each year, as written in the annual reports of the Corporation, 2017-2024 (the reports for 2017 and 2018, scanned, read on the page images). Right, contributions to the old-age, disability and death insurance (work injury, maternity and voluntary contributions excluded) and recurring pensions, as a share of GDP at current prices (base 2023); the shares are calculated values. Years 2015-2019 come from table 56 of the report for 2019, years 2020-2024 from table 55 of the report for 2024. The vertical axes start at zero.
-
 
 <!-- TODO (donnees) cotisations et pensions en part des dépenses ou recettes de l'État (jo-cbj-depenses) : non fait -->

@@ -271,6 +271,14 @@
   caveats:
     - "Réalisés 2015-2024. Avant 2015 la ligne est absente (2012, loi 2014) ou imprimée à 0 (2014, loi 2016) : classée dans le soutien aux unités (jo-budget-soutien-unites)."
     - "Estimation 2018 de la loi 2019 (101 M) et réalisé 2018 de la loi 2020 (100.999 M) concordent."
+- id: jo-budget-retraites
+  titre: Retirement and compensation, التقاعد والتعويضات, civil and military pensions paid by the Treasury (actual)
+  unite: millions de JD courants
+  sources: *lois
+  caveats:
+    - "Réalisés 2007-2024, ligne du tableau 6 de chaque loi (année N-2). Recoupements : 2010 = 744,675 M JD (loi 2012) ; 2023 = 1 660,0 M JD, égal à la facture des retraites des rapports semestriels du MoF (rapport 2024, p. 13) ; 2014 : 1 115,9 contre 1 115,4 M JD au MoF."
+    - "La ligne n'est pas ventilée entre régimes civil et militaire ; selon le MoF son périmètre comprend les assurés militaires de la SSC."
+    - "Rupture 2018-2019 du budget (29 unités publiques) : sans effet connu sur cette ligne, mais sur les dépenses courantes qui servent de dénominateur."
 - id: jo-pib-courant
   titre: Gross domestic product at current prices
   unite: millions de JD courants
