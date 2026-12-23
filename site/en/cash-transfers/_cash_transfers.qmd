@@ -241,7 +241,7 @@ The instructions of 2026 on the monthly cash aid to households and persons in sp
 
 Source: [@naf-instructions-special-cases-2026, art. 17, p. 1366] (Official Gazette No. 6043).
 
-<!-- TODO (documentaliste) seuil d'éligibilité du ménage standard (4,8 personnes) absent des instructions UCT de 2022 : instructions postérieures non trouvées ; date du JO 6043 non relevée ; instructions DNU 2023 scannées, non lues -->
+<!-- TODO (documentaliste) seuil d'éligibilité du ménage standard (4,8 personnes) absent des instructions UCT de 2022 : instructions postérieures non trouvées ; date du JO 6043 non relevée ; instructions « DNU 2023 » = même fichier que naf-instructions-uct-2022 (sha256 identique, lu ; OCR du 2026-12-24 sans élément nouveau) -->
 
 ## Targeted aid and additional services {#sec-ct-other-aid}
 
