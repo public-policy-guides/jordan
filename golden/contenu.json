@@ -7,7 +7,7 @@
    "empreinte_cellules": "392d27af0901172d705e6681cfdebd6ea3095277",
    "empreinte_titres": "9aebf9ece856e19723bdac9dde3661cc1ff30ebf",
    "figures": 5,
-   "mots_prose": 17769,
+   "mots_prose": 16735,
    "n_cellules": 3436,
    "titres": [
     "Table of contents",
@@ -70,12 +70,12 @@
    ]
   },
   "en/cash-transfers/_cash_transfers.html": {
-   "empreinte": "5fbf63dca42c6b23a75e08653498ed0a28625f99",
-   "empreinte_cellules": "ddff6b954913ce816514ebf76a3d10508cd91611",
+   "empreinte": "47f605a639380108d2b90463be3d353a9f24d8bb",
+   "empreinte_cellules": "af452000f13da27ae5e926f80c9a1ace9d73a42b",
    "empreinte_titres": "901c5d717b8d426435960ffd2d19e3aa3d887a90",
    "figures": 4,
    "mots_prose": 9955,
-   "n_cellules": 584,
+   "n_cellules": 580,
    "titres": [
     "Table of contents",
     "1 Cash transfers",
@@ -165,12 +165,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "290887167a5ddfef02c3fa56541c9baea50e2f12",
-   "empreinte_cellules": "7b1b56756bc8b8a4051c292bf828803ae67af411",
+   "empreinte": "3ccefb1818d304eb39a5b6a2e0b2f3140d97f09f",
+   "empreinte_cellules": "d11e11085ccd6b673d00225b5b736cd588e1cf3e",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
    "figures": 1,
    "mots_prose": 6985,
-   "n_cellules": 499,
+   "n_cellules": 492,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -298,12 +298,12 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "01131c9d93897d6c1a2729dfcd644c7b5509a50f",
-   "empreinte_cellules": "026f149a75f092a4fffd5464dfaa19ede22a5c55",
+   "empreinte": "de3352edab9ec014b65a492dd5cb6ec2e2cedd17",
+   "empreinte_cellules": "6f788967acec40ca569c2a935a426945bbb1c111",
    "empreinte_titres": "4bf49bea133c74d5232466783c10509bba2f275a",
    "figures": 2,
    "mots_prose": 5224,
-   "n_cellules": 1250,
+   "n_cellules": 1240,
    "titres": [
     "Table of contents",
     "1 Personal income tax",
@@ -373,12 +373,12 @@
    ]
   },
   "en/sales-tax/_sales_tax.html": {
-   "empreinte": "c5e3adab069d3c95af750ce75f7a1399d30fc21e",
-   "empreinte_cellules": "000d9fb51bb870426738ae970382bcf0c1e01886",
+   "empreinte": "60d180cf4ca6396243634cf76e922ffb3dc06d92",
+   "empreinte_cellules": "d6412b0fff41c45b397cc9b69e3a502f8ab33036",
    "empreinte_titres": "dcb512024bbaccb62671c3d9ccba32b8127dd25c",
    "figures": 1,
    "mots_prose": 1998,
-   "n_cellules": 205,
+   "n_cellules": 201,
    "titres": [
     "Table of contents",
     "1 General sales tax",
@@ -442,12 +442,12 @@
    ]
   },
   "en/social-security/_social_security.html": {
-   "empreinte": "13aadb264e36d97b7fe433bd0f23c9f4bf9fe123",
-   "empreinte_cellules": "96fa02096577306207fc41bf0bddb8964643ee1c",
+   "empreinte": "a848ce9c93d8eda70264009a5ea606a43192f0d7",
+   "empreinte_cellules": "a6787a27f85e0d5af7c5c20e672094774b0d54cf",
    "empreinte_titres": "169768c05e690c4dff32d0271efc212b4dc78214",
    "figures": 2,
    "mots_prose": 10657,
-   "n_cellules": 506,
+   "n_cellules": 500,
    "titres": [
     "Table of contents",
     "1 Social security: contributions, benefits and pensions",
@@ -522,7 +522,7 @@
    "empreinte_cellules": "8ec2700ece1ce3e9af785e3faca28a56ad51f7c0",
    "empreinte_titres": "5aad7c5ae98420f05b24f7e476bf7e96ef4b1077",
    "figures": 6,
-   "mots_prose": 13280,
+   "mots_prose": 13234,
    "n_cellules": 5368,
    "titres": [
     "Table of contents",
@@ -555,7 +555,7 @@
    "empreinte_cellules": "763f45ca679d296e4454c59fd2e3513345a5ab34",
    "empreinte_titres": "d4149689c981dfa6abef2e15bce8d854e581251e",
    "figures": 1,
-   "mots_prose": 763,
+   "mots_prose": 821,
    "n_cellules": 54,
    "titres": [
     "Table of contents",
