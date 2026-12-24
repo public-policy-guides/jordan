@@ -190,15 +190,15 @@ Each column is one heading of table 6, as printed; headings are not linked or su
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
-- Budget law …, table 6, line « شبكة الأمان الاجتماعي », column “actual” (…) (years 2007-2008)
+- Budget law 2009-2010, table 6, line « شبكة الأمان الاجتماعي », column “actual” (2007-2008) (years 2007-2008)
 - Budget law 2020, table 6, line « شبكة الأمان الاجتماعي/الدعم النقدي لمستحقيه », column “actual” (2018) (years 2018)
-- Budget law …, table 6, line « الدعم بما فيه الدعم النقدي ودعم الاعلاف », column “actual” (…) (years 2019-2020)
-- Budget law …, table 6, line « المعونة النقدية المتكررة », column “actual” (…) (years 2015-2024)
+- Budget law 2021-2022, table 6, line « الدعم بما فيه الدعم النقدي ودعم الاعلاف », column “actual” (2019-2020) (years 2019-2020)
+- Budget law 2017-2026, table 6, line « المعونة النقدية المتكررة », column “actual” (2015-2024) (years 2015-2024)
 - Budget law 2009, table 6, line « دعم المؤسسات الحكومية », column “actual” (2007) (years 2007)
-- Budget law …, table 6, line « دعم الوحدات الحكومية », column “actual” (…) (years 2008-2024)
+- Budget law 2010-2026, table 6, line « دعم الوحدات الحكومية », column “actual” (2008-2024) (years 2008-2024)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 - Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) (years 2025)
-- Budget law …, table 6, column “actual” (…) (years 2007-2024)
+- Budget law 2009-2026, table 6, column “actual” (2007-2024) (years 2007-2024)
 :::
 
 :::

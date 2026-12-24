@@ -30,6 +30,7 @@ Usage: ``uv run python scripts/series_budget_capital.py [--corpus ...] [--sortie
 from __future__ import annotations
 
 import argparse
+from socle.pages import page_citee
 import re
 import subprocess
 import sys
@@ -162,7 +163,7 @@ def main(argv: list[str] | None = None) -> int:
                 if abs(ecart) > max(ft, f6):    # one unit of the coarser table
                     erreurs.append(f"{n} : total = dépenses en capital du tableau 6 "
                                    f"(col. {j + 1}) : écart {ecart} JD")
-        src = f"Budget law {annee}, table {t.tableau} « خلاصة النفقات الرأسمالية », PDF p. {t.page_pdf}"
+        src = f"Budget law {annee}, table {t.tableau} « خلاصة النفقات الرأسمالية », {page_citee(None, t.page_pdf)}"
         for g, v in t.groupes.items():
             # reclassification: from the actual 2016 (law 2018) article 509 (group 26) is split
             # and its public-enterprise subsidies go to article 520 (group 25): groups 25 and 26

@@ -81,7 +81,7 @@ def main(argv: list[str] | None = None) -> int:
             lignes = [{"periode": an, "valeur": v,
                        "source": (f"IMF, Country Report 13/130 (April 2013), table 2a « Jordanian "
                                   f"Central Government: Summary of Fiscal Operations, 2011–18 », "
-                                  f"line « {lib} », p. 35 of the printed report (PDF p. {page}), "
+                                  f"line « {lib} », p. 35, "
                                   f"column {an} {statut[col]}".rstrip())}
                       for (an, col), v in zip(COLONNES, t[nom]) if col in garder and an <= 2016]
             cache.ecrire(f"imf-cr13130-subv-{nom}{suffixe}", lignes, a.sortie)

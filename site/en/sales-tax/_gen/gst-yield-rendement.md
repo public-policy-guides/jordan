@@ -212,8 +212,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - Department of Statistics, Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4 · [link ↗](https://dosweb.dos.gov.jo)
 - *unit* : millions de JD courants
 
-- Budget law …, table 8, article 1141, sum of sub-lines 001-004, column “actual” (…) (years 2007-2024)
-- Budget law …, table 6, column “actual” (…) (years 2007-2024)
+- Budget law 2009-2026, table 8, article 1141, sum of sub-lines 001-004, column “actual” (2007-2024) (years 2007-2024)
+- Budget law 2009-2026, table 6, column “actual” (2007-2024) (years 2007-2024)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 :::
 

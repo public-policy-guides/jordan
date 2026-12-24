@@ -45,6 +45,7 @@ Usage: ``uv run python scripts/series_dette.py [--corpus ...] [--sortie ...]``
 from __future__ import annotations
 
 import argparse
+from socle.pages import page_citee
 import re
 import sys
 from pathlib import Path
@@ -125,7 +126,7 @@ def mof_annuel(corpus: Path, table: int, prefixe: str, erreurs: list[str]) -> tu
                 m = _MN_TOUS.findall(ln)
                 if len(m) >= 17 and annees_:
                     return (dict(zip(annees_, [float(x.replace(",", "")) for x in m[-4:]])),
-                            f"PDF p. {i + 1}")
+                            page_citee(None, i + 1))
     erreurs.append(f"MoF table {table} : ligne {prefixe} introuvable")
     return {}, "?"
 
@@ -151,7 +152,7 @@ def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
                 break
         else:
             erreurs.append(f"MoF table 34 : ligne {nom} introuvable")
-    return out, f"PDF p. {trouvees[0] + 1}"
+    return out, page_citee(None, trouvees[0] + 1)
 
 
 # MoF monthly bulletins of January 2021 and February 2022 (data to January 2022; corpus file
@@ -274,8 +275,7 @@ def rapport_semestriel(corpus: Path, annee: int) -> tuple[dict, str]:
                 raise ValueError(f"rapport {annee} : {nom} lu {out[nom]}, attendu {vus} (image {vals})")
             out[nom] = vals
     imprime = [ln.strip() for ln in toutes[tr[0]] if re.fullmatch(r"\d{1,2}", ln.strip())]
-    return out, f"PDF p. {tr[0] + 1}" + (f" (printed p. {imprime[-1]})" if imprime
-                                         else " (no page number printed)")
+    return out, page_citee(int(imprime[-1]) if imprime else None, tr[0] + 1)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -361,7 +361,7 @@ def main(argv: list[str] | None = None) -> int:
     for f, tab, pg, nom, lib, occ, vals in BULLETINS:
         if bulletin_image(a.corpus, f, pg, lib, occ, vals, erreurs):
             lu[f, nom] = vals
-            ref[f, nom] = f"table {tab}, PDF p. {pg}"
+            ref[f, nom] = f"table {tab}, {page_citee(None, pg)}"
     if len(lu) == len(BULLETINS):
         for f in ANNEES_BULLETIN:
             g = {k: v for (ff, k), v in lu.items() if ff == f}

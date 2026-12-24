@@ -184,9 +184,9 @@ Actual column of the budget law of year N + 2 (tables 6 and 7). From 2019 the ge
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
-- Budget law …, table 6, column “actual” (…) (years 2007-2024)
-- Budget law …, table 7, chapter 111, column “actual” (…) (years 2007-2024)
-- Budget law …, table 7, chapter 114, column “actual” (…) (years 2007-2024)
+- Budget law 2009-2026, table 6, column “actual” (2007-2024) (years 2007-2024)
+- Budget law 2009-2026, table 7, chapter 111, column “actual” (2007-2024) (years 2007-2024)
+- Budget law 2009-2026, table 7, chapter 114, column “actual” (2007-2024) (years 2007-2024)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 - Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) (years 2025)
 :::

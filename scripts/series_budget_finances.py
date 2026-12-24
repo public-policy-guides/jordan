@@ -27,6 +27,7 @@ Usage: ``uv run python scripts/series_budget_finances.py [--corpus ...] [--sorti
 from __future__ import annotations
 
 import argparse
+from socle.pages import page_citee
 import re
 import sys
 from pathlib import Path
@@ -93,8 +94,7 @@ def lire_groupes(lois: dict[int, Loi], corpus: Path, erreurs: list[str], infos: 
                 controle(f"{n} : groupe 24 = « فوائد الدين العام » du tableau 6 (col. {j + 1})",
                          ce.groupes["24"][j], [interets[j]], erreurs)
         libs = libelles_groupes(pdf, ce)
-        page = (f"p. {ce.page_imprimee} (PDF p. {ce.page_pdf})" if ce.page_imprimee
-                else f"PDF p. {ce.page_pdf} (no page number printed)")
+        page = page_citee(ce.page_imprimee or None, ce.page_pdf)
         for g, v in ce.groupes.items():
             if g not in libs:
                 erreurs.append(f"{n} : libellé du groupe {g} introuvable")

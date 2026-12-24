@@ -29,6 +29,7 @@ Usage: ``uv run python scripts/series_budget_financement.py [--corpus ...] [--so
 from __future__ import annotations
 
 import argparse
+from socle.pages import page_citee
 import csv
 import re
 import sys
@@ -179,8 +180,7 @@ def source(sec: dict, row: dict, col: int) -> str:
     vint, dec = COLONNES[col]
     quoi = {"loi": f"law {sec['annee']}", "reest": f"re-estimate {sec['annee'] - 1}",
             "reel": f"actual {sec['annee'] - 2}"}[vint]
-    page = (f"p. {sec['page_imprimee']} (PDF p. {sec['page_pdf']})" if sec["page_imprimee"]
-            else f"PDF p. {sec['page_pdf']} (no page number printed)")
+    page = page_citee(sec["page_imprimee"] or None, sec["page_pdf"])
     tab = ("stand-alone table « موازنة التمويل للسنوات »" if sec["autonome"]
            else "table 6 « خلاصة الموازنة العامة », section « موازنة التمويل »")
     s = (f"Budget law {sec['annee']}, {tab}, {page}, line « {row['label']} », "

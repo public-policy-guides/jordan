@@ -55,6 +55,7 @@ Usage: ``uv run python scripts/series_budget_fonction.py [--corpus ...] [--sorti
 from __future__ import annotations
 
 import argparse
+from socle.pages import pages_citees
 import re
 import subprocess
 import sys
@@ -329,7 +330,7 @@ def main(argv: list[str] | None = None) -> int:
                 if abs(ecart) > max(ft, f6):
                     erreurs.append(f"{n} : {nom} général = tableau 6 « {lib6} » (col. {j + 1}) : "
                                    f"écart {ecart} JD")
-        pg = f"PDF p. {t.pages_pdf[0]}" + (f"-{t.pages_pdf[-1]}" if len(t.pages_pdf) > 1 else "")
+        pg = pages_citees((None, t.pages_pdf[0]), (None, t.pages_pdf[-1]))
         src = f"Budget law {annee}, table {t.tableau} « خلاصة التصنيف الوظيفي للنفقات العامة », {pg}"
         for s in SECTIONS:
             if s not in t.total:

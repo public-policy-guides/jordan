@@ -92,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
         lignes = [{"periode": an, "valeur": t[nom][an],
                    "source": (f"Ministry of Finance, General Government Finance Bulletin, December "
                               f"2008, table 4 « Budgetary central government expenditures », line "
-                              f"« {lib} » (« {ar} »), p. 16 of the printed bulletin (PDF p. {page}), "
+                              f"« {lib} » (« {ar} »), p. 16, "
                               f"annual columns (2003-2007)")}
                   for an in sorted(statut)]
         cache.ecrire(SERIES[nom], lignes, a.sortie)

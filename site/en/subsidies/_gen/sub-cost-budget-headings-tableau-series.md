@@ -185,14 +185,14 @@ Each column is one heading of table 6, as printed; headings are not linked or su
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
-- Budget law …, table 6, line « دعم المواد التموينية », column “actual” (…) (years 2007-2008, 2013-2017)
-- Budget law …, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (…) (years 2009-2012)
+- Budget law 2009-2010, 2015-2019, table 6, line « دعم المواد التموينية », column “actual” (2007-2008, 2013-2017) (years 2007-2008, 2013-2017)
+- Budget law 2011-2014, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (2009-2012) (years 2009-2012)
 - Budget law 2020, table 6, line « دعم الأعلاف », column “actual” (2018) (years 2018)
-- Budget law …, table 6, line « دعم القمح والأعلاف », column “actual” (…) (years 2021-2022)
-- Budget law …, table 6, line « دعم السلع », column “actual” (…) (years 2023-2024)
+- Budget law 2023-2024, table 6, line « دعم القمح والأعلاف », column “actual” (2021-2022) (years 2021-2022)
+- Budget law 2025-2026, table 6, line « دعم السلع », column “actual” (2023-2024) (years 2023-2024)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 - Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) (years 2025)
-- Budget law …, table 6, column “actual” (…) (years 2007-2024)
+- Budget law 2009-2026, table 6, column “actual” (2007-2024) (years 2007-2024)
 :::
 
 :::

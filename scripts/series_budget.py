@@ -65,6 +65,7 @@ Usage: ``uv run python scripts/series_budget.py [--corpus ${POLICY_GUIDES_SOURCE
 from __future__ import annotations
 
 import argparse
+from socle.pages import page_citee
 import csv
 import re
 import subprocess
@@ -385,8 +386,7 @@ def article_253(lois: dict[int, Loi], corpus: Path, erreurs: list[str],
             t6 = loi.ligne_t6(lib)
             if t6 is None or abs(t6 - reel) > 1:
                 erreurs.append(f"{n} : article 253 = {reel}, tableau 6 « {lib} » = {t6}")
-        page = (f"p. {ce.page_imprimee} (PDF p. {ce.page_pdf})" if ce.page_imprimee
-                else f"PDF p. {ce.page_pdf} (no page number printed)")
+        page = page_citee(ce.page_imprimee or None, ce.page_pdf)
         lignes.append({"periode": annee - 2, "valeur": round(loi.en_millions(reel), 6),
                        "source": (f"Budget law {annee}, table {ce.tableau} « {ce.TITRE} », "
                                   f"{page}, article 253 "

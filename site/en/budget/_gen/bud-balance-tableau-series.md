@@ -180,10 +180,10 @@ Printed line of table 6; the laws 2009-2016 print the deficit as a positive numb
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
-- Budget law …, table 6, line « العجز قبل المنح », column “actual” (…); printed as a positive deficit, sign reversed (negative = deficit) (years 2007-2014)
-- Budget law …, table 6, line « العجز/الوفر قبل المنح », column “actual” (…) (years 2015-2024)
-- Budget law …, table 6, line « العجز بعد المنح », column “actual” (…); printed as a positive deficit, sign reversed (negative = deficit) (years 2007-2014)
-- Budget law …, table 6, line « العجز/الوفر بعد المنح », column “actual” (…) (years 2015-2024)
+- Budget law 2009-2016, table 6, line « العجز قبل المنح », column “actual” (2007-2014); printed as a positive deficit, sign reversed (negative = deficit) (years 2007-2014)
+- Budget law 2017-2026, table 6, line « العجز/الوفر قبل المنح », column “actual” (2015-2024) (years 2015-2024)
+- Budget law 2009-2016, table 6, line « العجز بعد المنح », column “actual” (2007-2014); printed as a positive deficit, sign reversed (negative = deficit) (years 2007-2014)
+- Budget law 2017-2026, table 6, line « العجز/الوفر بعد المنح », column “actual” (2015-2024) (years 2015-2024)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 - Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) (years 2025)
 :::

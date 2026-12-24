@@ -178,11 +178,11 @@ Aggregates: shares of tax revenue and of GDP, no constant dinars. The actual of 
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
-- Budget law …, table 8, article 1112, sum of its sub-lines, column “actual” (…) (years 2007-2024)
-- Budget law …, table 8, article 1113, sum of its sub-lines, column “actual” (…) (years 2020-2024)
+- Budget law 2009-2026, table 8, article 1112, sum of its sub-lines, column “actual” (2007-2024) (years 2007-2024)
+- Budget law 2022-2026, table 8, article 1113, sum of its sub-lines, column “actual” (2020-2024) (years 2020-2024)
 - DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
 - Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) (years 2025)
-- Budget law …, table 6, column “actual” (…) (years 2007-2024)
+- Budget law 2009-2026, table 6, column “actual” (2007-2024) (years 2007-2024)
 :::
 
 :::

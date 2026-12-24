@@ -13,12 +13,12 @@ Estimates against a benchmark of 20 % on all taxable income; the five lines indu
 
 Sources:
 
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « ضريبة الدخل على الشركات », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « القطاع الصناعي », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « القطاع الزراعي », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « المناطق التنموية », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « الأنشطة التحويلية », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « باقي الأنشطة الاقتصادية », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « إقليم البتراء », column “value” (…) (years 2019-2020)
-- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « إعفاء تشجيع الاستثمار », column “value” (…) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « ضريبة الدخل على الشركات », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « القطاع الصناعي », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « القطاع الزراعي », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « المناطق التنموية », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « الأنشطة التحويلية », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « باقي الأنشطة الاقتصادية », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « إقليم البتراء », column “value” (2019-2020) (years 2019-2020)
+- Ministry of Finance, tax expenditure estimates 2019-2020, p. 5, line « إعفاء تشجيع الاستثمار », column “value” (2019-2020) (years 2019-2020)
 
