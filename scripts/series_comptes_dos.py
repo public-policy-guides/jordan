@@ -4,7 +4,7 @@ Sorties : data/seriescache/jo.dos_branches_{courant,constant}.csv ; data/diagnos
 Aucune valeur calculée n'est écrite : P.1, P.2, B.1g, D.21-D.31 et B.1*g sont lus ; les identités sont contrôlées."""
 import csv, sys
 from pathlib import Path
-sys.path.insert(0, str(Path.home() / "projets/socle-socio-fiscal/src"))
+sys.path.insert(0, str(Path.home() / "projets/public-policy-guides/core/src"))
 from ppg_core import cache
 
 RAW = Path.home() / "data/policy-guides-sources/mena/corpus/jordanie"
