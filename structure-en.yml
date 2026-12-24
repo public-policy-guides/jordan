@@ -96,7 +96,8 @@ parties:
     - _glossaire.qmd
     policies: [subsidies]
     founding: {subsidies: null}
-    weight: {ref: subsidies, label: fig-subsidies-weight, caption: 'What the subsidies on goods weigh: actual spending of article 253 as a share of GDP and of general expenditure'}
+    weight: {ref: subsidies, label: fig-subsidies-weight, caption: 'What the subsidies on goods weigh: actual spending of article 253 as a share of GDP and of general expenditure',
+      note: 'The zeros of 2019 and 2020 are printed by the budget laws (laws for 2021 and 2022): in those years the subsidy on fodder is paid under article 256, together with the cash support to households, and the law does not publish the split, so neither is counted here (@sec-sub-bread-programme). 2017 is missing: the law for 2019 does not print article 253. The dashed line marks 2019, when 29 public units enter the general budget.'}
     adjacent_topics:
     - {topic: The National Aid Fund and its cash transfers, volume: cash-transfers}
     - {topic: Subsidies and transfers among the lines of the general budget, volume: framework}

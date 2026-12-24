@@ -11,6 +11,8 @@ Source: General Budget Department, budget laws 2017-2018 and 2020-2026, table 15
 :::
 
 ::: {.callout-note appearance="simple" icon=true title="How to read this figure"}
+The zeros of 2019 and 2020 are printed by the budget laws (laws for 2021 and 2022): in those years the subsidy on fodder is paid under article 256, together with the cash support to households, and the law does not publish the split, so neither is counted here (@sec-sub-bread-programme). 2017 is missing: the law for 2019 does not print article 253. The dashed line marks 2019, when 29 public units enter the general budget.
+
 Shares and ratios to GDP are calculated from the amount observed at current prices; a ratio is given only for the years when both of its series exist.
 
 Series break in 2019: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
