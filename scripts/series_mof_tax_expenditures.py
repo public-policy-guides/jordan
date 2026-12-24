@@ -33,7 +33,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from socle import cache
+from ppg_core import cache
 
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE = RACINE / "data" / "seriescache"

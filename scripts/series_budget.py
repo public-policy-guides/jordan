@@ -65,7 +65,7 @@ Usage: ``uv run python scripts/series_budget.py [--corpus ${POLICY_GUIDES_SOURCE
 from __future__ import annotations
 
 import argparse
-from socle.pages import page_citee
+from ppg_core.pages import page_citee
 import csv
 import re
 import subprocess
@@ -529,7 +529,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--corpus", type=Path, default=CORPUS)
     p.add_argument("--sortie", type=Path, default=SORTIE)
     a = p.parse_args(argv)
-    from socle import cache
+    from ppg_core import cache
 
     series: dict[str, list[dict]] = {}
     erreurs: list[str] = []

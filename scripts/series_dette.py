@@ -45,7 +45,7 @@ Usage: ``uv run python scripts/series_dette.py [--corpus ...] [--sortie ...]``
 from __future__ import annotations
 
 import argparse
-from socle.pages import page_citee
+from ppg_core.pages import page_citee
 import re
 import sys
 from pathlib import Path
@@ -283,7 +283,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--corpus", type=Path, default=CORPUS)
     p.add_argument("--sortie", type=Path, default=SORTIE)
     a = p.parse_args(argv)
-    from socle import cache
+    from ppg_core import cache
 
     erreurs: list[str] = []
     series: dict[str, dict[int, float]] = {}

@@ -7,7 +7,7 @@ au cadrage `budget-cadrage-2026-12-23.md`, au backlog (chantiers A et D, 16e ses
 (section jordanie) et au volume framework. Aucun fait n'a été ajouté.
 
 Contrôles faits :
-- `uv run ppg-scaffold --plan docs/notes/budget-plan.yml --sortie /tmp/budget-x.qmd` passe sans
+- `uv run ppg-scaffold --plan docs/notes/budget-plan.yml --output /tmp/budget-x.qmd` passe sans
   avertissement (25 emplacements de prose, 6 blocs) ;
 - les 6 blocs `tableau_series` ont été engendrés à blanc par `socle.plan.series_riche_md`, avec un figdata
   écrit dans `/tmp`, sans aucun avertissement de série ;

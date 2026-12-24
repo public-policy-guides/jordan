@@ -74,7 +74,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--corpus", type=Path, default=CORPUS)
     p.add_argument("--sortie", type=Path, default=SORTIE)
     a = p.parse_args(argv)
-    from socle import cache
+    from ppg_core import cache
 
     page, t = lire(a.corpus / BULLETIN)
     erreurs = [f"{an} : denrées {t['denrees'][an]} + pétrole {t['petrole'][an]} "

@@ -184,7 +184,7 @@ def _commun(fr) -> None:
 
 def takaful(fig_id: str | None = None) -> None:
     """Rich component (Chart / Data / Sources) of `fig-ct-takaful`."""
-    from socle import figtools_riche as fr
+    from ppg_core import figtools_riche as fr
 
     _commun(fr)
     serie = "naf-takaful-winter"
@@ -222,7 +222,7 @@ def takaful(fig_id: str | None = None) -> None:
 
 def targeted(fig_id: str | None = None) -> None:
     """Rich component (Chart / Data / Sources) of `fig-ct-targeted`."""
-    from socle import figtools_riche as fr
+    from ppg_core import figtools_riche as fr
 
     _commun(fr)
     serie = "naf-targeted-aid"

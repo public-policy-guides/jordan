@@ -82,7 +82,7 @@ def _tracer(df: pd.DataFrame):
 
 
 def onglets(fig_id: str | None = None) -> None:
-    from socle import figtools_riche as fr
+    from ppg_core import figtools_riche as fr
 
     fr.set_lang_resolver(lambda: "en")
     fr.set_entete_figdata("Figure data, generated on {stamp}", label_series="series")

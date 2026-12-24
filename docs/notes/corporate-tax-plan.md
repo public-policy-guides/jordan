@@ -3,7 +3,7 @@
 Architecte, 2026-12-23. Plan structuré : `corporate-tax-plan.yml`. Cible :
 `site/en/corporate-tax/_corporate_tax.qmd`. Seule source factuelle : `corporate-tax-research-note.md`
 (et ses compléments). Classement porté par `dispositifs/corporate-tax.yml`, mis à jour (`portee`, `rupture_de`,
-`regime`, `avant`/`apres`). Aucun fait ajouté. `ppg-scaffold --plan … --sortie /tmp/cit-x.qmd` passe sans
+`regime`, `avant`/`apres`). Aucun fait ajouté. `ppg-scaffold --plan … --output /tmp/cit-x.qmd` passe sans
 avertissement : 34 emplacements de prose, 8 blocs.
 
 **Préalable (hors plan)** : le volume `corporate-tax` n'existe pas dans `structure-en.yml`. Il faut l'ajouter
