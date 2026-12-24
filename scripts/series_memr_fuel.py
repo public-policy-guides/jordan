@@ -228,7 +228,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--sortie", type=Path, default=SORTIE)
     p.add_argument("--diag", type=Path, default=DIAG)
     a = p.parse_args(argv)
-    from socle import cache
+    from ppg_core import cache
 
     sortie: dict[str, list[dict]] = {s: [] for s in SERIES.values()}
     chg: list[list] = []

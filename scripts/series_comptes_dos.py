@@ -5,7 +5,7 @@ Aucune valeur calculée n'est écrite : P.1, P.2, B.1g, D.21-D.31 et B.1*g sont 
 import csv, sys
 from pathlib import Path
 sys.path.insert(0, str(Path.home() / "projets/socle-socio-fiscal/src"))
-from socle import cache
+from ppg_core import cache
 
 RAW = Path.home() / "data/policy-guides-sources/mena/corpus/jordanie"
 ICI = Path(__file__).resolve().parent.parent

@@ -71,7 +71,7 @@ def onglets(fig_id: str | None = None) -> None:
     """Rich component (every published figure has its Data and Sources tabs).
 
     To be called in a chunk `#| output: asis` labelled `fig-sub-goods-headings`."""
-    from socle import figtools_riche as fr
+    from ppg_core import figtools_riche as fr
 
     fr.set_lang_resolver(lambda: "en")
     fr.set_entete_figdata("Figure data, generated on {stamp}", label_series="series")

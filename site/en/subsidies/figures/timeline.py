@@ -105,7 +105,7 @@ INTITULES = {
 
 
 def _annee(date: str) -> float:
-    from socle import frise
+    from ppg_core import frise
     d = str(date)
     return frise.abscisse_date({4: d + "-01-01", 7: d + "-01"}.get(len(d), d))
 
@@ -127,7 +127,7 @@ def _plages(annees: list[int]) -> list[tuple[int, int]]:
 
 
 def evenements() -> pd.DataFrame:
-    from socle import dispositif
+    from ppg_core import dispositif
     disp = dispositif.charger(str(DISPOSITIF))
     lignes = []
     for e in disp.etapes:
@@ -145,7 +145,7 @@ def evenements() -> pd.DataFrame:
 
 def onglets(fig_id: str | None = None) -> None:
     """Rich component. To be called in a chunk `#| output: asis` labelled `fig-sub-timeline`."""
-    from socle import figtools_riche as fr
+    from ppg_core import figtools_riche as fr
 
     fr.set_lang_resolver(lambda: "en")
     fr.set_entete_figdata("Figure data, generated on {stamp}", label_series="series")

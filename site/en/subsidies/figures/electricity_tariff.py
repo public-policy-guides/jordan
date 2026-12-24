@@ -27,7 +27,7 @@ if "ipykernel" not in sys.modules:
     matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
-from socle.bareme import montant_du  # noqa: E402
+from ppg_core.bareme import montant_du  # noqa: E402
 
 SERIE = "emrc-household-tariff"
 KWH_MAX = 1500
@@ -117,7 +117,7 @@ def _tracer(df: pd.DataFrame, grandeur: str):
 
 def onglets(fig_id: str | None = None) -> None:
     """Rich component: Average price / Monthly bill / Data / Sources."""
-    from socle import figtools_riche as fr
+    from ppg_core import figtools_riche as fr
 
     fr.set_lang_resolver(lambda: "en")
     fr.set_entete_figdata("Figure data, generated on {stamp}", label_series="series")

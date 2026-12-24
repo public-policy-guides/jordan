@@ -29,7 +29,7 @@ Usage: ``uv run python scripts/series_budget_financement.py [--corpus ...] [--so
 from __future__ import annotations
 
 import argparse
-from socle.pages import page_citee
+from ppg_core.pages import page_citee
 import csv
 import re
 import sys
@@ -235,7 +235,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--sortie", type=Path, default=SORTIE)
     p.add_argument("--diagnostics", type=Path, default=RACINE / "data" / "diagnostics")
     a = p.parse_args(argv)
-    from socle import cache
+    from ppg_core import cache
 
     erreurs: list[str] = []
     infos: list[str] = []

@@ -20,7 +20,7 @@ DATE = "2020-01-01"
 
 def parametre(pid: str, date: str = DATE):
     """Value of a parameter of dispositifs/income-tax.yml in force at `date` (ISO)."""
-    from socle.dispositif import charger
+    from ppg_core.dispositif import charger
     valeurs = charger(DISPOSITIF).parametre(pid).valeurs
     return valeurs[max(d for d in valeurs if d <= date)]
 
