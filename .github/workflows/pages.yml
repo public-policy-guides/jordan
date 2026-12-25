@@ -4,6 +4,10 @@ name: Déployer le site (GitHub Pages)
 on:
   push:
     branches: [main]
+  # Une PR vers main est contrôlée (verify-all, rendu, golden, recette) sans rien publier : les étapes de
+  # publication et le job deploy ne tournent que sur main.
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -12,7 +16,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Un groupe par référence : une PR n'annule pas un déploiement du main.
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -42,6 +47,8 @@ jobs:
 
       # Contrôles du guide sans rendu (D11) : bloquant depuis le 20/12 (huit guides BILAN OK en CI).
       - name: Contrôles du guide (ppg-verify-all --no-render)
+        env:
+          PPG_HIDDEN_SOURCES: ${{ secrets.PPG_HIDDEN_SOURCES }}
         run: uv run ppg-verify-all --no-render
 
       - name: Assembler le multi-book
@@ -61,6 +68,13 @@ jobs:
           path: site/_site/**/*.html
           retention-days: 3
           if-no-files-found: ignore
+
+      # Third-party sources never cited (SOC-17), zero tolerance, on the rendered site too. Extra names come
+      # from the PPG_HIDDEN_SOURCES secret (organisation or repository); built-in patterns otherwise.
+      - name: Sources cachées (ppg-check-hidden-sources)
+        env:
+          PPG_HIDDEN_SOURCES: ${{ secrets.PPG_HIDDEN_SOURCES }}
+        run: uv run ppg-check-hidden-sources
 
       - name: Assembler le site public
         run: |
@@ -87,12 +101,14 @@ jobs:
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
       - name: Préparer l'artefact Pages
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
           path: _public
 
   deploy:
     needs: build
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
