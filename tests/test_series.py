@@ -45,7 +45,8 @@ SCRIPTS = {
                                   "jo-budget-fin-emp-remb-ext-reel", "jo-budget-fin-src-emprunts-interieurs-reel",
                                   "jo-budget-fin-src-emprunts-ext-appui-budget-reel",
                                   "jo-budget-fin-total-sources-loi", "jo-budget-fin-emp-deficit-loi"],
-    "series_mof": ["mof-subv-produits-mensuel"],
+    "series_mof": ["mof-subv-produits-mensuel", "mof-subv-produits-mensuel-long",
+                   "mof-subv-strategiques-mensuel"],
     "series_mof_tax_expenditures": ["mof-de-is-total", "mof-de-is-agriculture", "mof-de-ir-total",
                                     "mof-de-ir-famille-sous-seuil", "mof-de-tgv-int-total",
                                     "mof-de-tgv-int-taux-0", "mof-de-tgv-imp-total",
@@ -147,6 +148,9 @@ def test_reextraction_egale_cache(module, tmp_path):
     ("jo-dette-interieure-garantie-mof", "2021", 2272.8),  # same page (image)
     ("mof-subv-produits-mensuel", "2025-12", 93.0),
     ("mof-subv-produits-mensuel", "2026-09", 29.9),
+    ("mof-subv-produits-mensuel-long", "2025-08", 30.0),  # bulletin 2025-08, table 4, PDF p. 20
+    ("mof-subv-strategiques-mensuel", "2024-12", 190.0),  # bulletin 2025-08, table 4, PDF p. 20 (sibling line)
+    ("mof-subv-produits-mensuel-long", "2025-02", 5.0),   # same, revised (0.0 in the bulletins Feb.-Jun. 2025)
     ("mof-subv-produits-2003-2007", "2005", 600.1),
     ("jo-budget-ir-societes", "2007", 396.358),          # law 2009, table 8, art. 1112
     ("jo-budget-ir-societes", "2024", 1229.691951),      # law 2026, table 8, art. 1112
