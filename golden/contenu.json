@@ -299,12 +299,12 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "c1a21a06d5cf3389d916a670af6f4bc8769cdbc3",
-   "empreinte_cellules": "a714b33bcb1424a9ad3b309d640d8f1fadf9e245",
+   "empreinte": "eec7a5a640106903577de03e9862ff87ddb32eb4",
+   "empreinte_cellules": "f4193192045f8a87a6d3878ab1f52efcd664c841",
    "empreinte_titres": "e42e3b649735e727d8f31ef781f5aa1780329f26",
    "figures": 2,
    "mots_prose": 5752,
-   "n_cellules": 1264,
+   "n_cellules": 1269,
    "titres": [
     "Table of contents",
     "1 Personal income tax",

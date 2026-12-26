@@ -56,6 +56,12 @@ etapes:
     portee: rupture
     rupture: true
     statut: verifie
+    avant: >
+      Twelve brackets from 5 to 55 per cent; allowances of 400 dinars (single) or 600 dinars
+      (married), plus 200 dinars per dependent (Law No. 57 of 1985).
+    apres: >
+      Two rates, 7 per cent up to 12,000 dinars and 14 per cent above; allowances of 12,000 dinars
+      for the taxpayer and 12,000 dinars for dependents.
     textes:
       - titre: Temporary Income Tax Law No. 28 of 2009
         article: art. 1 (entry into force), schedule and allowances
@@ -71,6 +77,12 @@ etapes:
     portee: rupture
     rupture: true
     statut: verifie
+    avant: >
+      7 per cent up to 12,000 dinars and 14 per cent above; exemptions capped at 24,000 dinars
+      (Law No. 28 of 2009).
+    apres: >
+      7, 14 and 20 per cent (bands of 10,000 dinars); 4,000 dinars of expenses added; exemptions
+      capped at 28,000 dinars.
     textes:
       - titre: Income Tax Law No. 34 of 2014
         article: art. 1 (entry into force), art. 9 (allowances), art. 11 (schedule)
@@ -89,6 +101,12 @@ etapes:
     portee: rupture
     rupture: true
     statut: verifie
+    avant: >
+      7, 14 and 20 per cent; allowances of 12,000 dinars each for the taxpayer and dependents;
+      ceiling of 28,000 dinars (Law No. 34 of 2014); no solidarity contribution.
+    apres: >
+      Six rates from 5 to 30 per cent; allowances of 10,000 dinars each in 2019, 9,000 from 2020;
+      ceiling of 23,000 dinars; 1 per cent contribution above 200,000 dinars.
     textes:
       - titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
         article: art. 2, art. 9 (allowances), art. 11 (schedule, solidarity contribution)
@@ -119,6 +137,10 @@ etapes:
     portee: etape
     rupture_de: loi-2018
     statut: verifie
+    avant: "personal exemption and exemption for dependants of 10,000 dinars each (2019)"
+    apres: >-
+      9,000 dinars each; documented expenses of 1,000 dinars for the taxpayer and 1,000 dinars for
+      the spouse.
     textes:
       - titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
         article: art. 9 (allowances)
