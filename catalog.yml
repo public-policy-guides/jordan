@@ -1256,6 +1256,132 @@
   sources: *mofde
   caveats: *mofdecav
 
+# Dépenses fiscales de l'impôt sur le revenu des personnes et de la TGV (même page 5, même script).
+- id: mof-de-ir-total
+  titre: "Tax expenditures of the personal income tax, total"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: &mofdeircav
+    - "Estimations contre une norme sans exonération personnelle ni familiale (revenu imposé dès le premier dinar, p. 4 du rapport) ; 2019 réestimé d'après les déclarations de 2021 ; deux années seulement, rapport non daté. Les libellés anglais des lignes familiales disent « singles », les libellés arabes « عائلة » (famille) : les séries suivent l'arabe. Ne pas comparer aux recettes de l'article 1111."
+    - "Contrôle (scripts/series_mof_tax_expenditures.py) : individus + familles = total ; chaque groupe = sous le seuil + au-dessus ; au-dessus = « أفراد » + « موظفين », à l'arrondi (0,05 par terme)."
+- id: mof-de-ir-individu
+  titre: "Tax expenditures of the personal income tax: individuals («ضريبة الدخل على الأفراد والعائلة: أفراد»)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdeircav
+- id: mof-de-ir-individu-sous-seuil
+  titre: "Tax expenditures of the personal income tax: individuals with income below the personal exemption"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdeircav
+- id: mof-de-ir-individu-sur-seuil
+  titre: "Tax expenditures of the personal income tax: individuals with income above the personal exemption"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdeircav
+- id: mof-de-ir-famille
+  titre: "Tax expenditures of the personal income tax: families («ضريبة الدخل على الأفراد والعائلة: عائلة»)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdeircav
+- id: mof-de-ir-famille-sous-seuil
+  titre: "Tax expenditures of the personal income tax: families with income below the family exemption"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdeircav
+- id: mof-de-ir-famille-sur-seuil
+  titre: "Tax expenditures of the personal income tax: families with income above the family exemption"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdeircav
+- id: mof-de-tgv-int-total
+  titre: "Tax expenditures of the general sales tax on domestic goods and services, total"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: &mofdetgvcav
+    - "Estimations contre le taux général de 16 % appliqué à la consommation finale en Jordanie (tableaux entrées-sorties, p. 3 du rapport) ; importations : valeur augmentée des droits de douane au taux de 16 %, moins la taxe perçue ; 2019 réestimé ; deux années seulement, rapport non daté. Unité : millions de JD (la colonne % du PIB de la page concorde avec le PIB en millions). Ne pas comparer aux recettes de l'article 1141."
+    - "Contrôle (scripts/series_mof_tax_expenditures.py) : lignes intérieures = total ; importations : taux réduits + transactions préférentielles = total, chacun égal à ses lignes, à l'arrondi (0,05 par terme)."
+- id: mof-de-tgv-int-taux-0
+  titre: "Tax expenditures of the general sales tax on domestic goods and services: 0 % rate"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-int-taux-4
+  titre: "Tax expenditures of the general sales tax on domestic goods and services: 4 % rate"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-int-taux-7
+  titre: "Tax expenditures of the general sales tax on domestic goods and services: 7 % rate"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-int-taux-10
+  titre: "Tax expenditures of the general sales tax on domestic goods and services: 10 % rate"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-int-exonerees
+  titre: "Tax expenditures of the general sales tax on domestic goods and services: exempt sales"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-total
+  titre: "Tax expenditures of the general sales tax on imports, total"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-taux-reduits
+  titre: "Tax expenditures of the general sales tax on imports: reduced rates"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-exonerees-taux-0
+  titre: "Tax expenditures of the general sales tax on imports: exempt and 0 % rate"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-preferentielles
+  titre: "Tax expenditures of the general sales tax on imports: preferential transactions and special agreements"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-paiement-differe
+  titre: "Tax expenditures of the general sales tax on imports: deferred tax payment"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-zones-developpement
+  titre: "Tax expenditures of the general sales tax on imports: development zones"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+- id: mof-de-tgv-imp-autres
+  titre: "Tax expenditures of the general sales tax on imports: other preferential transactions"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats: *mofdetgvcav
+
 # Budget de financement « موازنة التمويل » (scripts/series_budget_financement.py), tableau 6 des lois 2009-2026.
 # Une série par libellé imprimé ; un changement de libellé (portée) est une série à part, jamais raccordée.
 # Publiées : « réel » (N-2) ; « loi » (N) déclarées pour le total et le déficit. Réestimés N-1 en cache, non déclarés.

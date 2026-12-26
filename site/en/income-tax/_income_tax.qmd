@@ -30,7 +30,7 @@ Taxes on income and profits, which also include the tax on companies, brought in
 
 The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @fig-it-yield) [@jo-budget-law-2026, tables 6 and 8; @dos-national-accounts-databank-2024, table 1].
 
-The chapter first traces the origins of the tax (@sec-it-origins), how it is computed (@sec-it-calculation) and how it is withheld from wages and pensions (@sec-it-withholding). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law): the personal and family exemptions of art. 9 (@sec-it-exemptions), the exempt part of pensions and end-of-service benefits (@sec-it-pensions), and the tax due by three illustrative households (@sec-it-typical-cases). It ends with the [national solidarity contribution](#g-national-solidarity-contribution) (@sec-it-solidarity) and what the tax yields (@sec-it-yield).
+The chapter first traces the origins of the tax (@sec-it-origins), how it is computed (@sec-it-calculation) and how it is withheld from wages and pensions (@sec-it-withholding). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law): the personal and family exemptions of art. 9 (@sec-it-exemptions), the exempt part of pensions and end-of-service benefits (@sec-it-pensions), and the tax due by three illustrative households (@sec-it-typical-cases). It ends with the [national solidarity contribution](#g-national-solidarity-contribution) (@sec-it-solidarity) what the tax yields and what its exemptions cost (@sec-it-yield, @sec-it-tax-expenditures).
 
 <!-- TODO (figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché) -->
 
@@ -297,6 +297,10 @@ Law No. 38 of 2018 creates a national solidarity account. It is fed by a contrib
 
 ## What the tax yields {#sec-it-yield}
 
+Two families of figures measure the tax, and they are kept apart: the receipts recorded by the budget laws, a budgetary figure observed each year, and the tax expenditures estimated by the Ministry of Finance, a study figure available for two years only.
+
+### Receipts in the budget laws, article 1111, 2007-2024 {#sec-it-yield-budget}
+
 The budget laws record the income tax paid by natural persons under article 1111 of their revenue tables [table 8, column “actual”, in @jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]: individuals (sub-line 001) and employees (002); from 2007 to 2011 the article also holds the social services tax (003), between 4.7 million JD (2011) and 15.3 million JD (2009) [@jo-budget-law-2011, table 8; @jo-budget-law-2013, table 8]. The tax on companies (article 1112) and the national contribution account (1113) are left out. Only actual receipts are kept here: 99 million JD in 2007 and 396 million JD in 2024, in current dinars (@fig-it-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
 
 The Central Bank's statistical database [@cbj-statistical-database-node-103], which gives tax revenue by tax from 2009 (monthly cash data, summed here by calendar year), shows what this series leaves out. In 2024 the tax on companies brought in 1,229.7 million JD, against 396.2 million JD for natural persons (the figure of the budget law) and 173.9 million JD for the national contribution; in 2025, 1,227.6, 408.7 and 148.5 million JD, figures of the database that no budget law yet reports as actual (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)). Companies thus pay about three times as much income tax as natural persons (calculated).
@@ -304,3 +308,11 @@ The Central Bank's statistical database [@cbj-statistical-database-node-103], wh
 {{< include _gen/it-yield-rendement.md >}}
 
 In current dinars, receipts double from 195 million JD in 2017 to 396 million JD in 2024. Before 2017 they move between 132 million JD (2012 and 2013) and 207 million JD (2015); the 180 million JD of 2009 include the social services tax. Their share of tax revenue goes from 4.5 % in 2017 to 6.2 % in 2024, after a low of 3.6 % in 2013, and from 0.6 % to 1.0 % of GDP. The rise is steady from 2019, the first year of the schedule of Law No. 38 of 2018.
+
+### What the exemptions cost {#sec-it-tax-expenditures}
+
+The Ministry of Finance publishes an estimate of the [tax expenditures](#g-tax-expenditure) of the personal income tax for 2019 and 2020, a study figure distinct from the budget receipts of article 1111 [@mof-tax-expenditures-2022, pp. 2-5]. It measures the gap between the tax that would be due at a benchmark and the tax collected. For the personal income tax, the benchmark taxes income "from the first dinar" with no exemption of any kind: what is counted is thus the cost of the [personal exemption](#g-personal-exemption) and of the exemption for dependants (@sec-it-exemptions) [@mof-tax-expenditures-2022, pp. 3-4]. The report recalls that Law No. 38 of 2018 lowered these exemptions for 2019 and again for 2020, and changed the schedule [@mof-tax-expenditures-2022, p. 4]. The figures by line are those of @tbl-it-tax-expenditures [@mof-tax-expenditures-2022, p. 5].
+
+{{< include _gen/it-tax-expenditures-tableau-series.md >}}
+
+The estimate falls from 423.6 million JD in 2019 to 342.8 million JD in 2020; the report does not say which part of the fall comes from the lower exemptions of 2020. Families account for 333.8 million JD in 2019 and 267.0 million JD in 2020, about four fifths of the total (calculated). Each group is split between taxpayers whose income stays below the exemption, who would owe tax only at the benchmark, and those above it. Those above it are split in turn into two lines that the report labels « أفراد » (individuals) and « موظفين » (employees), without defining them; they are not shown here.

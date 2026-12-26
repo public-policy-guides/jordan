@@ -653,5 +653,25 @@
     },
     "URL": "https://jordan-lawyer.com/2018/12/19/income-tax-law-2014-jordan/",
     "note": "republication web secondaire, en-tête « محدث، مع كامل تعديلات 2018 حتى 2026 » ; aucune loi modificative postérieure à 38/2018 nommée dans la page ; modifications non datées par article ; référence au JO non trouvée ; statut annonce (lue le 2026-12-23)"
+  },
+  {
+    "id": "mof-tax-expenditures-2022",
+    "type": "report",
+    "title": "النفقات الضريبية (منهجية إعداد النفقات الضريبية)",
+    "title-short": "Tax expenditures (MoF)",
+    "author": [
+      {
+        "literal": "وزارة المالية — مديرية الدراسات والسياسات الاقتصادية"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.mof.gov.jo/AR/List/النفقات_الضريبية",
+    "note": "5 p. ; date 2022 = métadonnées du PDF (créé le 20/6/2022), non lue dans le texte ; URL = page de liste du MoF ; fichier mof-depenses-fiscales-ar.pdf ; sha256 bb7aaeac14d2778adc240f0155aaeae91ea33a1a30b96d573023197d6bea4ea8 ; 1 314 853 o ; chiffres GST 2019-2020 : unité non écrite (TODO du chapitre)"
   }
 ]

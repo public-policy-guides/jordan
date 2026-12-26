@@ -229,4 +229,38 @@ sections:
         label: fig-it-yield
         riche: true
         legende: Receipts of the personal income tax, article 1111 of the budget laws, 2007-2024
+    sous_sections:
+      - id: tax-expenditures
+        titre: What the exemptions cost
+        type: autre
+        etablit: >-
+          Study family (MoF, tax expenditures): 423.6 million JD in 2019 and 342.8 million in 2020
+          against a benchmark with no personal or family exemption, of which families 333.8 and
+          267.0 million.
+        prose:
+          - >-
+            Benchmark (income taxed from the first dinar, no personal or family exemption, pp. 3-4);
+            lines: individuals and families, each below and above the exemption, those above split
+            into « أفراد » and « موظفين ». Two years only, undated report: a short table, never mixed
+            with article 1111.
+        blocs:
+          - type: tableau_series
+            label: tbl-it-tax-expenditures
+            legende: "Tax expenditures of the personal income tax estimated by the Ministry of Finance, 2019 and 2020"
+            unite: millions of current JD
+            decimales: 1
+            series:
+              - {serie: mof-de-ir-total, libelle: "Total"}
+              - {serie: mof-de-ir-individu, libelle: "Individuals"}
+              - {serie: mof-de-ir-individu-sous-seuil, libelle: "income below the personal exemption"}
+              - {serie: mof-de-ir-individu-sur-seuil, libelle: "income above the personal exemption"}
+              - {serie: mof-de-ir-famille, libelle: "Families"}
+              - {serie: mof-de-ir-famille-sous-seuil, libelle: "income below the family exemption"}
+              - {serie: mof-de-ir-famille-sur-seuil, libelle: "income above the family exemption"}
+            note: >-
+              Estimates against a benchmark with no personal or family exemption, income being taxed
+              from the first dinar. Individuals and families add up to the total, and each to its two
+              lines below and above the exemption. The English labels of the report read « singles »
+              for the family lines; its Arabic labels read « عائلة » (family). Two years only: not a
+              series, not comparable with the receipts of article 1111.
 base_legislative: false
