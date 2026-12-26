@@ -1,0 +1,25 @@
+# Figure data, generated on 2026-12-23
+# series : jo-budget-retraites
+# sources (citation) : 
+# source notes : 
+# method/assumptions : Shares are calculated values. The current expenditure of the general budget breaks in 2018-2019 (29 public units moved into the budget in 2019): the share of current expenditure is not linked across the break. The line is not split between civil and military schemes.
+# note : Civil and military pensions paid by the Treasury, line « retirement and compensation » of the budget laws, 2007-2024 (million JD; per cent of GDP and of current expenditure)
+year,pensions_mjd,gdp_mjd,current_exp_mjd,pct_gdp,pct_current_exp,source
+2007,516.647,,3743.979,,13.8,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2008,654.711,18204.11,4473.415,3.6,14.6,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2009,708.041,19498.37,4586.03,3.63,15.4,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2010,744.675,21443.97,4746.607,3.47,15.7,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2011,861.889,23174.61,5739.56,3.72,15.0,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2012,982.388,24746.35,6202.888,3.97,15.8,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2013,1046.524,26890.09,6056.121,3.89,17.3,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2014,1115.89,28779.92,6713.661,3.88,16.6,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2015,1162.833,30099.77,6624.533,3.86,17.6,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2016,1212.657,31018.83,6919.351,3.91,17.5,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2017,1277.13,32330.29,7113.04,3.95,18.0,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2018,1331.836,33679.45,7619.591054,3.95,17.5,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2019,1369.9,34534.59,7897.212249,3.97,17.3,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2020,1570.446,34031.56,8388.48107,4.61,18.7,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2021,1604.999,35999.09,8720.604888,4.46,18.4,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2022,1638.4,37997.02,8954.259705,4.31,18.3,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2023,1660.018,39847.67,9626.849893,4.17,17.2,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"
+2024,1693.315,41619.05,10367.901285,4.07,16.3,"Budget laws, table 6, line « التقاعد والتعويضات » and current expenditure, column actual; GDP: DoS national accounts databank, table 1 (base 2023)"

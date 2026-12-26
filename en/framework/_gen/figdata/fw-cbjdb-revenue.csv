@@ -1,0 +1,24 @@
+# Figure data — generated on 2026-12-19
+# series : jo-cbjdb-recettes-fiscales, jo-cbjdb-ir-personnes, jo-cbjdb-ir-societes, jo-cbjdb-contribution-nationale, jo-cbjdb-ventes-immeubles, jo-cbjdb-biens-services, jo-cbjdb-commerce-international, jo-pib-courant
+# sources (citation) : CBJ statistical database, node 103 (sum of monthly values); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)
+# source notes : 
+# method/assumptions : 
+# note : Tax revenue by tax, Central Bank statistical database, 2009-2025 (million JD)
+Year,Tax revenue,Income tax on individuals,Income tax on companies,National contribution account,Real estate sales tax,Taxes on goods and services,Taxes on international trade,Tax revenue — % of GDP,Income tax on individuals — % of GDP,Income tax on companies — % of GDP,National contribution account — % of GDP,Real estate sales tax — % of GDP,Taxes on goods and services — % of GDP,Taxes on international trade — % of GDP
+2009,2879.9,179.5,585.2,,81.8,1682.5,290.3,14.77,0.9206,3.0013,,0.4195,8.6289,1.4888
+2010,2986.0,152.3,472.3,,78.0,1987.3,285.6,13.9247,0.7102,2.2025,,0.3637,9.2674,1.3318
+2011,3062.2,147.8,519.6,,74.6,2033.2,287.0,13.2136,0.6378,2.2421,,0.3219,8.7734,1.2384
+2012,3351.4,131.8,556.6,,102.8,2274.7,285.5,13.543,0.5326,2.2492,,0.4154,9.1921,1.1537
+2013,3652.4,131.9,550.0,,112.7,2532.9,324.9,13.5827,0.4905,2.0454,,0.4191,9.4195,1.2083
+2014,4037.1,154.0,612.3,,132.1,2811.4,327.3,14.0275,0.5351,2.1275,,0.459,9.7686,1.1373
+2015,4096.8,206.9,651.8,,124.7,2779.9,333.5,13.6107,0.6874,2.1655,,0.4143,9.2356,1.108
+2016,4254.3,193.9,750.8,,114.8,2883.8,311.0,13.7152,0.6251,2.4205,,0.3701,9.2969,1.0026
+2017,4343.6,195.3,742.7,,107.7,2993.5,304.3,13.4351,0.6041,2.2972,,0.3331,9.2591,0.9412
+2018,4535.6,202.8,762.3,,93.0,3184.6,292.9,13.467,0.6021,2.2634,,0.2761,9.4556,0.8697
+2019,4680.8,234.5,785.7,,81.6,3302.4,276.6,13.5539,0.679,2.2751,,0.2363,9.5626,0.8009
+2020,4958.6,263.9,773.8,65.8,46.8,3533.9,274.4,14.5706,0.7755,2.2738,0.1933,0.1375,10.3842,0.8063
+2021,5626.9,276.8,802.8,100.0,70.6,4038.7,338.0,15.6307,0.7689,2.2301,0.2778,0.1961,11.2189,0.9389
+2022,6047.9,328.2,1094.6,125.3,99.5,4167.5,232.7,15.9168,0.8638,2.8808,0.3298,0.2619,10.968,0.6124
+2023,6184.2,361.6,1276.5,125.0,103.0,4077.9,240.1,15.5196,0.9075,3.2034,0.3137,0.2585,10.2337,0.6025
+2024,6405.0,396.2,1229.7,173.9,109.2,4238.2,257.7,15.3896,0.952,2.9547,0.4178,0.2624,10.1833,0.6192
+2025,6838.9,408.7,1227.6,148.5,113.6,4657.2,263.5,15.6343,0.9343,2.8064,0.3395,0.2597,10.6467,0.6024

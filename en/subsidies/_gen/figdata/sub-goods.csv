@@ -1,0 +1,23 @@
+# Figure data — generated on 2026-12-24
+# series : jo-budget-subv-denrees, jo-budget-subv-denrees-carburants, jo-budget-subv-fourrage, jo-budget-subv-ble-fourrage, jo-budget-subv-produits, jo-pib-courant, jo-budget-depenses-publiques
+# sources (citation) : Budget law 2009-2010, 2015-2019, table 6, line « دعم المواد التموينية », column “actual” (2007-2008, 2013-2017); Budget law 2011-2014, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (2009-2012); Budget law 2020, table 6, line « دعم الأعلاف », column “actual” (2018); Budget law 2023-2024, table 6, line « دعم القمح والأعلاف », column “actual” (2021-2022); Budget law 2025-2026, table 6, line « دعم السلع », column “actual” (2023-2024); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Budget law 2009-2026, table 6, column “actual” (2007-2024)
+# source notes : 
+# method/assumptions : 
+# note : Subsidies on goods, table 6 of the budget laws, actual (million JD)
+Year,Staple foodstuffs,Foodstuffs and fuels,Fodder,Wheat and fodder,Goods,Staple foodstuffs — % of GDP,Foodstuffs and fuels — % of GDP,Fodder — % of GDP,Wheat and fodder — % of GDP,Goods — % of GDP,Staple foodstuffs — % of general expenditure,Foodstuffs and fuels — % of general expenditure,Fodder — % of general expenditure,Wheat and fodder — % of general expenditure,Goods — % of general expenditure
+2007,200.357,,,,,,,,,,4.3683,,,,
+2008,220.983,,,,,1.2139,,,,,4.0682,,,,
+2009,,186.056,,,,,0.9542,,,,,3.0852,,,
+2010,,192.659,,,,,0.8984,,,,,3.3752,,,
+2011,,778.2,,,,,3.358,,,,,11.4497,,,
+2012,,889.349,,,,,3.5939,,,,,12.9298,,,
+2013,260.235,,,,,0.9678,,,,,3.6771,,,,
+2014,218.367,,,,,0.7587,,,,,2.7813,,,,
+2015,195.402,,,,,0.6492,,,,,2.5302,,,,
+2016,131.336,,,,,0.4234,,,,,1.6523,,,,
+2017,119.199,,,,,0.3687,,,,,1.4584,,,,
+2018,,,55.693611,,,,,0.1654,,,,,0.6501,,
+2021,,,,55.0,,,,,0.1528,,,,,0.5579,
+2022,,,,60.0,,,,,0.1579,,,,,0.5733,
+2023,,,,,157.0,,,,,0.394,,,,,1.4267
+2024,,,,,217.6,,,,,0.5228,,,,,1.886

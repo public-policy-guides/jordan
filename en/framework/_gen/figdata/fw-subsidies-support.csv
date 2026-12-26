@@ -1,0 +1,25 @@
+# Figure data — generated on 2026-12-24
+# series : jo-budget-filet-social, jo-budget-filet-social-nominatif, jo-budget-filet-social-global, jo-budget-naf-aide-recurrente, jo-budget-soutien-institutions, jo-budget-soutien-unites, jo-pib-courant, jo-budget-depenses-publiques
+# sources (citation) : Budget law 2009-2010, table 6, line « شبكة الأمان الاجتماعي », column “actual” (2007-2008); Budget law 2020, table 6, line « شبكة الأمان الاجتماعي/الدعم النقدي لمستحقيه », column “actual” (2018); Budget law 2021-2022, table 6, line « الدعم بما فيه الدعم النقدي ودعم الاعلاف », column “actual” (2019-2020); Budget law 2017-2026, table 6, line « المعونة النقدية المتكررة », column “actual” (2015-2024); Budget law 2009, table 6, line « دعم المؤسسات الحكومية », column “actual” (2007); Budget law 2010-2026, table 6, line « دعم الوحدات الحكومية », column “actual” (2008-2024); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Budget law 2009-2026, table 6, column “actual” (2007-2024)
+# source notes : 
+# method/assumptions : 
+# note : Safety net and support lines, table 6 of the budget laws, actual (million JD)
+Year,Social safety net,"Safety net, cash support",Support incl. cash and fodder,National Aid Fund recurrent aid,Government institutions,Government units,Social safety net — % of GDP,"Safety net, cash support — % of GDP",Support incl. cash and fodder — % of GDP,National Aid Fund recurrent aid — % of GDP,Government institutions — % of GDP,Government units — % of GDP,Social safety net — % of general expenditure,"Safety net, cash support — % of general expenditure",Support incl. cash and fodder — % of general expenditure,National Aid Fund recurrent aid — % of general expenditure,Government institutions — % of general expenditure,Government units — % of general expenditure
+2007,71.05,,,,434.876,,,,,,,,1.5491,,,,9.4815,
+2008,95.816,,,,,133.162,0.5263,,,,,0.7315,1.7639,,,,,2.4515
+2009,,,,,,157.367,,,,,,0.8071,,,,,,2.6095
+2010,,,,,,171.495,,,,,,0.7997,,,,,,3.0045
+2011,,,,,,181.49,,,,,,0.7831,,,,,,2.6703
+2012,,,,,,183.407,,,,,,0.7411,,,,,,2.6665
+2013,,,,,,192.697,,,,,,0.7166,,,,,,2.7228
+2014,,,,,,205.825,,,,,,0.7152,,,,,,2.6216
+2015,,,,89.5,,117.216,,,,0.2973,,0.3894,,,,1.1589,,1.5178
+2016,,,,89.71,,123.498,,,,0.2892,,0.3981,,,,1.1286,,1.5537
+2017,,,,91.196,,109.963,,,,0.2821,,0.3401,,,,1.1158,,1.3454
+2018,,161.13,,100.999,,122.492151,,0.4784,,0.2999,,0.3637,,1.8808,,1.1789,,1.4298
+2019,,,160.0,123.6,,21.058,,,0.4633,0.3579,,0.061,,,1.8156,1.4025,,0.239
+2020,,,113.12166,145.486563,,18.901166,,,0.3324,0.4275,,0.0555,,,1.2281,1.5794,,0.2052
+2021,,,,184.374349,,20.18945,,,,0.5122,,0.0561,,,,1.8701,,0.2048
+2022,,,,240.989176,,20.101,,,,0.6342,,0.0529,,,,2.3025,,0.192
+2023,,,,242.244901,,25.906,,,,0.6079,,0.065,,,,2.2014,,0.2354
+2024,,,,255.576835,,27.964,,,,0.6141,,0.0672,,,,2.2152,,0.2424

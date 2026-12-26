@@ -1,0 +1,19 @@
+# Figure data — generated on 2026-12-24
+# series : jo-budget-art-253-estime, jo-budget-art-253, jo-pib-courant, jo-budget-depenses-publiques
+# sources (citation) : Budget law 2017-2018, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [18], article 253 « إعانات لدعم السلع », column “estimate” (2017-2018); Budget law 2020, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [25], article 253 « إعانات لدعم السلع », column “estimate” (2020); Budget law 2021, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [27], article 253 « إعانات لدعم السلع », column “estimate” (2021); Budget law 2022, 2024-2025, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [28], article 253 « إعانات لدعم السلع », column “estimate” (2022, 2024-2025); Budget law 2023, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. 27, article 253 « إعانات لدعم السلع », column “estimate” (2023); Budget law 2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. 29, article 253 « إعانات لدعم السلع », column “estimate” (2026); Budget law 2017-2018, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [18], article 253 « إعانات لدعم السلع », column “actual” (2015-2016); Budget law 2020, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [25], article 253 « إعانات لدعم السلع », column “actual” (2018); Budget law 2021, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [27], article 253 « إعانات لدعم السلع », column “actual” (2019); Budget law 2022, 2024-2025, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. [28], article 253 « إعانات لدعم السلع », column “actual” (2020, 2022-2023); Budget law 2023, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. 27, article 253 « إعانات لدعم السلع », column “actual” (2021); Budget law 2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », p. 29, article 253 « إعانات لدعم السلع », column “actual” (2024); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284); Budget law 2009-2026, table 6, column “actual” (2007-2024)
+# source notes : 
+# method/assumptions : 
+# note : Article 253, subsidies in support of goods, in the economic classification of the budget laws: estimate in the law of the year and actual, 2015-2026 (million JD)
+Year,Estimate in the budget law of the year,Actual,Estimate in the budget law of the year — % of GDP,Actual — % of GDP,Estimate in the budget law of the year — % of general expenditure,Actual — % of general expenditure
+2015,,195.402,,0.6492,,2.5302
+2016,,131.336,,0.4234,,1.6523
+2017,180.0,,0.5568,,2.2023,
+2018,20.0,55.693611,0.0594,0.1654,0.2334,0.6501
+2019,,0.0,,0.0,,0.0
+2020,0.0,0.0,0.0,0.0,0.0,0.0
+2021,55.0,55.0,0.1528,0.1528,0.5579,0.5579
+2022,60.0,60.0,0.1579,0.1579,0.5733,0.5733
+2023,277.0,157.0,0.6951,0.394,2.5172,1.4267
+2024,288.5,217.6,0.6932,0.5228,2.5005,1.886
+2025,242.5,,0.5544,,,
+2026,251.0,,,,,
