@@ -55,14 +55,32 @@ moteur de recherche) ; **introuvable**.
 ## 4. Statistiques de finances publiques (SFP)
 
 - MSFP 2001 depuis 2003 dans les déclarations au FMI : **vérifié** par l'agent (ROSC transparence budgétaire
-  2006, corpus). MSFP 2014 revendiqué par le bulletin du MoF (General Government Finance Bulletin) : **annoncé**
-  (PDF non ouverts) ; date du passage **introuvable**. PIMA 2017 (CR 17/366, p. 34, § 38) cite le MSFP 2014.
+  2006, corpus). Bulletin mensuel du MoF (General Government Finance Bulletin) : MSFP 2001 depuis la refonte
+  annoncée au numéro de décembre 2008 (`mof-bulletin-mensuel-2008-12-en.pdf`, avant-propos : « upgraded … to be in
+  line with the Government Finance Statistics Manual (GFSM 2001) ») et encore au numéro « كانون الأول 2020 »
+  (`mof-bulletin-mensuel-2020-11-ar.pdf`) ; MSFP 2014 dès le numéro « كانون الثاني 2021 »
+  (`mof-bulletin-mensuel-2021-01-ar.pdf` : « Government Finance Statistics Manual (GFSM 2014) »), repris en 2022-01
+  et 2026-10 : **vérifié** (26/12, avant-propos, pages non relevées). Passage entre décembre 2020 et janvier 2021
+  (numéros 2021-02 à 2021-12 absents du corpus). PIMA 2017 (CR 17/366, p. 34, § 38) cite déjà le MSFP 2014.
 - Champ du bulletin : administrations publiques consolidées depuis avril 2005, incomplètes (ROSC 2006, § 1 et
   40). Défauts relevés en 2006 : sécurité sociale non consolidée, 16 universités hors budget, comptes hors
   budget, 39 unités à budget propre, 100 municipalités.
+- Champ déclaré par le bulletin : en 2008, « budgetary central government, central government own-budget
+  agencies, municipalities, and Social Security Corporation », consolidés (section « Included sectors ») ; en
+  2020-11 et 2021-01, huit parties : administration centrale budgétaire, dette, « certaines » unités
+  indépendantes (loi des budgets des unités), municipalités et conseils locaux, SSC (et son fonds d'investissement
+  en 2021-01), consolidation en administrations publiques, déficit agrégé, administration centrale en IPSAS :
+  **vérifié** (26/12). Liste des unités retenues : non relevée.
 - NSDD (SDDS) depuis janvier 2010 (SGDD depuis 2000) : vérifié par l'agent (ROSC, Article IV 2012).
 - Série FMI GFS « S13 » 1972-2024 dans le corpus (`imf-gfs-soo-s13-jor-annuel-xdc-en.csv`) : champ réel
-  (administrations publiques ou administration centrale budgétaire) **non vérifié**.
+  (administrations publiques ou administration centrale budgétaire) **indécidable avec le corpus** (26/12) :
+  SECTOR = S13 sur 12 135 lignes, mais METHODOLOGY, METHODOLOGY_NOTES et SOURCE vides, source « Country
+  authorities, IMF Staff calculations », valeurs non vides 2008-2023 seulement (trous 2014-2017, 2019-2021).
+  Rapprochement chiffré (26/12, une année) : recettes 2018, S13 `G1_T` = 11 786,3 M JD ; bulletin MoF 2020-04,
+  tableau 32 « Summary of General Government Budget », p. 57 : 10 840,8 (préliminaire, dons compris) ; administration
+  centrale budgétaire : 7 839,6 (même bulletin). La série S13 est donc de champ « administrations publiques », mais
+  plus large que le bulletin de 945,5 M JD (8,7 %), écart **non expliqué** (revenus du fonds d'investissement de la
+  SSC, consolidation, révision ?). Trancher par les GFS Country Notes du FMI (non au corpus).
 
 ## 5. Passerelle budget → SFP → comptes
 
@@ -83,7 +101,7 @@ PDF en 403).
 
 ## Lacunes
 
-- Rapports du FMI 2021 et 2025, bulletins du MoF, pages DQAF du DSBB : non ouverts (403 ou délai).
+- Rapports du FMI 2021 et 2025, pages DQAF du DSBB : non ouverts (403 ou délai).
 - PIB 2008-2024 par la dépense et par le revenu (annoncé au § 3.3 des métadonnées) : **non publié** (vérifié
   le 26/12). L'API PX-Web du DoS (`NationalAccount/Yearly`) ne liste que les tableaux 1-10 et 13 ; l'annuaire
   2025 (chapitre 23) ne donne que le PIB par activité (tableaux 23.1-23.7) ; la page « Annual Accounts Tables »
@@ -101,4 +119,4 @@ PDF en 403).
 - Index plein texte : `session.sh` corrigé (`ppg-index`, etc.) par policy-guides-sources-mena#3 (fusionnée le
   26/12) ; la copie locale du dépôt mena (main, 4 commits de retard, `docs/notes/backlog.md` modifié par une autre
   session) n'est pas encore mise à jour : d'ici là, appeler `ppg-index` directement.
-- Champ de la série FMI GFS S13 ; page « Data quality » du DoS ; tableaux entrées-sorties : non examinés.
+- Écart de 8,7 % entre la série FMI GFS S13 et le bulletin (2018) ; page « Data quality » du DoS ; tableaux entrées-sorties : non examinés.
