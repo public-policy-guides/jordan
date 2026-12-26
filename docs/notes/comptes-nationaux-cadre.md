@@ -35,7 +35,7 @@ moteur de recherche) ; **introuvable**.
   intermédiaire, PIB par la dépense et par le revenu aux prix courants (2008-2024), indice dérivé.
 - Corpus local : tableaux PX-Web 1-10 et 13 (par activité) seulement. La ligne des impôts est « Net Taxes on
   Products » (D.21 − D.31) : **vérifié** (tableau 1, 2008 : 1 651,40 sur un PIB de 18 204,11). Les subventions
-  (D.31) ne sont pas isolées. Les tableaux par la dépense et par le revenu ne sont pas dans le corpus : la
+  (D.31) ne sont pas isolées. Les tableaux par la dépense et par le revenu ne sont pas publiés (voir Lacunes) : la
   consommation finale des administrations et la rémunération des salariés n'ont **pas été lues**.
 - Série 1976-2009 (classeurs locaux `dos-cn-s1…s4`, d'après l'agent) : revenu disponible et son affectation,
   avec « Gov. Final Consumption » et « Less: Subsidies ».
@@ -83,9 +83,14 @@ PDF en 403).
 ## Lacunes
 
 - Rapports du FMI 2021 et 2025, bulletins du MoF, pages DQAF du DSBB : non ouverts (403 ou délai).
-- Tableaux PX-Web 11 (dépense) et 12 (revenu) : absents du corpus ; leur capture est une écriture dans ~/data
-  (accord requis).
-- Index plein texte : `session.sh index` (dépôt mena) appelle `socle-index`, devenu `ppg-index` dans core ;
-  contournement : `uv run --project ~/projets/public-policy-guides/core ppg-index chercher …` depuis le dépôt mena.
-  Correction du script = écriture sous ~/data (dépôt portant des modifications d'une autre session) : accord requis.
+- PIB 2008-2024 par la dépense et par le revenu (annoncé au § 3.3 des métadonnées) : **non publié** (vérifié
+  le 26/12). L'API PX-Web du DoS (`NationalAccount/Yearly`) ne liste que les tableaux 1-10 et 13 ; l'annuaire
+  2025 (chapitre 23) ne donne que le PIB par activité (tableaux 23.1-23.7) ; la page « Annual Accounts Tables »
+  ne propose que l'ancienne série (CITI rév. 2 et 3), déjà dans le corpus (empreintes identiques). Pistes non
+  suivies : CEIC (série « SNA 1993 : GDP by expenditure », payante) ; base des principaux agrégats de la
+  Division de statistique de l'ONU (consommation finale des administrations, déclarée par le pays) ; tableaux
+  de la CBJ (bulletin statistique mensuel).
+- Index plein texte : `session.sh` corrigé (`ppg-index`, etc.) par policy-guides-sources-mena#3 (fusionnée le
+  26/12) ; la copie locale du dépôt mena (main, 4 commits de retard, `docs/notes/backlog.md` modifié par une autre
+  session) n'est pas encore mise à jour : d'ici là, appeler `ppg-index` directement.
 - Champ de la série FMI GFS S13 ; page « Data quality » du DoS ; tableaux entrées-sorties : non examinés.
