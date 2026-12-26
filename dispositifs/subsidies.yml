@@ -136,14 +136,15 @@ etapes:
     fin: "2023-12-31"
     portee: ajustement
     nature: >
-      Article 253 is headed « دعم القمح والأعلاف » (wheat and fodder subsidy) in the budget laws
-      2021-2023: 55 million JD estimated for 2021, 60 million JD for 2022.
+      Article 253 is headed « دعم القمح والأعلاف » (wheat and fodder subsidy) in the summary tables
+      of the budget laws 2021-2023 (the economic classification tables print the generic heading
+      « إعانات لدعم السلع »): 55 million JD estimated for 2021, 60 million JD for 2022.
     statut: verifie
     ce_que_cherche:
       citation: "دعم القمح والأعلاف"
       texte: "General budget law for 2021, summary tables, article 253"
     textes:
-      - titre: General budget laws for 2021 to 2023, economic classification of expenditure
+      - titre: General budget laws for 2021 to 2023, summary tables
         article: art. 253
 
   - id: food-2024
