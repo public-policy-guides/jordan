@@ -32,6 +32,10 @@ etapes:
       in four quarterly instalments.
     portee: etape
     statut: verifie
+    apres: "Standard gap of 135 JD (relative-poverty gap) and 136 JD (wage gap); support computed for a year, paid in four quarterly instalments."
+    ce_que_cherche:
+      citation: "تعليمات برنامج الدعم التكميلي للاسر المحتاجة لسنة 2019"
+      texte: "Complementary support instructions No. 8 of 2019, title"
     textes:
       - titre: Complementary support instructions No. 8 of 2019
         article: art. 1, 16-20, 31, 33, 34 and 42
@@ -47,6 +51,10 @@ etapes:
       of persons with disabilities and aid for humanitarian cases.
     portee: etape
     statut: verifie
+    apres: "Monthly aid between 45 and 200 JD per household (art. 18), computed on a standard gap of 0 to 200 JD; disability and humanitarian aid outside these limits."
+    ce_que_cherche:
+      citation: "تعليمات المعونات المالية لحماية الاسر المحتاجة"
+      texte: "Instructions on financial aid for the protection of needy families (2019, in force 1 January 2020), title"
     textes:
       - titre: Instructions on financial aid for the protection of needy families of 2019
         article: art. 1, 18, 36, 38, 39 and 42
@@ -85,6 +93,11 @@ etapes:
       allow.
     portee: etape
     statut: verifie
+    avant: "Takaful-1 of 2019: standard gap of 135 and 136 JD, ten classes of need, support paid quarterly."
+    apres: "Absolute poverty line of 100 JD (one person) to 750 JD (ten or more); 40 JD for the first person and 15 JD for each of the next four, ceiling 100 JD a month."
+    ce_que_cherche:
+      citation: "التعليمات المعدلة لتعليمات برنامج الدعم النقدي الموحد للاسر المحتاجة لسنة 2022"
+      texte: "Amended instructions No. 3 of 2022 of the Unified Cash Transfer programme, title"
     textes:
       - titre: Amended instructions No. 3 of 2022 of the Unified Cash Transfer programme for needy families
         article: art. 1, 14, 15, 16, 19 and 20
@@ -120,6 +133,10 @@ etapes:
       cent for three and 100 per cent for four or more.
     portee: etape
     statut: verifie
+    apres: "Disability aid by seven income bands (art. 46, table 8): from 50, 80 or 115 JD (one, two, three or more disabled persons, income up to 250 JD) to 0, 30 or 55 JD (income 501 to 650 JD)."
+    ce_que_cherche:
+      citation: "التعليمات المعدلة لتعليمات المعونات المالية لحماية الأسر المحتاجة رقم (5) لسنة 2023"
+      texte: "Amended instructions No. 5 of 2023, title"
     textes:
       - titre: Amended instructions No. 5 of 2023 on financial aid for the protection of needy families (board decision 2023/3/4 of 20 November 2023)
         article: art. 1, 2, 35 and 36
@@ -135,6 +152,11 @@ etapes:
       instructions on these categories where they conflict.
     portee: etape
     statut: verifie
+    avant: "Disability aid of the 2023 instructions (art. 46, table 8): seven income bands, 0 to 650 JD."
+    apres: "Elderly: 50 JD (one beneficiary) or 65 JD (two or more) (art. 11); disability and humanitarian cases: four income bands from 0 to 970 JD, 40 to 100 JD (art. 17)."
+    ce_que_cherche:
+      citation: "تعليمات معونات الدعم النقدي الشهري لأسر وأفراد الحالات الخاصة المحتاجة لسنة 2026"
+      texte: "Instructions on the monthly cash aid to households and persons in special cases, 2026, title (Official Gazette No. 6043, p. 1361)"
     textes:
       - titre: Instructions on the monthly cash aid to households and persons in special cases of 2026
         article: art. 1, 10, 11, 16, 17 and 35

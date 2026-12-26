@@ -28,6 +28,9 @@ etapes:
     apres: >
       Schedule of natural persons with a progression ceiling by category of company (35 to 55 per
       cent).
+    ce_que_cherche:
+      citation: "شرائح الضريبة وفئاتها"
+      texte: "Law No. 57 of 1985, heading of art. 17 (Official Gazette p. 1411)"
     textes:
       - titre: Income Tax Law No. 57 of 1985
         article: art. 17 A and C
@@ -44,6 +47,8 @@ etapes:
     rupture_de: loi-1985
     statut: annonce
     regime: General law (Income Tax Law)
+    avant: "Progression of the schedule of natural persons stopping at a ceiling by category of company: 35, 38, 40, 50 or 55 per cent (art. 17 C as enacted)."
+    apres: "Flat rates of art. 16 B (ISTD consolidated text): 15 per cent (mining, industry, hotels, hospitals, transport, construction), 25 per cent (insurance, exchange and brokerage, telecommunications, services, trade and others), 35 per cent (banks and financial companies); amending law not identified."
     textes:
       - titre: Income Tax Law No. 57 of 1985 (consolidated text)
         article: art. 16 B
@@ -58,6 +63,10 @@ etapes:
     portee: etape
     statut: verifie
     regime: Aqaba Special Economic Zone
+    apres: "Registered enterprises pay income tax of 5 per cent of their total income (art. 32 A)."
+    ce_que_cherche:
+      citation: "قانون منطقة العقبة الاقتصادية الخاصة"
+      texte: "Aqaba Special Economic Zone Authority Law No. 32 of 2000, title (Official Gazette No. 4453, 31 August 2000, p. 3423)"
     textes:
       - titre: Aqaba Special Economic Zone Authority Law No. 32 of 2000 (consolidated text)
         article: art. 30, 32 A, B and F
@@ -162,6 +171,8 @@ etapes:
     statut: verifie
     regime: Development and free zones, least developed areas
     rupture_de: loi-investissement-2014
+    avant: "5 per cent in development zones; exemption of export, transit and in-zone income in free zones; reduction of at least 30 per cent in the least developed areas (Law No. 30 of 2014)."
+    apres: "Tax due exempted or reduced by at least 30 per cent for activities in the least developed regions or projects employing at least 250 Jordanians (art. 16, English translation of the Ministry of Investment)."
     textes:
       - titre: Investment Environment Law No. 21 of 2022
         article: art. 10, 16, 29 B, 31, 52 A (English translation of the Ministry of Investment)

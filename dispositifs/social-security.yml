@@ -48,6 +48,7 @@ etapes:
     portee: rupture
     rupture: true
     statut: verifie
+    apres: "Old-age, disability and death: employer 9, insured 5.5 and voluntary 14.5 per cent, rising each January by 0.5, 0.25 and 0.75 point to 11, 6.5 and 17.5 per cent; work injury 2 per cent and maternity 0.75 per cent (employer); unemployment 0.5 (employer) and 1 per cent (insured) (art. 59 a)."
     textes:
       - titre: Social Security Law No. 1 of 2014
         article: art. 20 (wage ceiling), art. 59 (old-age rates), art. 62 (old-age pension), art. 64 (early pension)
@@ -64,6 +65,8 @@ etapes:
       at 20 dinars and paid as the same amount to every pension.
     portee: etape
     statut: verifie
+    avant: "No exemption of young workers; early retirement from age 50 with 252 contributions (men) or 228 (women), or 300 contributions at 45 (art. 64 a of the 2014 law)."
+    apres: "Firms of 25 employees or fewer may exempt workers aged 28 or under from old-age insurance for up to five years, the employer paying 1 per cent for disability and death (art. 4 d); new entrants retire early from 55 (men) or 52 (women)."
     textes:
       - titre: Law No. 24 of 2019 amending the Social Security Law
         article: art. 2 (art. 4 d), art. 6 (art. 64 h), art. 90 (indexation)
@@ -82,6 +85,10 @@ etapes:
       work-injury insurance.
     portee: ajustement
     statut: verifie
+    apres: "Old-age insurance of private employees suspended for March to May 2020 (Defence Order No. 1); support programmes paid by the Corporation from its surpluses."
+    ce_que_cherche:
+      citation: "أمر دفاع رقم (1) لسنة 2020 صادر بمقتضى أحكام قانون الدفاع رقم (13) لسنة 1992"
+      texte: "Defence Order No. 1 of 2020, title (Official Gazette No. 5626, 19 March 2020, p. 1918)"
     textes:
       - titre: Defence Law No. 13 of 1992
       - titre: Defence Order No. 1 of 2020
@@ -113,6 +120,8 @@ etapes:
       workers introduced in 2019 (art. 2).
     portee: ajustement
     statut: verifie
+    avant: "Young-worker exemption of art. 4 d (2019); no general reduction for workers under 30."
+    apres: "Reduction of up to 50 per cent of the employer's old-age contribution for Jordanians under 30 not previously insured, set by regulation (art. 59 c); art. 4 d repealed."
     textes:
       - titre: Law No. 11 of 2023 amending the Social Security Law
         article: art. 1, art. 2 (art. 4 d), art. 6 (art. 59 a and c), amended art. 44 a (maternity) and 66 (death outside service), amending articles not recorded
@@ -128,6 +137,10 @@ etapes:
       No. 74 of 2024 organises maternity protection.
     portee: ajustement
     statut: verifie
+    apres: "Regulation No. 45 of 2024: employer's old-age contribution reduced by 40 per cent (firms of 25 employees or fewer) or 20 per cent (26 to 50), for Jordanians under 30 not previously insured, on request (arts. 3 and 4)."
+    ce_que_cherche:
+      citation: "نظام تخفيض اشتراكات تأمين الشيخوخة والعجز والوفاة للعاملين في منشآت القطاع الخاص"
+      texte: "Regulation No. 45 of 2024, title"
     textes:
       - titre: Regulation No. 56 of 2024 amending Coverage Regulation No. 14 of 2015
         article: art. 12 (rates)

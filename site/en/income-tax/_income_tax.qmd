@@ -38,7 +38,7 @@ The chapter first traces the origins of the tax (@sec-it-origins), how it is com
 
 ## Origins of the tax {#sec-it-origins}
 
-The antecedent of the current tax is the income tax law of 1933, in force from April 1933 according to its text [@jo-income-tax-law-1933, p. 1]. Three later laws succeed it: Law No. 50 of 1951 [@jo-income-tax-law-50-1951], Law No. 12 of 1954 [@jo-income-tax-law-12-1954] and Law No. 25 of 1964, the last in force from 1 April 1964 [@jo-income-tax-law-25-1964, p. 1; @istd-income-tax-law-34-2014-consolidated-en, p. 43]. Their schedules are not reproduced here; the first schedule presented is that of Law No. 57 of 1985.
+The antecedent of the current tax is the income tax law of 1933, in force from April 1933 according to its text [@jo-income-tax-law-1933, p. 1]. Three later laws succeed it: Law No. 50 of 1951 [@jo-income-tax-law-50-1951], Law No. 12 of 1954 [@jo-income-tax-law-12-1954] and Law No. 25 of 1964, the last published in Official Gazette No. 1800 of 17 October 1964 and in force from 1 April 1965 [@jo-income-tax-law-25-1964, art. 1 and note, p. 1; @istd-income-tax-law-34-2014-consolidated-en, p. 43]. Their schedules are not reproduced here; the first schedule presented is that of Law No. 57 of 1985.
 
 <!-- TODO (documentaliste) : barèmes et numéros du JO des lois de 1933, 1951, 1954 et 1964 (chiffres brouillés dans le corpus). -->
 
