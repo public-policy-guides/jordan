@@ -1,0 +1,19 @@
+# Figure data — generated on 2026-12-26
+# series : 
+# sources (citation) : Temporary Income Tax Law No. 28 of 2009, art. 11 B; Income Tax Law No. 34 of 2014, art. 11 B (Official Gazette, p. 7403); Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law) (Official Gazette, p. 7291-7295)
+# source notes : 
+# method/assumptions : 
+# note : Rates of the corporate income tax by sector (art. 11 B), 2010-2024; industry before the reduction of the tax due (%)
+Quantity,Effective date,Value,What the text does,Text,Official Gazette
+Banks,2010-01-01,30.0,sets the value,"Temporary Income Tax Law No. 28 of 2009, art. 11 B",
+Banks,2015-01-01,35.0,changes the value,"Income Tax Law No. 34 of 2014, art. 11 B",
+Banks,2019-01-01,35.0,restates the value unchanged,"Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law)",
+"Telecommunications, insurance, financial companies",2010-01-01,24.0,sets the value,"Temporary Income Tax Law No. 28 of 2009, art. 11 B",
+"Telecommunications, insurance, financial companies",2015-01-01,24.0,restates the value unchanged,"Income Tax Law No. 34 of 2014, art. 11 B",
+"Telecommunications, insurance, financial companies",2019-01-01,24.0,restates the value unchanged,"Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law)",
+Industry,2010-01-01,14.0,sets the value,"Temporary Income Tax Law No. 28 of 2009, art. 11 B",
+Industry,2015-01-01,14.0,restates the value unchanged,"Income Tax Law No. 34 of 2014, art. 11 B",
+Industry,2019-01-01,20.0,changes the value,"Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law)",
+Other companies,2010-01-01,14.0,sets the value,"Temporary Income Tax Law No. 28 of 2009, art. 11 B",
+Other companies,2015-01-01,20.0,changes the value,"Income Tax Law No. 34 of 2014, art. 11 B",
+Other companies,2019-01-01,20.0,restates the value unchanged,"Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law)",

@@ -10,6 +10,7 @@
 # Validé : uv run python -c "from socle import dispositif as d; d.charger('…')".
 
 id: subsidies
+langue_origine: en
 titre: Price subsidies (foodstuffs, fuels, electricity)
 etapes:
   # --- Denrées -------------------------------------------------------------------------------

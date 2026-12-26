@@ -150,7 +150,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "16ff7009006421b43297fe9f4fd63d5a84a53f9e",
    "figures": 0,
-   "mots_prose": 425,
+   "mots_prose": 1074,
    "n_cellules": 0,
    "titres": [
     "Contribute",
@@ -165,12 +165,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "3ccefb1818d304eb39a5b6a2e0b2f3140d97f09f",
-   "empreinte_cellules": "d11e11085ccd6b673d00225b5b736cd588e1cf3e",
+   "empreinte": "33e275c34c05a0101031c3a599e2bdfe7ed4146a",
+   "empreinte_cellules": "ccf39e016d89fbc3fc33320c88470aa711900681",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
    "figures": 1,
-   "mots_prose": 6985,
-   "n_cellules": 492,
+   "mots_prose": 7110,
+   "n_cellules": 558,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -299,8 +299,8 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "7b41c0a6e7d685e9c2b9492f7c380e2312929ddc",
-   "empreinte_cellules": "35b15c75da7c783e8db32e53952bcab1f8186d9f",
+   "empreinte": "c1a21a06d5cf3389d916a670af6f4bc8769cdbc3",
+   "empreinte_cellules": "a714b33bcb1424a9ad3b309d640d8f1fadf9e245",
    "empreinte_titres": "e42e3b649735e727d8f31ef781f5aa1780329f26",
    "figures": 2,
    "mots_prose": 5752,
@@ -377,8 +377,8 @@
    ]
   },
   "en/sales-tax/_sales_tax.html": {
-   "empreinte": "0b5e098500a130beb3e2bc3d1c6726e31c193e5d",
-   "empreinte_cellules": "b7597c371627cc600536a768859fa6b5049d13f5",
+   "empreinte": "e183658327dd4b3d1bcc810b665502db31cbf333",
+   "empreinte_cellules": "d4d6651856b33ecf88957bc67efdaa190928073c",
    "empreinte_titres": "8f1707f62b0be83dd22b04b35e1c641f580b19e6",
    "figures": 1,
    "mots_prose": 2697,
@@ -448,8 +448,8 @@
    ]
   },
   "en/social-security/_social_security.html": {
-   "empreinte": "a848ce9c93d8eda70264009a5ea606a43192f0d7",
-   "empreinte_cellules": "a6787a27f85e0d5af7c5c20e672094774b0d54cf",
+   "empreinte": "72c0c07a4a0f17525272e8f5aac288efd2b1395e",
+   "empreinte_cellules": "2288c4ac71b8b3ae322599ca73650c0457d3e058",
    "empreinte_titres": "169768c05e690c4dff32d0271efc212b4dc78214",
    "figures": 2,
    "mots_prose": 10657,
@@ -524,8 +524,8 @@
    ]
   },
   "en/subsidies/_subsidies.html": {
-   "empreinte": "6cfe645988b389dac2f0f64738e993c8d83d0f0d",
-   "empreinte_cellules": "8ec2700ece1ce3e9af785e3faca28a56ad51f7c0",
+   "empreinte": "890c74fafb7e500851b6d26d0f0bdc777aea7f7c",
+   "empreinte_cellules": "4bc1bf05cbca5dfe76d4701c16d582f01fa310c1",
    "empreinte_titres": "5aad7c5ae98420f05b24f7e476bf7e96ef4b1077",
    "figures": 6,
    "mots_prose": 13234,
