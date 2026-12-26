@@ -21,7 +21,7 @@ The tax is levied on the supply and import of goods and services in the tax zone
 
 The tax yielded 4.24 billion JD in 2024, the actual figure of line 1141 of the revenue tables of the budget law [@jo-budget-law-2026, table 8, p. 10], or about 10.2 % of GDP (calculated on the provisional GDP of 41,619 million JD [@dos-national-accounts-databank-2024]; @fig-gst-yield).
 
-The chapter first explains how the tax works (@sec-gst-how-it-works), then its reforms (@sec-gst-reforms) and the law in force (@sec-gst-law-in-force), and ends with what the tax yields (@sec-gst-yield).
+The chapter first explains how the tax works (@sec-gst-how-it-works), then its reforms (@sec-gst-reforms) and the law in force (@sec-gst-law-in-force), and ends with what the tax yields and what its reduced rates and exemptions cost (@sec-gst-yield, @sec-gst-tax-expenditures).
 
 <!-- TODO (figures) frise des taux, 1994-2015 (taux général et taux réduit) -->
 
@@ -78,6 +78,10 @@ The law in force is that of the consolidated texts, published in Arabic in 2022 
 
 ## What the tax yields {#sec-gst-yield}
 
+Two families of figures measure the tax, and they are kept apart: the receipts recorded by the budget laws, a budgetary figure observed each year, and the tax expenditures estimated by the Ministry of Finance, a study figure available for two years only.
+
+### Receipts in the budget laws, article 1141, 2007-2024 {#sec-gst-yield-budget}
+
 The budget laws record the receipts of the general sales tax under article 1141 of their revenue tables [@jo-budget-law-2021, table 8, p. 10; @jo-budget-law-2024, table 8, p. 11; @jo-budget-law-2026, table 8, p. 10], as the sum of four sub-lines (imported goods, local goods, services, commercial sector); the special sales tax is included. Only actual receipts are kept here: 1.46 billion JD in 2007 and 4.24 billion JD in 2024, in current dinars (@fig-gst-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
 
 The Central Bank's statistical database [@cbj-statistical-database-node-103] (monthly cash data, summed here by calendar year) gives the taxes on goods and services, a heading that matches article 1141 within 0.7 million JD from 2009 to 2024, except in 2011 (2,033.2 against 2,026.5 million JD, the database then giving the whole chapter 114). It records 4,238.2 million JD in 2024 and 4,657.2 million JD in 2025, a year that no budget law yet reports as actual: the 2025 figure is that of the database and may be revised (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)).
@@ -86,4 +90,10 @@ The Central Bank's statistical database [@cbj-statistical-database-node-103] (mo
 
 In current dinars, receipts rise from 1.67 billion JD in 2008 and 2.99 billion JD in 2017 to 4.17 billion JD in 2022, dip to 4.08 billion JD in 2023 and reach 4.24 billion JD in 2024. The tax brings in between 58 % (2009) and 72 % (2021) of tax revenue, about two thirds from 2010. It stays between 8.6 % and 9.8 % of GDP from 2008 to 2017, rises to 11.2 % in 2021, then falls to 10.2 % in 2024. Net taxes on products, in the national accounts [@dos-national-accounts-databank-2024], are close in amount but are a different aggregate: they also include customs duties and excises, and deduct subsidies on products.
 
-<!-- TODO (donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation -->
+### What the reduced rates and exemptions cost {#sec-gst-tax-expenditures}
+
+The Ministry of Finance publishes an estimate of the [tax expenditures](#g-tax-expenditure) of the general sales tax for 2019 and 2020, a study figure distinct from the budget receipts of article 1141 [@mof-tax-expenditures-2022, pp. 2-5]. It measures the gap between the tax that would be due at a benchmark and the tax collected. For the general sales tax, the benchmark is the general rate of 16 %. On domestic goods and services, the report compares the tax collected on goods at preferential rates with the tax they would bear at 16 %, and adds the exemptions of public bodies, those granted by the Council of Ministers and those of the development zones; the benchmark applies only to goods and services consumed in Jordan, final consumption being taken from the input-output tables. On imports, it applies 16 % to their value plus customs duties and deducts the tax actually collected [@mof-tax-expenditures-2022, p. 3]. The figures by line are those of @tbl-gst-tax-expenditures [@mof-tax-expenditures-2022, p. 5]. The special sales tax is estimated apart, against its own effective rate, and is not shown here.
+
+{{< include _gen/gst-tax-expenditures-tableau-series.md >}}
+
+On domestic goods and services the estimate is 1,104.6 million JD in 2019 and 1,060.7 million JD in 2020; on imports, 461.9 and 495.6 million JD. The report gives no unit; its column in per cent of GDP agrees with a GDP in millions of JD, the unit used here (calculated). Goods at the [zero rate](#g-zero-rate) (310.1 million JD in 2019, 433.8 million JD in 2020), [exempt](#g-gst-exemption) sales (306.7 and 302.9 million JD) and goods at 10 % (372.7 and 238.2 million JD) account for about nine tenths of the domestic total (calculated). The report does not say why the line at 0 % rises and the line at 10 % falls between the two years.

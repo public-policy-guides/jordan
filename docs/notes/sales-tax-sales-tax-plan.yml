@@ -140,6 +140,43 @@ sections:
         label: fig-gst-yield
         riche: true
         legende: Receipts of the general sales tax, article 1141 of the budget laws, 2007-2024
-    todo:
-      - "(donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation"
+    sous_sections:
+      - id: tax-expenditures
+        titre: What the reduced rates and exemptions cost
+        type: autre
+        etablit: >-
+          Study family (MoF, tax expenditures): domestic goods and services 1,104.6 million JD in
+          2019 and 1,060.7 million in 2020, imports 461.9 and 495.6 million, against the 16 % rate.
+          Unit: millions of JD (the %GDP column of the page agrees with GDP in millions).
+        prose:
+          - >-
+            Benchmark (16 % on final consumption in Jordan, input-output tables, p. 3); domestic lines
+            by rate and exempt sales; imports split into reduced rates and preferential transactions.
+            Two years only, undated report: a short table, never mixed with article 1141.
+        blocs:
+          - type: tableau_series
+            label: tbl-gst-tax-expenditures
+            legende: "Tax expenditures of the general sales tax estimated by the Ministry of Finance, 2019 and 2020"
+            unite: millions of current JD
+            decimales: 1
+            series:
+              - {serie: mof-de-tgv-int-total, libelle: "Domestic goods and services"}
+              - {serie: mof-de-tgv-int-taux-0, libelle: "0 % rate"}
+              - {serie: mof-de-tgv-int-taux-4, libelle: "4 % rate"}
+              - {serie: mof-de-tgv-int-taux-7, libelle: "7 % rate"}
+              - {serie: mof-de-tgv-int-taux-10, libelle: "10 % rate"}
+              - {serie: mof-de-tgv-int-exonerees, libelle: "exempt sales"}
+              - {serie: mof-de-tgv-imp-total, libelle: "Imports"}
+              - {serie: mof-de-tgv-imp-taux-reduits, libelle: "reduced rates"}
+              - {serie: mof-de-tgv-imp-exonerees-taux-0, libelle: "of which exempt and 0 % rate"}
+              - {serie: mof-de-tgv-imp-preferentielles, libelle: "preferential transactions and special agreements"}
+              - {serie: mof-de-tgv-imp-paiement-differe, libelle: "of which deferred payment"}
+              - {serie: mof-de-tgv-imp-zones-developpement, libelle: "of which development zones"}
+              - {serie: mof-de-tgv-imp-autres, libelle: "of which other"}
+            note: >-
+              Estimates against the general rate of 16 % applied to final consumption in Jordan. The
+              domestic lines add up to their total; on imports, reduced rates and preferential
+              transactions add up to the total, the reduced rates also counting lines at 1, 2, 4, 5, 7
+              and 10 % not shown here. The special sales tax is estimated apart and not shown. Two years
+              only: not a series, not comparable with the receipts of article 1141.
 base_legislative: false

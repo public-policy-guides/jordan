@@ -194,7 +194,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "c3bd3cc34aa2bd9fc8c77c989bd549f1c4c519fc",
    "figures": 0,
-   "mots_prose": 1276,
+   "mots_prose": 1319,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -272,11 +272,11 @@
    ]
   },
   "en/income-tax/_glossaire.html": {
-   "empreinte": "e5db263cf35ab90b55f82b67d4714d5360703b0b",
+   "empreinte": "65043133194c8ec6d2403bc16a9ad5d25cd2e53d",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c60400f281fa2762f788fdcbf82c1c121875b22f",
+   "empreinte_titres": "dc1abbdfe82680ef054eb9237b830d8820352e3a",
    "figures": 0,
-   "mots_prose": 963,
+   "mots_prose": 1013,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -293,17 +293,18 @@
     "National solidarity contribution",
     "Personal exemption",
     "Resident natural person",
+    "Tax expenditure",
     "Taxable income",
     "Withholding tax"
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "de3352edab9ec014b65a492dd5cb6ec2e2cedd17",
-   "empreinte_cellules": "6f788967acec40ca569c2a935a426945bbb1c111",
-   "empreinte_titres": "4bf49bea133c74d5232466783c10509bba2f275a",
+   "empreinte": "7b41c0a6e7d685e9c2b9492f7c380e2312929ddc",
+   "empreinte_cellules": "35b15c75da7c783e8db32e53952bcab1f8186d9f",
+   "empreinte_titres": "e42e3b649735e727d8f31ef781f5aa1780329f26",
    "figures": 2,
-   "mots_prose": 5224,
-   "n_cellules": 1240,
+   "mots_prose": 5752,
+   "n_cellules": 1264,
    "titres": [
     "Table of contents",
     "1 Personal income tax",
@@ -321,7 +322,9 @@
     "1.6.2 Exempt pensions and end-of-service benefits",
     "1.6.3 Three households: tax due under the 2020 law",
     "1.7 National solidarity account contribution",
-    "1.8 What the tax yields"
+    "1.8 What the tax yields",
+    "1.8.1 Receipts in the budget laws, article 1111, 2007-2024",
+    "1.8.2 What the exemptions cost"
    ]
   },
   "en/income-tax/index.html": {
@@ -357,11 +360,11 @@
    ]
   },
   "en/sales-tax/_glossaire.html": {
-   "empreinte": "f594ed21e82e39bf5c5b96e1ee0367317ab4f6ea",
+   "empreinte": "8e80fce4b256764255a97d556295e55d8dba4668",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "92e6bff9d9eeb3ab510014b4d3b2903772de8468",
+   "empreinte_titres": "249569a4c1394bac906fe17261984e29a57833da",
    "figures": 0,
-   "mots_prose": 321,
+   "mots_prose": 376,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -369,16 +372,17 @@
     "Exemption",
     "General sales tax (GST)",
     "Special tax",
+    "Tax expenditure",
     "Zero rate"
    ]
   },
   "en/sales-tax/_sales_tax.html": {
-   "empreinte": "60d180cf4ca6396243634cf76e922ffb3dc06d92",
-   "empreinte_cellules": "d6412b0fff41c45b397cc9b69e3a502f8ab33036",
-   "empreinte_titres": "dcb512024bbaccb62671c3d9ccba32b8127dd25c",
+   "empreinte": "0b5e098500a130beb3e2bc3d1c6726e31c193e5d",
+   "empreinte_cellules": "b7597c371627cc600536a768859fa6b5049d13f5",
+   "empreinte_titres": "8f1707f62b0be83dd22b04b35e1c641f580b19e6",
    "figures": 1,
-   "mots_prose": 1998,
-   "n_cellules": 201,
+   "mots_prose": 2697,
+   "n_cellules": 243,
    "titres": [
     "Table of contents",
     "1 General sales tax",
@@ -386,7 +390,9 @@
     "1.2 How the tax works",
     "1.3 The major reforms",
     "1.4 The law in force",
-    "1.5 What the tax yields"
+    "1.5 What the tax yields",
+    "1.5.1 Receipts in the budget laws, article 1141, 2007-2024",
+    "1.5.2 What the reduced rates and exemptions cost"
    ]
   },
   "en/sales-tax/index.html": {

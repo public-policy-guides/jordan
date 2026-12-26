@@ -46,6 +46,10 @@ SCRIPTS = {
                                   "jo-budget-fin-src-emprunts-ext-appui-budget-reel",
                                   "jo-budget-fin-total-sources-loi", "jo-budget-fin-emp-deficit-loi"],
     "series_mof": ["mof-subv-produits-mensuel"],
+    "series_mof_tax_expenditures": ["mof-de-is-total", "mof-de-is-agriculture", "mof-de-ir-total",
+                                    "mof-de-ir-famille-sous-seuil", "mof-de-tgv-int-total",
+                                    "mof-de-tgv-int-taux-0", "mof-de-tgv-imp-total",
+                                    "mof-de-tgv-imp-preferentielles"],
     "series_mof_2008": ["mof-subv-produits-2003-2007", "mof-subv-denrees-2003-2007",
                         "mof-subv-petrole-2003-2007"],
     "series_imf_2013": ["imf-cr13130-subv-carburants", "imf-cr13130-subv-carburants-programme",
@@ -78,6 +82,10 @@ def test_reextraction_egale_cache(module, tmp_path):
 
 @pytest.mark.parametrize("serie, periode, valeur", [
     ("jo-budget-art-253", "2015", 195.402),
+    ("mof-de-ir-total", "2019", 423.6),               # MoF tax expenditures 2019-2020, p. 5 (image)
+    ("mof-de-ir-famille-sous-seuil", "2020", 111.05), # same page, « عائلة مع دخل أقل من حد الاعفاء العائلي »
+    ("mof-de-tgv-int-taux-0", "2019", 310.1),         # same page, GST domestic, due to 0% rate
+    ("mof-de-tgv-imp-taux-reduits", "2020", 321.85),  # same page, GST imports, due to reduced rates
     ("jo-budget-art-253", "2024", 217.6),
     ("jo-budget-art-253-estime", "2017", 180.0),
     ("jo-budget-art-253-estime", "2026", 251.0),

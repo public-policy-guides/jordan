@@ -1,4 +1,5 @@
-"""Tax expenditures of the corporate income tax, 2019 and 2020, read from the Ministry of Finance report.
+"""Tax expenditures 2019 and 2020 (corporate income tax, personal income tax, general sales tax), read
+from the Ministry of Finance report.
 
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_memr_fuel.py``. Values are read, never computed.
@@ -9,20 +10,27 @@ Source (corpus of sources-mena, ``corpus/jordanie``, not versioned): Ministry of
 page 5. The table has a native text layer with English labels in the left column; columns, from
 the left: 2020 %GDP, 2020 value, 2019 %GDP, 2019 value (millions of JD).
 
-Rows are found by their English label inside the block that starts at « CORPORATE INCOME TAX »
-and ends at « REAL PROPERTY TAXES » (labels « Development Zones » and « Other » also occur in
-other blocks of the page, hence the block).
+Rows are found by their English label (followed by the numbers) inside a block bounded by two
+English labels of the page, because the same labels occur in several blocks (« Development Zones »,
+« Other », « due to 4% rate », « Individuals », « Employees »):
 
-Series (millions of current JD):
-``mof-de-is-total``, ``-industrie``, ``-agriculture``, ``-zones-developpement``,
-``-zones-developpement-manufacturier``, ``-zones-developpement-autres``, ``-petra``,
-``-incitations-investissement``.
+- corporate income tax: « CORPORATE INCOME TAX » … « REAL PROPERTY TAXES »;
+- personal income tax: « PERSONAL INCOME TAX » … « CORPORATE INCOME TAX », with the sub-blocks
+  « Individual » … « Family » and « Family » … « CORPORATE INCOME TAX »;
+- general sales tax on domestic goods and services: « GST DOMESTIC » … « GST IMPORTS »;
+- general sales tax on imports: « GST IMPORTS » … « SST », with the sub-blocks « Due to Reduced
+  Rates » … « Preferential Transactions » and « Preferential Transactions » … « SST ».
 
-Controls (exit code 1 on failure): one row per series; the five lines (industry, agriculture,
-development zones, Petra, investment incentives) add up to the total, and the two sub-lines to the
-development zones, to the rounding of the publication (0.05).
+The English labels of the family lines read « singles with earnings less/more than Family
+exemption »; the Arabic labels read « عائلة » (family): the series follow the Arabic.
 
-Usage: ``uv run python scripts/series_mof_tax_expenditures.py [--corpus DIR]``
+Series (millions of current JD): ``mof-de-is-*`` (8), ``mof-de-ir-*`` (11), ``mof-de-tgv-int-*`` (6),
+``mof-de-tgv-imp-*`` (13).
+
+Controls (exit code 1 on failure): one row per series; each total equals the sum of its lines, to
+the rounding of the publication (0.05 per term added).
+
+Usage: ``uv run python scripts/series_mof_tax_expenditures.py [--corpus DIR] [--sortie DIR]``
 """
 from __future__ import annotations
 
@@ -40,17 +48,66 @@ SORTIE = RACINE / "data" / "seriescache"
 FICHIER = "mof-depenses-fiscales-ar.pdf"
 PAGE = 5
 
-# serie id -> English label at the start of the row (inside the CIT block), in page order.
-LIGNES = {
-    "mof-de-is-total": "CORPORATE INCOME TAX",
-    "mof-de-is-industrie": "Industrial sector",
-    "mof-de-is-agriculture": "Argi. Sector",
-    "mof-de-is-zones-developpement": "Development Zones",
-    "mof-de-is-zones-developpement-manufacturier": "Manufacturing activities",
-    "mof-de-is-zones-developpement-autres": "Other",
-    "mof-de-is-petra": "Petra Province",
-    "mof-de-is-incitations-investissement": "Investment incentives",
-}
+# (start label, end label) of a block -> {series id: English label at the start of the row}.
+BLOCS: list[tuple[str, str, dict[str, str]]] = [
+    ("CORPORATE INCOME TAX", "REAL PROPERTY TAXES", {
+        "mof-de-is-total": "CORPORATE INCOME TAX",
+        "mof-de-is-industrie": "Industrial sector",
+        "mof-de-is-agriculture": "Argi. Sector",
+        "mof-de-is-zones-developpement": "Development Zones",
+        "mof-de-is-zones-developpement-manufacturier": "Manufacturing activities",
+        "mof-de-is-zones-developpement-autres": "Other",
+        "mof-de-is-petra": "Petra Province",
+        "mof-de-is-incitations-investissement": "Investment incentives",
+    }),
+    ("PERSONAL INCOME TAX", "CORPORATE INCOME TAX", {
+        "mof-de-ir-total": "PERSONAL INCOME TAX",
+        "mof-de-ir-individu": "Individual",
+        "mof-de-ir-famille": "Family",
+    }),
+    ("Individual", "Family", {
+        "mof-de-ir-individu-sous-seuil": "singles with earnings less than personal exemption",
+        "mof-de-ir-individu-sur-seuil": "singles with earnings more than personal exemption",
+        "mof-de-ir-individu-sur-seuil-individus": "Individuals",
+        "mof-de-ir-individu-sur-seuil-salaries": "Employees",
+    }),
+    ("Family", "CORPORATE INCOME TAX", {
+        "mof-de-ir-famille-sous-seuil": "singles with earnings less than Family exemption",
+        "mof-de-ir-famille-sur-seuil": "singles with earnings more than Family exemption",
+        "mof-de-ir-famille-sur-seuil-individus": "Individuals",
+        "mof-de-ir-famille-sur-seuil-salaries": "Employees",
+    }),
+    ("GST DOMESTIC", "GST IMPORTS", {
+        "mof-de-tgv-int-total": "GST DOMESTIC",
+        "mof-de-tgv-int-taux-0": "due to 0% rate",
+        "mof-de-tgv-int-taux-4": "due to 4% rate",
+        "mof-de-tgv-int-taux-7": "due to 7% rate",
+        "mof-de-tgv-int-taux-10": "due to 10% rate",
+        "mof-de-tgv-int-exonerees": "exempt sales",
+    }),
+    ("GST IMPORTS", "SST", {
+        "mof-de-tgv-imp-total": "GST IMPORTS",
+    }),
+    ("Due to Reduced Rates", "Preferential Transactions", {
+        "mof-de-tgv-imp-taux-reduits": "Due to Reduced Rates",
+        "mof-de-tgv-imp-exonerees-taux-0": "exempt & due to 0% rate",
+        "mof-de-tgv-imp-taux-1": "due to 1% rate",
+        "mof-de-tgv-imp-taux-2": "due to 2% rate",
+        "mof-de-tgv-imp-taux-4": "due to 4% rate",
+        "mof-de-tgv-imp-taux-5": "due to 5% rate",
+        "mof-de-tgv-imp-taux-7": "due to 7% rate",
+        "mof-de-tgv-imp-taux-10": "due to 10% rate",
+    }),
+    ("Preferential Transactions", "SST", {
+        "mof-de-tgv-imp-preferentielles": "Preferential Transactions / Special Agreements",
+        "mof-de-tgv-imp-paiement-differe": "Deferred tax payment",
+        "mof-de-tgv-imp-zones-developpement": "Development Zones",
+        "mof-de-tgv-imp-autres": "others",
+    }),
+]
+
+# Arabic label of the row, for the source note (the corporate lines, read in full in the image);
+# the other rows are cited by their English label, the Arabic column being cut in the text layer.
 LIBELLES_SOURCE = {
     "mof-de-is-total": "ضريبة الدخل على الشركات",
     "mof-de-is-industrie": "القطاع الصناعي",
@@ -61,8 +118,32 @@ LIBELLES_SOURCE = {
     "mof-de-is-petra": "إقليم البتراء",
     "mof-de-is-incitations-investissement": "إعفاء تشجيع الاستثمار",
 }
+
+# total -> lines that add up to it.
+SOMMES = {
+    "mof-de-is-total": ["mof-de-is-industrie", "mof-de-is-agriculture", "mof-de-is-zones-developpement",
+                        "mof-de-is-petra", "mof-de-is-incitations-investissement"],
+    "mof-de-is-zones-developpement": ["mof-de-is-zones-developpement-manufacturier",
+                                      "mof-de-is-zones-developpement-autres"],
+    "mof-de-ir-total": ["mof-de-ir-individu", "mof-de-ir-famille"],
+    "mof-de-ir-individu": ["mof-de-ir-individu-sous-seuil", "mof-de-ir-individu-sur-seuil"],
+    "mof-de-ir-individu-sur-seuil": ["mof-de-ir-individu-sur-seuil-individus",
+                                     "mof-de-ir-individu-sur-seuil-salaries"],
+    "mof-de-ir-famille": ["mof-de-ir-famille-sous-seuil", "mof-de-ir-famille-sur-seuil"],
+    "mof-de-ir-famille-sur-seuil": ["mof-de-ir-famille-sur-seuil-individus",
+                                    "mof-de-ir-famille-sur-seuil-salaries"],
+    "mof-de-tgv-int-total": ["mof-de-tgv-int-taux-0", "mof-de-tgv-int-taux-4", "mof-de-tgv-int-taux-7",
+                             "mof-de-tgv-int-taux-10", "mof-de-tgv-int-exonerees"],
+    "mof-de-tgv-imp-total": ["mof-de-tgv-imp-taux-reduits", "mof-de-tgv-imp-preferentielles"],
+    "mof-de-tgv-imp-taux-reduits": ["mof-de-tgv-imp-exonerees-taux-0", "mof-de-tgv-imp-taux-1",
+                                    "mof-de-tgv-imp-taux-2", "mof-de-tgv-imp-taux-4",
+                                    "mof-de-tgv-imp-taux-5", "mof-de-tgv-imp-taux-7",
+                                    "mof-de-tgv-imp-taux-10"],
+    "mof-de-tgv-imp-preferentielles": ["mof-de-tgv-imp-paiement-differe",
+                                       "mof-de-tgv-imp-zones-developpement", "mof-de-tgv-imp-autres"],
+}
 NOMBRE = re.compile(r"\d[\d,]*(?:\.\d+)?")
-TOL = 0.05
+ARRONDI = 0.05
 
 
 def nettoyer(ligne: str) -> str:
@@ -70,58 +151,78 @@ def nettoyer(ligne: str) -> str:
     return re.sub(r"[\u202a-\u202e\u200e\u200f]", "", ligne)
 
 
+def _commence(ligne: str, lib: str) -> bool:
+    """The row starts with the label, followed by spaces and a number (« Individual » ≠ « Individuals »)."""
+    return re.match(re.escape(lib) + r"\s+\d", ligne) is not None
+
+
+def _index(lignes: list[str], lib: str, apres: int = -1) -> int:
+    for i, l in enumerate(lignes):
+        if i > apres and l.startswith(lib):
+            return i
+    sys.exit(f"[series_mof_tax_expenditures] borne {lib!r} introuvable")
+
+
 def lire(pdf: Path) -> dict[str, dict[int, float]]:
     texte = subprocess.run(["pdftotext", "-layout", "-f", str(PAGE), "-l", str(PAGE), str(pdf), "-"],
                            check=True, capture_output=True, text=True).stdout
     lignes = [nettoyer(l).strip() for l in texte.splitlines()]
-    debut = next(i for i, l in enumerate(lignes) if l.startswith("CORPORATE INCOME TAX"))
-    fin = next(i for i, l in enumerate(lignes) if i > debut and l.startswith("REAL PROPERTY TAXES"))
-    bloc = lignes[debut:fin]
     valeurs: dict[str, dict[int, float]] = {}
-    for sid, lib in LIGNES.items():
-        trouvees = [l for l in bloc if l.startswith(lib)]
-        if len(trouvees) != 1:
-            sys.exit(f"[series_mof_tax_expenditures] {lib!r} : {len(trouvees)} ligne(s) dans le bloc IS")
-        nombres = [float(n.replace(",", "")) for n in NOMBRE.findall(trouvees[0][len(lib):])]
-        if len(nombres) < 4:
-            sys.exit(f"[series_mof_tax_expenditures] {lib!r} : {nombres} (4 nombres attendus)")
-        pib20, v20, pib19, v19 = nombres[:4]
-        valeurs[sid] = {2019: v19, 2020: v20}
+    for debut_lib, fin_lib, lignes_bloc in BLOCS:
+        debut = _index(lignes, debut_lib)
+        bloc = lignes[debut:_index(lignes, fin_lib, debut)]
+        for sid, lib in lignes_bloc.items():
+            trouvees = [l for l in bloc if _commence(l, lib)]
+            if len(trouvees) != 1:
+                sys.exit(f"[series_mof_tax_expenditures] {lib!r} : {len(trouvees)} ligne(s) dans le bloc {debut_lib!r}")
+            nombres = [float(n.replace(",", "")) for n in NOMBRE.findall(trouvees[0][len(lib):])]
+            if len(nombres) < 4:
+                sys.exit(f"[series_mof_tax_expenditures] {lib!r} : {nombres} (4 nombres attendus)")
+            _pib20, v20, _pib19, v19 = nombres[:4]
+            valeurs[sid] = {2019: v19, 2020: v20}
     return valeurs
 
 
 def controler(v: dict[str, dict[int, float]]) -> list[str]:
     erreurs = []
     for an in (2019, 2020):
-        cinq = sum(v[s][an] for s in ("mof-de-is-industrie", "mof-de-is-agriculture",
-                                      "mof-de-is-zones-developpement", "mof-de-is-petra",
-                                      "mof-de-is-incitations-investissement"))
-        if abs(cinq - v["mof-de-is-total"][an]) > TOL:
-            erreurs.append(f"{an} : somme des cinq lignes {cinq:.2f} ≠ total {v['mof-de-is-total'][an]}")
-        zd = v["mof-de-is-zones-developpement-manufacturier"][an] + v["mof-de-is-zones-developpement-autres"][an]
-        if abs(zd - v["mof-de-is-zones-developpement"][an]) > TOL:
-            erreurs.append(f"{an} : sous-lignes des zones {zd:.2f} ≠ {v['mof-de-is-zones-developpement'][an]}")
+        for total, parts in SOMMES.items():
+            somme = sum(v[s][an] for s in parts)
+            if abs(somme - v[total][an]) > ARRONDI * len(parts) + 1e-9:
+                erreurs.append(f"{an} : {total} {v[total][an]} ≠ somme des lignes {somme:.2f}")
     return erreurs
 
 
-def main() -> None:
-    defaut = Path(os.path.expandvars("${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie"))
+def _libelle(sid: str) -> str:
+    if sid in LIBELLES_SOURCE:
+        return LIBELLES_SOURCE[sid]
+    for _d, _f, lignes_bloc in BLOCS:
+        if sid in lignes_bloc:
+            return lignes_bloc[sid]
+    raise KeyError(sid)
+
+
+def main(argv: list[str] | None = None) -> int:
+    racine = os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources"
+    defaut = Path(racine).expanduser() / "mena" / "corpus" / "jordanie"
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--corpus", type=Path, default=defaut)
-    a = ap.parse_args()
+    ap.add_argument("--sortie", type=Path, default=SORTIE)
+    a = ap.parse_args(argv)
     v = lire(a.corpus / FICHIER)
     erreurs = controler(v)
     if erreurs:
         print("\n".join(erreurs), file=sys.stderr)
-        sys.exit(1)
+        return 1
     for sid, par_an in v.items():
         cache.ecrire(sid, [
             {"periode": an, "valeur": val, "base": "",
              "source": f"Ministry of Finance, tax expenditure estimates 2019-2020, p. {PAGE}, "
-                       f"line « {LIBELLES_SOURCE[sid]} », column “value” ({an})"}
-            for an, val in sorted(par_an.items())], SORTIE)
-    print(f"[series_mof_tax_expenditures] {len(v)} séries écrites, contrôles OK")
+                       f"line « {_libelle(sid)} », column “value” ({an})"}
+            for an, val in sorted(par_an.items())], a.sortie)
+    print(f"[series_mof_tax_expenditures] {len(v)} séries écrites, {len(SOMMES) * 2} contrôles OK")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
