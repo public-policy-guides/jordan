@@ -23,8 +23,9 @@ moteur de recherche) ; **introuvable**.
 - Séries : **vérifié** (§ 4.2, 4.3). Série courante 2008-2024, base 2023 = 100 ; série antérieure 1976-2009,
   base 1994 = 100. La feuille arabe dit « 2008-2023 » au § 4.2, la feuille anglaise « 2008-2024 » ; le § 3.3
   des deux feuilles dit 2008-2024.
-- Base intermédiaire 2016, puis passage de 2016 à 2023 annoncé le 1er décembre 2025 : **annoncé** (Jordan
-  News/Petra ; Reuters). PIB 2023 réévalué à 39,8 Md JD, soit environ +10 % (couverture, secteur informel).
+- Base intermédiaire 2016 : **vérifié** (bulletin statistique annuel de la CBJ, tableau 35, en-têtes
+  « (100=1994) » puis « (100=2016) », source DoS). Passage de 2016 à 2023 annoncé le 1er décembre 2025 :
+  **annoncé** (Jordan News/Petra ; Reuters). PIB 2023 réévalué à 39,8 Md JD, soit environ +10 % (couverture, secteur informel).
   Tableaux ressources-emplois 2023 et rétropolation 2008-2023 : **annoncés**.
 - Révisions : **vérifié** (§ 6.4), en cas de nouvelles sources ou de changement de base ; pas de calendrier.
   Loi sur la statistique n° 12 de 2012 (§ 3.2, d'après l'agent).
@@ -86,10 +87,17 @@ PDF en 403).
 - PIB 2008-2024 par la dépense et par le revenu (annoncé au § 3.3 des métadonnées) : **non publié** (vérifié
   le 26/12). L'API PX-Web du DoS (`NationalAccount/Yearly`) ne liste que les tableaux 1-10 et 13 ; l'annuaire
   2025 (chapitre 23) ne donne que le PIB par activité (tableaux 23.1-23.7) ; la page « Annual Accounts Tables »
-  ne propose que l'ancienne série (CITI rév. 2 et 3), déjà dans le corpus (empreintes identiques). Pistes non
-  suivies : CEIC (série « SNA 1993 : GDP by expenditure », payante) ; base des principaux agrégats de la
-  Division de statistique de l'ONU (consommation finale des administrations, déclarée par le pays) ; tableaux
-  de la CBJ (bulletin statistique mensuel).
+  ne propose que l'ancienne série (CITI rév. 2 et 3), déjà dans le corpus (empreintes identiques) ; le bulletin
+  annuel de la CBJ (tableaux 35-37) ne donne que l'optique production. Le registre mena le notait déjà
+  (entrée « DoS — comptes nationaux », 08/12).
+- Seule source ouverte de la consommation finale des administrations après 2009 : ONU, principaux agrégats
+  (AMA), capturée le 26/12 (`unsd-ama-pib-courant-monnaie-nationale-tous-pays-en.xlsx`, registre mena#4).
+  **Vérifié** dans le fichier, en millions de JD : consommation finale des administrations 2 954,6 (2008),
+  4 886,4 (2016), 5 173,4 (2019), 5 535,0 (2023), 5 501,5 (2024). Base **antérieure** à la base 2023 du DoS :
+  PIB 2008 = 16 079,8 (DoS base 2023 : 18 204,11), 2023 = 36 273,0. Une part de la consommation publique dans
+  le PIB doit donc se calculer dans la même source (ONU), jamais sur le PIB base 2023. Non reprise dans le
+  guide à ce jour (aucune page n'en a l'usage).
+- Pistes non suivies : CEIC (payant) ; FMI, statistiques financières internationales (source de CEIC).
 - Index plein texte : `session.sh` corrigé (`ppg-index`, etc.) par policy-guides-sources-mena#3 (fusionnée le
   26/12) ; la copie locale du dépôt mena (main, 4 commits de retard, `docs/notes/backlog.md` modifié par une autre
   session) n'est pas encore mise à jour : d'ici là, appeler `ppg-index` directement.
