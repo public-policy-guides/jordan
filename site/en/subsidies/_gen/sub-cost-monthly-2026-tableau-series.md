@@ -115,28 +115,6 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
       <th style="border:1px solid #ddd;padding:8px">Goods subsidies paid</th>
     </tr></thead><tbody>
-<tr><td style="border:1px solid #ddd;padding:8px">2023-11</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2023-12</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-01</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-02</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-03</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-04</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-05</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-06</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-07</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-08</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-09</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-10</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-11</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024-12</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-01</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-02</td><td style="border:1px solid #ddd;padding:8px">5.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-03</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-04</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-05</td><td style="border:1px solid #ddd;padding:8px">44.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-06</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-07</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025-08</td><td style="border:1px solid #ddd;padding:8px">30.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025-09</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025-10</td><td style="border:1px solid #ddd;padding:8px">0.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025-11</td><td style="border:1px solid #ddd;padding:8px">70.0</td></tr>
@@ -163,7 +141,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1]}],
-          "data_json": "[[\"2023-11\", [\"0.0\", 0.0]], [\"2023-12\", [\"0.0\", 0.0]], [\"2024-01\", [\"0.0\", 0.0]], [\"2024-02\", [\"0.0\", 0.0]], [\"2024-03\", [\"0.0\", 0.0]], [\"2024-04\", [\"0.0\", 0.0]], [\"2024-05\", [\"0.0\", 0.0]], [\"2024-06\", [\"0.0\", 0.0]], [\"2024-07\", [\"0.0\", 0.0]], [\"2024-08\", [\"0.0\", 0.0]], [\"2024-09\", [\"0.0\", 0.0]], [\"2024-10\", [\"0.0\", 0.0]], [\"2024-11\", [\"0.0\", 0.0]], [\"2024-12\", [\"0.0\", 0.0]], [\"2025-01\", [\"0.0\", 0.0]], [\"2025-02\", [\"5.0\", 5.0]], [\"2025-03\", [\"0.0\", 0.0]], [\"2025-04\", [\"0.0\", 0.0]], [\"2025-05\", [\"44.0\", 44.0]], [\"2025-06\", [\"0.0\", 0.0]], [\"2025-07\", [\"0.0\", 0.0]], [\"2025-08\", [\"30.0\", 30.0]], [\"2025-09\", [\"0.0\", 0.0]], [\"2025-10\", [\"0.0\", 0.0]], [\"2025-11\", [\"70.0\", 70.0]], [\"2025-12\", [\"93.0\", 93.0]], [\"2026-01\", [\"0.0\", 0.0]], [\"2026-02\", [\"0.0\", 0.0]], [\"2026-03\", [\"0.0\", 0.0]], [\"2026-04\", [\"10.0\", 10.0]], [\"2026-05\", [\"10.0\", 10.0]], [\"2026-06\", [\"50.0\", 50.0]], [\"2026-07\", [\"0.0\", 0.0]], [\"2026-08\", [\"0.0\", 0.0]], [\"2026-09\", [\"29.9\", 29.9]]]",
+          "data_json": "[[\"2025-09\", [\"0.0\", 0.0]], [\"2025-10\", [\"0.0\", 0.0]], [\"2025-11\", [\"70.0\", 70.0]], [\"2025-12\", [\"93.0\", 93.0]], [\"2026-01\", [\"0.0\", 0.0]], [\"2026-02\", [\"0.0\", 0.0]], [\"2026-03\", [\"0.0\", 0.0]], [\"2026-04\", [\"10.0\", 10.0]], [\"2026-05\", [\"10.0\", 10.0]], [\"2026-06\", [\"50.0\", 50.0]], [\"2026-07\", [\"0.0\", 0.0]], [\"2026-08\", [\"0.0\", 0.0]], [\"2026-09\", [\"29.9\", 29.9]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
           "order": [],
@@ -190,7 +168,7 @@ Monthly columns of table 29 of the bulletin for October 2026 (thirteen months, f
 ## 🔗 Sources
 
 ::: {.figure-sources-detail}
-- [@mof-ggf-bulletin-2026-10, table 29, pp. 36-37] (years 2023-11, 2023-12, 2024-01, 2024-02, 2024-03, 2024-04, 2024-05, 2024-06, 2024-07, 2024-08, 2024-09, 2024-10, 2024-11, 2024-12, 2025-01, 2025-02, 2025-03, 2025-04, 2025-05, 2025-06, 2025-07, 2025-08, 2025-09, 2025-10, 2025-11, 2025-12, 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09)
+- [@mof-ggf-bulletin-2026-10, table 29, pp. 36-37] (years 2025-09, 2025-10, 2025-11, 2025-12, 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09)
 :::
 
 :::

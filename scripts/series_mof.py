@@ -62,6 +62,8 @@ BULLETINS = [f"mof-bulletin-mensuel-{m}-ar.pdf" for m in (
     "2025-08", "2026-10")]
 NOTES = RACINE / "docs" / "notes"
 SERIE = "mof-subv-produits-mensuel"
+SERIE_LONGUE = "mof-subv-produits-mensuel-long"
+SERIE_STRAT = "mof-subv-strategiques-mensuel"
 TITRE = "GENERAL EXPENDITURES OF CENTRAL GOVERNMENT"  # compared in upper case
 MOIS = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "Jun.", "Jul.", "Aug.", "Sep.", "Oct.", "Nov.",
         "Dec."]
@@ -220,25 +222,26 @@ def main(argv: list[str] | None = None) -> int:
         lus.append(b)
         erreurs += controler(nom, b, loi, regimes)
     lus.sort(key=lambda b: (b["y"], b["m"]))
-    retenu: dict[str, tuple[float, dict]] = {}
-    for b in lus:  # oldest first: the most recent overwrites
-        for c, v in b["lignes"]["produits"].items():
-            if re.fullmatch(r"\d{4}-\d\d", c):
-                retenu[c] = (v, b)
-    # revisions: every older value differing from the retained (latest) one
-    plus_recent = {}
-    for b in lus:
-        for c, v in b["lignes"]["produits"].items():
-            if re.fullmatch(r"\d{4}-\d\d", c):
-                plus_recent.setdefault(c, []).append((b["nom"], v))
-    rev = [[c, retenu[c][1]["nom"], retenu[c][0], n, v, round(retenu[c][0] - v, 1)]
-           for c, lst in sorted(plus_recent.items()) for n, v in lst
-           if n != retenu[c][1]["nom"] and abs(retenu[c][0] - v) > 0.05 + 1e-9]
+    est_mois = re.compile(r"\d{4}-\d\d").fullmatch
+    # (series key in the bulletin dict) -> merged months, the most recent bulletin wins
+    fusion: dict[str, dict[str, tuple[float, dict]]] = {"produits": {}, "strategiques": {}}
+    rev = []
+    for ligne, retenu in fusion.items():
+        for b in lus:  # oldest first: the most recent overwrites
+            for c, v in b["lignes"][ligne].items():
+                if est_mois(c):
+                    retenu[c] = (v, b)
+        for b in lus:  # every other bulletin differing from the retained value
+            for c, v in b["lignes"][ligne].items():
+                if est_mois(c) and b is not retenu[c][1] and abs(retenu[c][0] - v) > 0.05 + 1e-9:
+                    rev.append([ligne, c, retenu[c][1]["nom"], retenu[c][0], b["nom"], v,
+                                round(retenu[c][0] - v, 1)])
+    rev.sort(key=lambda r: (r[0], r[1], r[4]))
     a.diagnostics.mkdir(parents=True, exist_ok=True)
     with (a.diagnostics / "mof-subv-produits-mensuel-revisions.csv").open(
             "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["periode", "bulletin_retenu", "valeur_retenue", "autre_bulletin",
+        w.writerow(["ligne", "periode", "bulletin_retenu", "valeur_retenue", "autre_bulletin",
                     "valeur_autre", "ecart"])
         w.writerows(rev)
     with (a.diagnostics / "mof-subv-produits-mensuel-regimes.csv").open(
@@ -251,26 +254,40 @@ def main(argv: list[str] | None = None) -> int:
         for e in erreurs:
             print(f"  - {e}")
         return 1
-    mois = sorted(retenu)
-    lignes = []
-    for c in mois:
-        v, b = retenu[c]
-        couv = b["y"] * 12 + b["m"]  # cover = month following the data
-        cy, cm = divmod(couv, 12)
-        nom_couv = ["January", "February", "March", "April", "May", "June", "July", "August",
-                    "September", "October", "November", "December"][cm]
-        src = (f"Ministry of Finance, General Government Finance Bulletin, {nom_couv} "
-               f"{cy} (file {b['fichier']}, data to {MOIS[b['m'] - 1]} {b['y']}), table "
-               f"{b['table']}, line « Goods Subsidies » (« اعانات دعم السلع »), PDF p. "
-               f"{b['page']}, monthly column {c}")
-        lignes.append({"periode": c, "valeur": v, "source": src})
-    cache.ecrire(SERIE, lignes, a.sortie)
+    noms = ["January", "February", "March", "April", "May", "June", "July", "August",
+            "September", "October", "November", "December"]
+
+    def lignes_de(retenu: dict, libelle: str, arabe: str) -> list[dict]:
+        out = []
+        for c in sorted(retenu):
+            v, b = retenu[c]
+            cy, cm = divmod(b["y"] * 12 + b["m"], 12)  # cover = month following the data
+            out.append({"periode": c, "valeur": v, "source": (
+                f"Ministry of Finance, General Government Finance Bulletin, {noms[cm]} {cy} "
+                f"(file {b['fichier']}, data to {MOIS[b['m'] - 1]} {b['y']}), table {b['table']}, "
+                f"line « {libelle} » (« {arabe} »), PDF p. {b['page']}, monthly column {c}")})
+        return out
+
+    # displayed series: the bulletin of October 2026 alone (unchanged)
+    b26 = next(b for b in lus if b["nom"] == "2026-10")
+    g26 = b26["lignes"]["produits"]
+    cache.ecrire(SERIE, [{"periode": c, "valeur": g26[c], "source": (
+        "Ministry of Finance, General Government Finance Bulletin, October 2026, table 29, "
+        "line « Goods Subsidies, of which: » (« اعانات دعم السلع »), pp. 36-37 "
+        "(one double page), monthly columns")} for c in sorted(g26) if est_mois(c)], a.sortie)
+    long_ = fusion["produits"]
+    cache.ecrire(SERIE_LONGUE, lignes_de(long_, "Goods Subsidies", "اعانات دعم السلع"), a.sortie)
+    cache.ecrire(SERIE_STRAT, lignes_de(
+        fusion["strategiques"], "Strategic food Subsidies", "دعم السلع الغذائية الاستراتيجية"),
+        a.sortie)
+    mois = sorted(long_)
     manque = [f"{y}-{k:02d}" for y in range(int(mois[0][:4]), int(mois[-1][:4]) + 1)
               for k in range(1, 13) if mois[0] <= f"{y}-{k:02d}" <= mois[-1]
-              and f"{y}-{k:02d}" not in retenu]
+              and f"{y}-{k:02d}" not in long_]
     print(f"  ℹ {len(lus)} bulletins ; {len(rev)} révisions > 0,05 (docs/notes/…-revisions.csv) ; "
           f"{len(regimes)} colonnes en régime frère ; mois manquants : {manque or 'aucun'}")
-    print(f"[series_mof] {SERIE} : {len(mois)} mois ({mois[0]} à {mois[-1]}), contrôles OK")
+    print(f"[series_mof] {SERIE} (13 mois, 2026-10) + {SERIE_LONGUE} + {SERIE_STRAT} : "
+          f"{len(mois)} mois ({mois[0]} à {mois[-1]}), contrôles OK")
     return 0
 
 

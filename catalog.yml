@@ -190,9 +190,22 @@
     - "2019 manque : la loi 2019 n'imprime pas l'article 253 (voir jo-budget-art-253). Les lois antérieures à 2017 impriment l'estimation de l'année dans un autre tableau (« خلاصة التصنيف الاقتصادي للنفقات العامة المقدرة ») : non relevée."
     - "Estimation 2020 imprimée à 0 (loi 2020) ; les estimations 2018-2020 n'incluent pas le soutien en espèces des articles 255 et 256."
 - id: mof-subv-produits-mensuel
-  titre: "Goods subsidies paid by month, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletins"
+  titre: "Goods subsidies paid by month, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletin"
   unite: millions de JD courants
   cle: "mof-ggf-bulletin-2026-10, table 29, pp. 36-37"
+  frequence: M
+  sources:
+    - nom: "Ministry of Finance, General Government Finance Bulletin, October 2026, table 29 « General expenditures of central government / general budget », line « Goods Subsidies, of which: »"
+      url: https://www.mof.gov.jo
+  caveats:
+    - "Treize mois, septembre 2025 à septembre 2026 (période AAAA-MM), PDF p. 41 (double page imprimée 36-37) ; janvier-août 2025 non imprimés par ce bulletin : laissés vides (seul le cumul janv.-sept. 2025, 79,0, est imprimé). Zéros imprimés conservés."
+    - "La sous-ligne « of which: Strategic food Subsidies » (« دعم السلع الغذائية الاستراتيجية ») égale la ligne sur les treize mois ; elle en diffère pour le réalisé 2022 (0,0 contre 60,0)."
+    - "Contrôles (scripts/series_mof.py) : janv.-sept. 2026 = somme des mois (99,9) ; janv.-sept. 2025 + oct.-déc. 2025 = réalisé 2025 (242,0) ; « Subsidies » = ses quatre sous-lignes ; réalisés annuels 2022-2024 = jo-budget-art-253 (60,0 ; 157,0 ; 217,6)."
+    - "Paiements de trésorerie mensuels, non comparables terme à terme aux réalisés des lois de budget avant clôture de l'exercice ; seul le bulletin d'octobre 2026 est au corpus."
+- id: mof-subv-produits-mensuel-long
+  titre: "Goods subsidies paid by month, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletins, long series (not displayed)"
+  unite: millions de JD courants
+  cle: "mof-ggf-bulletin-2026-10, table 29, pp. 36-37 ; mof-ggf-bulletin-2025-08, table 4, p. 20"
   frequence: M
   sources:
     - nom: "Ministry of Finance, General Government Finance Bulletin, table « General expenditures of central government / general budget », line « Goods Subsidies, of which: » : bulletins de décembre 2024 (fichier 2024-12, table 32), de janvier à septembre 2025 (fichiers 2025-01 à 2025-08, table 4) et d'octobre 2026 (fichier 2026-10, table 29)"
@@ -202,7 +215,22 @@
     - "ATTENTION, changement de classement : jusqu'au bulletin d'août 2025 (et en décembre 2024) la ligne « Goods Subsidies » est à 0,0 presque tous les mois, et les paiements figurent sur la ligne voisine « Strategic food Subsidies » (190,0 en déc. 2024 ; 217,6 pour 2024), qui est une sous-ligne sœur : « Subsidies » = publiques + privées + produits + stratégiques + conseils. À partir du bulletin d'octobre 2026, « Strategic food » est « of which » de « Goods Subsidies » (93,0 des deux côtés en déc. 2025). La série lit la ligne « Goods Subsidies » telle qu'imprimée : elle n'est PAS homogène sur toute la période, et les mois de novembre 2023 à août 2025 sous-estiment les paiements en denrées stratégiques (sauf 2025-02, 2025-05, 2025-08). Les 64 colonnes où seule l'équation « sœur » tient sont listées dans docs/notes/mof-subv-produits-mensuel-regimes.csv avec la valeur de la ligne stratégique."
     - "Révision : février 2025 est 0,0 dans les bulletins de février à juin 2025 et 5,0 dans celui d'août 2025 (retenu) ; le bulletin de juillet 2025 imprime déjà 5,0. Liste dans docs/notes/mof-subv-produits-mensuel-revisions.csv. Incohérence de la publication : colonnes janv.-mai et janv.-juin 2025 des bulletins 2025-05 et 2025-06 (Goods 44,0, Strategic 49,0, « Subsidies » ne s'additionne qu'avec 49,0), relu sur la page, colonnes non écrites."
     - "Contrôles (scripts/series_mof.py), à chaque bulletin : cumul janv.-mois = somme des mois ; cumul de l'année précédente + mois suivants = réalisé de l'année précédente ; « Subsidies » = ses sous-lignes (avec « Social safety net / cash support » avant 2021) ; réalisés annuels = jo-budget-art-253 (produits, plus stratégiques là où ils sont sœur : 2023 = 157,0 ; 2024 = 217,6)."
+    - "Série non affichée dans les volumes ; la série affichée est mof-subv-produits-mensuel (bulletin 2026-10 seul, 13 mois). Strategic food : voir mof-subv-strategiques-mensuel."
     - "Paiements de trésorerie mensuels, non comparables terme à terme aux réalisés des lois de budget avant clôture de l'exercice. Les bulletins de janvier à avril 2025 impriment le réalisé 2024 « Prel. »."
+- id: mof-subv-strategiques-mensuel
+  titre: "Strategic food subsidies paid by month, Strategic food Subsidies (دعم السلع الغذائية الاستراتيجية), Ministry of Finance bulletins (not displayed)"
+  unite: millions de JD courants
+  cle: "mof-ggf-bulletin-2026-10, table 29, pp. 36-37 ; mof-ggf-bulletin-2025-08, table 4, p. 20"
+  frequence: M
+  sources:
+    - nom: "Ministry of Finance, General Government Finance Bulletin, line « Strategic food Subsidies » of the table « General expenditures of central government / general budget » : mêmes dix bulletins que mof-subv-produits-mensuel-long (fichiers 2024-12, 2025-01 à 2025-08, 2026-10)"
+      url: https://www.mof.gov.jo
+  caveats:
+    - "35 mois, novembre 2023 à septembre 2026, sans trou ; le bulletin le plus récent qui imprime le mois l'emporte. Aucune révision au-delà de 0,05 sur cette ligne."
+    - "Jusqu'au bulletin d'août 2025 (et en décembre 2024) la ligne est SŒUR de « Goods Subsidies » (« Subsidies » = publiques + privées + produits + stratégiques + conseils) et porte les paiements (190,0 en déc. 2024 ; 217,6 pour 2024) ; à partir du bulletin d'octobre 2026 elle est « of which » de « Goods Subsidies » (93,0 des deux côtés en déc. 2025). Ne pas additionner avec mof-subv-produits-mensuel-long sans tenir compte du changement : le total de la ligne « Goods Subsidies » = stratégiques seules à partir de 2025-09, produits + stratégiques avant. Colonnes concernées : docs/notes/mof-subv-produits-mensuel-regimes.csv."
+    - "Février 2025 : 5,0 ici, alors que « Goods Subsidies » y passe de 0,0 à 5,0 entre les bulletins de juin et d'août 2025 (docs/notes/mof-subv-produits-mensuel-revisions.csv)."
+    - "Contrôles (scripts/series_mof.py), à chaque bulletin : mêmes que mof-subv-produits-mensuel-long ; réalisés annuels = jo-budget-art-253 (produits + stratégiques là où ils sont sœur : 2023 = 157,0 ; 2024 = 217,6). Série non affichée dans les volumes."
+
 - id: mof-subv-produits-2003-2007
   titre: "Goods subsidies, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletin, 2003-2007"
   unite: millions de JD courants
