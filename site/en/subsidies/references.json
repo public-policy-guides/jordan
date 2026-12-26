@@ -1194,5 +1194,95 @@
    ]
   },
   "note": "presse ; rapporte la décision du Conseil des ministres de la séance du lundi 15/1/2018 : revenu ≤ 12 000 JD (ménage) ou 6 000 JD (personne seule), « 27 دينارا كدعم سنوي », 33 JD par membre des ménages du NAF (~344 000), 171 M JD au budget, ~6,2 millions de bénéficiaires ; texte de la décision non vu ; corpus mena addustour-conseil-ministres-soutien-pain-2018-01-15-ar.html (sha256 5b5ae696…) ; lu le 2026-12-23"
+ },
+ {
+  "id": "memr-pricing-2026-04",
+  "type": "webpage",
+  "title": "لجنة تسعير المشتقات النفطية — أسعار شهر نيسان 2026 (Petroleum products pricing committee: prices for April 2026)",
+  "author": [
+   {
+    "literal": "وزارة الطاقة والثروة المعدنية (Ministry of Energy and Mineral Resources)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     31
+    ]
+   ]
+  },
+  "URL": "https://memr.gov.jo/AR/NewsDetails/2026033101",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "note": "communiqué mensuel ; date tirée de l'identifiant de la page ; corpus mena jordanie memr-prix-derives-petroliers-avril-2026-ar.html ; GPL 12,5 kg tenu à 7 JD, soutien 2,4 JD par bouteille pour avril"
+ },
+ {
+  "id": "memr-pricing-2026-05",
+  "type": "webpage",
+  "title": "لجنة تسعير المشتقات النفطية — أسعار شهر أيار 2026 (Petroleum products pricing committee: prices for May 2026)",
+  "author": [
+   {
+    "literal": "وزارة الطاقة والثروة المعدنية (Ministry of Energy and Mineral Resources)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     30
+    ]
+   ]
+  },
+  "URL": "https://memr.gov.jo/AR/NewsDetails/2026043001",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "note": "communiqué mensuel ; date tirée de l'identifiant de la page ; corpus mena jordanie memr-prix-derives-petroliers-mai-2026-ar.html ; coût effectif de la bouteille 12,22 JD, prix tenu à 7 JD"
+ },
+ {
+  "id": "memr-pricing-2026-06",
+  "type": "webpage",
+  "title": "لجنة تسعير المشتقات النفطية — أسعار شهر حزيران 2026 (Petroleum products pricing committee: prices for June 2026)",
+  "author": [
+   {
+    "literal": "وزارة الطاقة والثروة المعدنية (Ministry of Energy and Mineral Resources)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     31
+    ]
+   ]
+  },
+  "URL": "https://memr.gov.jo/AR/NewsDetails/2026053101",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "note": "communiqué mensuel ; date tirée de l'identifiant de la page ; corpus mena jordanie memr-prix-derives-petroliers-juin-2026-ar.html ; coût effectif de la bouteille 12,3 JD pour juin, prix tenu à 7 JD"
  }
 ]
