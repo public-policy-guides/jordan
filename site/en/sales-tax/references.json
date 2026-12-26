@@ -456,6 +456,23 @@
     },
     "container-title": "الجريدة الرسمية",
     "number": "26",
-    "note": "art. 2 : ajoute les postes 11 à 22 au tableau 1 (taxe spéciale : parfums, cosmétiques, pierres précieuses, téléphones mobiles, etc.) ; JO n° 5167 du 18/7/2012 selon la consolidation arabe : JO non vu ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-26-2012-ar-retape.docx ; sha256 d3169b7dd2782a59d73be7cdc57b4f68f5ef5289da28486a623afd7c9a2b0ff4"
+    "note": "art. 2 : ajoute les postes 11 à 22 au tableau 1 (taxe spéciale : parfums, cosmétiques, pierres précieuses, téléphones mobiles, etc.) ; JO n° 5167 du 18/7/2012 selon la consolidation arabe : JO non vu ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-26-2012-ar-retape.docx ; sha256 d3169b7dd2782a59d73be7cdc57b4f68f5ef5289da28486a623afd7c9a2b0ff4 ; le MOLEG donne aussi une « loi n° 26 de 2013 » (moleg-gst-loi-26-2013-ar-retape.docx, sha256 2a9181e5…) au texte identique, dont l'art. 1 la nomme « de 2012 » : même loi enregistrée sous deux années, probablement ; non citée à part (2026-12-27)"
+  },
+  {
+    "id": "jo-gst-law-18-2000",
+    "type": "legislation",
+    "title": "قانون رقم (18) لسنة 2000 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 18/2000 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "18",
+    "note": "en vigueur trente jours après publication (art. 1) ; art. 4 réécrit l'art. 7 (taxe additionnelle sur les biens du tableau 5, par le Conseil des ministres) ; art. 5 (crédit de taxe, pièces de machines industrielles) ; art. 10 (montants spécifiques du tableau 3) ; JO non identifié ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-18-2000-ar-retape.docx ; sha256 7472232d8cfe557925c2fcdcc9ea11dadc06eaf9cd26fec9d1d11cbd0e67cc16"
   }
 ]
