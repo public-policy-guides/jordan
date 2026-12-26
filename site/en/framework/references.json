@@ -201,8 +201,9 @@
   },
   "container-title": "الجريدة الرسمية",
   "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/1.pdf",
-  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2020-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2020-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/2.pdf",
-  "title-short": "General Budget Law 2020"
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2020-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2020-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/2.pdf ; JO n° 5619 d'après l'index officiel du numéro (pm.gov.jo, lu le 2026-12-27)",
+  "title-short": "General Budget Law 2020",
+  "number": "5619"
  },
  {
   "id": "jo-budget-law-2021",
