@@ -855,7 +855,7 @@ entries:
 
   - id: industrial-tax-reduction
     acronyme: null
-    statut: provisoire   # note corporate-tax 2026-12-23 ; intitulé analytique, sans terme officiel
+    statut: provisoire   # note corporate-tax 2026-12-23 ; intitulé analytique, sans terme officiel ; 2026-12-26 : aucun terme arabe dans 38/2018 (index du corpus), ar laissé vide à dessein
     source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 c-d), Official Gazette pp. 7292-7293"}
     source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 C-D, pp. 13-14"}
     references: [jo-income-tax-law-34-2014]
@@ -918,16 +918,19 @@ entries:
 
   - id: less-developed-areas
     acronyme: null
-    statut: provisoire   # note corporate-tax 2026-12-23
-    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 5"}
-    references: []
+    statut: provisoire   # note corporate-tax 2026-12-23 ; 2026-12-26 : 30/2014 art. 5 relu (OCR de l'index), loi 21/2022 art. 10 (traduction MoIn)
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 5, Official Gazette p. 6026"}
+    source_traduction: {ref: jo-investment-environment-law-21-2022, locator: "art. 10, p. 7 (Ministry of Investment translation)"}
+    references: [jo-regulation-income-tax-less-developed-areas-2015, jo-investment-environment-law-21-2022]
     voir_aussi: [development-zone, corporate-income-tax]
     en:
       terme: Less developed areas
       definition: >-
-        Regions in which industrial and craft activities receive a reduction of the tax due of at least
-        30 % under art. 5, the detail being set by regulation.
-      synonymes: []
+        Regions of the Kingdom, classed by regulation according to their economic development, in which
+        industrial and craft activities receive a reduction of at least 30 % of the income tax due
+        (Investment Law 30/2014, art. 5). Law 21/2022, which repealed it, keeps an exemption or a
+        reduction of at least 30 %, for no more than five years, in the least developed regions (art. 10).
+      synonymes: [Least developed regions]
     ar:
       terme: المناطق الأقل نموا
 
@@ -991,14 +994,18 @@ entries:
 
   - id: investment-council
     acronyme: null
-    statut: provisoire   # note corporate-tax 2026-12-23 ; comité des incitations (21/2022 art. 8, 12) non repris : clé 21/2022 absente
-    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2"}
-    references: []
+    statut: provisoire   # note corporate-tax 2026-12-23 ; 2026-12-26 : 30/2014 art. 2 et 8 A relus (OCR de l'index), 21/2022 art. 8 (traduction MoIn)
+    source_definition: {ref: jo-investment-law-30-2014, locator: "art. 2 and 8 A"}
+    source_traduction: {ref: jo-investment-environment-law-21-2022, locator: "art. 8, p. 6 (Ministry of Investment translation)"}
+    references: [jo-income-tax-law-38-2018, jo-investment-environment-law-21-2022]
     voir_aussi: [development-zone]
     en:
       terme: Investment Council
       definition: >-
-        The body that proposes to the Council of Ministers additional investment incentives (art. 8).
+        The council chaired by the Prime Minister on whose recommendation the Council of Ministers may
+        grant additional incentives (Investment Law 30/2014, art. 8 A) and lower the income tax rates of
+        development zones (income tax law, art. 11 I.3). Law 21/2022 keeps it (art. 8) to approve the
+        investment policy and the investment map of the Kingdom.
       synonymes: []
     ar:
       terme: مجلس الاستثمار
