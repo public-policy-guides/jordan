@@ -623,7 +623,7 @@
     "container-title": "الجريدة الرسمية",
     "page": "2115-2118",
     "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
-    "note": "fichier istd-reglement-reduction-ir-zones-moins-developpees-ar.pdf ; n° et année non lus (OCR) ; art. 4-5 : catégories A-D, 100/80/60/40 %, 20 ans dès 1/1/2016, plancher 5 % ; année 2015 probable, à vérifier"
+    "note": "fichier istd-reglement-reduction-ir-zones-moins-developpees-ar.pdf ; n° et année non lus (OCR) ; art. 4-5 : catégories A-D, 100/80/60/40 %, 20 ans dès 1/1/2016, plancher 5 % ; année 2015 probable, à vérifier ; nommé « نظام تخفيض ضريبة الدخل في المناطق الأقل نموا رقم (44) لسنة 2016 » par le règlement 18/2020 (art. 4, copie de cabinet) et les instructions 4/2020 (art. 3) : n° 44 de 2016 probable (2026-12-27), à confirmer au JO"
   },
   {
     "id": "jo-regulation-income-tax-development-zones",
@@ -670,6 +670,82 @@
       ]
     },
     "container-title": "الجريدة الرسمية",
-    "note": "candidate : intitulé et numéro donnés par mof-tax-expenditures-2019-2020 p. 5 ; texte non trouvé ; statut annonce"
+    "note": "texte (art. 1-17) lu sur une copie retapée d'un cabinet (fichier jordan-lawyer-reglement-18-2020-texte-ar.html, datée 30/12/2019, mise en ligne 23/3/2020) ; tableaux 1 à 3 lus sur les fichiers ISTD (istd-reglement-18-2020-tableau1/2/3-*.docx, captures Wayback du 3/7/2022) ; article habilitant et n° du JO non lus ; statut annonce (lu le 2026-12-27)",
+    "URL": "https://web.archive.org/web/20220703012355id_/https://istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/"
+  },
+  {
+    "id": "istd-instructions-4-2020-industrial-incentives",
+    "type": "legislation",
+    "title": "التعليمات التنفيذية رقم (4) لسنة 2020 : تعليمات احتساب حوافز ضريبة الدخل للقطاع الصناعي",
+    "title-short": "Executive Instructions No. 4 of 2020 on computing income tax incentives for the industrial sector",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20220717105404id_/https://istd.gov.jo/EBV4.0/Root_Storage/AR/eb_list_page/",
+    "note": "fichier istd-instructions-4-2020-incitations-ir-industrie-ar.pdf (ISTD) ; police à encodage ancien : chiffres du n° et de la date du JO illisibles ; art. 3-5 lus ; statut annonce"
+  },
+  {
+    "id": "jo-regulation-industrial-activities-incentives-13-2020",
+    "type": "legislation",
+    "title": "نظام حوافز الأنشطة الصناعية رقم (13) لسنة 2020",
+    "title-short": "Regulation No. 13 of 2020 on incentives for industrial activities",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "page": "812-815",
+    "URL": "https://web.archive.org/web/20220717101949id_/https://istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/",
+    "note": "fichier istd-reglement-13-2020-incitations-activites-industrielles-ar.pdf (pages du JO 812-815, n° du JO non lu) ; police à encodage ancien : pourcentages et années incertains, seuls l'objet (aide financière aux entreprises exportatrices) et l'art. 6 (paiement sur les crédits de la loi de budget) sont retenus ; statut annonce"
+  },
+  {
+    "id": "jo-regulation-aseza-income-tax-53-2005",
+    "type": "legislation",
+    "title": "نظام ضريبة الدخل في منطقة العقبة الاقتصادية الخاصة رقم (53) لسنة 2005 وتعديلاته",
+    "title-short": "Regulation No. 53 of 2005 on income tax in the Aqaba Special Economic Zone",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          8,
+          1
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "4715",
+    "page": "3339",
+    "URL": "https://web.archive.org/web/20220717102124id_/https://istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/",
+    "note": "fichier istd-reglement-impot-aseza-53-2005-modifie-ar.docx (consolidation ISTD) ; JO 4715 p. 3339 du 1/8/2005, modifié par les règlements 4/2014 (JO 5263 p. 9, 2/1/2014) et 29/2017 (JO 5452 p. 2378, 2/4/2017), références données par la consolidation (édition officielle non vue) ; statut annonce"
+  },
+  {
+    "id": "jo-regulation-expenses-depreciation-55-2015",
+    "type": "legislation",
+    "title": "نظام المصاريف والمخصصات والاستهلاك والإعفاءات رقم (55) لسنة 2015 وتعديلاته",
+    "title-short": "Regulation No. 55 of 2015 on expenses, provisions, depreciation and exemptions",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          1
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "5347",
+    "URL": "https://online.sarhint.com/tax-documents/income-tax/regulations/expenses-depreciation-exemptions-regulation-55-2015.pdf",
+    "note": "consolidation d'un tiers (fichier sarhint-reglement-55-2015-depenses-amortissement-consolide-ar.pdf) : JO 5347 du 1/7/2015, modifié par 116/2015 (JO 5370), 70/2016 (JO 5400), 15/2024 (JO 5917), 2/2025 (JO 5972) ; tableau 1 (taux) identique au fichier ISTD istd-reglement-55-2015-tableau1-actifs-incorporels-ar.docx (capture Wayback 3/7/2022) ; statut annonce"
   }
 ]
