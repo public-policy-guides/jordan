@@ -9,7 +9,7 @@ The tax is levied on the supply and import of goods and services in the tax zone
 | Date and text | What the law seeks, in its own words | Before → after | What it creates |
 |---|---|---|---|
 | 31 May 1994, General Sales Tax Law No. 6 of 1994 [@jo-gst-law-6-1994] | Purpose not recorded | Consumption tax of Law No. 34 of 1988 → a tax on the supply and import of goods and services (art. 76) | A general rate, a special tax on the goods of Schedule 1, a zero rate and exemptions by schedule (art. 6 and 7) |
-| 1 January 2001, Law No. 36 of 2000 [@jo-gst-law-36-2000] | Purpose not recorded | General rate of 1994 not recorded → 13 % (art. 6 a) | The general rate of 13 % |
+| 1 January 2001, Law No. 36 of 2000 [@jo-gst-law-36-2000] | Purpose not recorded | General rate of 13 % (Law No. 24 of 1999, art. 2, after 10 % under Law No. 15 of 1995, art. 5) [@jo-gst-law-24-1999; @jo-gst-law-15-1995] → 13 % kept in the rewritten art. 6 a | The law in its 2001 form, at 13 % |
 | 2002, temporary Law No. 25 of 2002 | Purpose not recorded | Essential consumer goods outside the tax → taxed at a lower rate of 2 %, according to the IMF [@imf-ieo-2005-annex9, box A9.1] | The lower rate |
 | April 2004, Law No. 5 of 2004 [@jo-gst-law-5-2004] | Purpose not recorded | General rate of 13 % → 16 % (art. 6 a), according to the database of the Legislation and Opinion Bureau [@lob-gst-law-6-1994-amendments-2007]; *Official Gazette* not read | The general rate of 16 %, that of the consolidated law |
 
