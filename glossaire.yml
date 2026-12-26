@@ -581,12 +581,12 @@ entries:
     references: [jo-income-tax-law-34-2014]
     voir_aussi: [taxable-income, corporate-income-tax]
     en:
-      terme: National solidarity contribution
+      terme: National contribution
       definition: >-
         The levy on taxable income that feeds an account of the Income and Sales Tax Department
         assigned to paying the public debt: 1 % of the taxable income of natural persons above
         200,000 JD, and 1 to 7 % for companies by sector.
-      synonymes: [National contribution, National solidarity account contribution, National contribution account]
+      synonymes: [National solidarity contribution, National solidarity account contribution, National contribution account]  # terme renommé le 2026-12-26 (décision humaine) ; id inchangé
     ar:
       terme: حساب المساهمة الوطنية   # nom du compte tel qu'imprimé (art. 11 F.1) ; l'ISTD traduit « National Solidarity Account »
 

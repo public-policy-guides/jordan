@@ -69,11 +69,7 @@ sections:
       - >-
         A consolidated text of 57/1985 (art. 16 B) shows flat rates of 15, 25 and 35 %; the
         amending law and its date are not established: one sentence, no date.
-    blocs:
-      - type: registre
-        titre: "Income tax laws applied to companies, 1933-2009: texts, periods of application and Official Gazette reference"
-        regime: General law (Income Tax Law)
-        ancres: false   # rédacteur 2026-12-23 : ancres #r- déjà posées par le registre des réformes (ids en double sinon)
+    # bloc registre 1933-2009 retiré (décision humaine 2026-12-26) : il répétait le registre des réformes.
     todo:
       - "(documentaliste) taux des sociétés de 1933, 50/1951, 12/1954, 25/1964 : à lire sur images ; loi temporaire 34/1982 : aucun fichier"
       - "(documentaliste) loi modificative de 57/1985 (taux 15/25/35 %) : numéro et date inconnus"

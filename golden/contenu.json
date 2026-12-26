@@ -165,12 +165,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "33e275c34c05a0101031c3a599e2bdfe7ed4146a",
-   "empreinte_cellules": "ccf39e016d89fbc3fc33320c88470aa711900681",
+   "empreinte": "d89949c595df6f54717a70cf714377f913cb41fb",
+   "empreinte_cellules": "65c4912875cea0f9d3ea9835d1f5d16604624415",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
    "figures": 1,
-   "mots_prose": 7110,
-   "n_cellules": 558,
+   "mots_prose": 7080,
+   "n_cellules": 534,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -190,11 +190,11 @@
    ]
   },
   "en/corporate-tax/_glossaire.html": {
-   "empreinte": "257164557fe66c0e4ada78d4408fab852f9005f3",
+   "empreinte": "8331f062e466092ccd52512e910fcc71676a86a5",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c3bd3cc34aa2bd9fc8c77c989bd549f1c4c519fc",
+   "empreinte_titres": "103ca84dff1dbc6007523f2ea6e449820645eae8",
    "figures": 0,
-   "mots_prose": 1471,
+   "mots_prose": 1466,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -213,7 +213,7 @@
     "Legal person",
     "Less developed areas",
     "Main telecommunication companies",
-    "National solidarity contribution",
+    "National contribution",
     "Registered institution",
     "Related persons",
     "Tax expenditure",
@@ -272,11 +272,11 @@
    ]
   },
   "en/income-tax/_glossaire.html": {
-   "empreinte": "65043133194c8ec6d2403bc16a9ad5d25cd2e53d",
+   "empreinte": "ac4d150a472acca467974e4464f264d505b3f09e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "dc1abbdfe82680ef054eb9237b830d8820352e3a",
+   "empreinte_titres": "45f0f7b401fe081d3867cea35e7dae92abf0a4be",
    "figures": 0,
-   "mots_prose": 1013,
+   "mots_prose": 1012,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -289,8 +289,8 @@
     "Filing exemption",
     "Gross monthly pension",
     "Murabaha",
+    "National contribution",
     "National electronic invoicing system",
-    "National solidarity contribution",
     "Personal exemption",
     "Resident natural person",
     "Tax expenditure",
@@ -299,11 +299,11 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "eec7a5a640106903577de03e9862ff87ddb32eb4",
+   "empreinte": "97a0dc07925a8a22a171bcf1118e9acc15b0ad14",
    "empreinte_cellules": "f4193192045f8a87a6d3878ab1f52efcd664c841",
-   "empreinte_titres": "e42e3b649735e727d8f31ef781f5aa1780329f26",
+   "empreinte_titres": "9c6df3ee2577a0af61efe8faaa76ecd9c46f3bad",
    "figures": 2,
-   "mots_prose": 5752,
+   "mots_prose": 5749,
    "n_cellules": 1269,
    "titres": [
     "Table of contents",
@@ -321,7 +321,7 @@
     "1.6.1 Personal and family exemptions (art. 9)",
     "1.6.2 Exempt pensions and end-of-service benefits",
     "1.6.3 Three households: tax due under the 2020 law",
-    "1.7 National solidarity account contribution",
+    "1.7 National contribution (national solidarity account)",
     "1.8 What the tax yields",
     "1.8.1 Receipts in the budget laws, article 1111, 2007-2024",
     "1.8.2 What the exemptions cost"

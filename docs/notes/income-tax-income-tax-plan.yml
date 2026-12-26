@@ -200,7 +200,7 @@ sections:
         say so. Companies are outside the chapter's scope: mention only.
     blocs:
       - type: registre
-        titre: "National solidarity contribution: rate and threshold by law"
+        titre: "National contribution: rate and threshold by law"
     todo:
       - "(documentaliste) taux et seuil à confirmer dans le texte arabe de 38/2018"
   - id: yield
