@@ -167,12 +167,14 @@ sections:
     blocs:
       - type: reformes
         regime: General law (Income Tax Law)
+      - {type: tableau_valeurs, ids: [taux_banques, taux_telecom_assurance_finance, taux_industrie, taux_general],
+         escalier: true, label: fig-cit-rates-steps, echelle: 100, unite: "%", fin: 2024,
+         legende: "Rates of the corporate income tax by sector (art. 11 B), 2010-2024; industry before the reduction of the tax due"}
       - type: registre
         titre: "Corporate income tax under the Income Tax Laws, 1985-2019: texts, date of effect and rates by sector"
         regime: General law (Income Tax Law)
         ancres: true
     todo:
-      - "(données) figure en escalier des taux par secteur 1985-2024 (banques, 24 %, industrie, autres) : paramètres de taux à saisir dans le dispositif (tableau_valeurs, escalier: true, echelle 100) ; taux : aucune vue rapportée"
       - "(documentaliste) contexte et objet de 28/2009, 34/2014, 38/2018 : aucune source d'époque ni exposé des motifs au corpus"
       - "(documentaliste) règlement de l'art. 11 D (activités industrielles couvertes) et règlement 18/2020 : non trouvés ; applicabilité en 2024 non lue"
       - "(documentaliste) modifications de l'IS 2019-2026 : non établies (fiche jo-is-modif-2019-2026)"

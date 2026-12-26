@@ -4,6 +4,7 @@
 # statut : verifie (texte lu) | annonce (connu par un autre texte).
 
 id: social-security
+langue_origine: en
 titre: "Social security: contributions, benefits and pensions"
 etapes:
   - id: loi-1978

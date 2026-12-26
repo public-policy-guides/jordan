@@ -6,6 +6,7 @@
 # Les numéros d'édition du Journal officiel n'ont pas été lus : seules les pages sont données.
 
 id: income-tax
+langue_origine: en
 titre: Personal income tax
 etapes:
   - id: lois-1933-1964

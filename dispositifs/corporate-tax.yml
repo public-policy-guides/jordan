@@ -7,6 +7,7 @@
 # Les numéros d'édition du Journal officiel n'ont pas été lus : seules les pages sont données.
 
 id: corporate-tax
+langue_origine: en
 titre: Corporate income tax
 etapes:
   - id: loi-1985
@@ -165,3 +166,36 @@ etapes:
       - titre: Investment Environment Law No. 21 of 2022
         article: art. 10, 16, 29 B, 31, 52 A (English translation of the Ministry of Investment)
         jo: Official Gazette No. 5821, 16 October 2022
+
+# Taux de l'art. 11 B par secteur, depuis la loi temporaire 28/2009 (2010) : valeurs des étapes vérifiées
+# loi-2009, loi-2014, loi-2018 ci-dessus. Les plafonds de 1985 (progressifs) et les taux plats de
+# l'amendement non daté de 57/1985 (statut annonce, sans date d'effet) ne sont pas saisis.
+parametres:
+  - id: taux_banques
+    libelle: Banks
+    champ: banks (art. 11 B)
+    unite: "%"
+    etapes: {"2010-01-01": loi-2009, "2015-01-01": loi-2014, "2019-01-01": loi-2018}
+    valeurs: {"2010-01-01": 0.30, "2015-01-01": 0.35, "2019-01-01": 0.35}
+  - id: taux_telecom_assurance_finance
+    libelle: Telecommunications, insurance, financial companies
+    champ: >-
+      basic telecommunications, insurance, financial brokerage, financial companies and leasing;
+      electricity generation and distribution and basic mining from 2015 (art. 11 B)
+    unite: "%"
+    etapes: {"2010-01-01": loi-2009, "2015-01-01": loi-2014, "2019-01-01": loi-2018}
+    valeurs: {"2010-01-01": 0.24, "2015-01-01": 0.24, "2019-01-01": 0.24}
+  - id: taux_industrie
+    libelle: Industry
+    champ: >-
+      industrial companies; from 2019 the general rate, less the reduction of the tax due of
+      art. 11 C (25 % in 2019 to 5 % in 2023)
+    unite: "%"
+    etapes: {"2010-01-01": loi-2009, "2015-01-01": loi-2014, "2019-01-01": loi-2018}
+    valeurs: {"2010-01-01": 0.14, "2015-01-01": 0.14, "2019-01-01": 0.20}
+  - id: taux_general
+    libelle: Other companies
+    champ: all other legal persons (art. 11 B)
+    unite: "%"
+    etapes: {"2010-01-01": loi-2009, "2015-01-01": loi-2014, "2019-01-01": loi-2018}
+    valeurs: {"2010-01-01": 0.14, "2015-01-01": 0.20, "2019-01-01": 0.20}

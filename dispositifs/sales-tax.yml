@@ -5,6 +5,7 @@
 # (annonce), vérifiés dans le texte publié pour 36/2000 et 29/2009 seulement.
 
 id: sales-tax
+langue_origine: en
 titre: General sales tax
 etapes:
   - id: loi-1994

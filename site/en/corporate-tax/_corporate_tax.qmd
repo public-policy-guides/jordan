@@ -119,6 +119,10 @@ After 1985 the tax on companies was rewritten three times, by laws in force on [
 
 {{< include _gen/cit-reforms-reformes.md >}}
 
+@fig-cit-rates-steps traces the rates of art. 11 B by sector since 2010. Banks move from 30 to 35 % in 2015; telecommunications, insurance and financial companies stay at 24 %; the other companies move from 14 to 20 % in 2015 and industry in 2019, before the reduction of the tax due that applies to it until 2023.
+
+{{< include _gen/cit-reforms-tableau-valeurs.md >}}
+
 **Temporary Law No. 28 of 2009.** The temporary Income Tax Law No. 28 of 2009 enters into force on [1 January 2010](#r-loi-2009) and governs the incomes of 2010 to 2014 [@istd-income-tax-law-34-2014-consolidated-en, art. 79 A.4, p. 43]. It replaces the ceilings by category with three flat rates [@jo-income-tax-temp-law-28-2009, art. 11 B]: 30 % for banks; 24 % for basic telecommunications companies, insurance companies, financial brokerage companies, financial companies including exchange companies, and financial lessors; 14 % for all other companies. Electricity and mining, which the law does not name, fall in the last group. The legal form no longer counts: a public and a private shareholding company in the same activity now pay the same rate. Art. 11 C allows the Council of Ministers, one year after the entry into force, to lower the rates by at most one point a year, without going below 10 % for the general rate of companies and 20 % for the rates of 24 and 30 % [@jo-income-tax-temp-law-28-2009, art. 11 C]. No decision taken under this power is identified here.
 
 <!-- TODO (documentaliste) décisions d'abaissement des taux prises en vertu de 28/2009 art. 11 C : non trouvées -->
