@@ -150,7 +150,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "16ff7009006421b43297fe9f4fd63d5a84a53f9e",
    "figures": 0,
-   "mots_prose": 1074,
+   "mots_prose": 1091,
    "n_cellules": 0,
    "titres": [
     "Contribute",
@@ -165,12 +165,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "d89949c595df6f54717a70cf714377f913cb41fb",
-   "empreinte_cellules": "65c4912875cea0f9d3ea9835d1f5d16604624415",
+   "empreinte": "83be4496ad49475a7aacdeb84e6dc146090ccd4a",
+   "empreinte_cellules": "4bc7d9654a319cf6a79e3f11cb68b2fd93871332",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
    "figures": 1,
    "mots_prose": 7080,
-   "n_cellules": 534,
+   "n_cellules": 536,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -299,12 +299,12 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "97a0dc07925a8a22a171bcf1118e9acc15b0ad14",
-   "empreinte_cellules": "f4193192045f8a87a6d3878ab1f52efcd664c841",
+   "empreinte": "3e4769016a26bd1ce7b14de7107c90beab41c809",
+   "empreinte_cellules": "03b8f8b937fd9f1e026243509700ea28d28b1c9b",
    "empreinte_titres": "9c6df3ee2577a0af61efe8faaa76ecd9c46f3bad",
    "figures": 2,
-   "mots_prose": 5749,
-   "n_cellules": 1269,
+   "mots_prose": 5765,
+   "n_cellules": 1271,
    "titres": [
     "Table of contents",
     "1 Personal income tax",
@@ -328,8 +328,8 @@
    ]
   },
   "en/income-tax/index.html": {
-   "empreinte": "57d4cbbfdb78986591b4f730d4a7dfd4f02567ba",
-   "empreinte_cellules": "e268b7f694d6e2369935db23c8474f4833a8d05c",
+   "empreinte": "b1e314cfcdb23b797e985c42284bbd36c608ec1f",
+   "empreinte_cellules": "2e378ee0be16814759b4df3194468ecd6455ae3c",
    "empreinte_titres": "25b43c4a3ddbf40cb00bb3525e13d003cfebba74",
    "figures": 1,
    "mots_prose": 525,
@@ -377,8 +377,8 @@
    ]
   },
   "en/sales-tax/_sales_tax.html": {
-   "empreinte": "e183658327dd4b3d1bcc810b665502db31cbf333",
-   "empreinte_cellules": "d4d6651856b33ecf88957bc67efdaa190928073c",
+   "empreinte": "58ea56231ee0221917d45a42f114a0eef21d7dcb",
+   "empreinte_cellules": "5b31dd6bb386974dd7aaab3f547fc1f7d2a55fae",
    "empreinte_titres": "8f1707f62b0be83dd22b04b35e1c641f580b19e6",
    "figures": 1,
    "mots_prose": 2697,
@@ -448,12 +448,12 @@
    ]
   },
   "en/social-security/_social_security.html": {
-   "empreinte": "72c0c07a4a0f17525272e8f5aac288efd2b1395e",
-   "empreinte_cellules": "2288c4ac71b8b3ae322599ca73650c0457d3e058",
+   "empreinte": "cf9f17a5dfd6fe3f6a700f3fd162a66a416caebe",
+   "empreinte_cellules": "3e4bb76472b069c79fe5bee05c46a98c27508bfd",
    "empreinte_titres": "169768c05e690c4dff32d0271efc212b4dc78214",
    "figures": 2,
    "mots_prose": 10657,
-   "n_cellules": 500,
+   "n_cellules": 503,
    "titres": [
     "Table of contents",
     "1 Social security: contributions, benefits and pensions",
@@ -524,8 +524,8 @@
    ]
   },
   "en/subsidies/_subsidies.html": {
-   "empreinte": "890c74fafb7e500851b6d26d0f0bdc777aea7f7c",
-   "empreinte_cellules": "4bc1bf05cbca5dfe76d4701c16d582f01fa310c1",
+   "empreinte": "0d3debe62579370b008bc1aa5ffff97d8403270a",
+   "empreinte_cellules": "baed9989b9028117541ecd73f95c499d99fe7b9b",
    "empreinte_titres": "5aad7c5ae98420f05b24f7e476bf7e96ef4b1077",
    "figures": 6,
    "mots_prose": 13234,

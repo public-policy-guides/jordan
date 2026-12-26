@@ -25,6 +25,7 @@ etapes:
       barley, sorghum, rice, sugar, fresh meat, frozen chicken, olive oil and lentils.
     statut: annonce
     contexte: IMF Independent Evaluation Office (2005), annex 9 (non-national source).
+    apres: "Domestic prices of staples left unchanged: open-ended subsidies on wheat, barley, sorghum, rice, sugar, meat, frozen chicken, olive oil and lentils."
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
@@ -39,6 +40,8 @@ etapes:
       Rationing of sugar, rice and milk powder is introduced to contain the cost and regressivity
       of the food subsidies.
     statut: annonce
+    avant: "Open-ended subsidies at unchanged prices (1988-1989)."
+    apres: "Rationing of sugar, rice and milk powder."
     textes:
       - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
         article: pp. 61-62
@@ -50,6 +53,8 @@ etapes:
     portee: etape
     nature: Means tests are introduced for the food subsidies.
     statut: annonce
+    avant: "Rationing of sugar, rice and milk powder (1990)."
+    apres: "Means tests on the food subsidies."
     textes:
       - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
         article: pp. 61-62
@@ -63,6 +68,8 @@ etapes:
       Prices are raised to their economic cost and compensatory cash payments are made to the poor
       through the National Aid Fund.
     statut: annonce
+    avant: "Means-tested food subsidies at prices below cost (1994)."
+    apres: "Prices raised to economic cost; compensatory cash payments to the poor through the National Aid Fund."
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
@@ -132,6 +139,9 @@ etapes:
       Article 253 is headed « دعم القمح والأعلاف » (wheat and fodder subsidy) in the budget laws
       2021-2023: 55 million JD estimated for 2021, 60 million JD for 2022.
     statut: verifie
+    ce_que_cherche:
+      citation: "دعم القمح والأعلاف"
+      texte: "General budget law for 2021, summary tables, article 253"
     textes:
       - titre: General budget laws for 2021 to 2023, economic classification of expenditure
         article: art. 253
@@ -150,6 +160,9 @@ etapes:
       article 253 headed « دعم السلع » (subsidy on goods) in the budget law 2026, 251 million JD
       estimated for 2026; content of the line not recorded
     statut: verifie
+    ce_que_cherche:
+      citation: "دعم السلع الغذائية الاستراتيجية"
+      texte: "General budget law for 2024, summary tables, article 253"
     textes:
       - titre: General budget laws for 2024 to 2026, economic classification of expenditure
         article: art. 253
@@ -176,6 +189,8 @@ etapes:
       All domestic fuel prices except liquefied petroleum gas follow international prices under an
       automatic fuel pricing mechanism with full pass-through.
     statut: annonce
+    avant: "Stepped price adjustments (2005-2008)."
+    apres: "All fuel prices except liquefied petroleum gas follow international prices, with full pass-through."
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF, Country Report 12/119
@@ -190,6 +205,8 @@ etapes:
       Pass-through ceases; domestic fuel prices stay at the level of an international oil price
       of about 100 dollars a barrel.
     statut: annonce
+    avant: "Full pass-through since February 2008."
+    apres: "Pass-through suspended; prices frozen."
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF, Country Report 12/119
@@ -235,6 +252,7 @@ etapes:
       carries it on the fuel compensation line from 2012; the line is zero from 2015 (actual
       176.6 million JD in 2014). The text ending the transfer is not seen.
     statut: annonce
+    avant: "General fuel subsidy through prices frozen since January 2011."
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: General budget law for 2014, table 6
@@ -254,6 +272,7 @@ etapes:
     apres: >-
       monthly adjustment of fuel prices, written into the pricing regulation of 2019
     statut: annonce
+    avant: "Prices at cost recovery since 14 November 2012, except liquefied petroleum gas; monthly adjustment suspended since early 2011."
     textes:
       - titre: Government decision (text not seen; reference forthcoming)
       - titre: IMF, Country Report 13/130
@@ -294,6 +313,7 @@ etapes:
     apres: >-
       monthly prices set by the Fuel Pricing Committee under the regulation of 2019; cylinder of
       liquefied petroleum gas at 7 JD on the first of every month since January 2016
+    avant: "Monthly price adjustment resumed on 1 January 2013."
     textes:
       - titre: Regulation on the pricing of petroleum products, licensee commissions and tariff,
           2019 (Gazette issue not seen)
@@ -310,6 +330,8 @@ etapes:
       Regulatory Commission (chapter 8180), succeeding the Electricity Sector Regulatory
       Commission (chapter 8132, 2009-2014). The text creating it is not seen.
     statut: verifie
+    avant: "Electricity Sector Regulatory Commission, chapter 8132 (2009-2014)."
+    apres: "Energy and Minerals Regulatory Commission, chapter 8180."
     textes:
       - titre: Budget laws of government units for 2014 and 2015
         article: p. 8
@@ -341,6 +363,7 @@ etapes:
     statut: verifie
     # Date lue dans la version anglaise de la brochure de 2022 (II. Fuel Clause Tariff) ; la
     # décision de 2016-2017 elle-même n'est pas vue.
+    avant: "Tariff adjustment mechanism adopted in November 2016."
     textes:
       - titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), 2022
         article: II. Fuel Clause Tariff, p. 13 (English)
