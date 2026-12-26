@@ -475,5 +475,22 @@
     "container-title": "الجريدة الرسمية",
     "number": "18",
     "note": "en vigueur trente jours après publication (art. 1) ; art. 4 réécrit l'art. 7 (taxe additionnelle sur les biens du tableau 5, par le Conseil des ministres) ; art. 5 (crédit de taxe, pièces de machines industrielles) ; art. 10 (montants spécifiques du tableau 3) ; JO non identifié ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-18-2000-ar-retape.docx ; sha256 7472232d8cfe557925c2fcdcc9ea11dadc06eaf9cd26fec9d1d11cbd0e67cc16"
+  },
+  {
+    "id": "jo-budget-law-2023",
+    "type": "legislation",
+    "title": "قانون رقم (3) لسنة 2023 — قانون الموازنة العامة للسنة المالية 2023",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2023-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2023-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/2.pdf",
+    "title-short": "General Budget Law 2023"
   }
 ]
