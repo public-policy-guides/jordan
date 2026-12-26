@@ -406,5 +406,56 @@
     },
     "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
     "note": "titre forgé : le fichier n'a pas de page de titre (intitulés des tableaux) ; version non officielle de l'ISTD ; date 27-1-2020 imprimée p. 16 (et métadonnées du PDF) ; tableau 2 pp. 1-4, tableau 3 pp. 5-8 (biens) et 7-8 (services), 2 % pp. 9-10, 4 % pp. 11-13, 5 % p. 14, 10 % pp. 15-16 ; base légale des taux réduits non citée ; fichier istd-gst-tableaux-modifies-ar.pdf ; sha256 df6833c1b26ff3b463cb03bf58f69f6eadc478f8cb44dd44599e52be813be317 ; 1 241 158 o ; URL = page de liste, lien direct non relevé ; JO non applicable"
+  },
+  {
+    "id": "jo-gst-law-32-2004",
+    "type": "legislation",
+    "title": "قانون رقم (32) لسنة 2004 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 32/2004 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "32",
+    "note": "art. 2 : « الدائرة » = دائرة ضريبة الدخل والمبيعات (fusion des départements) ; en vigueur à la publication (art. 1) ; JO n° 4672 selon la consolidation arabe : JO non vu ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-32-2004-ar-retape.docx ; sha256 c40418f607d6d712694f93d2c617a4b54c717fdf11be44271a015e88a7369b80"
+  },
+  {
+    "id": "jo-gst-law-32-2008",
+    "type": "legislation",
+    "title": "قانون رقم (32) لسنة 2008 — قانون معدل لقانون الضريبة العامة على المبيعات / حل محل القانون المؤقت رقم (25) لسنة 2002",
+    "title-short": "Law 32/2008 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "32",
+    "note": "remplace la loi temporaire 25/2002 ; art. 2 réécrit l'art. 3 (tableau 1 de la taxe spéciale ; tableaux 2 à 4 : taux zéro, exonérations, taxe non déductible, fixés par le Conseil des ministres) ; JO n° 4910 selon la consolidation arabe : JO non vu ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-32-2008-ar-retape.docx ; sha256 ad69be358a190f16fae40accf5ad2639a65e495cf9a694a11c3a3e21b91294cd"
+  },
+  {
+    "id": "jo-gst-law-26-2012",
+    "type": "legislation",
+    "title": "قانون رقم (26) لسنة 2012 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 26/2012 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "26",
+    "note": "art. 2 : ajoute les postes 11 à 22 au tableau 1 (taxe spéciale : parfums, cosmétiques, pierres précieuses, téléphones mobiles, etc.) ; JO n° 5167 du 18/7/2012 selon la consolidation arabe : JO non vu ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-26-2012-ar-retape.docx ; sha256 d3169b7dd2782a59d73be7cdc57b4f68f5ef5289da28486a623afd7c9a2b0ff4"
   }
 ]
