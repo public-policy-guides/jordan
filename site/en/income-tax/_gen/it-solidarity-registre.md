@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-::: {.chronologie-repliable titre="National solidarity contribution: rate and threshold by law"}
+::: {.chronologie-repliable titre="National contribution: rate and threshold by law"}
 
 | Date | Text and article | Scope | What changes |
 |---|---|---|---|

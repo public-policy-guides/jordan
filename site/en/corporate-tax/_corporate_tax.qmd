@@ -44,8 +44,6 @@ A consolidated version of Law No. 57 of 1985 replaces these ceilings with flat r
 
 <!-- RECHERCHE JO-IS-003 : loi modificative de 57/1985 ayant fixé les taux de 15, 25 et 35 % (voir docs/notes/introuvables.md) -->
 
-{{< include _gen/cit-origins-registre.md >}}
-
 <!-- TODO (documentaliste) taux des sociétés de 1933, 50/1951, 12/1954, 25/1964 : à lire sur images ; loi temporaire 34/1982 : aucun fichier -->
 
 <!-- TODO (documentaliste) loi modificative de 57/1985 (taux 15/25/35 %) : numéro et date inconnus -->
@@ -185,7 +183,6 @@ Two provisions of the law link the general regime to the special regimes present
 
 Law No. 38 of 2018 (@sec-cit-reforms) adds to the tax a levy of its own. Its art. 8, which rewrites art. 11, creates in paragraph F an account that the Arabic text calls *hisab al-musahama al-wataniyya* (حساب المساهمة الوطنية), the national contribution account; the ISTD translation renders it as "National Solidarity Account" [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7293; @istd-income-tax-law-34-2014-consolidated-en, art. 11 F, p. 14]. This chapter calls the levy the [national contribution](#g-national-solidarity-contribution), after the Arabic.
 
-<!-- TODO (humain) intitulé : « national contribution » retenu (recommandation de la note, à défaut de choix humain) ; le glossaire affiche encore « National solidarity contribution » (id national-solidarity-contribution, inchangé) : renommage du terme affiché à décider -->
 
 The contribution is a percentage of taxable income, fixed by sector (@tbl-cit-rates): 3 % for banks and for companies generating and distributing electricity; 7 % for basic mining companies; 4 % for financial intermediaries, financial companies and financial leasing; 2 % for telecommunications companies and for insurance and reinsurance companies; 1 % for other legal persons (art. 11 F.1.a-e). Natural persons pay 1 % of their taxable income above 200,000 JD (art. 11 F.1.f), as the [Income tax volume](../income-tax/_income_tax.html#sec-it-solidarity) explains. The base of the contribution is the taxable income, not the tax: an industrial company that enjoyed the reduction of art. 11 C paid the contribution on its whole taxable income (art. 11 F.1.e). The minister enters the assets of the account in the general budget "for the repayment of the public debt" (art. 11 F.1), and the Department assesses and collects the contribution under the rules of the income tax, including audit, assessment, appeal and the penalty for late payment (art. 11 F.2) [@jo-income-tax-law-38-2018, art. 8, Official Gazette p. 7293].
 

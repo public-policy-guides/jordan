@@ -23,14 +23,14 @@ The tax is due by individuals on their income from employment, from a business a
 
 - **Each break rewrote the rates and the exemptions at once.** Twelve brackets in 1985, two rates in 2010, three in 2015, six in 2019.
 - **The exemptions have fallen since 2015.** The exemption for the taxpayer is 12,000 JD in 2015-2018, 10,000 JD in 2019 and 9,000 JD from 2020; so is the exemption for dependants.
-- **The top rate of 30 % applies above 1,000,000 JD of taxable income**, and a solidarity contribution of 1 % is added above 200,000 JD.
+- **The top rate of 30 % applies above 1,000,000 JD of taxable income**, and a national contribution of 1 % is added above 200,000 JD.
 - **The exemption for dependants is granted once, whatever their number.** On a wage of 24,000 JD a year, a one-earner couple with two children owes 350 JD of tax, a single wage earner 1,500 JD (illustrative calculation, @sec-it-typical-cases).
 
 Taxes on income and profits, which also include the tax on companies, brought in 1,470.0 million JD of the 5,122.0 million JD of tax revenue in January-September 2025, or 29 % (calculated) [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35] (see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)).
 
 The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @fig-it-yield) [@jo-budget-law-2026, tables 6 and 8; @dos-national-accounts-databank-2024, table 1].
 
-The chapter first traces the origins of the tax (@sec-it-origins), how it is computed (@sec-it-calculation) and how it is withheld from wages and pensions (@sec-it-withholding). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law): the personal and family exemptions of art. 9 (@sec-it-exemptions), the exempt part of pensions and end-of-service benefits (@sec-it-pensions), and the tax due by three illustrative households (@sec-it-typical-cases). It ends with the [national solidarity contribution](#g-national-solidarity-contribution) (@sec-it-solidarity) what the tax yields and what its exemptions cost (@sec-it-yield, @sec-it-tax-expenditures).
+The chapter first traces the origins of the tax (@sec-it-origins), how it is computed (@sec-it-calculation) and how it is withheld from wages and pensions (@sec-it-withholding). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law): the personal and family exemptions of art. 9 (@sec-it-exemptions), the exempt part of pensions and end-of-service benefits (@sec-it-pensions), and the tax due by three illustrative households (@sec-it-typical-cases). It ends with the [national contribution](#g-national-solidarity-contribution) (@sec-it-solidarity), what the tax yields and what its exemptions cost (@sec-it-yield, @sec-it-tax-expenditures).
 
 <!-- TODO (figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché) -->
 
@@ -66,7 +66,7 @@ The tax due by a resident individual results from the following steps, defined b
 2. *Net income* is gross income after the permitted charges. The term is added to the definitions by Law No. 38 of 2018 [@jo-income-tax-law-38-2018, art. 2].
 3. *Taxable income* is net income after carried-forward losses, personal exemptions and donations.
 4. The *brackets* of art. 11 are applied to taxable income, after the exemptions of art. 9 ([personal exemption](#g-personal-exemption), dependants, expenses, ceilings), which @sec-it-exemptions sets out.
-5. The *national solidarity contribution* (art. 11 F.1.f) is added above 200,000 JD of taxable income.
+5. The *national contribution* (art. 11 F.1.f) is added above 200,000 JD of taxable income.
 
 A [resident natural person](#g-resident-natural-person) is a person present in Jordan for at least 183 days during the period. A [dependant](#g-dependant) is a spouse, a child, an ascendant or a relative up to the second degree supported by the taxpayer [@istd-income-tax-law-34-2014-consolidated-en, pp. 2-3].
 
@@ -180,7 +180,7 @@ Art. 9 grants a [personal exemption](#g-personal-exemption) of 9,000 JD, an exem
 
 {{< include _gen/it-state-of-law-etat-du-droit.md >}}
 
-The national solidarity contribution of 1 % above 200,000 JD, presented in the next section, comes on top of this schedule.
+The national contribution of 1 % above 200,000 JD, presented in the next section, comes on top of this schedule.
 
 {{< include _gen/it-state-of-law-registre.md >}}
 
@@ -267,7 +267,7 @@ Three illustrative households, a single wage earner, a one-earner couple with tw
 
 : Tax due in three illustrative households, law in force from 2020, by annual gross income of 12,000, 24,000 and 60,000 JD (JD a year) {#tbl-it-typical-cases}
 
-Illustrative calculation, not data. Gross income is a wage or a pension, the household's only income. Tax = schedule of art. 11 A.1 applied to taxable income, rounded down to the dinar (art. 11 E). Taxable income = gross income − exemptions of art. 9 (2020 onwards), with no other deduction; the employee's Social Security contribution is not deducted: art. 6 K allows the employer to deduct what it pays to the Social Security Corporation on behalf of its employees, and art. 9 lists no deduction of the employee's own contribution (no other rule identified). "With invoices": 1,000 JD of documented expenses for each person (art. 9 A.3). For the pensioner, the first 30,000 JD a year (2,500 JD a month, art. 4 A.14) are exempted before the exemptions of art. 9 (hypothesis, not verified); "breadwinner" means personal and dependants' exemptions without documented expenses. The solidarity contribution is nil at these incomes. Average rate = tax / gross income (calculated). The three income levels are chosen without statistical anchor and say nothing of how frequent each household is. Sources: [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.14, 6 K, 9 and 11, pp. 7, 10, 11-13].
+Illustrative calculation, not data. Gross income is a wage or a pension, the household's only income. Tax = schedule of art. 11 A.1 applied to taxable income, rounded down to the dinar (art. 11 E). Taxable income = gross income − exemptions of art. 9 (2020 onwards), with no other deduction; the employee's Social Security contribution is not deducted: art. 6 K allows the employer to deduct what it pays to the Social Security Corporation on behalf of its employees, and art. 9 lists no deduction of the employee's own contribution (no other rule identified). "With invoices": 1,000 JD of documented expenses for each person (art. 9 A.3). For the pensioner, the first 30,000 JD a year (2,500 JD a month, art. 4 A.14) are exempted before the exemptions of art. 9 (hypothesis, not verified); "breadwinner" means personal and dependants' exemptions without documented expenses. The national contribution is nil at these incomes. Average rate = tax / gross income (calculated). The three income levels are chosen without statistical anchor and say nothing of how frequent each household is. Sources: [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.14, 6 K, 9 and 11, pp. 7, 10, 11-13].
 
 Because the exemption for dependants is granted once whatever their number, the couple pays less than the single wage earner at every level of wage: nothing at 12,000 JD, 350 JD instead of 1,500 JD at 24,000 JD, and 8,000 JD instead of 10,250 JD at 60,000 JD. Documented expenses lower the tax by 50 to 1,000 JD where tax is due, the most for the couple at 60,000 JD, whose four documented persons take 4,000 JD out of the 25 % bracket (calculated). A pensioner owes nothing as long as the pension stays within the 30,000 JD a year that the law exempts; at 5,000 JD a month the single pensioner pays 2,750 JD, an average rate of 4.6 %, against 17.1 % for a single wage earner with the same gross income.
 
@@ -287,7 +287,7 @@ average_rate.onglets()
 
 Reading note: illustrative calculation, not data, under the hypotheses of @tbl-it-typical-cases; the couple claims no documented expenses. Average rate = tax / gross income, for gross incomes from 0 to 100,000 JD a year in steps of 500 JD. Schedule and exemptions in force from 1 January 2020 [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.14, 9 and 11, pp. 7, 11-13].
 
-## National solidarity account contribution {#sec-it-solidarity}
+## National contribution (national solidarity account) {#sec-it-solidarity}
 
 Law No. 38 of 2018 creates a national solidarity account. It is fed by a contribution of 1 % of the taxable income of individuals above 200,000 JD [@istd-income-tax-law-34-2014-consolidated-en, art. 11 F.1.f, p. 14]. The same contribution also applies to companies [@istd-income-tax-law-34-2014-consolidated-en, art. 11 F.1.a-e], which are outside the scope of this chapter.
 

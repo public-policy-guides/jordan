@@ -218,7 +218,7 @@ parametres:
     etapes: {"2019-01-01": loi-2018}
     valeurs: {"2010-01-01": 24000, "2015-01-01": 28000, "2019-01-01": 23000}
   - id: contribution_solidarite
-    libelle: National solidarity contribution
+    libelle: National contribution
     champ: individuals, taxable income above 200,000 dinars
     unite: "%"
     etapes: {"2019-01-01": loi-2018}
