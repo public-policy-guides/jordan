@@ -425,6 +425,8 @@
     - "Recoupement avec la série des lois de budget jo-budget-depenses-capital (années 2007-2024 communes) : écarts ≤ 0,2 M JD, concordant."
 - id: jo-cbj-depenses
   titre: Total expenditure of the central government (current + capital)
+  controle_de: jo-budget-depenses-publiques
+  tolerance: 1.5   # % ; écart 2007 de −46,3 M JD (1,0 %), non expliqué (voir caveats)
   unite: millions de JD courants
   perimetre: central government budget (final accounts)
   sources:
@@ -1385,6 +1387,78 @@
 # Budget de financement « موازنة التمويل » (scripts/series_budget_financement.py), tableau 6 des lois 2009-2026.
 # Une série par libellé imprimé ; un changement de libellé (portée) est une série à part, jamais raccordée.
 # Publiées : « réel » (N-2) ; « loi » (N) déclarées pour le total et le déficit. Réestimés N-1 en cache, non déclarés.
+
+# Sous-lignes des dépenses fiscales (contrôles de somme du script) : séries de contrôle, non affichées.
+- id: mof-de-ir-famille-sur-seuil-individus
+  titre: "Tax expenditures of the personal income tax: families with income above the family exemption, of which « أفراد » (individuals)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-ir-famille-sur-seuil, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-ir-famille-sur-seuil-salaries
+  titre: "Tax expenditures of the personal income tax: families with income above the family exemption, of which « موظفين » (employees)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-ir-famille-sur-seuil, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-ir-individu-sur-seuil-individus
+  titre: "Tax expenditures of the personal income tax: individuals with income above the personal exemption, of which « أفراد » (individuals)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-ir-individu-sur-seuil, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-ir-individu-sur-seuil-salaries
+  titre: "Tax expenditures of the personal income tax: individuals with income above the personal exemption, of which « موظفين » (employees)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-ir-individu-sur-seuil, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-tgv-imp-taux-1
+  titre: "Tax expenditures of the general sales tax on imports: reduced rate of 1 %"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-tgv-imp-taux-reduits, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-tgv-imp-taux-10
+  titre: "Tax expenditures of the general sales tax on imports: reduced rate of 10 %"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-tgv-imp-taux-reduits, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-tgv-imp-taux-2
+  titre: "Tax expenditures of the general sales tax on imports: reduced rate of 2 %"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-tgv-imp-taux-reduits, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-tgv-imp-taux-4
+  titre: "Tax expenditures of the general sales tax on imports: reduced rate of 4 %"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-tgv-imp-taux-reduits, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-tgv-imp-taux-5
+  titre: "Tax expenditures of the general sales tax on imports: reduced rate of 5 %"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-tgv-imp-taux-reduits, lue pour le contrôle de somme du script ; non affichée."
+- id: mof-de-tgv-imp-taux-7
+  titre: "Tax expenditures of the general sales tax on imports: reduced rate of 7 %"
+  unite: millions de JD courants
+  frequence: A
+  sources: *mofde
+  caveats:
+    - "Série de contrôle : sous-ligne de mof-de-tgv-imp-taux-reduits, lue pour le contrôle de somme du script ; non affichée."
 - id: jo-budget-fin-src-emprunts-interieurs-reel
   titre: "Domestic borrowing («القروض الداخلية»), financing budget (actual, year N-2 of law N)"
   unite: millions de JD courants
@@ -1594,3 +1668,380 @@
   frequence: A
   sources: *finlois
   caveats: *fincav
+
+# Millésimes « loi » (année N, montant voté) et « réestimé » (année N-1, réestimation imprimée dans la loi N) du
+# budget de financement : séries de contrôle, non tracées par un plan (le guide affiche le réalisé, -reel).
+- id: jo-budget-fin-emp-amort-interieur-loi
+  titre: "Amortisation of domestic debt («اطفاءات الدين الداخلي»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: &finvintcav
+    - "Lu en milliers de JD (lois 2009-2019) puis en JD (lois 2020-2026), écrit en millions de JD. Contrôles (scripts/series_budget_financement.py, 528, 0 échec) : total = somme des lignes (sources, emplois), sources = emplois, ligne « تسديد عجز الموازنة » = déficit après dons du tableau 6 ; lois 2023-2026 : tableau 6 = tableau autonome « موازنة التمويل للسنوات »."
+    - "Série de contrôle : millésime voté ou réestimé, révisé par la loi suivante ; jamais raccordé au réalisé (-reel), seul affiché."
+- id: jo-budget-fin-emp-amort-interieur-reest
+  titre: "Amortisation of domestic debt («اطفاءات الدين الداخلي»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-amort-obligations-bcj-loi
+  titre: "Amortisation of debt bonds held by the Central Bank («إطفاء سندات دين للبنك المركزي»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-amort-obligations-bcj-reest
+  titre: "Amortisation of debt bonds held by the Central Bank («إطفاء سندات دين للبنك المركزي»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-arrieres-gouvernementaux-loi
+  titre: "Instalments of loans for settling government arrears («اقساط قروض معالجة المتأخرات الحكومية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-arrieres-gouvernementaux-reest
+  titre: "Instalments of loans for settling government arrears («اقساط قروض معالجة المتأخرات الحكومية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-autres-utilisations-loi
+  titre: "Other uses («أخرى», «أخرى/وفر مصادر التمويل», «استخدامات أخرى»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-autres-utilisations-reest
+  titre: "Other uses («أخرى», «أخرى/وفر مصادر التمويل», «استخدامات أخرى»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-avances-eau-loi
+  titre: "Advances of the Ministry of Finance to the Water Authority («سلف وزارة المالية لسلطة المياه»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-avances-eau-reest
+  titre: "Advances of the Ministry of Finance to the Water Authority («سلف وزارة المالية لسلطة المياه»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-deficit-reest
+  titre: "Financing of the budget deficit («تسديد عجز الموازنة»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-eurobonds-amortissement-loi
+  titre: "Amortisation of Eurobonds («اطفاء سندات اليورو/اليوروبوند»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-eurobonds-amortissement-reest
+  titre: "Amortisation of Eurobonds («اطفاء سندات اليورو/اليوروبوند»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-eurobonds-et-obligations-dollar-amortissement-loi
+  titre: "Amortisation of Eurobonds and domestic dollar bonds («اطفاء سندات اليورو وسندات محلية بالدولار», 2017-2020), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-eurobonds-et-obligations-dollar-amortissement-reest
+  titre: "Amortisation of Eurobonds and domestic dollar bonds («اطفاء سندات اليورو وسندات محلية بالدولار», 2017-2020), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-obligations-devises-autres-amortissement-loi
+  titre: "Amortisation of other loans and bonds in foreign currencies («اطفاء قروض وسندات اخرى بعملات اجنبية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-obligations-devises-autres-amortissement-reest
+  titre: "Amortisation of other loans and bonds in foreign currencies («اطفاء قروض وسندات اخرى بعملات اجنبية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-obligations-locales-dollar-amortissement-loi
+  titre: "Amortisation of domestic dollar bonds («اطفاء سندات محلية بالدولار»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-obligations-locales-dollar-amortissement-reest
+  titre: "Amortisation of domestic dollar bonds («اطفاء سندات محلية بالدولار»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-rachat-club-de-paris-loi
+  titre: "Buy-back of part of the Paris Club debt («شراء جزء من ديون نادي باريس»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-rachat-club-de-paris-reest
+  titre: "Buy-back of part of the Paris Club debt («شراء جزء من ديون نادي باريس»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-ext-loi
+  titre: "Repayment of external loans due («تسديد أقساط القروض الخارجية المستحقة»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-ext-reest
+  titre: "Repayment of external loans due («تسديد أقساط القروض الخارجية المستحقة»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-interieur-loi
+  titre: "Repayment of domestic loans due («تسديد أقساط القروض الداخلية المستحقة»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-interieur-reest
+  titre: "Repayment of domestic loans due («تسديد أقساط القروض الداخلية المستحقة»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-interieur-eau-loi
+  titre: "Repayment of domestic loans due by the Water Authority («تسديد أقساط القروض الداخلية المستحقة على سلطة المياه»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-interieur-eau-reest
+  titre: "Repayment of domestic loans due by the Water Authority («تسديد أقساط القروض الداخلية المستحقة على سلطة المياه»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-locaux-dollar-loi
+  titre: "Repayment of domestic loans in dollars («تسديد أقساط قروض محلية بالدولار»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-remb-locaux-dollar-reest
+  titre: "Repayment of domestic loans in dollars («تسديد أقساط قروض محلية بالدولار»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-sukuk-remb-loi
+  titre: "Payments due to the Islamic sukuk company («تسديد مستحقات شركة الصكوك الاسلامية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-emp-sukuk-remb-reest
+  titre: "Payments due to the Islamic sukuk company («تسديد مستحقات شركة الصكوك الاسلامية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-autres-sources-loi
+  titre: "Other sources («أخرى»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-autres-sources-reest
+  titre: "Other sources («أخرى»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-ext-appui-budget-loi
+  titre: "Loans of international institutions for budget support («قروض مؤسسات دولية لدعم الموازنة»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-ext-appui-budget-reest
+  titre: "Loans of international institutions for budget support («قروض مؤسسات دولية لدعم الموازنة»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-ext-autres-loi
+  titre: "Other loans, incl. Eurobond issuance («قروض أخرى», 2011-2015), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-ext-autres-reest
+  titre: "Other loans, incl. Eurobond issuance («قروض أخرى», 2011-2015), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-ext-projets-loi
+  titre: "External loans for capital projects («القروض الخارجية لتمويل مشاريع رأسمالية», earlier «مسحوبات القروض الخارجية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-ext-projets-reest
+  titre: "External loans for capital projects («القروض الخارجية لتمويل مشاريع رأسمالية», earlier «مسحوبات القروض الخارجية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-interieurs-loi
+  titre: "Domestic borrowing («القروض الداخلية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-interieurs-reest
+  titre: "Domestic borrowing («القروض الداخلية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-locaux-dollar-loi
+  titre: "Domestic loans in dollars («قروض محلية بالدولار»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-locaux-dollar-reest
+  titre: "Domestic loans in dollars («قروض محلية بالدولار»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-obligations-devises-autres-loi
+  titre: "Other loans and bonds in foreign currencies («قروض وسندات اخرى بعملات اجنبية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-emprunts-obligations-devises-autres-reest
+  titre: "Other loans and bonds in foreign currencies («قروض وسندات اخرى بعملات اجنبية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-eurobonds-emission-loi
+  titre: "Issuance of Eurobonds («إصدار سندات اليوروبوند», from 2021), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-eurobonds-emission-reest
+  titre: "Issuance of Eurobonds («إصدار سندات اليوروبوند», from 2021), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-eurobonds-et-obligations-dollar-emission-loi
+  titre: "Issuance of Eurobonds and domestic dollar bonds («إصدار سندات اليورو وسندات محلية بالدولار», 2016-2020), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-eurobonds-et-obligations-dollar-emission-reest
+  titre: "Issuance of Eurobonds and domestic dollar bonds («إصدار سندات اليورو وسندات محلية بالدولار», 2016-2020), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-ext-reechelonne-interets-loi
+  titre: "Rescheduled interest of external loans («المعاد جدولته من فوائد القروض الخارجية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-ext-reechelonne-interets-reest
+  titre: "Rescheduled interest of external loans («المعاد جدولته من فوائد القروض الخارجية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-ext-reechelonne-principal-loi
+  titre: "Rescheduled principal of external loans («المعاد جدولته من أقساط القروض الخارجية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-ext-reechelonne-principal-reest
+  titre: "Rescheduled principal of external loans («المعاد جدولته من أقساط القروض الخارجية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-obligations-locales-dollar-emission-loi
+  titre: "Issuance of domestic dollar bonds («إصدار سندات محلية بالدولار», from 2021), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-obligations-locales-dollar-emission-reest
+  titre: "Issuance of domestic dollar bonds («إصدار سندات محلية بالدولار», from 2021), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-privatisation-loi
+  titre: "Privatisation proceeds («عوائد التخاصية»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-privatisation-reest
+  titre: "Privatisation proceeds («عوائد التخاصية»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-surplus-budget-loi
+  titre: "Budget surplus («وفر الموازنة»), financing budget (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-src-surplus-budget-reest
+  titre: "Budget surplus («وفر الموازنة»), financing budget (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-total-emplois-loi
+  titre: "Total uses of the financing budget («المجموع») (law, year N of law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-total-emplois-reest
+  titre: "Total uses of the financing budget («المجموع») (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
+- id: jo-budget-fin-total-sources-reest
+  titre: "Total sources of the financing budget («المجموع») (re-estimate, year N-1 printed in law N)"
+  unite: millions de JD courants
+  frequence: A
+  sources: *finlois
+  caveats: *finvintcav
