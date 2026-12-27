@@ -123,7 +123,8 @@ Réformes à marquer sur toute figure : 1996, 2008, 2011, nov. 2012, 2018.
   réduit à la phrase sur les unités et l'aide du NAF, avec un renvoi.
 - **TODO « relire à l'image »** : reste au framework (il porte aussi les unités).
 - **TODO « دعم السلع / rapprochement »** : déplacé ici (`cost-article-253`). L'identité de l'article
-  est désormais `verifie` ; le contenu reste `a_verifier`.
+  est désormais `verifie` (tableau 15 de la loi 2022, p. 28 : « إعانات لدعم السلع ») ; le contenu
+  de la ligne, produit par produit, n'est pas enregistré (dit dans le chapitre).
 - Ces changements du framework se font dans un **second temps**, après la revue humaine de ce plan.
 
 ## Dispositif : créer maintenant, forme minimale
