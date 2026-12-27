@@ -703,9 +703,10 @@
       ]
     },
     "container-title": "الجريدة الرسمية",
-    "note": "texte (art. 1-17) lu sur une copie retapée d'un cabinet (fichier jordan-lawyer-reglement-18-2020-texte-ar.html, datée 30/12/2019, mise en ligne 23/3/2020) ; tableaux 1 à 3 lus sur les fichiers ISTD (istd-reglement-18-2020-tableau1/2/3-*.docx, captures Wayback du 3/7/2022) ; article habilitant et n° du JO non lus ; statut annonce (lu le 2026-12-27) ; JO n° 5619 vérifié à l'index officiel du numéro (https://www.pm.gov.jo/Ar/Pages/NewsPaperDetails/5619, lu le 2026-12-27), qui contient aussi le règlement 13/2020 et la loi de budget 2020 (n° 4) ; date du 2/2/2020 annoncée (règlement 9/2020 du même numéro, p. 697, d'après mol.gov.jo) ; page non lue ; base légale annoncée par la Chambre de commerce d'Amman : art. 81 de la loi 34/2014 (non lu)",
-    "URL": "https://web.archive.org/web/20220703012355id_/https://istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/",
-    "number": "5619"
+    "note": "texte arabe officiel lu à l'image sur les pages du JO 833-847 (fichier istd-reglement-18-2020-incitations-industrie-ar.pdf, capture Wayback du 17/7/2022 de istd.gov.jo, lu le 2026-12-27) : p. 833, Conseil des ministres du 30/12/2019, « صادر بمقتضى المادة (81) من قانون ضريبة الدخل رقم (34) لسنة 2014 », art. 1-2 ; p. 838, art. 11-16 ; tableaux pp. 840-847 ; art. 1-17 aussi sur une copie retapée d'un cabinet (jordan-lawyer-reglement-18-2020-texte-ar.html) ; tableaux 1 à 3 aussi sur les fichiers ISTD (istd-reglement-18-2020-tableau1/2/3-*.docx, Wayback 3/7/2022) ; n° et date du fascicule non imprimés sur ces pages : JO n° 5619 d'après l'index officiel du numéro (https://www.pm.gov.jo/Ar/Pages/NewsPaperDetails/5619, lu le 2026-12-27), qui contient aussi le règlement 13/2020 (pp. 812-815) et la loi de budget 2020 ; date du 2/2/2020 annoncée (règlement 9/2020 du même numéro, p. 697, d'après mol.gov.jo)",
+    "URL": "https://web.archive.org/web/20220717101756id_/https://istd.gov.jo/EBV4.0/Root_Storage/AR/EB_Legislation/نظام_حوافز_ضريبة_الدخل_للنشاط_الصناعي_رقم_18_لسنة_2020.pdf",
+    "number": "5619",
+    "page": "833-847"
   },
   {
     "id": "istd-instructions-4-2020-industrial-incentives",
