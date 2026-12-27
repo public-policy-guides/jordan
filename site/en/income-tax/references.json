@@ -612,6 +612,43 @@
     "note": "republication web secondaire (jordan-lawyer.com), texte modifié « jusqu'en 2025 », modifications non datées par article ; référence au JO non trouvée ; statut annonce (note income-tax-research-note-2026-12-22, § 1.2)"
   },
   {
+    "id": "istd-tax-returns-regulation-59-2015-consolidated-2019",
+    "type": "legislation",
+    "title": "نظام الإقرارات الضريبية والسجلات والمستندات ونسب الأرباح رقم 59 لسنة 2015 وتعديلاته حتى تاريخ 2019/10/31",
+    "title-short": "Tax returns regulation 59/2015, ISTD consolidation to 31/10/2019",
+    "authority": "دائرة ضريبة الدخل والمبيعات",
+    "number": "59",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          10,
+          31
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20191231094930id_/http://www.istd.gov.jo:80/AttachedArabic/Legislations/regulations/%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%A7%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA%20%D9%88%D9%86%D8%B3%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B1%D8%A8%D8%AD%20%D8%B1%D9%82%D9%85%2059%20%D9%84%D8%B3%D9%86%D8%A9%202015%20%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87%207-11.pdf",
+    "note": "version consolidée (non officielle) de l'ISTD, 13 p., capture Wayback du 31/12/2019 de istd.gov.jo (fichier istd-reglement-59-2015-consolide-2019-ar.pdf, lu le 2026-12-27) ; art. 6 A lu à l'image p. 3 ; note finale p. 13 : publié au JO n° 5349 du 16/7/2015, modifié par le règlement 14/2019 (JO n° 5562 du 24/2/2019) et le règlement 156/2019 (JO n° 5605 du 31/10/2019) ; fascicules non vus, statut annonce"
+  },
+  {
+    "id": "jo-regulation-tax-returns-amending-60-2021",
+    "type": "legislation",
+    "title": "نظام رقم (60) لسنة 2021 نظام معدل لنظام الإقرارات الضريبية والسجلات والمستندات ونسب الأرباح",
+    "title-short": "Regulation 60/2021 amending the tax returns regulation 59/2015",
+    "authority": "المملكة الأردنية الهاشمية",
+    "container-title": "الجريدة الرسمية",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "2604-2605",
+    "URL": "https://web.archive.org/web/20220717101547id_/https://istd.gov.jo/EBV4.0/Root_Storage/AR/EB_Legislation/%D9%86%D8%B8%D8%A7%D9%85_%D9%85%D8%B9%D8%AF%D9%84_%D9%84%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%A7%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA_%D9%86%D8%B3%D8%A8_%D8%A7%D9%84%D8%A7%D8%B1%D8%A8%D8%A7%D8%AD_%D8%B1%D9%82%D9%85_60_%D9%84%D8%B3%D9%86%D8%A9_2021.pdf",
+    "note": "texte arabe lu à l'image sur les pages du JO 2604-2605 (fichier istd-reglement-60-2021-modifiant-59-2015-ar.pdf, capture Wayback du 17/7/2022 de istd.gov.jo, lu le 2026-12-27) : Conseil des ministres du 9/6/2021 ; art. 1 (en vigueur à la publication) ; art. 2 (art. 21 A) ; art. 3 (nouvel art. 24, zones franches) ; art. 4 (renumérotation) ; n° et date du fascicule non imprimés (non vus)"
+  },
+  {
     "id": "royanews-istd-family-exemptions-2019",
     "type": "article-newspaper",
     "title": "الضريبة: لاتغيير على مجموع اعفاءات الاسرة خلال العام 2020",

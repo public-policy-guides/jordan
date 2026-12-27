@@ -82,7 +82,7 @@ the last bracket having no upper limit. For $R = 1{,}000{,}000$ JD, the four fir
 
 For wage earners and pensioners, the tax is not paid in one sum after the year: the payer deducts it each month and transfers it to the Income and Sales Tax Department (ISTD). This [withholding tax](#g-withholding-tax) is organised, since 1 January 2019, by the executive instructions No. 2 of 2019 on income tax withholding, issued under art. 12 F of Law No. 34 of 2014 and applicable to 2019 and the following years [@mof-withholding-instructions-2-2019, art. 16]. The instructions are known from a private republication, the Sarh tax library, which states that it reproduces the file published by the official body; their Official Gazette reference is not identified.
 
-<!-- RECHERCHE JO-IR-002 : référence au JO des instructions 2/2019 et du règlement 59/2015 modifié (voir docs/notes/introuvables.md) -->
+<!-- RECHERCHE JO-IR-002 : référence au JO des instructions 2/2019 ; pour le règlement 59/2015, JO 5349 (16/7/2015) et modifications 14/2019 et 156/2019 d'après la consolidation ISTD (annonce), 60/2021 lu sur les pages du JO ; fascicules non vus (voir docs/notes/introuvables.md) -->
 
 The employer withholds the tax from the monthly wage on a monthly schedule. It applies the rates of art. 11 to brackets of 416 JD and to a last threshold of 83,333 JD, roughly one twelfth of the annual brackets of 5,000 JD and of the 1,000,000 JD threshold (calculated), after one twelfth of the personal exemption and of the exemption for dependants of art. 9 A.1 and A.2 [@mof-withholding-instructions-2-2019, art. 3]. To claim the exemption for dependants, the employee gives the employer a statement of family status [@mof-withholding-instructions-2-2019, art. 5]. A legal person that pays a pension withholds the tax only on the part of the [gross monthly pension](#g-gross-monthly-pension) above 2,500 JD, the part the law exempts (@sec-it-pensions), with the same monthly schedule, and pays it over within 30 days [@mof-withholding-instructions-2-2019, art. 3 and 8].
 
@@ -93,12 +93,12 @@ The deductions for [documented expenses](#g-documented-expenses-exemption) of ar
 <!-- TODO (documentaliste) art. 12 de la loi 34/2014 (retenue à la source) : à relire en EN et en AR pour ancrer le paragraphe sur la loi ; antécédent de la retenue avant 2019 absent du matériau -->
 
 ::: {.chronologie-repliable titre="Who need not file a return, 2019 and 2020 onwards (regulation No. 59 of 2015 as amended, announced)"}
-Regulation No. 59 of 2015 on tax returns, records, documents and profit rates, in its amended version republished on a private legal website (amendments not dated article by article, Official Gazette reference not identified), exempts the following resident individuals from filing a return (the [filing exemption](#g-filing-exemption)) [@mof-tax-returns-regulation-59-2015, art. 6 A.3 and A.6].
+Regulation No. 59 of 2015 on tax returns, records, documents and profit rates exempts the following resident individuals from filing a return (the [filing exemption](#g-filing-exemption)) [@mof-tax-returns-regulation-59-2015, art. 6 A.3 and A.6; @istd-tax-returns-regulation-59-2015-consolidated-2019, art. 6 A.3 and A.6, p. 3]. The text is read in two unofficial consolidations: one on a private legal website, in which the amendments are not dated article by article, and one by the ISTD, up to date at 31 October 2019. According to a note of the ISTD consolidation, the regulation appeared in Official Gazette No. 5349 of 16 July 2015. It was amended by Regulations No. 14 of 2019 (Official Gazette No. 5562 of 24 February 2019) and No. 156 of 2019 (Official Gazette No. 5605 of 31 October 2019) [@istd-tax-returns-regulation-59-2015-consolidated-2019, p. 13]. These issues have not been seen. Regulation No. 60 of 2021, made by decision of the Council of Ministers of 9 June 2021, amends it again. It does not change the filing exemption; it adds an art. 24 on industrial investors in free zones [@jo-regulation-tax-returns-amending-60-2021, art. 1-4, Official Gazette pp. 2604-2605].
 
 | Resident individual | Income | 2019<br>(JD a year) | 2020 onwards<br>(JD a year) |
 |---|---|---|---|
-| Not a breadwinner | Net income at most | 10,000 | 9,000 |
-| Breadwinner | Net income at most | Not given | 18,000 |
+| Not a breadwinner, or breadwinner whose spouse has taxable income | Net income at most | 10,000 | 9,000 |
+| Breadwinner | Net income at most | 20,000 | 18,000 |
 | Not a breadwinner, or breadwinner whose spouse has taxable income | Pension as only income, at most | 40,000 | 39,000 |
 | Breadwinner | Pension as only income, at most | 50,000 | 48,000 |
 
