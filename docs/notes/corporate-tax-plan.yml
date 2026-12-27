@@ -353,7 +353,8 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-cit-tax-expenditures
-            legende: "Tax expenditures of the corporate income tax estimated by the Ministry of Finance, 2019 and 2020"
+            riche: true
+            legende: "Tax expenditures of the corporate income tax estimated by the Ministry of Finance, 2019 to 2021"
             unite: millions of current JD
             decimales: 1
             series:
@@ -369,7 +370,8 @@ sections:
               Estimates against a benchmark of 20 % on all taxable income; the five lines industrial
               sector, agricultural sector, development zones, Petra region and investment incentives
               add up to the total. Investment incentives: Law No. 30 of 2014, art. 5; regulation of the
-              least developed areas; Regulation No. 18 of 2020 on industry. Two years only: not a
-              series, not comparable with the receipts of article 1112.
+              least developed areas; Regulation No. 18 of 2020 on industry. 2021 from the General Budget
+              Law for 2023, Table No. 9, which repeats 2020 unchanged and has no Petra line. Three years
+              only, not comparable with the receipts of article 1112.
     todo:
       - "(données) article 1113 : valeurs rondes 100,0 (2021) et 125,0 (2023) — vérifier qu'il s'agit bien de la colonne « réalisé »"

@@ -156,7 +156,8 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-gst-tax-expenditures
-            legende: "Tax expenditures of the general sales tax estimated by the Ministry of Finance, 2019 and 2020"
+            riche: true
+            legende: "Tax expenditures of the general sales tax estimated by the Ministry of Finance, 2019 to 2021"
             unite: millions of current JD
             decimales: 1
             series:
@@ -177,6 +178,7 @@ sections:
               Estimates against the general rate of 16 % applied to final consumption in Jordan. The
               domestic lines add up to their total; on imports, reduced rates and preferential
               transactions add up to the total, the reduced rates also counting lines at 1, 2, 4, 5, 7
-              and 10 % not shown here. The special sales tax is estimated apart and not shown. Two years
-              only: not a series, not comparable with the receipts of article 1141.
+              and 10 % not shown here. The special sales tax is estimated apart and not shown. 2021 from the
+              General Budget Law for 2023, Table No. 9, which repeats 2020 unchanged. Three years only,
+              not comparable with the receipts of article 1141.
 base_legislative: false

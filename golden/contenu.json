@@ -165,12 +165,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "83be4496ad49475a7aacdeb84e6dc146090ccd4a",
-   "empreinte_cellules": "4bc7d9654a319cf6a79e3f11cb68b2fd93871332",
+   "empreinte": "67ad459bfa7e0d7faaa4fd3107f9a296e48e89be",
+   "empreinte_cellules": "a89599334c12f8f463a0a3397fbeab299b48018f",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
    "figures": 1,
-   "mots_prose": 7080,
-   "n_cellules": 536,
+   "mots_prose": 8320,
+   "n_cellules": 545,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -299,12 +299,12 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "3e4769016a26bd1ce7b14de7107c90beab41c809",
-   "empreinte_cellules": "03b8f8b937fd9f1e026243509700ea28d28b1c9b",
+   "empreinte": "6b5a3c1158bfdc9f777cf4bcd96076e13725bfed",
+   "empreinte_cellules": "24df12ae58c48635d60b055080c05ede9cf97426",
    "empreinte_titres": "9c6df3ee2577a0af61efe8faaa76ecd9c46f3bad",
    "figures": 2,
-   "mots_prose": 5765,
-   "n_cellules": 1271,
+   "mots_prose": 6096,
+   "n_cellules": 1279,
    "titres": [
     "Table of contents",
     "1 Personal income tax",
@@ -377,12 +377,12 @@
    ]
   },
   "en/sales-tax/_sales_tax.html": {
-   "empreinte": "47d27a3dd69aa87d9a2a05550f3777d0131627fb",
-   "empreinte_cellules": "c3c95cea5e81c286290c6c793ca2fe523a8aeafb",
+   "empreinte": "f193d2875965cf045fb10b84e4b95c6dfef1db28",
+   "empreinte_cellules": "c6d17051021b58ce21cd9e3d64a42589c59a36a6",
    "empreinte_titres": "8f1707f62b0be83dd22b04b35e1c641f580b19e6",
    "figures": 1,
-   "mots_prose": 2697,
-   "n_cellules": 243,
+   "mots_prose": 3408,
+   "n_cellules": 257,
    "titres": [
     "Table of contents",
     "1 General sales tax",
@@ -528,7 +528,7 @@
    "empreinte_cellules": "61fdd1d07b38897529bdb32e153e149018f7be03",
    "empreinte_titres": "5aad7c5ae98420f05b24f7e476bf7e96ef4b1077",
    "figures": 6,
-   "mots_prose": 13234,
+   "mots_prose": 13334,
    "n_cellules": 5368,
    "titres": [
     "Table of contents",
