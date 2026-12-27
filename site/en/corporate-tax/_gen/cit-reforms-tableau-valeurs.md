@@ -1823,8 +1823,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 
 ::: {.figure-sources-detail}
 - Temporary Income Tax Law No. 28 of 2009, art. 11 B
-- Income Tax Law No. 34 of 2014, art. 11 B (Official Gazette, p. 7403)
-- Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law) (Official Gazette, p. 7291-7295)
+- Income Tax Law No. 34 of 2014, art. 11 B (Official Gazette No. 5320, 31 December 2014, p. 7403 (as given by matoukh.com, alabbadilawfirm.com and a Springer chapter; issue not seen))
+- Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014, art. 8 (replacing art. 11 B, C, F, I of the law) (Official Gazette No. 5547, 2 December 2018, p. 7291-7295 (as given by eastlaws.com and a Springer chapter; issue not seen))
 :::
 
 :::
