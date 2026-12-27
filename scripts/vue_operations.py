@@ -4,10 +4,8 @@ Lit `plan-macro.yml` (socle.plan) et écrit `site/en/framework/_gen/fw-operation
 par rattachement, groupée par opération, avec les secteurs qui versent et qui reçoivent et le lien
 vers le domicile du dispositif.
 
-Pourquoi pas `socle.plan.vue_par_operation_md` : ses en-têtes sont en français, ses liens partent
-de la racine de l'édition (non d'un volume) et elle imprime le code SCN, qu'aucune page publiée ne
-montre (agent comptable-national). Report au backlog : paramètres `langue`, `prefixe_liens` et
-`codes` dans le socle, puis retrait de ce script.
+Appelle `socle.plan.vue_par_operation_md` (core#308) : en-têtes anglais, liens depuis un volume,
+sans code SCN (aucune page publiée ne montre de code d'opération).
 
     uv run python scripts/vue_operations.py [--check]
 """
@@ -27,30 +25,18 @@ COMPTES = {
     "revenus_primaires": "allocation of primary income",
     "distribution_secondaire": "secondary distribution of income",
 }
+LEGENDE = ("The schemes of the guide by national accounts transaction: classification by the guide "
+           "under the 2008 SNA, not published by the Department of Statistics")
 
 
 def rendu() -> str:
     p = socle_plan.charger(RACINE / "plan-macro.yml")
-    sect = p.secteurs
-
-    def secteurs(ids: list[str]) -> str:
-        return ", ".join(sect.get(s, s) for s in ids) or "not allocated to sectors"
-
-    lignes = ["| Transaction | Scheme | Account | Paid by | Received by |",
-              "|---|---|---|---|---|"]
-    for _code, rs in socle_plan.par_operation(p).items():
-        mots = next((r.libelle_operation for r in rs if r.libelle_operation), "")
-        for i, r in enumerate(rs):
-            op = mots[:1].upper() + mots[1:] if i == 0 else ""
-            href = r.href()
-            nom = f"[{r.nom()}](../{href})" if href else r.nom()
-            lignes.append(f"| {op} | {nom} | {COMPTES.get(r.compte or '', '')} | "
-                          f"{secteurs(r.secteur_verse)} | {secteurs(r.secteur_recoit)} |")
+    table = socle_plan.vue_par_operation_md(
+        p, lang="en", link_prefix="../", codes=False, account_column=True, capitalize=True,
+        account_names=COMPTES, labels={"no_sector": "not allocated to sectors"},
+        legende=LEGENDE, label="tbl-fw-operations")
     return ("<!-- Engendré par scripts/vue_operations.py depuis plan-macro.yml : ne pas éditer. -->\n\n"
-            + "\n".join(lignes)
-            + "\n\n: The schemes of the guide by national accounts transaction: classification "
-              "by the guide under the 2008 SNA, not published by the Department of Statistics "
-              "{#tbl-fw-operations}\n")
+            + table)
 
 
 def main() -> int:
