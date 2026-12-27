@@ -67,8 +67,9 @@ sections:
             payment not stated. Do not compare with the 113.1 million JD of the budget and do not
             divide into an amount per person.
           - >-
-            Table of the seven groups (households, persons, JD) only after re-reading the page
-            image (row matching a_verifier); until then totals only.
+            Table of the seven groups: verified (page 38 of the printed report, p. 40 of the
+            PDF file; read on the page image, each column adds up to the printed total). Table
+            @tbl-sub-bread-groups in sec-sub-bread-programme.
         todo:
           - "(documentaliste) relire à l'image NAF 2020, p. 40-41 (appariement des lignes, graphiques sexe et mode de paiement) ; période couverte par les 102,2 M JD"
           - "(documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2"
