@@ -75,7 +75,6 @@ sections:
         expenditure (computed from jo-budget-depenses-publiques, see TODO). Then the plan of
         the chapter with its @sec- references.
     todo:
-      - "(donnees) part de l'article 253 dans les dépenses générales 2024 (217,6 / 11 537,5 M JD) et en % du PIB base 2023 : calcul par le module du dépôt, à écrire après relecture"
       - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : ppg-generate n'écrit pas encore les ancres"
 
   - id: open-food-subsidies

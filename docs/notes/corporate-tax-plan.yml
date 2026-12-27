@@ -45,8 +45,6 @@ sections:
         component (never computed in the prose).
       - >-
         Plan of the chapter with its @sec- references.
-    todo:
-      - "(rédacteur) le poids (part des recettes fiscales et du PIB) se lit dans le composant du rendement ; ne pas recalculer dans la prose"
   - id: origins
     type: mise_en_place
     titre: "Origins: companies under the progressive schedule of 1985"
@@ -132,7 +130,6 @@ sections:
             Rates by law (1985, 2009, 2014, 2018) in a folded table titled « Withholding rates on
             fees, deposit interest, non-residents and prizes, by Income Tax Law, 1985-2019 ».
         todo:
-          - "(rédacteur) divergence AR/EN « customs brokers » (supprimés par 38/2018 art. 9 dans l'arabe, conservés dans l'EN) : suivre l'arabe, signaler l'écart en note"
           - "(documentaliste) 7 % sur dépôts des personnes morales : s'applique-t-il aux banques bénéficiaires ? non vérifié"
   - id: reforms
     type: reformes
