@@ -34,6 +34,26 @@ The implicit GDP deflator is the ratio of GDP at current prices to GDP at consta
 
 {{< include _gen/fw-gdp-base1994.md >}}
 
+### The system of accounts {#sec-fw-na-system}
+
+The Department of Statistics compiles the national accounts under the 2008 System of National Accounts (SNA) of the United Nations [@dos-national-accounts-metadata, items 5.1 and 6.2; @dos-statistical-yearbook-2025, p. 265]. The current series covers 2008-2024, with 2023 as the base year; the former series covers 1976-2009, with 1994 as the base year [@dos-national-accounts-metadata, items 4.2 and 4.3]. The former series followed the 1968 SNA, with some principles of the 1993 SNA [@cbj-annual-statistical-data-1964-2013, p. 109]. Between the two, the annual statistical bulletin of the Central Bank of Jordan prints GDP at constant prices of 2016 [@cbj-annual-statistical-bulletin, table 35]. The accounts are revised when new sources appear or the base year changes, with no fixed calendar [@dos-national-accounts-metadata, item 6.4].
+
+The metadata list, among the tables of the current series, GDP at current prices by expenditure and by income [@dos-national-accounts-metadata, item 3.3]. The databank and the yearbook give GDP by economic activity only (tables 1 to 10 and 13 of the databank, tables 23.1 to 23.7 of the yearbook, checked in December 2026), so that neither the final consumption of government nor the compensation of employees can be read in them. No account by institutional sector is published: general government and households have no account of their own. The only tax line of the accounts is net taxes on products, that is taxes on products less subsidies on products [@dos-national-accounts-databank-2024, table 1]; the volume on the general sales tax uses it as a comparator.
+
+### Government finance statistics {#sec-fw-gfs}
+
+The Ministry of Finance publishes its fiscal statistics in a monthly General Government Finance Bulletin. In December 2008 it announced that the bulletin followed the Government Finance Statistics Manual 2001 of the International Monetary Fund (GFSM 2001) [@mof-ggf-bulletin-2008-12, p. 5 of the PDF]; the issue of January 2021 follows the 2014 edition of the manual [@mof-ggf-bulletin-2021-01, foreword]. The bulletin defines general government as four groups of units, whose accounts it consolidates: the budgetary central government, that is the ministries and departments whose budgets are in the general budget law; the own-budget agencies, public entities with budgets of their own, among them the Water Authority and the National Aid Fund; the municipalities; and the Social Security Corporation [@mof-ggf-bulletin-2008-12, pp. 7-8 of the PDF].
+
+The general budget, from which the volumes take most of their series, covers the budgetary central government only. Social security contributions, collected by the Social Security Corporation, are outside it. The guide has found no table, from the Ministry of Finance or from the Department of Statistics, that links the general budget, the government finance statistics and the national accounts.
+
+### The schemes in the national accounts {#sec-fw-na-operations}
+
+@tbl-fw-operations places each scheme of the guide in the sequence of accounts of the 2008 SNA: the transaction it belongs to, the account where it is recorded, the sector that pays and the sector that receives. The classification is the guide's own. Since Jordan publishes no account by sector, none of these transactions can be read in the national accounts, except taxes less subsidies on products taken together. The weight of each scheme is measured instead with budget series (the actual column of the budget laws), set against GDP.
+
+Two choices follow the 2008 SNA rather than the budget law. Cash paid to households is a social benefit, not a subsidy, even where the budget law classes it among subsidies, as it does for the cash support of 2018 (article 255). Employers' social contributions are recorded as paid by households, as part of the compensation of their employees. The parts of the guide follow the same sequence of accounts: taxes on products and subsidies in part III (allocation of primary income), taxes on income, social contributions and cash benefits in part IV (secondary distribution of income).
+
+{{< include _gen/fw-operations.md >}}
+
 ## Consumer prices {#sec-fw-prices}
 
 @tbl-fw-cpi gives the consumer price index, all items, with 2018 = 100. For 2006-2020 it comes from the annual statistical bulletin of the Central Bank of Jordan, with the Department of Statistics as source [@cbj-annual-statistical-bulletin, table 45], which rebases the years before 2018 to 2018 = 100; for 2021-2025 from the statistical yearbook of the Department of Statistics [@dos-statistical-yearbook-2025, table 22.1.4]. The yearly inflation rates printed in the yearbook for 2019-2021 [@dos-statistical-yearbook-2025, table 22.1.5] agree with the series. The index rose from 102.5 in 2021 to 112.7 in 2025, an increase of about 10 % (calculated).

@@ -99,6 +99,16 @@ PDF en 403).
    aux comptes nationaux plutôt qu'au budget. Leur matière (lois de budget, bulletin du MoF) relève du budget
    et des SFP. La décision du 24/12 (laisser) reste en vigueur ; à rouvrir avec ce cadre (voir backlog).
 
+## Dans le guide (27/12, GUI-45)
+
+Volume framework, section « National accounts » : sous-sections sec-fw-na-system (système, bases, comptes
+publiés), sec-fw-gfs (MSFP, champ des administrations publiques d'après le bulletin 2008-12, p. 7-8 du PDF)
+et sec-fw-na-operations (tableau tbl-fw-operations, engendré par scripts/vue_operations.py depuis
+plan-macro.yml). Rattachements complétés : côté, secteurs (snf, sf, apu, ménages), compte
+(revenus_primaires : TGV, subventions ; distribution_secondaire : IR, IS, cotisations, prestations).
+Relus le 27/12 : métadonnées § 3.3-7.1 ; annuaire 2025 p. 265 (p. 283 du PDF) ; CBJ 1964-2013 p. 109 (OCR) ;
+avant-propos des bulletins 2008-12 (p. 5) et 2020-12 (p. 5, MSFP 2014).
+
 ## Lacunes
 
 - Rapports du FMI 2021 et 2025, pages DQAF du DSBB : non ouverts (403 ou délai).

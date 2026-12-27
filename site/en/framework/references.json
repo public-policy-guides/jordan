@@ -428,5 +428,56 @@
   "URL": "https://statisticaldb.cbj.gov.jo/Browser/index",
   "note": "cbj-statisticaldb-recettes-domestiques-mensuel-2009-2026-ar.json.gz ; sha256 b449ac029e6368e9f8a06f125be0e329a0c449d42321565eca20353bcc0675a7 ; 17 272 o ; API JSON ; capture 2026-12-08 ; sommes annuelles 2025 hors loi de budget (données de 2025 comprises dans la couverture)",
   "title-short": "CBJ statistical database, node 103"
+ },
+ {
+  "id": "dos-national-accounts-metadata",
+  "type": "dataset",
+  "title": "Metadata of the annual national accounts (Annual Accounts)",
+  "author": [
+   {
+    "literal": "Department of Statistics, Jordan"
+   }
+  ],
+  "URL": "https://dosweb.dos.gov.jo/Databank/Metadata/Annual_Accounts.xlsx",
+  "note": "dos-comptes-nationaux-annuels-en.xlsx (feuilles arabe et anglaise) ; items 3.3, 4.2, 4.3, 5.1, 6.2, 6.4, 7.1 ; capture 2026-12-26",
+  "title-short": "DoS national accounts metadata"
+ },
+ {
+  "id": "cbj-annual-statistical-data-1964-2013",
+  "type": "report",
+  "title": "Annual Statistical Data 1964-2013",
+  "author": [
+   {
+    "literal": "Central Bank of Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "note": "cbj-donnees-statistiques-annuelles-1964-2013-ar.pdf (scanné, sans couche texte ; p. 109 du PDF lue par OCR : SCN 1968, base 1994)"
+ },
+ {
+  "id": "mof-ggf-bulletin-2021-01",
+  "type": "report",
+  "title": "نشرة مالية الحكومة العامة، المجلد 22، العدد 12 (كانون الثاني 2021)",
+  "author": [
+   {
+    "literal": "وزارة المالية، مديرية الدراسات والسياسات الاقتصادية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/arabic_jan2021_final_compressed.pdf",
+  "note": "données à fin décembre 2020 ; copie Wayback 20240702003423 ; mof-bulletin-mensuel-2020-12-ar.pdf"
  }
 ]
