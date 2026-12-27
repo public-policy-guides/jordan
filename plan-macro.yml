@@ -10,6 +10,15 @@ serie_pib: jo-pib-courant          # base 2023 (colonne base du cache), 2008-202
 unite: million JD
 serie_prix: jo-deflateur-pib       # déflateur implicite du PIB, 2023 = 100 (lu 2008-2024, calculé 2025)
 annee_prix: 2025                   # comme scripts/constant_dinars.py (ANNEE_BASE)
+# Secteurs institutionnels (vue par opération, scripts/vue_operations.py). Les comptes du DoS ne
+# publient aucun compte de secteur (docs/notes/comptes-nationaux-cadre.md § 2) : côté, secteurs et
+# compte ci-dessous sont des CLASSEMENTS SCN 2008 PAR LE GUIDE, non des valeurs publiées.
+secteurs:
+  snf: non-financial corporations
+  sf: financial corporations
+  apu: general government
+  menages: households
+  rdm: rest of the world
 denominateurs:
   recettes_fiscales: {serie: jo-budget-recettes-fiscales, libelle: tax revenue}
   recettes_publiques: {serie: jo-budget-recettes-publiques, libelle: general revenue}
@@ -23,6 +32,10 @@ rattachements:
     ligne_tofe: Tax revenue
     # Article 1111 (individus et salariés) ; le chapitre 111 entier (sociétés et contribution
     # nationale comprises) est jo-budget-impots-revenu.
+    cote: ressources
+    secteur_verse: [menages]
+    secteur_recoit: [apu]
+    compte: distribution_secondaire
     serie_rendement: jo-budget-ir-personnes
     denominateurs: [recettes_fiscales, recettes_publiques]
     ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
@@ -36,6 +49,10 @@ rattachements:
     operation: D.51
     libelle_operation: taxes on income
     ligne_tofe: Tax revenue
+    cote: ressources
+    secteur_verse: [snf, sf]
+    secteur_recoit: [apu]
+    compte: distribution_secondaire
     serie_rendement: jo-budget-ir-societes
     denominateurs: [recettes_fiscales, recettes_publiques]
     ruptures:
@@ -49,6 +66,10 @@ rattachements:
     operation: D.211
     libelle_operation: value added type taxes
     ligne_tofe: Tax revenue
+    cote: ressources
+    secteur_verse: []                 # D.21 n'est pas réparti par secteur (économie totale)
+    secteur_recoit: [apu]
+    compte: revenus_primaires
     serie_rendement: jo-budget-taxe-ventes
     serie_comptes: jo-impots-nets-produits
     libelle_comptes: Net taxes on products, national accounts
@@ -62,7 +83,15 @@ rattachements:
   - ref: social-security
     libelle: Social security contributions
     operation: D.61
+    libelle_operation: social contributions
+    cote: ressources
+    secteur_verse: [menages]          # SCN 2008 : cotisations patronales comprises, versées par les ménages
+    secteur_recoit: [apu]             # la SSC est dans les administrations publiques (bulletin MoF 2008-12, p. 8)
+    compte: distribution_secondaire
     serie_rendement:     # a_reconstituer : cotisations hors budget général (rapports de la SSC)
+    volume: social-security
+    chapitre: _social_security
+    ancre: sec-ss-calculation
 
   - ref: national-aid-fund
     libelle: Recurrent cash aid of the National Aid Fund (table 6)
@@ -71,6 +100,10 @@ rattachements:
     libelle_operation: social benefits other than social transfers in kind
     # Ligne « المعونة النقدية المتكررة » du tableau 6 des lois de budget (réalisé 2015-2024) ;
     # avant 2015 classée dans le soutien aux unités (jo-budget-soutien-unites) : pas de raccord.
+    cote: emplois
+    secteur_verse: [apu]              # le NAF est une unité à budget propre des APU (bulletin MoF 2008-12, p. 7)
+    secteur_recoit: [menages]
+    compte: distribution_secondaire
     serie_rendement: jo-budget-naf-aide-recurrente
     denominateurs: [depenses_publiques]
     ruptures:            # catalog.yml : périmètre du budget général (dénominateur)
@@ -92,6 +125,10 @@ rattachements:
     # espèces et aliments du bétail (tableau 6 de la loi 2021, p. 8) : ni ici ni en D.62 tant que
     # la ventilation n'est pas publiée (décision humaine du 2026-12-11 ;
     # docs/notes/subsidies-d62-avis-2026-12-11.md § 3).
+    cote: emplois
+    secteur_verse: [apu]
+    secteur_recoit: [snf]             # producteurs résidents (SCN 2008 § 7.98) ; bénéficiaires non publiés
+    compte: revenus_primaires
     serie_rendement: jo-budget-art-253
     denominateurs: [depenses_publiques]
     ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
@@ -108,6 +145,10 @@ rattachements:
     ligne_tofe: Current expenditure
     # Ligne « تعويض دعم المحروقات » ; hors article 253 (loi 2014, tableaux 6 et 14) ; article 272
     # probable, non lu (avis du 2026-12-11 § 1.4). Assistance sociale en espèces.
+    cote: emplois
+    secteur_verse: [apu]
+    secteur_recoit: [menages]
+    compte: distribution_secondaire
     serie_rendement: jo-budget-compensation-carburants
     denominateurs: [depenses_publiques]
     volume: subsidies
@@ -123,6 +164,10 @@ rattachements:
     # La loi de budget classe l'article 255 dans le groupe 25 « الإعانات » (loi 2018, p. 18) ;
     # reclassé ici en prestation sociale (SCN 2008 § 7.99 ; définitions du MoF, bulletin 2026,
     # p. 10). Un seul point : réalisé 2018 = 161,13 M JD.
+    cote: emplois
+    secteur_verse: [apu]
+    secteur_recoit: [menages]
+    compte: distribution_secondaire
     serie_rendement: jo-budget-filet-social-nominatif
     denominateurs: [depenses_publiques]
     volume: subsidies

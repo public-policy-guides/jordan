@@ -99,6 +99,25 @@ sections:
           Department of Statistics, former national accounts series (base 1994, ISIC 3),
           table 1. Not linked to the base 2023 series of the table above: the levels differ
           in the years both bases cover (2008-2009).
+    sous_sections:     # GUI-45 (27/12) ; matière : docs/notes/comptes-nationaux-cadre.md
+      - id: na-system
+        titre: The system of accounts
+        etablit: >-
+          2008 SNA, bases 1994 (1968 SNA) / 2016 (CBJ) / 2023; only the production approach is
+          published; no institutional sector account; net taxes on products as the only tax line.
+      - id: gfs
+        titre: Government finance statistics
+        etablit: >-
+          MoF bulletin: GFSM 2001 (December 2008), GFSM 2014 (January 2021); general government =
+          budgetary central government, own-budget agencies, municipalities, Social Security
+          Corporation; the general budget covers the first only; no bridge table found.
+      - id: na-operations
+        titre: The schemes in the national accounts
+        etablit: >-
+          Each scheme of plan-macro.yml by transaction, account, payer and receiver, classified
+          by the guide (no sector accounts published); weight read from budget series.
+        blocs:
+          - {type: inclusion, chemin: _gen/fw-operations.md}   # scripts/vue_operations.py
   - id: prices
     type: autre
     titre: Consumer prices
