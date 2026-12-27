@@ -34,7 +34,7 @@ etapes:
     textes:
       - titre: Income Tax Law No. 57 of 1985
         article: art. 17 A and C
-        jo: Official Gazette, p. 1411
+        jo: Official Gazette No. 3343, 1 October 1985, p. 1411
 
   - id: modif-1985-taux
     periode: before 2010
@@ -52,6 +52,7 @@ etapes:
     textes:
       - titre: Income Tax Law No. 57 of 1985 (consolidated text)
         article: art. 16 B
+        jo: Official Gazette No. 3343, 1 October 1985 (original law, as printed in the note of the ISTD consolidated text)
 
   - id: aseza-2000
     periode: 2000 onwards
@@ -109,7 +110,7 @@ etapes:
     textes:
       - titre: Investment Law No. 30 of 2014
         article: art. 5, 11, 14
-        jo: Official Gazette, p. 6023
+        jo: Official Gazette, p. 6023; issue No. 5308 of 16 October 2014 as given by the Companies Control Department (issue not seen)
       - titre: Regulation No. 44 of 2016 on the reduction of income tax in the least developed areas
         article: art. 4-5
         jo: Official Gazette No. 5392, 17 April 2016, p. 2114-2118

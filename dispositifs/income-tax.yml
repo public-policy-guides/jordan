@@ -50,7 +50,7 @@ etapes:
     textes:
       - titre: Income Tax Law No. 57 of 1985
         article: art. 13 (allowances), art. 17 (schedule)
-        jo: Official Gazette, p. 1403, 1409 and 1411
+        jo: Official Gazette No. 3343, 1 October 1985, p. 1403, 1409 and 1411
 
   - id: loi-2009
     periode: 2010-2014
@@ -132,6 +132,7 @@ etapes:
     textes:
       - titre: Executive Instructions No. 2 of 2019 on income tax withholding
         article: art. 3, 5, 7 C, 8, 16
+        jo: Official Gazette No. 5558, 31 January 2019, p. 380, as given by Adaleh and Sarhint (issue not seen)
 
   - id: 2020-exemptions
     periode: 2020 onwards
