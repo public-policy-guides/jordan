@@ -1,0 +1,74 @@
+# Plan du chapitre « Cash compensation for the removal of subsidies » (volume subsidies), édition anglaise.
+# Scindé du plan du cœur (subsidies-subsidies-plan.yml), découpe GUI-47 § 2, validée par l'auteur
+# (Q179 a ; U1 oui, pas de U2). Promotion : la section devient le titre de niveau 1, ses ### passent en ##. Classe .domicile-unique (U4, tranché par core). Matériau inchangé : docs/notes/subsidies-research-note.md,
+# docs/notes/subsidies-legal-note.md, dispositifs/subsidies.yml. Aucun fait ajouté. Le préfixe `sub`
+# reste celui du volume (noms des blocs engendrés inchangés).
+chapitre:
+  titre: Cash compensation for the removal of subsidies
+  ancre: sec-sub-cash-compensation
+  prefixe: sub
+qmd: site/en/subsidies/_subsidies_compensation.qmd
+date_etat: "2026-01-01"
+base_legislative: false
+sections:
+  - id: cash-compensation
+    type: secondaire
+    titre: Cash compensation for the removal of subsidies
+    recherche:
+      - '"تعويض دعم المحروقات"'
+      - '"دعم الخبز"'
+      - '"الدعم النقدي لمستحقيه"'
+    etablit: >-
+      The two compensations born of the reforms: the fuel cash transfer (2012-2014) and the bread
+      support programme (2018-2020, third phase through the National Aid Fund), who received
+      them and what the budget paid.
+    prose:
+      - >-
+        Born of the reforms of 2012 and 2018 (links). Frontier, one sentence at the head: the
+        Fund's own programmes (Takaful, Unified Cash Transfer, recurrent aid) are in the volume on
+        cash transfers; the compensations are told here because they replace a price subsidy.
+    sous_sections:
+      - id: fuel-transfer
+        titre: "The fuel cash transfer, 2012-2014"
+        etablit: >-
+          Threshold, amount, cap, instalments and planned beneficiaries (IMF and MEFP, 2013); the
+          budget line actually paid (106.5, 193.4 and 176.6 million JD, 2012-2014).
+        prose:
+          - >-
+            Mechanism (IMF CR 13/130, Box 2; MEFP ¶ 9; family external report): families with an
+            annual income below 10,000 JD, if the oil price is above 100 dollars a barrel; 70 JD
+            per person a year (MEFP; « about $100 » in the IMF box: give both); at most six
+            members; three instalments, the first at the end of 2012; about 862,000 families or
+            4.6 million persons planned; 300 million JD planned for 2013.
+          - >-
+            The budget line « تعويض دعم المحروقات »: actual 106.5 (2012), 193.4 (2013), 176.6
+            million JD (2014), zero from 2015; the gap with the 300 million planned is stated, not
+            explained. Whether the 2012 line is inside the combined heading of 2012 is not
+            established: do not add them. Targeting: transfer « more broad-based than expected »,
+            unified registry planned (IMF ¶ 14, 17), quoted as the IMF's words.
+        todo:
+          - "(documentaliste) instructions du transfert, bénéficiaires réalisés (2012-2014), texte de fin du transfert"
+      - id: bread-programme
+        titre: "The bread support programme, 2018-2020"
+        etablit: >-
+          The cash support line of 2018-2020 in the budget, and the third phase of the bread
+          programme paid by the National Aid Fund in 2020 (households, persons, amount).
+        prose:
+          - >-
+            Budget: article 255 (2018, 171 million JD estimated; actual 161.1 million JD), then
+            article 256 « شبكة الأمان الاجتماعي ودعم السلع » (actual 160.0 in 2019, 113.1 million
+            JD in 2020); table 6 prints the 2019-2020 heading as « الدعم بما فيه الدعم النقدي ودعم
+            الاعلاف »: give the heading of the table used, not both mixed.
+          - >-
+            Fund, annual report 2020 (family administrative): registration from the start of
+            2020, families of the armed forces paid by their institutions, Fund beneficiaries
+            eligible without application, more than 1.5 million applications, targeting with 57
+            indicators; totals 1,096,821 households, 4,369,469 persons, 102,213,072 JD, period of
+            payment not stated. Do not compare with the 113.1 million JD of the budget and do not
+            divide into an amount per person.
+          - >-
+            Table of the seven groups (households, persons, JD) only after re-reading the page
+            image (row matching a_verifier); until then totals only.
+        todo:
+          - "(documentaliste) relire à l'image NAF 2020, p. 40-41 (appariement des lignes, graphiques sexe et mode de paiement) ; période couverte par les 102,2 M JD"
+          - "(documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2"

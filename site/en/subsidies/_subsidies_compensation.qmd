@@ -1,0 +1,40 @@
+# Cash compensation for the removal of subsidies {#sec-sub-cash-compensation .domicile-unique}
+
+The programmes of the National Aid Fund that are not tied to a subsidy, the Takaful programmes, the Unified Cash Transfer and the monthly financial aid, are presented in the volume on [cash transfers](../cash-transfers/_cash_transfers.html#sec-ct-programmes). The compensations told here are those that replaced a subsidy on a product: the fuel cash transfer, born of the reform of November 2012 (@sec-sub-reform-2012), and the bread support programme, born of the reform of 2018 (@sec-sub-reform-2018). In both cases the State, having let the price of the product rise, pays households a sum meant to offset the loss, and chooses which households receive it.
+
+## The fuel cash transfer, 2012-2014 {#sec-sub-fuel-transfer}
+
+The fuel cash transfer is known from the IMF report of 2013 and from the authorities' Memorandum of Economic and Financial Policies annexed to it; the instructions that set it up are not seen. According to the IMF, the transfer, “estimated at 1.1 percent of GDP in 2013”, compensated families with an annual income below 10,000 JD, about 14,100 US dollars, some 70 % of the population, as long as the oil price stayed above 100 dollars a barrel. It amounted to “about $100 per person per year”, was capped at six members of a family and was paid in three instalments, the first in the last weeks of 2012 [@imf-cr-13-130-2013, Box 2]. The memorandum gives the amount in dinars, 70 JD per person a year, which is the same sum at the exchange rate of the dinar, and plans 300 million JD for 2013, with “about 862,000 families or 4.6 million individuals (over 70 percent of the population)” as beneficiaries [@imf-cr-13-130-2013, MEFP ¶ 9].
+
+<!-- TODO (documentaliste) instructions du transfert, bénéficiaires réalisés (2012-2014), texte de fin du transfert -->
+
+The budget laws carry the transfer on the line « تعويض دعم المحروقات »: 106.5 million JD paid in 2012, 193.4 million JD in 2013 and 176.6 million JD in 2014, and nothing from 2015 (@tbl-sub-compensation). The amount paid in 2013 is below the 300 million JD that the memorandum planned for the year; the budget laws do not explain the difference. In 2012 the compensation line is printed apart from the combined heading of foodstuffs and fuels, and whether the combined heading also includes it is not established: the two lines are not added here.
+
+The IMF judged the targeting of the transfer, the selection of the families entitled to it, too wide. The transfer, it wrote in 2013, was “more broad-based than expected”, and according to the World Bank “all households receiving the transfer are, on average, overcompensated”; the authorities proposed to add property (land, cars) to the criteria and to set up “a national unified registry for targeting of subsidies” within a programme unit of the Ministry of Finance, a milestone set for October 2013 [@imf-cr-13-130-2013, ¶ 14 and 17]. [Targeting](#g-targeting), here, means the selection of beneficiary households by a rule applied to their data; the [unified national registry](#g-unified-national-registry) is the database of households on which such a rule can be run.
+
+## The bread support programme, 2018-2020 {#sec-sub-bread-programme}
+
+The cash support to households that followed the cut of 2018 appears first in the economic classification of the budget laws. Article 255, « شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه » (social safety net / cash support to those entitled to it), receives 171 million JD estimated for 2018, and 161.1 million JD are paid that year [@jo-budget-law-2020, p. 25]. From 2019 the money moves to article 256, « شبكة الأمان الاجتماعي ودعم السلع » (social safety net and subsidy on goods): 160.0 million JD paid in 2019 and 113.1 million JD in 2020 [@jo-budget-law-2021, p. 27; @jo-budget-law-2022, p. 28]. The [social safety net](#g-social-safety-net) is the budget programme that pays cash support to eligible households; its name already appeared, together with the subsidy on goods, in a programme of the budget law for 2009 [@jo-budget-law-2009, art. 12].
+
+The annual report of the National Aid Fund for 2020 describes the third phase of the programme, which the government decided to run through the Fund [@naf-annual-report-2020, pp. 38-39 of the printed report]. Registration opened “with the start of 2020” to all families, except the families of the armed forces and the security services, which their own institutions paid; households already receiving the monthly aid or the complementary support of the Fund were eligible without applying. More than one and a half million families applied. The Fund selected those entitled with its targeting system, which uses 57 indicators of living standards, after checking them against the unified national registry. In total the programme reached 1,096,821 households and 4,369,469 persons, and paid 102,213,072 JD; the report does not state the period of payment that this amount covers. It is therefore not compared with the 113.1 million JD of the budget for 2020, nor divided into an amount per person. The report also breaks these totals down by seven groups of beneficiaries (@tbl-sub-bread-groups). Workers of the private sector without regular employment are the largest group, with 333,601 households and 31.5 million JD; the families of the armed forces and the security services, paid through their own institutions, come second, with 280,000 households.
+
+| Group of beneficiaries | Households | Persons | Amount paid<br>(JD) |
+|---|---:|---:|---:|
+| Military and civil retirees and retirees of social security | 175,071 | 768,397 | 16,996,581 |
+| Regular workers of the private sector and their families | 92,486 | 403,307 | 8,920,962 |
+| Members of the armed forces and security services and their families | 280,000 | 806,409 | 21,773,043 |
+| Beneficiaries of the monthly aid of the National Aid Fund | 105,000 | 333,333 | 9,000,000 |
+| Public sector employees and their families | 71,710 | 348,150 | 7,700,913 |
+| Irregular workers of the private sector and their families | 333,601 | 1,425,865 | 31,539,456 |
+| Beneficiaries of the complementary support of the National Aid Fund | 38,953 | 284,008 | 6,282,117 |
+| Total | 1,096,821 | 4,369,469 | 102,213,072 |
+
+: Beneficiaries of the bread support programme by group, 2020 {#tbl-sub-bread-groups}
+
+Source: [@naf-annual-report-2020, table « توزيع المستفيدين من دعم الخبز حسب الشرائح », p. 38 of the printed report, p. 40 of the PDF file]; group names are our translation. Values transcribed from the report for this table; the groups add up to the printed total. The amount column is headed « المبلغ المصروف/د » (amount paid, JD); the period it covers is not stated.
+
+Two charts on the next page of the report split the beneficiaries by sex, 85 % men and 15 % women, and by means of payment, 56 % to a bank account and 44 % to an electronic wallet; the report does not say whether households or heads of household are counted [@naf-annual-report-2020, p. 39 of the printed report]. The report of the Fund for 2021 no longer mentions the programme, and states neither its end nor a later phase [@naf-annual-report-2021].
+
+<!-- TODO (documentaliste) période couverte par les 102,2 M JD (non indiquée par NAF 2020 ; NAF 2019 absent du corpus) ; graphiques relus à l'image le 2026-12-14 (docs/notes/subsidies-pistes-corpus-2026-12-14.md) -->
+
+<!-- TODO (documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2 -->

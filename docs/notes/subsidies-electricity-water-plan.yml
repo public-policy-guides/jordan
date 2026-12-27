@@ -1,0 +1,55 @@
+# Plan du chapitre « "Electricity and water: subsidies outside the general budget" » (volume subsidies), édition anglaise.
+# Scindé du plan du cœur (subsidies-subsidies-plan.yml), découpe GUI-47 § 2, validée par l'auteur
+# (Q179 a ; U1 oui, pas de U2). Promotion. Matériau inchangé : docs/notes/subsidies-research-note.md,
+# docs/notes/subsidies-legal-note.md, dispositifs/subsidies.yml. Aucun fait ajouté. Le préfixe `sub`
+# reste celui du volume (noms des blocs engendrés inchangés).
+dispositif: dispositifs/subsidies.yml
+chapitre:
+  titre: "Electricity and water: subsidies outside the general budget"
+  ancre: sec-sub-electricity-water
+  prefixe: sub
+qmd: site/en/subsidies/_subsidies_electricity_water.qmd
+date_etat: "2026-01-01"
+base_legislative: false
+sections:
+  - id: electricity-water
+    type: secondaire
+    titre: "Electricity and water: subsidies outside the general budget"
+    recherche:
+      - '"شركة الكهرباء الوطنية"'
+      - '"سلطة المياه"'
+      - '"هيئة تنظيم قطاع الطاقة والمعادن"'
+      - '"تعرفة الكهرباء"'
+    etablit: >-
+      The electricity subsidy is not in the central government budget: the IMF measures it as the
+      gap between NEPCO's cost-recovery price and the wholesale price; NEPCO's debt and losses;
+      the regulator; water in one paragraph.
+    prose:
+      - >-
+        Definition and figures (IMF CR 12/120, note 2; family external report): 161 million JD
+        in 2010, about 1.1 billion JD in 2011 (3.8 % of GDP, IMF figure); NEPCO debt 453 million
+        JD (end 2010) to 1.3 billion (end 2011, estimate); cause given by the IMF: interruptions
+        of Egyptian gas.
+      - >-
+        Regulator: Electricity Sector Regulatory Commission (chapter 8132, budgets 2009-2014),
+        Energy and Minerals Regulatory Commission (chapter 8180, from 2015); the text creating it
+        is not seen. 2016: tariff adjustment mechanism (IMF end-of-mission statement, 14 November
+        2016), decision not seen. No tariff, no kWh threshold, no law number.
+      - >-
+        Accounts: the 2023 medium-term fiscal framework publishes a primary deficit « including
+        NEPCO and water ». Combined NEPCO and Water Authority debt: about 6.7 billion JD mid-2017
+        (MoF half-year report 2017, p. 14); the mid-2018 figure is not given (OCR altered, the two
+        notes disagree). NEPCO « total revenues » negative in table 54 of the MoF bulletin 2026:
+        only after the reading as net result is confirmed.
+      - >-
+        Water: one sentence: the budget finances projects of the Water Authority (capital
+        expenditure); no tariff or implicit subsidy documented.
+    blocs:
+      - type: registre
+        titre: "Electricity outside the budget, 2015-2022: regulator, tariff mechanism and household tariff, date by date"
+        regime: electricity
+        ancres: true
+    todo:
+      - "(documentaliste) tarifs, décisions de l'EMRC, réforme tarifaire, subvention de l'électricité après 2013 ; tableaux 53-58 du bulletin MoF 2026"
+      - "(donnees) dette NEPCO + WAJ mi-2018 : 7,3 Md JD (note documentaire) contre ~3 Md JD (note juridique), même source p. 12 : relire à l'image"
+      - "(documentaliste) eau : tarifs et subvention implicite"
