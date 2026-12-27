@@ -38,7 +38,7 @@ The tax is levied on the supply and import of goods and services. A registered p
 | Goods of Schedule 2, sales in free zones, exports | 0 % (zero-rated) | art. 7 a |
 | Goods of Schedule 3 | Exempt | art. 7 b |
 | Goods and services listed in schedules whose titles state 2, 4, 5 and 10 % | 2 %, 4 %, 5 % and 10 % | schedules of the tax administration, 2020 [@istd-gst-schedules-2020-ar, pp. 9-16] |
-| Services consumed in development zones | 7 % | Regulation No. 120 of 2015, art. 4 [@jo-gst-regulation-120-2015] |
+| Listed services consumed by a registered enterprise in a development zone | 7 % | Regulation No. 120 of 2015, art. 4 [@jo-gst-regulation-120-2015]; since 2023, Regulation No. 7 of 2023, art. 129, which repeals it (art. 194 J) [@jo-regulation-investment-environment-7-2023, art. 129, Official Gazette p. 857; art. 194 J, p. 882] |
 
 : Rates and treatments under the general sales tax, consolidated law of 2022-2023 {#tbl-gst-rates}
 

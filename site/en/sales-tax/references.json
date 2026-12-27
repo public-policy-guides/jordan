@@ -492,5 +492,26 @@
     "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/1.pdf",
     "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2023-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2023-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/2.pdf",
     "title-short": "General Budget Law 2023"
+  },
+  {
+    "id": "jo-regulation-investment-environment-7-2023",
+    "type": "legislation",
+    "title": "نظام رقم (7) لسنة 2023، نظام تنظيم البيئة الاستثمارية (صادر بمقتضى الفقرة (أ) من المادة (51) من قانون البيئة الاستثمارية رقم (21) لسنة 2022)",
+    "title-short": "Regulation No. 7 of 2023 regulating the investment environment",
+    "authority": "المملكة الأردنية الهاشمية",
+    "container-title": "الجريدة الرسمية",
+    "number": "5842",
+    "page": "810",
+    "URL": "https://www.moin.gov.jo/wp-content/uploads/2023/04/نظام-تنظيم-البيئة-الاستثمارية-7-لسنة-2023.pdf",
+    "note": "texte arabe officiel lu à l'image du JO : fichier moin-reglement-7-2023-environnement-investissement-ar.pdf (copie Wayback du 2023-04-10 de moin.gov.jo, 84 p.) ; p. 810 : décision du Conseil des ministres du 26/1/2023, art. 51 A de la loi 21/2022, art. 1 ; art. 20 (pp. 818-819), 21-22 (p. 819), 194 ز (p. 882) lus (vérifié 2026-12-27) ; JO n° 5842 du 12/2/2023 : mention manuscrite en tête de la p. 810 imprimée, concordante avec jordan-lawyer.com et la circulaire 30146 de la chambre d'industrie d'Amman ; traduction anglaise du ministère (non officielle) : moin-reglement-7-2023-environnement-investissement-en.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          2,
+          12
+        ]
+      ]
+    }
   }
 ]
