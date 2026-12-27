@@ -1,0 +1,56 @@
+# Plan du chapitre « Targeted aid and additional services » (volume cash-transfers), édition
+# anglaise. Scindé du plan du cœur (cash-transfers-cash-transfers-plan.yml), découpe GUI-47 § 3,
+# validée par l'auteur (Q179 a). Matériau inchangé : docs/notes/cash-transfers-research-note.md,
+# dispositifs/national-aid-fund.yml. Aucun fait ajouté ; sections déplacées telles quelles.
+# Promotion (sec-ct-other-aid passe au niveau 1, ancre conservée), pas de chapeau.
+dispositif: dispositifs/national-aid-fund.yml
+chapitre:
+  titre: Targeted aid and additional services
+  ancre: sec-ct-other-aid
+  prefixe: ct
+qmd: site/en/cash-transfers/_cash_transfers_other_aid.qmd
+date_etat: "2025-05-01"
+base_legislative: false
+sections:
+  - id: other-aid
+    type: secondaire
+    titre: Targeted aid and additional services
+    etablit: >-
+      Aid that adjusts the Fund's two monthly programmes for an event, a need or a group: emergency,
+      immediate and rehabilitation aid; winter aid and fuel support; services in kind including
+      health insurance; and, outside the Fund, bread support and school feeding.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante ; prose et blocs non détaillés ici (voir le .qmd)"
+    sous_sections:
+      - id: targeted-aid
+        titre: Emergency, immediate and rehabilitation aid
+        type: autre
+        etablit: >-
+          Four kinds of targeted aid: emergency aid, immediate aid, physical rehabilitation aid and
+          quarterly additional aid, with households and amounts for 2022 and earlier years.
+        todo:
+          - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante"
+      - id: winter-aid
+        titre: Winter aid and fuel support
+        type: autre
+        etablit: >-
+          Winter aid paid each December to all households of the Fund, and a fuel support added in
+          2022, both by household size (tbl-ct-winter).
+        todo:
+          - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante"
+      - id: services
+        titre: Services in kind and health insurance
+        type: autre
+        etablit: >-
+          Takaful+ services: civil health insurance, solar energy systems, Makani centres, food
+          parcels, training and employment, under the civil health insurance regulation of 2004.
+        todo:
+          - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante"
+      - id: bread-school
+        titre: Bread support and school feeding
+        type: autre
+        etablit: >-
+          The bread support programme, paid through the Fund's targeting system since 2020; school
+          feeding, run by the Ministry of Education outside the Fund.
+        todo:
+          - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante"

@@ -12,6 +12,8 @@ book:
   chapters:
   - index.qmd
   - _cash_transfers.qmd
+  - _cash_transfers_takaful.qmd
+  - _cash_transfers_other_aid.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

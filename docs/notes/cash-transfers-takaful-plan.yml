@@ -1,0 +1,44 @@
+# Plan du chapitre « Takaful, the emergency transfers and the World Bank project, 2019-2021 »
+# (volume cash-transfers), édition anglaise. Scindé du plan du cœur
+# (cash-transfers-cash-transfers-plan.yml), découpe GUI-47 § 3, validée par l'auteur (Q179 a, C1).
+# Matériau inchangé : docs/notes/cash-transfers-research-note.md, dispositifs/national-aid-fund.yml.
+# Aucun fait ajouté ; sections déplacées telles quelles. Titre neuf, chapeau au .qmd.
+dispositif: dispositifs/national-aid-fund.yml
+chapitre:
+  titre: Takaful, the emergency transfers and the World Bank project, 2019-2021
+  ancre: sec-ct-takaful
+  prefixe: ct
+qmd: site/en/cash-transfers/_cash_transfers_takaful.qmd
+date_etat: "2025-05-01"
+base_legislative: false
+sections:
+  - id: takaful-1
+    type: secondaire
+    titre: Takaful-1, the complementary support programme, 2019-2021
+    etablit: >-
+      Takaful-1, launched in May 2019 under art. 8 of the law of 1986, extended the Fund's aid to
+      poor Jordanian households outside its existing programmes; its formula and cohorts, 2019-2021,
+      before it became the Unified Cash Transfer in 2022.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante ; prose et blocs non détaillés ici (voir le .qmd)"
+      - "(documentaliste) instructions originales du programme Takaful-1 (2019) et leurs modifications 2020-2021 non trouvées (RECHERCHE JO-NAF-001)"
+  - id: emergency
+    type: secondaire
+    titre: The emergency transfers of 2020 and 2021
+    etablit: >-
+      Takaful-2 (daily-wage workers, April-June 2020) and Takaful-3 (2021), temporary emergency
+      cash transfers of the Covid-19 crisis, closed in December 2021; their scale and households
+      reached.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante ; prose et blocs non détaillés ici (voir le .qmd)"
+      - "(documentaliste) base juridique des transferts d'urgence (instructions, décision) non identifiée (RECHERCHE JO-NAF-001)"
+  - id: world-bank
+    type: rendement
+    titre: The World Bank project P173974
+    etablit: >-
+      The Emergency Cash Transfer COVID-19 Response Project of the World Bank, approved June 2020,
+      1,014.17 million USD committed, financing part of Takaful-1 and the emergency transfers,
+      disbursed on performance-based conditions.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante ; prose et blocs non détaillés ici (voir le .qmd)"
+      - "(documentaliste) Restructuring Paper RES01164 et RSA AF 2021 non versés au corpus"

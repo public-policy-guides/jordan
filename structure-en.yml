@@ -162,9 +162,11 @@ parties:
     chapitres:
     - index.qmd
     - _cash_transfers.qmd
+    - _cash_transfers_takaful.qmd
+    - _cash_transfers_other_aid.qmd
     annexes:
     - _glossaire.qmd
-    policies: [national-aid-fund]
+    policies: [{id: national-aid-fund, chapter: _cash_transfers.qmd}]
     founding: {national-aid-fund: loi-1986}
     weight: {ref: national-aid-fund, label: fig-cash-transfers-weight, caption: 'What the recurrent cash aid of the National Aid Fund weighs: actual spending as a share of GDP and of general expenditure'}
     adjacent_topics:
