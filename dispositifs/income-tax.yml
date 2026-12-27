@@ -163,6 +163,7 @@ etapes:
     textes:
       - titre: Regulation No. 59 of 2015 on tax returns, records, documents and profit rates (as amended)
         article: art. 6 A.3 and A.6
+        jo: Official Gazette No. 5349, 16 July 2015; amended in No. 5562 and No. 5605 (2019), as given by the ISTD consolidated text
 
 # Paramètres saisis d'après docs/notes/income-tax-research-note.md (§ 2 et 3), taux en fraction.
 # Barème : [[seuil inférieur de la tranche, taux], …], revenu imposable annuel en dinars.
