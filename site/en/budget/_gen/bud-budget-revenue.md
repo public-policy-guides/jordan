@@ -2,17 +2,17 @@
 Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
-::: {#tbl-fw-budget-revenue}
+::: {#tbl-bud-revenue-chapters}
 
 ::: {.panel-tabset}
 
 ## 📊 Data
 
-[⬇️ Download the data (with sources)](_gen/figdata/fw-budget-revenue.csv){download=""}
+[⬇️ Download the data (with sources)](_gen/figdata/bud-revenue-chapters.csv){download=""}
 
 ```{=html}
 <!--| quarto-html-table-processing: none -->
-<table id="itables_fw_budget_revenue" hidden="hidden">
+<table id="itables_bud_revenue_chapters" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -111,7 +111,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_fw_budget_revenue_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_bud_revenue_chapters_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
       <th style="border:1px solid #ddd;padding:8px">Tax revenue</th>
       <th style="border:1px solid #ddd;padding:8px">Taxes on income and profits</th>
@@ -144,12 +144,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">6047.914961</td><td style="border:1px solid #ddd;padding:8px">1548.188646</td><td style="border:1px solid #ddd;padding:8px">4167.526060</td><td style="border:1px solid #ddd;padding:8px">2073.945738</td><td style="border:1px solid #ddd;padding:8px">792.178564</td><td style="border:1px solid #ddd;padding:8px">8914.039263</td><td style="border:1px solid #ddd;padding:8px">15.9168</td><td style="border:1px solid #ddd;padding:8px">4.0745</td><td style="border:1px solid #ddd;padding:8px">10.9680</td><td style="border:1px solid #ddd;padding:8px">5.4582</td><td style="border:1px solid #ddd;padding:8px">2.0848</td><td style="border:1px solid #ddd;padding:8px">23.4598</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">6184.306512</td><td style="border:1px solid #ddd;padding:8px">1763.220630</td><td style="border:1px solid #ddd;padding:8px">4077.905110</td><td style="border:1px solid #ddd;padding:8px">2247.811954</td><td style="border:1px solid #ddd;padding:8px">711.698873</td><td style="border:1px solid #ddd;padding:8px">9143.817339</td><td style="border:1px solid #ddd;padding:8px">15.5199</td><td style="border:1px solid #ddd;padding:8px">4.4249</td><td style="border:1px solid #ddd;padding:8px">10.2337</td><td style="border:1px solid #ddd;padding:8px">5.6410</td><td style="border:1px solid #ddd;padding:8px">1.7860</td><td style="border:1px solid #ddd;padding:8px">22.9469</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">6405.133060</td><td style="border:1px solid #ddd;padding:8px">1799.789290</td><td style="border:1px solid #ddd;padding:8px">4238.401462</td><td style="border:1px solid #ddd;padding:8px">2329.367089</td><td style="border:1px solid #ddd;padding:8px">704.570462</td><td style="border:1px solid #ddd;padding:8px">9439.070611</td><td style="border:1px solid #ddd;padding:8px">15.3899</td><td style="border:1px solid #ddd;padding:8px">4.3244</td><td style="border:1px solid #ddd;padding:8px">10.1838</td><td style="border:1px solid #ddd;padding:8px">5.5969</td><td style="border:1px solid #ddd;padding:8px">1.6929</td><td style="border:1px solid #ddd;padding:8px">22.6797</td></tr>
-</tbody></table></div><script>document.getElementById("itables_fw_budget_revenue")?.removeAttribute("hidden");document.getElementById("itables_fw_budget_revenue_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_bud_revenue_chapters")?.removeAttribute("hidden");document.getElementById("itables_bud_revenue_chapters_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_fw_budget_revenue:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_bud_revenue_chapters:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

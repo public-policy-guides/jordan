@@ -2,17 +2,17 @@
 Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
-::: {#tbl-fw-cbjdb-revenue}
+::: {#tbl-bud-cbjdb-revenue}
 
 ::: {.panel-tabset}
 
 ## 📊 Data
 
-[⬇️ Download the data (with sources)](_gen/figdata/fw-cbjdb-revenue.csv){download=""}
+[⬇️ Download the data (with sources)](_gen/figdata/bud-cbjdb-revenue.csv){download=""}
 
 ```{=html}
 <!--| quarto-html-table-processing: none -->
-<table id="itables_fw_cbjdb_revenue" hidden="hidden">
+<table id="itables_bud_cbjdb_revenue" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -111,7 +111,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_fw_cbjdb_revenue_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_bud_cbjdb_revenue_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
       <th style="border:1px solid #ddd;padding:8px">Tax revenue</th>
       <th style="border:1px solid #ddd;padding:8px">Income tax on individuals</th>
@@ -145,12 +145,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">6184.2</td><td style="border:1px solid #ddd;padding:8px">361.6</td><td style="border:1px solid #ddd;padding:8px">1276.5</td><td style="border:1px solid #ddd;padding:8px">125.0</td><td style="border:1px solid #ddd;padding:8px">103.0</td><td style="border:1px solid #ddd;padding:8px">4077.9</td><td style="border:1px solid #ddd;padding:8px">240.1</td><td style="border:1px solid #ddd;padding:8px">15.5196</td><td style="border:1px solid #ddd;padding:8px">0.9075</td><td style="border:1px solid #ddd;padding:8px">3.2034</td><td style="border:1px solid #ddd;padding:8px">0.3137</td><td style="border:1px solid #ddd;padding:8px">0.2585</td><td style="border:1px solid #ddd;padding:8px">10.2337</td><td style="border:1px solid #ddd;padding:8px">0.6025</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">6405.0</td><td style="border:1px solid #ddd;padding:8px">396.2</td><td style="border:1px solid #ddd;padding:8px">1229.7</td><td style="border:1px solid #ddd;padding:8px">173.9</td><td style="border:1px solid #ddd;padding:8px">109.2</td><td style="border:1px solid #ddd;padding:8px">4238.2</td><td style="border:1px solid #ddd;padding:8px">257.7</td><td style="border:1px solid #ddd;padding:8px">15.3896</td><td style="border:1px solid #ddd;padding:8px">0.9520</td><td style="border:1px solid #ddd;padding:8px">2.9547</td><td style="border:1px solid #ddd;padding:8px">0.4178</td><td style="border:1px solid #ddd;padding:8px">0.2624</td><td style="border:1px solid #ddd;padding:8px">10.1833</td><td style="border:1px solid #ddd;padding:8px">0.6192</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">6838.9</td><td style="border:1px solid #ddd;padding:8px">408.7</td><td style="border:1px solid #ddd;padding:8px">1227.6</td><td style="border:1px solid #ddd;padding:8px">148.5</td><td style="border:1px solid #ddd;padding:8px">113.6</td><td style="border:1px solid #ddd;padding:8px">4657.2</td><td style="border:1px solid #ddd;padding:8px">263.5</td><td style="border:1px solid #ddd;padding:8px">15.6343</td><td style="border:1px solid #ddd;padding:8px">0.9343</td><td style="border:1px solid #ddd;padding:8px">2.8064</td><td style="border:1px solid #ddd;padding:8px">0.3395</td><td style="border:1px solid #ddd;padding:8px">0.2597</td><td style="border:1px solid #ddd;padding:8px">10.6467</td><td style="border:1px solid #ddd;padding:8px">0.6024</td></tr>
-</tbody></table></div><script>document.getElementById("itables_fw_cbjdb_revenue")?.removeAttribute("hidden");document.getElementById("itables_fw_cbjdb_revenue_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_bud_cbjdb_revenue")?.removeAttribute("hidden");document.getElementById("itables_bud_cbjdb_revenue_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_fw_cbjdb_revenue:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_bud_cbjdb_revenue:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

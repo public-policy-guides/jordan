@@ -2,17 +2,17 @@
 Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
-::: {#tbl-fw-subsidies-support}
+::: {#tbl-bud-subsidies-support}
 
 ::: {.panel-tabset}
 
 ## 📊 Data
 
-[⬇️ Download the data (with sources)](_gen/figdata/fw-subsidies-support.csv){download=""}
+[⬇️ Download the data (with sources)](_gen/figdata/bud-subsidies-support.csv){download=""}
 
 ```{=html}
 <!--| quarto-html-table-processing: none -->
-<table id="itables_fw_subsidies_support" hidden="hidden">
+<table id="itables_bud_subsidies_support" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -111,7 +111,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_fw_subsidies_support_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_bud_subsidies_support_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
       <th style="border:1px solid #ddd;padding:8px">Social safety net</th>
       <th style="border:1px solid #ddd;padding:8px">Safety net, cash support</th>
@@ -150,12 +150,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">240.989176</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">20.101000</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">0.6342</td><td style="border:1px solid #ddd;padding:8px">None</td><td style="border:1px solid #ddd;padding:8px">0.0529</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">2.3025</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">0.1920</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">242.244901</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">25.906000</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">0.6079</td><td style="border:1px solid #ddd;padding:8px">None</td><td style="border:1px solid #ddd;padding:8px">0.0650</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">2.2014</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">0.2354</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">255.576835</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">27.964000</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">0.6141</td><td style="border:1px solid #ddd;padding:8px">None</td><td style="border:1px solid #ddd;padding:8px">0.0672</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">2.2152</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">0.2424</td></tr>
-</tbody></table></div><script>document.getElementById("itables_fw_subsidies_support")?.removeAttribute("hidden");document.getElementById("itables_fw_subsidies_support_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_bud_subsidies_support")?.removeAttribute("hidden");document.getElementById("itables_bud_subsidies_support_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_fw_subsidies_support:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_bud_subsidies_support:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

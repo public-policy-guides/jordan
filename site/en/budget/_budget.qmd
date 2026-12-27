@@ -1,7 +1,7 @@
 ---
 # Lois de budget 2010-2025 : citées en forme abrégée dans le texte, gardées dans la bibliographie.
 nocite: |
-  @jo-budget-law-2010, @jo-budget-law-2011, @jo-budget-law-2012, @jo-budget-law-2013, @jo-budget-law-2014, @jo-budget-law-2015, @jo-budget-law-2016, @jo-budget-law-2017, @jo-budget-law-2018, @jo-budget-law-2020, @jo-budget-law-2021, @jo-budget-law-2022, @jo-budget-law-2023, @jo-budget-law-2024, @jo-budget-law-2025
+  @jo-budget-law-2010, @jo-budget-law-2011, @jo-budget-law-2012, @jo-budget-law-2013, @jo-budget-law-2014, @jo-budget-law-2015, @jo-budget-law-2016, @jo-budget-law-2017, @jo-budget-law-2018, @jo-budget-law-2019, @jo-budget-law-2020, @jo-budget-law-2021, @jo-budget-law-2022, @jo-budget-law-2023, @jo-budget-law-2024, @jo-budget-law-2025
 ---
 
 # The general budget {#sec-budget}
@@ -33,7 +33,7 @@ The series are not continuous: four breaks change what the figures cover or how 
 - **Three groups make up most of current expenditure.** From 2015 to 2024, the [compensation of employees](#g-compensation-of-employees), [interest](#g-interest) and social benefits are the three largest of the eight groups of the economic classification; in 2024 they come to 47.1, 20.0 and 20.0 % of current expenditure (@tbl-bud-economic).
 - **The public debt is published in two scopes that cannot be added.** The Central Bank of Jordan gives the debt from 1990 to 2019, the Ministry of Finance from 2020 to 2025; the two series differ in scope and are not linked (@tbl-bud-debt-cbj, @tbl-bud-debt-mof).
 
-The chapter first states what each source gives and how it is dated (@sec-bud-sources). It then follows the revenue and expenditure of the general budget from 2007 to 2024 (@sec-bud-revenue-expenditure) its balance and the financing of the deficit, with the balance of the final accounts since 1967 (@sec-bud-balance, @sec-bud-balance-financing, @sec-bud-balance-long-period). The economic nature of current and capital expenditure is next (@sec-bud-current-expenditure, @sec-bud-capital-expenditure), then public expenditure by function (@sec-bud-function-expenditure) and the public debt (@sec-bud-debt). Revenue by tax and the lines of subsidies and transfers of the budget are presented in the [framework volume](../framework/_framework.html#sec-fw-public-revenue), in its section on [subsidies and transfers in the budget](../framework/_framework.html#sec-fw-subsidies) and in the tax and transfer volumes; @sec-bud-tax-revenue gathers the references.
+The chapter first states what each source gives and how it is dated (@sec-bud-sources). It then follows the revenue and expenditure of the general budget from 2007 to 2024 (@sec-bud-revenue-expenditure), then revenue by chapter and by tax (@sec-bud-revenue), its balance and the financing of the deficit, with the balance of the final accounts since 1967 (@sec-bud-balance, @sec-bud-balance-financing, @sec-bud-balance-long-period). The economic nature of current and capital expenditure is next (@sec-bud-current-expenditure, @sec-bud-capital-expenditure), then the lines of subsidies and transfers of table 6 (@sec-bud-subsidies), public expenditure by function (@sec-bud-function-expenditure) and the public debt (@sec-bud-debt). Each tax and each transfer has its own volume.
 
 <!-- TODO (documentaliste) budgets des unités gouvernementales (lois law-gu 2009-2022, au corpus GBD) : hors chapitre faute d'extraction ; à confirmer que la loi des unités n'existe plus après 2022 (registre : PDF 2023-2026 absents) -->
 
@@ -47,7 +47,7 @@ The chapter first states what each source gives and how it is dated (@sec-bud-so
 
 **The Central Bank of Jordan and the Ministry of Finance.** The annual statistical bulletin of the Central Bank of Jordan gives, in table 17, the final accounts of the central government from 1967 to 2020, taken from the Ministry of Finance, and, in tables 18 and 19, the external and domestic public debt to 2019 [@cbj-annual-statistical-bulletin, tables 17-19]. The monthly bulletins of the Ministry of Finance give the debt indicators: that of October 2026 for 2022-2025 [@mof-ggf-bulletin-2026-10, table 34], those of January 2021 and February 2022 for 2016-2021 [@mof-ggf-bulletin-2021-01, table 9; @mof-ggf-bulletin-2022-02, table 37]; the half-yearly reports of 2020 to 2022, which give the debt at the end of the previous year, agree with them [@mof-half-year-report-2021, section 6; @mof-half-year-report-2022, section 6]. Each of these sources is budgetary, but each has its own scope; they are placed side by side, never spliced.
 
-**Accounting basis.** The budget law and the Central Bank bulletin agree to the rounding for 2008 to 2020. In 2007 they differ, because the law is on a commitment basis and the bulletin on a cash basis; the difference is told in the [framework volume](../framework/_framework.html#sec-fw-public-revenue) and not repeated here.
+**Accounting basis.** The budget law and the Central Bank bulletin agree to the rounding for 2008 to 2020. In 2007 current expenditure is 3,698 million JD in the bulletin and 3,744 million JD in the budget law of 2009 [@jo-budget-law-2009]. The difference is one of accounting basis: the Ministry of Finance gives 3,744 million JD on a commitment basis and 3,698 million JD on a cash basis, the commitment basis including 46.5 million JD of rescheduled interest on external debt, which was not paid out [@mof-ggf-bulletin-2008-12, tables 2 and 4]. The bulletin takes the cash figure, the budget law the commitment figure.
 
 **The twenty-nine units of 2019.** Art. 18 of Law No. 1 of 2019 provides that, notwithstanding any other legislation, the budgets of twenty-nine governmental units listed in the article are transferred from the law of governmental units budgets to the general budget law and regulated by its provisions [@jo-budget-law-2019, art. 18; @jo-budget-law-2019-units]. The list includes the National Aid Fund, the Ministry of Awqaf and Islamic Affairs, the Media Commission, the Integrity and Anti-Corruption Commission, the Investment Commission, the Securities Commission and the Prince Hamzah Hospital. Up to the budget of 2018 these units are in the units law; the actual of 2018, published in the law of 2020, leaves them out, and the actual of 2019, published in the law of 2021, includes them [@jo-budget-law-2020; @jo-budget-law-2021]. The text gives no reason for the transfer. In January 2006 the International Monetary Fund, in its report on fiscal transparency, recommended widening the budget from a partial definition of central government to a consolidated one, so that the budgets of autonomous agencies would be submitted to Parliament with the general budget or, preferably, be integrated into it [@imf-rosc-fiscal-transparency-jordan-2006, para. 57]. This is the opinion of a third party and not the stated purpose of the law of 2019.
 
@@ -63,11 +63,43 @@ General revenue of the general budget exceeds domestic revenue by the foreign gr
 
 {{< include _gen/bud-revenue-expenditure-tableau-series.md >}}
 
-Domestic revenue is 3,628.1 million JD in 2007 and 8,734.5 million JD in 2024, 21.0 % of GDP in 2024; general revenue is 9,439.1 million JD, 22.7 % of GDP. General expenditure is 4,586.6 million JD in 2007 and 11,537.5 million JD in 2024, 27.7 % of GDP, of which 10,367.9 million JD in current expenditure (24.9 % of GDP) and 1,169.6 million JD in capital expenditure (2.8 % of GDP). The composition of domestic revenue, tax and non-tax and by chapter, is in the [framework volume](../framework/_framework.html#tbl-fw-budget-revenue) and is not repeated here. Foreign grants vary widely from year to year: 333.4 million JD in 2009, 1,215.0 million JD in 2011, 1,236.5 million JD in 2014 and 704.6 million JD in 2024.
+Domestic revenue is 3,628.1 million JD in 2007 and 8,734.5 million JD in 2024, 21.0 % of GDP in 2024; general revenue is 9,439.1 million JD, 22.7 % of GDP. General expenditure is 4,586.6 million JD in 2007 and 11,537.5 million JD in 2024, 27.7 % of GDP, of which 10,367.9 million JD in current expenditure (24.9 % of GDP) and 1,169.6 million JD in capital expenditure (2.8 % of GDP). The composition of domestic revenue, tax and non-tax and by chapter, is in @tbl-bud-revenue-chapters (@sec-bud-revenue). Foreign grants vary widely from year to year: 333.4 million JD in 2009, 1,215.0 million JD in 2011, 1,236.5 million JD in 2014 and 704.6 million JD in 2024.
 
 Shares of GDP use the GDP of the national accounts in base 2023 and exist from 2008 only: the share of 2007 is empty. The earlier series, in base 1994, is not linked to it (see the [framework volume](../framework/_framework.html#tbl-fw-gdp-base1994)). Between 2018 and 2019 the figures do not cover the same units (@sec-bud-sources): the totals of 2018 and 2019 are not compared as one series.
 
-The bulletin of the Central Bank of Jordan gives the same aggregates, on the basis of final accounts, from 1967; its table is in the [framework volume](../framework/_framework.html#tbl-fw-cbj-budget), and the balance over the long period is in @sec-bud-balance-long-period.
+The bulletin of the Central Bank of Jordan gives the same aggregates, on the basis of final accounts, from 1967; its table is @tbl-bud-cbj-budget, and the balance over the long period is in @sec-bud-balance-long-period.
+
+## Revenue by chapter and by tax {#sec-bud-revenue}
+
+@tbl-bud-tax-revenue-partial gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35], in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series, nor related to annual GDP. Only their composition is compared: taxes on goods and services bring in 66.1 % of the total in 2025 and 64.7 % in 2026 (calculated).
+
+| Category | January-September 2025<br>(million JD) | Share of total<br>(%) | January-September 2026<br>(million JD) | Share of total<br>(%) |
+|---|---:|---:|---:|---:|
+| Total tax revenue | 5,122.0 | 100.0 | 5,158.3 | 100.0 |
+| Taxes on income and profits | 1,470.0 | 28.7 | 1,521.6 | 29.5 |
+| Taxes on goods and services | 3,383.9 | 66.1 | 3,338.2 | 64.7 |
+| Taxes on international trade | 186.6 | 3.6 | 212.8 | 4.1 |
+| Taxes on financial transactions | 81.5 | 1.6 | 85.7 | 1.7 |
+
+: Tax revenue, January-September 2025 and 2026, millions of JD and share of total tax revenue (calculated) {#tbl-bud-tax-revenue-partial}
+
+@tbl-bud-revenue-chapters gives annual revenue of the general budget for 2007-2024, from the actual column of the budget laws, tables 6 and 7 [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws], in millions of JD. Tax revenue rises from 2,472 million JD in 2007 to 6,405 million JD in 2024. Taxes on goods and services bring in between 59 % and 72 % of it; taxes on income and profits rise from a fifth of it in 2007 to 28 % in 2024. Grants vary widely from year to year: 1,215 million JD in 2011, 333 million JD in 2009. From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
+
+{{< include _gen/bud-budget-revenue.md >}}
+
+The statistical database of the Central Bank of Jordan [@cbj-statistical-database-node-103] publishes the same revenue month by month from January 2009, tax by tax (@tbl-bud-cbjdb-revenue). Summed over each calendar year, its totals equal the actual of the budget laws for 2009-2024, to the rounding; for taxes on goods and services in 2011 it gives the whole chapter (2,033 million JD) rather than the general sales tax alone (2,027 million JD). In 2009 and 2010 its tax components fall short of its tax total, by 61 and 11 million JD: the total holds taxes the database does not list, the air ticket tax (16 and 11 million JD in the budget laws [@jo-budget-law-2011; @jo-budget-law-2012]) and, in 2009 only, the surcharges of the other taxes chapter (45 million JD), both abolished afterwards. The database also covers 2025, which no budget law yet reports as actual: tax revenue reaches 6,839 million JD, 6.8 % more than in 2024. It splits income taxes: companies pay more than two thirds of them (69 % in 2025, 77 % in 2009 and 2019), individuals about 23 %, and the national contribution account, first recorded in 2020, the rest (149 million JD in 2025). Taxes on international trade fall from 10 % of tax revenue in 2009 to 4 % in 2025. The table is kept apart from @tbl-bud-revenue-chapters because the source differs.
+
+{{< include _gen/bud-cbjdb-revenue.md >}}
+
+For earlier years, the annual statistical bulletin of the Central Bank of Jordan [@cbj-annual-statistical-bulletin, table 17] summarises the final accounts of the central government budget from 1967 to 2020, from Ministry of Finance data (@tbl-bud-cbj-budget). It gives domestic revenue without splitting tax and non-tax revenue. From 1993 the figures follow a methodology adopted in 2004 (oil grants valued at international prices, oil subsidies counted in current expenditure), which is not applied to 1967-1992. The 2010-2012 figures include the supplementary budgets, and 2008 revenue includes 354.5 million JD from the sale of land in Aqaba. For 2008-2020 the bulletin and the budget laws give the same figures, to the rounding; 2007 differs by its accounting basis (@sec-bud-sources).
+
+{{< include _gen/bud-cbj-budget.md >}}
+
+<!-- TODO (donnees) détail des impôts avant 2007 (série longue par catégorie) : base CBJ nœud 103 dès 2009 seulement ; 2000-2008 : archive du bulletin mensuel CBJ (CAPTCHA, à ouvrir à la main) -->
+
+<!-- TODO (donnees) salaire minimum : 290 JD au 1er janvier 2025 annoncé par la presse ; décision officielle à trouver ; non repris dans le texte -->
+
+The personal income tax, article 1111 of the budget laws, is in the [income tax volume](../income-tax/_income_tax.html#sec-it-yield). The corporate income tax and the national contribution, articles 1112 and 1113, are in the [corporate income tax volume](../corporate-tax/_corporate_tax.html#sec-cit-yield). The general sales tax, article 1141, is in the [sales tax volume](../sales-tax/_sales_tax.html#sec-gst-yield).
 
 ## The budget balance {#sec-bud-balance}
 
@@ -113,7 +145,7 @@ The groups are printed with the following labels. Group 21 is the compensation o
 
 The compensation of employees comes to 3,377.1 million JD in 2015, 51.0 % of current expenditure, and 4,880.3 million JD in 2024, 47.1 % of current expenditure and 11.7 % of GDP. Interest rises from 914.6 million JD in 2015, 13.8 % of current expenditure and 3.0 % of GDP, to 2,078.1 million JD in 2024, 20.0 % of current expenditure and 5.0 % of GDP. Social benefits go from 1,442.0 million JD in 2015, 21.8 % of current expenditure, to 2,077.0 million JD in 2024, 20.0 %, 5.0 % of GDP.
 
-Four related subjects are presented elsewhere. Group 25 and its article 253, the subsidy on goods, are in the [price subsidies volume](../subsidies/_subsidies.html#sec-sub-cost-article-253). Interest is in @sec-bud-debt. The pensions paid by the Treasury, the line « التقاعد والتعويضات » of table 6, are in the [social security volume](../social-security/_social_security.html#sec-social-security). The subsidy and safety net lines of table 6 are in the [framework volume](../framework/_framework.html#sec-fw-subsidies).
+Four related subjects are presented elsewhere. Group 25 and its article 253, the subsidy on goods, are in the [price subsidies volume](../subsidies/_subsidies.html#sec-sub-cost-article-253). Interest is in @sec-bud-debt. The pensions paid by the Treasury, the line « التقاعد والتعويضات » of table 6, are in the [social security volume](../social-security/_social_security.html#sec-social-security). The subsidy and safety net lines of table 6 are in @sec-bud-subsidies.
 
 Group 26 falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, 0.36 % to 0.06 % of GDP. Its only article, 263, is the current support of the general budget to governmental units (« الدعم لوحدات حكومية عامة »). In each column it equals the total current support printed unit by unit in the Governmental Units Budgets Law: 118.4 million JD re-estimated for 2018 and 21.5 million JD estimated for 2019 [@jo-budget-law-2019, table 15; @jo-budget-law-2019-units, table 17]. In the re-estimate of 2018, 95.6 million JD of this support went to units among the twenty-nine moved into the general budget in 2019 (@sec-bud-sources), 68.4 million JD of it to the Ministry of Awqaf. From 2019 these units are chapters of the general budget, with their own current expenditure, so the transfer to them is no longer printed: the fall of group 26 is a change of scope. The support printed for 2019 goes to the three units that stay outside the general budget: the Radio and Television Corporation (17.5 million JD), the Independent Election Commission and the Constitutional Court. The group of 2017 is the printed total of the group: its articles 253 and 255 are not printed that year.
 
@@ -132,6 +164,16 @@ Capital expenditure has its own summary table in the budget laws, « خلاصة 
 Non-financial assets come to 617.0 million JD in 2008, 64.4 % of capital expenditure, of which 432.2 million JD of works and constructions (45.1 %), and to 556.5 million JD in 2024, 47.6 %, of which 325.6 million JD of works (27.8 %). The use of goods and services rises from 149.8 million JD in 2008 (15.6 %) to 659.9 million JD in 2022 (43.6 %) and 309.9 million JD in 2024 (26.5 %). Capital expenditure as a whole is 958.5 million JD in 2008, 5.3 % of GDP, reaches 1,444.6 million JD in 2009, 7.4 %, and is 1,169.6 million JD in 2024, 2.8 % of GDP. In each law the groups add up to the capital expenditure of table 6.
 
 A reclassification crosses the table. From the actual of 2016 (law of 2018) part of article 509, support to governmental units for capital purposes (group 26, « الدعم لوحدات حكومية عامة / رأسمالية »), is printed under a new article 520, subsidies to non-financial public corporations for capital purposes (group 25, « إعانات المؤسسات العامة غير المالية / رأسمالية »). Group 26 falls from 251.7 million JD in 2015 to 44.5 million JD in 2016, and group 25 appears with 186.5 million JD. The two parts of group 26 are shown as separate lines and are not linked. The same break of 2018-2019 as for the other series applies (@sec-bud-sources); the total shows no visible jump (947.7 million JD in 2018, 915.5 million JD in 2019).
+
+## Subsidies and transfers in the budget {#sec-bud-subsidies}
+
+Table 6 of the budget laws gives subsidies and transfers under headings that change from one law to the next [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]. @tbl-bud-subsidies-support gives the safety net and support lines: each heading is a column of its own, as printed in the actual column of the law; the columns are not summed or linked. The subsidies on goods (staple foodstuffs, fuels, fodder, wheat, goods) and the fuel compensation are presented in the volume on [price subsidies](../subsidies/_subsidies.html#sec-sub-cost-budget-headings).
+
+{{< include _gen/bud-subsidies-tableau-series.md >}}
+
+A safety net line for cash support appears in 2018 (161.1 million JD) [@jo-budget-law-2020, table 6], the year when staple foodstuffs are no longer a heading. Support to government units falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, when 29 public units moved into the general budget. In 2014 the recurrent cash aid of the National Aid Fund is counted with the support to government units [@jo-budget-law-2016]; from 2015 it has its own line, discussed in the volume on cash transfers.
+
+<!-- TODO (donnees) relire à l'image : denrées 2007, 2014, 2016, 2017 ; soutien aux unités 2012 ; valeurs 2018-2021 -->
 
 ## Public expenditure by function, 2015-2024 {#sec-bud-function-expenditure}
 
@@ -172,9 +214,3 @@ The public debt is the stock outstanding at the end of the year that the deficit
 <!-- RECHERCHE budget-dette-modificatif : loi modifiant la loi 26/2001 et plafonds en vigueur (voir docs/notes/introuvables.md) -->
 
 <!-- TODO (données) dette MoF hors SSIF fin 2015 et avant : non imprimée dans les bulletins capturés (2016-12, 2018-12) ; chercher un bulletin de début 2020 ou antérieur -->
-
-## Tax revenue, by type and by volume {#sec-bud-tax-revenue}
-
-Revenue by chapter of the budget laws, 2007-2024, is in the [framework volume](../framework/_framework.html#tbl-fw-budget-revenue), and revenue tax by tax from the statistical database of the Central Bank, 2009-2025, in the same volume ([table](../framework/_framework.html#tbl-fw-cbjdb-revenue)); both are in its section on [public revenue](../framework/_framework.html#sec-fw-public-revenue). The personal income tax, article 1111 of the budget laws, is in the [income tax volume](../income-tax/_income_tax.html#sec-it-yield). The corporate income tax and the national contribution, articles 1112 and 1113, are in the [corporate income tax volume](../corporate-tax/_corporate_tax.html#sec-cit-yield). The general sales tax, article 1141, is in the [sales tax volume](../sales-tax/_sales_tax.html#sec-gst-yield).
-
-<!-- TODO (rédacteur) aucun tableau ici sous l'hypothèse (b) ; sous (a), les trois tableaux sec-fw-public-revenue viendraient dans cette section (voir budget-plan.md, § 7) -->

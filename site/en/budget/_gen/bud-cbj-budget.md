@@ -2,17 +2,17 @@
 Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
-::: {#tbl-fw-cbj-budget}
+::: {#tbl-bud-cbj-budget}
 
 ::: {.panel-tabset}
 
 ## 📊 Data
 
-[⬇️ Download the data (with sources)](_gen/figdata/fw-cbj-budget.csv){download=""}
+[⬇️ Download the data (with sources)](_gen/figdata/bud-cbj-budget.csv){download=""}
 
 ```{=html}
 <!--| quarto-html-table-processing: none -->
-<table id="itables_fw_cbj_budget" hidden="hidden">
+<table id="itables_bud_cbj_budget" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -111,7 +111,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_fw_cbj_budget_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_bud_cbj_budget_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
       <th style="border:1px solid #ddd;padding:8px">Domestic revenue</th>
       <th style="border:1px solid #ddd;padding:8px">Foreign grants</th>
@@ -178,12 +178,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">6944.9</td><td style="border:1px solid #ddd;padding:8px">894.7</td><td style="border:1px solid #ddd;padding:8px">7619.6</td><td style="border:1px solid #ddd;padding:8px">947.7</td><td style="border:1px solid #ddd;padding:8px">-727.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">6965.9</td><td style="border:1px solid #ddd;padding:8px">788.4</td><td style="border:1px solid #ddd;padding:8px">7897.2</td><td style="border:1px solid #ddd;padding:8px">915.5</td><td style="border:1px solid #ddd;padding:8px">-1058.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">6238.0</td><td style="border:1px solid #ddd;padding:8px">790.8</td><td style="border:1px solid #ddd;padding:8px">8388.5</td><td style="border:1px solid #ddd;padding:8px">822.8</td><td style="border:1px solid #ddd;padding:8px">-2182.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_fw_cbj_budget")?.removeAttribute("hidden");document.getElementById("itables_fw_cbj_budget_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_bud_cbj_budget")?.removeAttribute("hidden");document.getElementById("itables_bud_cbj_budget_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_fw_cbj_budget:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_bud_cbj_budget:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
