@@ -189,11 +189,11 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "0ab7b9f8fbd6ebf2ae4be8e22e1f0f9cfcd68283",
-   "empreinte_cellules": "5d66a54a670ea7cbe614de5b532b5ee0e78a46f2",
+   "empreinte": "1952fa0b4b34fc7d5c142a06c9e08d49c8f5c533",
+   "empreinte_cellules": "52a46342a9564a4c34000ad7e66d697fd6c17596",
    "empreinte_titres": "0069cd223e482f83a117e1e509b607f581c0861d",
    "figures": 1,
-   "mots_prose": 6949,
+   "mots_prose": 6982,
    "n_cellules": 474,
    "titres": [
     "Table of contents",
@@ -336,8 +336,8 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "08c00dce8ce311fd4cda8117f7e785fdcb45210c",
-   "empreinte_cellules": "4e2070cc6ed06dc3cb610a446076516aab63e83e",
+   "empreinte": "d9765243340cbd20f3af94d2831baa293267c4c0",
+   "empreinte_cellules": "c3e0127433306b3dff61fbdab39d7d0ca3dd89d4",
    "empreinte_titres": "9c6df3ee2577a0af61efe8faaa76ecd9c46f3bad",
    "figures": 2,
    "mots_prose": 6250,
@@ -485,8 +485,8 @@
    ]
   },
   "en/social-security/_social_security.html": {
-   "empreinte": "51c3a5de382298400d6cbe8d93539d09da6aab20",
-   "empreinte_cellules": "66a8ee81875b42c0bdac31a81ffdd23c73e0cb73",
+   "empreinte": "4899d052cd0f59b7330a2cf4438eec6a4a7d0a9b",
+   "empreinte_cellules": "5957129c0cdd9f548ad846253a311d20298a61da",
    "empreinte_titres": "776a8ca1225bd3f4b2f961980f7a50833ef60b46",
    "figures": 1,
    "mots_prose": 6723,
