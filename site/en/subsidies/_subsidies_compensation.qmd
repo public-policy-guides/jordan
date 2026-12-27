@@ -35,6 +35,6 @@ Source: [@naf-annual-report-2020, table « توزيع المستفيدين من 
 
 Two charts on the next page of the report split the beneficiaries by sex, 85 % men and 15 % women, and by means of payment, 56 % to a bank account and 44 % to an electronic wallet; the report does not say whether households or heads of household are counted [@naf-annual-report-2020, p. 39 of the printed report]. The report of the Fund for 2021 no longer mentions the programme, and states neither its end nor a later phase [@naf-annual-report-2021].
 
-<!-- TODO (documentaliste) période couverte par les 102,2 M JD (non indiquée par NAF 2020 ; NAF 2019 absent du corpus) ; graphiques relus à l'image le 2026-12-14 (docs/notes/subsidies-pistes-corpus-2026-12-14.md) -->
+<!-- TODO (documentaliste) période couverte par les 102,2 M JD (non indiquée par NAF 2020 ; NAF 2019 absent du corpus ; recherche du 27/12 dans l'index du corpus, « دعم الخبز », « المرحلة الثالثة » : seul NAF 2020 répond, p. 14, 15, 40, 41 ; à lever par le rapport NAF 2019 ou la décision du gouvernement de 2020) ; graphiques relus à l'image le 2026-12-14 (docs/notes/subsidies-pistes-corpus-2026-12-14.md) -->
 
 <!-- TODO (documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2 -->
