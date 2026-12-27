@@ -344,6 +344,13 @@ def main(argv: list[str] | None = None) -> int:
             lignes.setdefault(ID[s], []).append(
                 (annee, lib, t.en_millions(t.total[s][-1]),
                  f"{src}, function {s} « {lib} », {how}, column “actual” ({annee - 2})"))
+            # GUI-46 : parts courante et en capital de la section (lues, contrôlées : total = courant + capital)
+            for nom, d in (("courantes", t.courant), ("capital", t.capital)):
+                if s in d:
+                    lignes.setdefault(f"{ID[s]}-{nom}", []).append(
+                        (annee, lib, t.en_millions(d[s][-1]),
+                         f"{src}, function {s} « {lib} », {'current' if nom == 'courantes' else 'capital'} "
+                         f"expenditure, column “actual” ({annee - 2})"))
     series: dict[str, list[dict]] = {}
     for k, ls in lignes.items():
         runs: list[list[tuple]] = []

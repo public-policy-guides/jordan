@@ -187,6 +187,8 @@ The actual of 2018, printed by the law of 2020, leaves out the 29 public units m
 
 {{< include _gen/bud-function-expenditure-tableau-series-2.md >}}
 
+The split between current and capital expenditure differs widely from one section to another. In 2024 capital expenditure is 0.4 % of social protection (9.7 million JD out of 2,243.3 million JD), 3.8 % of general public services and 10.2 % of education, but 61.8 % of economic affairs (288.9 million JD out of 467.6 million JD) and 88.0 % of housing and community amenities (215.8 million JD out of 245.2 million JD). These two sections take 504.7 million JD of the 1,169.6 million JD of capital expenditure, 43 % (calculated). The pattern is the same in 2015: capital expenditure is 1.0 % of social protection, 74.6 % of economic affairs and 90.9 % of housing and community amenities. The current and capital figures by section are printed in the same table of the budget laws, and the sections add up to the current and the capital expenditure of table 6 (checked) [@jo-budget-law-2017; @jo-budget-law-2026, and the intervening laws].
+
 ## Public debt {#sec-bud-debt}
 
 The public debt is the stock outstanding at the end of the year that the deficits of @sec-bud-balance feed, and whose cost is the interest group of @sec-bud-current-expenditure. Two sources give it, each on its own scope: the Central Bank of Jordan for 1990-2019 (@tbl-bud-debt-cbj) and the Ministry of Finance for 2016-2025 (@tbl-bud-debt-mof). They are never added to each other or linked, including in 2016-2019, the years they share.
@@ -194,6 +196,8 @@ The public debt is the stock outstanding at the end of the year that the deficit
 {{< include _gen/bud-debt-tableau-series.md >}}
 
 **The cost of the debt.** Table 6 of each budget law prints the interest on the public debt, « فوائد الدين العام », with an actual column for 2007-2024 (@tbl-bud-interest). Over 2015-2024 the line equals, in every column of the laws, the interest group 24 of current expenditure (@sec-bud-current-expenditure), so that it carries that group back to 2007. Interest is 367.4 million JD in 2007, 8.0 % of general expenditure, 583.0 million JD in 2012, 2.4 % of GDP, and 2,078.1 million JD in 2024, 18.0 % of general expenditure and 5.0 % of GDP.
+
+For the years before 2007, the monthly bulletin of the Ministry of Finance of December 2008 gives interest payments on a commitment basis: 270.3 million JD in 2003, 229.0 million JD in 2004, 267.1 million JD in 2005, 317.8 million JD in 2006 and 367.3 million JD in 2007 [@mof-ggf-bulletin-2008-12, table 4, p. 18 of the PDF]. They include rescheduled interest on external debt, which is not paid out: 99.6 million JD in 2003, falling to 46.5 million JD in 2007. The figures of 2004 and 2005 include supplementary budgets that parliament had not yet approved. The bulletin is another source than the budget laws, so its figures are not joined to @tbl-bud-interest; in 2007, the year both cover, they give 367.3 and 367.4 million JD.
 
 {{< include _gen/bud-debt-tableau-series-2.md >}}
 

@@ -504,6 +504,8 @@ sections:
       shares of public expenditure and of GDP.
     prose:
       - >-
+        GUI-46 (27/12) : one paragraph on the current / capital split by section (series jo-budget-fonction-<nn>-courantes / -capital, read and controlled), 2024 and 2015; no table.
+      - >-
         One sentence: the functional table classifies the same expenditure as table 6 by purpose;
         its sections add up to public expenditure in each law (checked). Name the three largest
         sections in 2024 from tbl-bud-function.
@@ -566,6 +568,8 @@ sections:
       agencies 1998-2019) and MoF bulletin (government debt excluding SSIF holdings, 2016-2025),
       as shares of GDP; never added or spliced.
     prose:
+      - >-
+        GUI-46 (27/12) : interest 2003-2007, MoF bulletin 2008-12, table 4 (commitment basis, rescheduled interest included), told apart from tbl-bud-interest, never joined.
       - >-
         One sentence: the debt is a stock at the end of the year that the deficits feed (link to
         @sec-bud-balance) and whose cost is the interest group (link to @sec-bud-current-expenditure).
