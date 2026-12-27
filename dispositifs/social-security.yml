@@ -34,6 +34,7 @@ etapes:
     statut: annonce
     textes:
       - titre: Temporary Social Security Law No. 7 of 2010
+        jo: Official Gazette No. 5022, 1 April 2010 (as given by jordanlegalcenter.com and by a judgment of the High Court of Justice quoted by Ammon News; issue not seen)
 
   - id: loi-2014
     periode: 2014 onwards
@@ -52,6 +53,7 @@ etapes:
     textes:
       - titre: Social Security Law No. 1 of 2014
         article: art. 20 (wage ceiling), art. 59 (old-age rates), art. 62 (old-age pension), art. 64 (early pension)
+        jo: Official Gazette No. 5267, 29 January 2014, p. 493 (as given by hammurabii.blogspot.com and alabbadilawfirm.com; issue not seen)
 
   - id: loi-2019
     periode: 2019 onwards
@@ -91,6 +93,7 @@ etapes:
       texte: "Defence Order No. 1 of 2020, title (Official Gazette No. 5626, 19 March 2020, p. 1918)"
     textes:
       - titre: Defence Law No. 13 of 1992
+        jo: Official Gazette No. 3815, 25 March 1992, p. 586 (as given by jordan-lawyer.com and an article of the Mutah University law journal; issue not seen)
       - titre: Defence Order No. 1 of 2020
         article: items 1-6
         jo: Official Gazette No. 5626, 19 March 2020, p. 1918-1919
