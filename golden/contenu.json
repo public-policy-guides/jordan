@@ -165,11 +165,11 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "7a26f628337fee112b95f4299465f536c0598e1c",
-   "empreinte_cellules": "537fd25fed12f1bdea5d072110166a4f4e9682e8",
+   "empreinte": "282fe754987840e3f4e1ad51bb250b5aabd0413c",
+   "empreinte_cellules": "aceb071dcb84ebe297831613228571417fb4983c",
    "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
    "figures": 1,
-   "mots_prose": 9296,
+   "mots_prose": 9628,
    "n_cellules": 548,
    "titres": [
     "Table of contents",
