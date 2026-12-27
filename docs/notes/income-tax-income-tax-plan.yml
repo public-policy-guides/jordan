@@ -246,7 +246,8 @@ sections:
         blocs:
           - type: tableau_series
             label: tbl-it-tax-expenditures
-            legende: "Tax expenditures of the personal income tax estimated by the Ministry of Finance, 2019 and 2020"
+            riche: true
+            legende: "Tax expenditures of the personal income tax estimated by the Ministry of Finance, 2019 to 2021"
             unite: millions of current JD
             decimales: 1
             series:
@@ -261,6 +262,8 @@ sections:
               Estimates against a benchmark with no personal or family exemption, income being taxed
               from the first dinar. Individuals and families add up to the total, and each to its two
               lines below and above the exemption. The English labels of the report read « singles »
-              for the family lines; its Arabic labels read « عائلة » (family). Two years only: not a
-              series, not comparable with the receipts of article 1111.
+              for the family lines; its Arabic labels read « عائلة » (family). 2021 from the General
+              Budget Law for 2023, Table No. 9, which repeats 2020 up to rounding (total 342.9, the sum
+              of its lines, against 342.8 in the report). Three years only, not comparable with the
+              receipts of article 1111.
 base_legislative: false

@@ -1,5 +1,5 @@
-"""Tax expenditures 2019 and 2020 (corporate income tax, personal income tax, general sales tax), read
-from the Ministry of Finance report.
+"""Tax expenditures 2019 to 2021 (corporate income tax, personal income tax, general sales tax), read
+from the Ministry of Finance report (2019-2020) and from the General Budget Law for 2023 (2021).
 
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_memr_fuel.py``. Values are read, never computed.
@@ -24,11 +24,21 @@ English labels of the page, because the same labels occur in several blocks (« 
 The English labels of the family lines read « singles with earnings less/more than Family
 exemption »; the Arabic labels read « عائلة » (family): the series follow the Arabic.
 
+Year 2021: General Budget Law for 2023, tables volume (``gbd-loi-budget-2023-tableaux-ar.pdf``,
+bibliography key ``jo-budget-law-2023``), Table No. 9 « تقديرات النفقات الضريبية … للسنوات 2021 - 2020 »,
+PDF page 14 (printed page 13); Arabic labels only, same rows as the report except the Petra line (absent:
+no 2021 value). Its text layer has the four numbers at the start of each row (2021 %GDP, 2021 value,
+2020 %GDP, 2020 value): rows are taken in page order (``RANGS_LOI_2023``). Control: every 2020 value of
+the law equals the value of the report (the law repeats it) to two roundings (0.1), which also checks
+the row order. Four rows differ by rounding only (personal income tax total 342.9 in the law against
+342.8 in the report, whose lines add up to 342.9; 57.95/57.9; 8.55/8.5; 111.09/111.05); the series keep
+the report for 2020.
+
 Series (millions of current JD): ``mof-de-is-*`` (8), ``mof-de-ir-*`` (11), ``mof-de-tgv-int-*`` (6),
 ``mof-de-tgv-imp-*`` (13).
 
 Controls (exit code 1 on failure): one row per series; each total equals the sum of its lines, to
-the rounding of the publication (0.05 per term added).
+the rounding of the publication (0.05 per term added), each year; 2020 identical in both sources to two roundings.
 
 Usage: ``uv run python scripts/series_mof_tax_expenditures.py [--corpus DIR] [--sortie DIR]``
 """
@@ -47,6 +57,32 @@ RACINE = Path(__file__).resolve().parent.parent
 SORTIE = RACINE / "data" / "seriescache"
 FICHIER = "mof-depenses-fiscales-ar.pdf"
 PAGE = 5
+FICHIER_LOI = "gbd-loi-budget-2023-tableaux-ar.pdf"
+PAGE_LOI = 14  # printed page 13
+# Rows of Table No. 9 with four numbers, in page order; None = row outside the series (indirect and
+# direct totals, special sales tax, customs duties, property tax, grand total).
+RANGS_LOI_2023: list[str | None] = [
+    None,  # الضرائب غير المباشرة
+    "mof-de-tgv-int-total", "mof-de-tgv-int-taux-0", "mof-de-tgv-int-taux-4", "mof-de-tgv-int-taux-7",
+    "mof-de-tgv-int-taux-10", "mof-de-tgv-int-exonerees",
+    "mof-de-tgv-imp-total", "mof-de-tgv-imp-taux-reduits", "mof-de-tgv-imp-exonerees-taux-0",
+    "mof-de-tgv-imp-taux-1", "mof-de-tgv-imp-taux-2", "mof-de-tgv-imp-taux-4", "mof-de-tgv-imp-taux-5",
+    "mof-de-tgv-imp-taux-7", "mof-de-tgv-imp-taux-10", "mof-de-tgv-imp-preferentielles",
+    "mof-de-tgv-imp-paiement-differe", "mof-de-tgv-imp-zones-developpement", "mof-de-tgv-imp-autres",
+    None, None, None,  # الضريبة الخاصة على المبيعات : total, imported, domestic
+    *[None] * 14,  # الرسوم الجمركية : total and 13 lines
+    None,  # الضرائب المباشرة
+    "mof-de-ir-total", "mof-de-ir-individu", "mof-de-ir-individu-sous-seuil",
+    "mof-de-ir-individu-sur-seuil", "mof-de-ir-individu-sur-seuil-individus",
+    "mof-de-ir-individu-sur-seuil-salaries", "mof-de-ir-famille", "mof-de-ir-famille-sous-seuil",
+    "mof-de-ir-famille-sur-seuil", "mof-de-ir-famille-sur-seuil-individus",
+    "mof-de-ir-famille-sur-seuil-salaries",
+    "mof-de-is-total", "mof-de-is-agriculture", "mof-de-is-industrie", "mof-de-is-zones-developpement",
+    "mof-de-is-zones-developpement-manufacturier", "mof-de-is-zones-developpement-autres",
+    "mof-de-is-incitations-investissement",
+    None, None,  # الضريبة على الملكية ; مجموع الضرائب المباشرة وغير المباشرة
+]
+QUATRE = re.compile(r"^\s*(\d[\d,]*\.\d+)\s+(\d[\d,]*\.\d+)\s+(\d[\d,]*\.\d+)\s+(\d[\d,]*\.\d+)")
 
 # (start label, end label) of a block -> {series id: English label at the start of the row}.
 BLOCS: list[tuple[str, str, dict[str, str]]] = [
@@ -183,11 +219,32 @@ def lire(pdf: Path) -> dict[str, dict[int, float]]:
     return valeurs
 
 
+def lire_loi_2023(pdf: Path, v: dict[str, dict[int, float]]) -> list[str]:
+    """Add 2021 from Table No. 9 of the Budget Law 2023; return the control errors on 2020."""
+    texte = subprocess.run(["pdftotext", "-layout", "-f", str(PAGE_LOI), "-l", str(PAGE_LOI), str(pdf), "-"],
+                           check=True, capture_output=True, text=True).stdout
+    rangs = [m for l in texte.splitlines() if (m := QUATRE.match(nettoyer(l)))]
+    if len(rangs) != len(RANGS_LOI_2023):
+        sys.exit(f"[series_mof_tax_expenditures] loi 2023 : {len(rangs)} lignes à quatre nombres, "
+                 f"{len(RANGS_LOI_2023)} attendues")
+    erreurs = []
+    for sid, m in zip(RANGS_LOI_2023, rangs):
+        if sid is None:
+            continue
+        _pib21, v21, _pib20, v20 = (float(x.replace(",", "")) for x in m.groups())
+        if abs(v20 - v[sid][2020]) > 2 * ARRONDI + 1e-9:  # two roundings
+            erreurs.append(f"2020 : {sid} loi 2023 {v20} ≠ rapport {v[sid][2020]}")
+        v[sid][2021] = v21
+    return erreurs
+
+
 def controler(v: dict[str, dict[int, float]]) -> list[str]:
     erreurs = []
-    for an in (2019, 2020):
+    for an in (2019, 2020, 2021):
         for total, parts in SOMMES.items():
-            somme = sum(v[s][an] for s in parts)
+            if an not in v[total]:
+                continue
+            somme = sum(v[s].get(an, 0.0) for s in parts)
             if abs(somme - v[total][an]) > ARRONDI * len(parts) + 1e-9:
                 erreurs.append(f"{an} : {total} {v[total][an]} ≠ somme des lignes {somme:.2f}")
     return erreurs
@@ -202,6 +259,14 @@ def _libelle(sid: str) -> str:
     raise KeyError(sid)
 
 
+def _source(sid: str, an: int) -> str:
+    if an == 2021:
+        return ("General Budget Law for 2023, Table No. 9 (tax expenditure estimates 2020-2021), "
+                f"p. 13, row {RANGS_LOI_2023.index(sid) + 1} (report line « {_libelle(sid)} »), column “value” (2021)")
+    return (f"Ministry of Finance, tax expenditure estimates 2019-2020, p. {PAGE}, "
+            f"line « {_libelle(sid)} », column “value” ({an})")
+
+
 def main(argv: list[str] | None = None) -> int:
     racine = os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources"
     defaut = Path(racine).expanduser() / "mena" / "corpus" / "jordanie"
@@ -210,17 +275,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sortie", type=Path, default=SORTIE)
     a = ap.parse_args(argv)
     v = lire(a.corpus / FICHIER)
-    erreurs = controler(v)
+    erreurs = lire_loi_2023(a.corpus / FICHIER_LOI, v) + controler(v)
     if erreurs:
         print("\n".join(erreurs), file=sys.stderr)
         return 1
     for sid, par_an in v.items():
         cache.ecrire(sid, [
-            {"periode": an, "valeur": val, "base": "",
-             "source": f"Ministry of Finance, tax expenditure estimates 2019-2020, p. {PAGE}, "
-                       f"line « {_libelle(sid)} », column “value” ({an})"}
+            {"periode": an, "valeur": val, "base": "", "source": _source(sid, an)}
             for an, val in sorted(par_an.items())], a.sortie)
-    print(f"[series_mof_tax_expenditures] {len(v)} séries écrites, {len(SOMMES) * 2} contrôles OK")
+    print(f"[series_mof_tax_expenditures] {len(v)} séries écrites, contrôles OK (sommes 2019-2021, 2020 loi = rapport)")
     return 0
 
 
