@@ -38,7 +38,7 @@ The tax is levied on the supply and import of goods and services. A registered p
 | Goods of Schedule 2, sales in free zones, exports | 0 % (zero-rated) | art. 7 a |
 | Goods of Schedule 3 | Exempt | art. 7 b |
 | Goods and services listed in schedules whose titles state 2, 4, 5 and 10 % | 2 %, 4 %, 5 % and 10 % | schedules of the tax administration, 2020 [@istd-gst-schedules-2020-ar, pp. 9-16] |
-| Listed services consumed by a registered enterprise in a development zone | 7 % | Regulation No. 120 of 2015, art. 4 [@jo-gst-regulation-120-2015]; since 2023, Regulation No. 7 of 2023, art. 129, which repeals it (art. 194 J) [@jo-regulation-investment-environment-7-2023, art. 129, Official Gazette p. 857; art. 194 J, p. 882] |
+| Listed services consumed by a registered enterprise in a development zone | 7 % | Regulation No. 120 of 2015 (Official Gazette No. 5373 of 16 December 2015, from a handwritten note on the gazette pages; issue not seen), art. 4 [@jo-gst-regulation-120-2015, art. 4, Official Gazette pp. 9428-9434]; since 2023, Regulation No. 7 of 2023, art. 129, which repeals it (art. 194 J) [@jo-regulation-investment-environment-7-2023, art. 129, Official Gazette p. 857; art. 194 J, p. 882] |
 
 : Rates and treatments under the general sales tax, consolidated law of 2022-2023 {#tbl-gst-rates}
 
@@ -66,7 +66,7 @@ Between 2002 and 2012 the law is amended by a series of texts. Temporary Law No.
 
 <!-- TODO (documentaliste) numéros et dates du JO des lois 1995-2012 : annoncés par la consolidation, vérifiés pour 36/2000 et 29/2009 seulement -->
 
-<!-- TODO (documentaliste) aucune modification postérieure à 2012 listée ; JO du règlement 120/2015 : seule la page 9429 est connue -->
+<!-- TODO (documentaliste) aucune modification postérieure à 2012 listée ; JO du règlement 120/2015 : n° 5373 du 16/12/2015 d'après une mention manuscrite (fascicule non vu) -->
 
 ## The law in force {#sec-gst-law-in-force}
 

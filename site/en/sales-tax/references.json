@@ -265,15 +265,17 @@
     "issued": {
       "date-parts": [
         [
-          2015
+          2015,
+          12,
+          16
         ]
       ]
     },
     "container-title": "الجريدة الرسمية",
     "number": "120",
-    "page": "9428-9429",
-    "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
-    "note": "pris en vertu des art. 12 et 46 de la loi 30/2014 ; décision du Conseil des ministres du 11/11/2015 (lue p. 9428) ; art. 4 : 7 % sur les services consommés en zone de développement ; JO p. 9428-9429 ; numéro et date du JO non lus ; fichier istd-reglement-gst-zones-developpement-franches-ar.pdf ; sha256 98cb406c56b61ebdbd17547fd656a4cc08ee949a06f6c5bd1bae61f904e8baab ; 513 842 o"
+    "page": "9428-9434",
+    "URL": "https://web.archive.org/web/20191231094923id_/http://www.istd.gov.jo:80/AttachedArabic/Legislations/%D9%86%D8%B8%D8%A7%D9%85%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A9%20%D8%B1%D9%82%D9%85%20120%20%D9%84%D8%B3%D9%86%D8%A9%202015.pdf",
+    "note": "pris en vertu des art. 12 et 46 de la loi 30/2014 ; décision du Conseil des ministres du 11/11/2015 (lue p. 9428) ; art. 4 : 7 % sur les services consommés en zone de développement ; tableau 1 p. 9434 ; JO pp. 9428-9434 ; JO n° 5373 du 16/12/2015 d'après une mention manuscrite p. 9428 de la copie ISTD (fichier istd-reglement-120-2015-gst-zones-jo-ar.pdf, capture Wayback du 31/12/2019, lue à l'image le 2026-12-27 ; fascicule non vu, statut annonce) ; autre copie : istd-reglement-gst-zones-developpement-franches-ar.pdf, sha256 98cb406c56b61ebdbd17547fd656a4cc08ee949a06f6c5bd1bae61f904e8baab"
   },
   {
     "id": "jo-investment-law-30-2014",
