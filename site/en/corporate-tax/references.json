@@ -624,14 +624,17 @@
     "container-title": "الجريدة الرسمية",
     "page": "2114-2118",
     "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
-    "note": "fichier istd-reglement-reduction-ir-zones-moins-developpees-ar.pdf ; n° 44 de 2016, décision du Conseil des ministres du 27/1/2016, JO pp. 2114-2118, lus à l'image p. 1 (vérifié 2026-12-27) ; n° et date du fascicule du JO non lus (statut annonce) ; art. 4-5 : catégories A-D, 100/80/60/40 %, 20 ans dès 1/1/2016, plancher 5 %",
+    "note": "fichier istd-reglement-reduction-ir-zones-moins-developpees-ar.pdf ; n° 44 de 2016, décision du Conseil des ministres du 27/1/2016, JO pp. 2114-2118, lus à l'image p. 1 (vérifié 2026-12-27) ; JO n° 5392 du 17/4/2016 : mention manuscrite en tête de la p. 2114 imprimée sur la copie du ministère de l'Investissement (moin-reglement-ir-zones-moins-developpees-44-2016-ar.pdf, Wayback 2022-01-31), fascicule non vu ; art. 4-5 : catégories A-D, 100/80/60/40 %, 20 ans dès 1/1/2016, plancher 5 % ; abrogé par l'art. 194 ز du règlement 7/2023",
     "issued": {
       "date-parts": [
         [
-          2016
+          2016,
+          4,
+          17
         ]
       ]
-    }
+    },
+    "number": "5392"
   },
   {
     "id": "jo-regulation-investment-environment-7-2023",
@@ -642,8 +645,8 @@
     "container-title": "الجريدة الرسمية",
     "number": "5842",
     "page": "810",
-    "URL": "https://invest.jo/sites/default/files/2026-04/10%20Regulation-No.-7-for-the-Year-2023.pdf",
-    "note": "fichier moin-reglement-7-2023-environnement-investissement-en.pdf (traduction anglaise du ministère de l'Investissement, non officielle, 85 p. ; pages citées = pages du PDF) ; art. 1, 20-22 (p. 9-10), 194 G (p. 73) lus (vérifié 2026-12-27) ; JO n° 5842 du 12/2/2023 p. 810 d'après jordan-lawyer.com et la circulaire 30146 de la chambre d'industrie d'Amman (statut annonce, fascicule non vu) ; texte arabe vu seulement sur jordan-lawyer.com (art. 194 ز) ; version consolidée 2026 : moin-reglement-7-2023-environnement-investissement-consolide-2026-en.pdf (règlement modificatif n° 30 de 2026, presse)",
+    "URL": "https://www.moin.gov.jo/wp-content/uploads/2023/04/نظام-تنظيم-البيئة-الاستثمارية-7-لسنة-2023.pdf",
+    "note": "texte arabe officiel lu à l'image du JO : fichier moin-reglement-7-2023-environnement-investissement-ar.pdf (copie Wayback du 2023-04-10 de moin.gov.jo, 84 p.) ; p. 810 : décision du Conseil des ministres du 26/1/2023, art. 51 A de la loi 21/2022, art. 1 ; art. 20 (pp. 818-819), 21-22 (p. 819), 194 ز (p. 882) lus (vérifié 2026-12-27) ; JO n° 5842 du 12/2/2023 : mention manuscrite en tête de la p. 810 imprimée, concordante avec jordan-lawyer.com et la circulaire 30146 de la chambre d'industrie d'Amman ; traduction anglaise du ministère (non officielle) : moin-reglement-7-2023-environnement-investissement-en.pdf",
     "issued": {
       "date-parts": [
         [
