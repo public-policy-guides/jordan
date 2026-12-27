@@ -137,7 +137,7 @@ Il faut dédoublonner avant la rédaction (passe terminologie ; je n'y ai pas to
   bibliographie).
 - **À créer** (proposées en § 9 de la note) : `jo-investment-law-30-2014`,
   `jo-investment-environment-law-21-2022` (URL à remplacer par la traduction du ministère versée,
-  `moin-loi-21-2022-…-en.pdf`), `jo-regulation-income-tax-less-developed-areas-2015`,
+  `moin-loi-21-2022-…-en.pdf`), `jo-regulation-income-tax-less-developed-areas-44-2016`,
   `jo-regulation-income-tax-development-zones`, `jo-aqaba-special-economic-zone-law-32-2000` (la note doit
   être mise à jour : texte lu, JO 4453 p. 3423), `jo-income-tax-regulation-18-2020` (intitulé seul).
 
