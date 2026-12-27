@@ -55,7 +55,9 @@ la capture Wayback de 4649 du 2016-08-21).
     JO et lob.gov.jo non consultés. Rejouer : lob.gov.jo « القوانين النافذة », page ISTD « الجديد في أحكام القانون ».
   - `JO-IR-002` : référence au JO des instructions exécutives 2/2019 (retenue à la source, art. 12 F) et du
     règlement 59/2015 modifié (déclarations), et dates de ses modifications ; textes lus sur Sarh et
-    jordan-lawyer.com seulement.
+    jordan-lawyer.com seulement. Mis à jour le 2026-12-27 : pour le 59/2015, JO 5349 du 16/7/2015, modifications 14/2019
+    (JO 5562) et 156/2019 (JO 5605) d'après la consolidation ISTD au 31/10/2019 (annonce), et 60/2021 (JO pp. 2604-2605,
+    lu) ; reste l'instruction 2/2019.
 - **Impôt sur les sociétés** (fiches de la note `corporate-tax-research-note.md`, § 12 et compléments ;
   ancres `RECHERCHE` du chapitre `site/en/corporate-tax/_corporate_tax.qmd`, 2026-12-23) :
   - `JO-IS-001` (fiche `jo-is-modif-2019-2026`) : loi modifiant l'IR après 38/2018 (taux, contribution,
