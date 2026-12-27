@@ -1,9 +1,3 @@
----
-# Lois de budget 2010-2025 : citées en forme abrégée dans le texte, gardées dans la bibliographie.
-nocite: |
-  @jo-budget-law-2010, @jo-budget-law-2011, @jo-budget-law-2012, @jo-budget-law-2013, @jo-budget-law-2014, @jo-budget-law-2015, @jo-budget-law-2016, @jo-budget-law-2017, @jo-budget-law-2018, @jo-budget-law-2019, @jo-budget-law-2020, @jo-budget-law-2021, @jo-budget-law-2022, @jo-budget-law-2023, @jo-budget-law-2024, @jo-budget-law-2025
----
-
 # Framework {#sec-framework}
 
 ## Overview {#sec-fw-overview}
@@ -14,7 +8,7 @@ Three points frame the chapter.
 
 - Consumer prices rose by about 10 % between 2021 and 2025.
 - The implicit GDP deflator, published by the Department of Statistics for 2008-2024, converts amounts into constant dinars; it is not the consumer price index.
-- Tax revenue is given for January to September only, and is not annual revenue.
+- The guide reads the schemes in the sequence of accounts of the 2008 System of National Accounts, which Jordan does not publish by sector.
 
 ## Population {#sec-fw-population}
 
@@ -62,47 +56,9 @@ Two choices follow the 2008 SNA rather than the budget law. Cash paid to househo
 
 The consumer price index and the GDP deflator measure different prices. Their base years differ (2018 and 2023), and so does their scope: the consumer price index follows a basket of household consumption, imported goods included; the GDP deflator follows the prices of domestic production, imports excluded and exports included. They can move apart, for instance when the price of imported energy changes. Between 2008 and 2025 the GDP deflator rose by 56 % and the consumer price index by 46 %; between 2017 and 2025 the deflator rose by 14 % and the consumer price index by 18 % (calculated from @tbl-fw-gdp and @tbl-fw-cpi). The choice of index therefore changes a comparison in constant dinars.
 
-## Public revenue {#sec-fw-public-revenue}
-
-@tbl-fw-revenue gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35], in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series, nor related to annual GDP. Only their composition is compared: taxes on goods and services bring in 66.1 % of the total in 2025 and 64.7 % in 2026 (calculated).
-
-| Category | January-September 2025<br>(million JD) | Share of total<br>(%) | January-September 2026<br>(million JD) | Share of total<br>(%) |
-|---|---:|---:|---:|---:|
-| Total tax revenue | 5,122.0 | 100.0 | 5,158.3 | 100.0 |
-| Taxes on income and profits | 1,470.0 | 28.7 | 1,521.6 | 29.5 |
-| Taxes on goods and services | 3,383.9 | 66.1 | 3,338.2 | 64.7 |
-| Taxes on international trade | 186.6 | 3.6 | 212.8 | 4.1 |
-| Taxes on financial transactions | 81.5 | 1.6 | 85.7 | 1.7 |
-
-: Tax revenue, January-September 2025 and 2026, millions of JD and share of total tax revenue (calculated) {#tbl-fw-revenue}
-
-@tbl-fw-budget-revenue gives annual revenue of the general budget for 2007-2024, from the actual column of the budget laws, tables 6 and 7 [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws], in millions of JD. Tax revenue rises from 2,472 million JD in 2007 to 6,405 million JD in 2024. Taxes on goods and services bring in between 59 % and 72 % of it; taxes on income and profits rise from a fifth of it in 2007 to 28 % in 2024. Grants vary widely from year to year: 1,215 million JD in 2011, 333 million JD in 2009. From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
-
-{{< include _gen/fw-budget-revenue.md >}}
-
-The statistical database of the Central Bank of Jordan [@cbj-statistical-database-node-103] publishes the same revenue month by month from January 2009, tax by tax (@tbl-fw-cbjdb-revenue). Summed over each calendar year, its totals equal the actual of the budget laws for 2009-2024, to the rounding; for taxes on goods and services in 2011 it gives the whole chapter (2,033 million JD) rather than the general sales tax alone (2,027 million JD). In 2009 and 2010 its tax components fall short of its tax total, by 61 and 11 million JD: the total holds taxes the database does not list, the air ticket tax (16 and 11 million JD in the budget laws [@jo-budget-law-2011; @jo-budget-law-2012]) and, in 2009 only, the surcharges of the other taxes chapter (45 million JD), both abolished afterwards. The database also covers 2025, which no budget law yet reports as actual: tax revenue reaches 6,839 million JD, 6.8 % more than in 2024. It splits income taxes: companies pay more than two thirds of them (69 % in 2025, 77 % in 2009 and 2019), individuals about 23 %, and the national contribution account, first recorded in 2020, the rest (149 million JD in 2025). Taxes on international trade fall from 10 % of tax revenue in 2009 to 4 % in 2025. The table is kept apart from @tbl-fw-budget-revenue because the source differs.
-
-{{< include _gen/fw-cbjdb-revenue.md >}}
-
-For earlier years, the annual statistical bulletin of the Central Bank of Jordan [@cbj-annual-statistical-bulletin, table 17] summarises the final accounts of the central government budget from 1967 to 2020, from Ministry of Finance data (@tbl-fw-cbj-budget). It gives domestic revenue without splitting tax and non-tax revenue. From 1993 the figures follow a methodology adopted in 2004 (oil grants valued at international prices, oil subsidies counted in current expenditure), which is not applied to 1967-1992. The 2010-2012 figures include the supplementary budgets, and 2008 revenue includes 354.5 million JD from the sale of land in Aqaba. For 2008-2020 the bulletin and the budget laws give the same figures, to the rounding; in 2007 current expenditure is 3,698 million JD in the bulletin and 3,744 million JD in the budget law of 2009 [@jo-budget-law-2009]. The difference is one of accounting basis: the Ministry of Finance gives 3,744 million JD on a commitment basis and 3,698 million JD on a cash basis, the commitment basis including 46.5 million JD of rescheduled interest on external debt, which was not paid out [@mof-ggf-bulletin-2008-12, tables 2 and 4]. The bulletin takes the cash figure, the budget law the commitment figure.
-
-{{< include _gen/fw-cbj-budget.md >}}
-
-<!-- TODO (donnees) détail des impôts avant 2007 (série longue par catégorie) : base CBJ nœud 103 dès 2009 seulement ; 2000-2008 : archive du bulletin mensuel CBJ (CAPTCHA, à ouvrir à la main) -->
-
-<!-- TODO (donnees) salaire minimum : 290 JD au 1er janvier 2025 annoncé par la presse ; décision officielle à trouver ; non repris dans le texte -->
-
-## Subsidies and transfers in the budget {#sec-fw-subsidies}
-
-Table 6 of the budget laws gives subsidies and transfers under headings that change from one law to the next [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]. @tbl-fw-subsidies-support gives the safety net and support lines: each heading is a column of its own, as printed in the actual column of the law; the columns are not summed or linked. The subsidies on goods (staple foodstuffs, fuels, fodder, wheat, goods) and the fuel compensation are presented in the volume on [price subsidies](../subsidies/_subsidies.html#sec-sub-cost-budget-headings).
-
-{{< include _gen/fw-subsidies-tableau-series.md >}}
-
-A safety net line for cash support appears in 2018 (161.1 million JD) [@jo-budget-law-2020, table 6], the year when staple foodstuffs are no longer a heading. Support to government units falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, when 29 public units moved into the general budget. In 2014 the recurrent cash aid of the National Aid Fund is counted with the support to government units [@jo-budget-law-2016]; from 2015 it has its own line, discussed in the volume on cash transfers.
-
-<!-- TODO (donnees) relire à l'image : denrées 2007, 2014, 2016, 2017 ; soutien aux unités 2012 ; valeurs 2018-2021 -->
-
 ## How to read the other volumes {#sec-fw-reading-other-volumes}
+
+The revenue of the general budget, by chapter and by tax, and the subsidy and transfer lines of its table 6 are in the [budget volume](../budget/_budget.html#sec-bud-revenue), with the long series of the final accounts since 1967.
 
 The volumes express amounts in current dinars. A budget aggregate (a revenue, a line of expenditure, a subsidy) is never converted into constant dinars: its weight is read as a share of GDP or of general expenditure. Only individual amounts (an aid per household, a benefit, a threshold) are also given in dinars of 2025, the last year of the deflator: the volume on cash transfers does so for the monthly financial aid per household. The conversion uses the implicit GDP deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
 

@@ -1,6 +1,6 @@
 # Overview {.unnumbered}
 
-This volume sets out the aggregates against which the other volumes of the benchmarks are read: the population, the national accounts, consumer prices and tax revenue of Jordan. It also states how amounts in current dinars are converted to constant dinars in the volumes on the general sales tax and on cash transfers.
+This volume sets out the aggregates against which the other volumes of the benchmarks are read: the population, the national accounts, consumer prices and the frameworks of the national accounts and of government finance statistics. It also states how amounts in current dinars are converted to constant dinars in the volumes on the general sales tax and on cash transfers.
 
 {{< include _gen/overview-policies.md >}}
 
@@ -8,7 +8,7 @@ This volume sets out the aggregates against which the other volumes of the bench
 
 ## How this volume is organised {#sec-framework-plan}
 
-- @sec-framework — The aggregates against which the other volumes are read: the population at the end of each year, with its breaks of 2004 and 2015; GDP at current and constant prices in base 2023 for 2008-2025, beside an older series in base 1994 for 1976-2009 that is not linked to it; and the consumer price index, with 2018 = 100. The chapter gives the revenue of the general budget for 2007-2024 from the actual column of the budget laws, the same revenue tax by tax from the database of the Central Bank, and the support lines of the budget, and states the single conversion into dinars of 2025, by the implicit GDP deflator, applied to individual amounts and never to budget aggregates.
+- @sec-framework — The aggregates against which the other volumes are read: the population at the end of each year, with its breaks of 2004 and 2015; GDP at current and constant prices in base 2023 for 2008-2025, beside an older series in base 1994 for 1976-2009 that is not linked to it; and the consumer price index, with 2018 = 100. The chapter sets out the frameworks of the national accounts and of government finance statistics, places each scheme of the guide in the sequence of accounts, and states the single conversion into dinars of 2025, by the implicit GDP deflator, applied to individual amounts and never to budget aggregates.
 
 {{< include _gen/overview-families.md >}}
 

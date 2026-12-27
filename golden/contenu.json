@@ -3,27 +3,28 @@
  "n_pages": 26,
  "pages": {
   "en/budget/_budget.html": {
-   "empreinte": "fd7d1fb90bff0b7907a975a2298b0206b3290ce4",
-   "empreinte_cellules": "392d27af0901172d705e6681cfdebd6ea3095277",
-   "empreinte_titres": "9aebf9ece856e19723bdac9dde3661cc1ff30ebf",
+   "empreinte": "12dbd9c224ca22553d1ab4f3be37fba22e6f346b",
+   "empreinte_cellules": "111ec1d58716a3fb6407f16e401cd4dcb0138a87",
+   "empreinte_titres": "37b689084c8d894d39189f1058edc7da9d6f58fd",
    "figures": 5,
-   "mots_prose": 16735,
-   "n_cellules": 3436,
+   "mots_prose": 18030,
+   "n_cellules": 4949,
    "titres": [
     "Table of contents",
     "2 The general budget",
     "2.1 Overview",
     "2.2 Sources and dating",
     "2.3 Revenue and expenditure, 2007-2024",
-    "2.4 The budget balance",
-    "2.4.1 The balance in the budget laws, 2007-2024",
-    "2.4.2 The financing of the deficit, 2007-2024",
-    "2.4.3 The balance over the long period, 1967-2020",
-    "2.5 Current expenditure by economic nature, 2015-2024",
-    "2.6 Capital expenditure by economic nature, 2008-2024",
-    "2.7 Public expenditure by function, 2015-2024",
-    "2.8 Public debt",
-    "2.9 Tax revenue, by type and by volume"
+    "2.4 Revenue by chapter and by tax",
+    "2.5 The budget balance",
+    "2.5.1 The balance in the budget laws, 2007-2024",
+    "2.5.2 The financing of the deficit, 2007-2024",
+    "2.5.3 The balance over the long period, 1967-2020",
+    "2.6 Current expenditure by economic nature, 2015-2024",
+    "2.7 Capital expenditure by economic nature, 2008-2024",
+    "2.8 Subsidies and transfers in the budget",
+    "2.9 Public expenditure by function, 2015-2024",
+    "2.10 Public debt"
    ]
   },
   "en/budget/_glossaire.html": {
@@ -55,11 +56,11 @@
    ]
   },
   "en/budget/index.html": {
-   "empreinte": "d29238afb4391743282658d46abbd8a9141348e0",
-   "empreinte_cellules": "831c645180ef4b97dbbcedad7da01053d4590e3c",
+   "empreinte": "d43f6acbb83885d7cd6a5c15afbef7b4013ae04a",
+   "empreinte_cellules": "5106838a9da1a2b63f3808a72939dc6babdcf2e9",
    "empreinte_titres": "0e1dc930d197e7230815a27331fcda82a695bc3e",
    "figures": 0,
-   "mots_prose": 295,
+   "mots_prose": 323,
    "n_cellules": 10,
    "titres": [
     "Table of contents",
@@ -222,8 +223,8 @@
    ]
   },
   "en/corporate-tax/index.html": {
-   "empreinte": "c40383074365a944b6d0b277f395f73afe545209",
-   "empreinte_cellules": "6155bb52a90c5417d16077058cbc7f9790b96948",
+   "empreinte": "ac49f2f78999c3ad1dc73bfe03d8483d6891884a",
+   "empreinte_cellules": "8a0ac254b384ddaddfbe66ef776359aef085cd54",
    "empreinte_titres": "02e25d5dcf718621f07d027cfb996dfa19ad1216",
    "figures": 1,
    "mots_prose": 604,
@@ -238,12 +239,12 @@
    ]
   },
   "en/framework/_framework.html": {
-   "empreinte": "cd04bcd581a0dcccbe7be47ce5ba12e9400f3c6a",
-   "empreinte_cellules": "8199f8d778aabf387a1b60d5ddfcdbe232dfb8bc",
-   "empreinte_titres": "851898e7d9610d608f1b788f6a19bcb2ed7b7593",
+   "empreinte": "68fbf10e2f999895cb3f820346d708defd85cfd1",
+   "empreinte_cellules": "1e424ae9d6824f71118b9252420084651698070a",
+   "empreinte_titres": "9a231306cc27261300a80d051643b36e6cc9183a",
    "figures": 0,
-   "mots_prose": 3317,
-   "n_cellules": 1767,
+   "mots_prose": 1990,
+   "n_cellules": 254,
    "titres": [
     "Table of contents",
     "1 Framework",
@@ -254,17 +255,15 @@
     "1.3.2 Government finance statistics",
     "1.3.3 The schemes in the national accounts",
     "1.4 Consumer prices",
-    "1.5 Public revenue",
-    "1.6 Subsidies and transfers in the budget",
-    "1.7 How to read the other volumes"
+    "1.5 How to read the other volumes"
    ]
   },
   "en/framework/index.html": {
-   "empreinte": "78bd4409c61956a7198bec0b795f6ae64c066182",
-   "empreinte_cellules": "13731eafc28e6ec74fde1dfe49d6203d399e91a7",
+   "empreinte": "b9c7ee3903160063c46d85cc5acf07f6ca05e6d2",
+   "empreinte_cellules": "bc5bda5793564cac3a6cf26a34933346cc709eb1",
    "empreinte_titres": "4308487747c8166a76de394c13a1024457bc71d9",
    "figures": 0,
-   "mots_prose": 252,
+   "mots_prose": 246,
    "n_cellules": 12,
    "titres": [
     "Table of contents",
@@ -306,7 +305,7 @@
    "empreinte_cellules": "544ebc57425406243c152dcdcba51e23fcef8c00",
    "empreinte_titres": "9c6df3ee2577a0af61efe8faaa76ecd9c46f3bad",
    "figures": 2,
-   "mots_prose": 6252,
+   "mots_prose": 6250,
    "n_cellules": 1279,
    "titres": [
     "Table of contents",
@@ -331,8 +330,8 @@
    ]
   },
   "en/income-tax/index.html": {
-   "empreinte": "b1e314cfcdb23b797e985c42284bbd36c608ec1f",
-   "empreinte_cellules": "2e378ee0be16814759b4df3194468ecd6455ae3c",
+   "empreinte": "555975fec138a8030f6733b2e1f90924363705bb",
+   "empreinte_cellules": "f6b89b997a0258b125eb14d02b5201ef07dec785",
    "empreinte_titres": "25b43c4a3ddbf40cb00bb3525e13d003cfebba74",
    "figures": 1,
    "mots_prose": 525,
@@ -384,7 +383,7 @@
    "empreinte_cellules": "38614012cac774a74c359716c1155a997204a530",
    "empreinte_titres": "8f1707f62b0be83dd22b04b35e1c641f580b19e6",
    "figures": 1,
-   "mots_prose": 3408,
+   "mots_prose": 3406,
    "n_cellules": 257,
    "titres": [
     "Table of contents",
@@ -399,8 +398,8 @@
    ]
   },
   "en/sales-tax/index.html": {
-   "empreinte": "75f678eb1e5270dea4535bfc1bb1f17411cc5c0b",
-   "empreinte_cellules": "461f245d751d353670a48cbb9a1520431272fb55",
+   "empreinte": "f28c810a895874011066dfde62e75a37dbf7e87d",
+   "empreinte_cellules": "70a0bf1bb3d1c7f63cad536522736d4b99a1c2d6",
    "empreinte_titres": "71743155d1095b8b159790b2b43cde449ffe55f9",
    "figures": 1,
    "mots_prose": 553,
@@ -560,8 +559,8 @@
    ]
   },
   "en/subsidies/index.html": {
-   "empreinte": "97f5abe77628a4bfec51874941cc139f99eb48e2",
-   "empreinte_cellules": "763f45ca679d296e4454c59fd2e3513345a5ab34",
+   "empreinte": "28410276df30f7107edf20cf7fee485dcac46844",
+   "empreinte_cellules": "bac851a66d6fad78f3f3b9d125b47b63ba5839a9",
    "empreinte_titres": "d4149689c981dfa6abef2e15bce8d854e581251e",
    "figures": 1,
    "mots_prose": 821,

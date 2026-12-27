@@ -39,8 +39,9 @@ parties:
   volumes:
   - slug: framework
     titre: Framework
-    resume: 'Population, gross domestic product at current and constant prices, consumer prices and
-      tax revenue, with the deflator used to express amounts in dinars of 2025.'
+    resume: 'Population, gross domestic product at current and constant prices, consumer prices, the
+      national accounts and public finance statistics frameworks, and the deflator used to express
+      amounts in dinars of 2025.'
     chapitres:
     - index.qmd
     - _framework.qmd
@@ -49,7 +50,7 @@ parties:
     - {topic: The personal income tax and its yield, volume: income-tax}
     - {topic: The subsidies on goods and the fuel compensation in the budget, volume: subsidies}
     - {topic: The recurrent cash aid of the National Aid Fund, volume: cash-transfers}
-    - {topic: Expenditure, balance and debt of the general budget, volume: budget}
+    - {topic: Revenue, expenditure, balance and debt of the general budget, volume: budget}
   - slug: budget
     titre: The general budget
     resume: 'Revenue and expenditure of the general budget since 2007, the deficit before and
@@ -60,7 +61,7 @@ parties:
     annexes:
     - _glossaire.qmd
     adjacent_topics:
-    - {topic: GDP and the tax revenue of the general budget, volume: framework}
+    - {topic: GDP, prices and the national accounts framework, volume: framework}
     - {topic: The subsidies on goods and the fuel compensation in the budget, volume: subsidies}
     - {topic: The personal income tax and its yield, volume: income-tax}
     - {topic: The corporate income tax and its yield, volume: corporate-tax}
@@ -81,7 +82,7 @@ parties:
     policies: [sales-tax]
     weight: {ref: sales-tax, label: fig-sales-tax-weight, caption: 'What the general sales tax weighs: actual receipts as a share of GDP, of tax revenue and of general revenue'}
     adjacent_topics:
-    - {topic: GDP and the tax revenue of the general budget, volume: framework}
+    - {topic: GDP, prices and the national accounts framework, volume: framework}
     - {topic: The personal income tax, volume: income-tax}
     - {topic: The subsidies on the prices of foodstuffs and fuels, volume: subsidies}
   - slug: subsidies
@@ -100,7 +101,7 @@ parties:
       note: 'The zeros of 2019 and 2020 are printed by the budget laws (laws for 2021 and 2022): in those years the subsidy on fodder is paid under article 256, together with the cash support to households, and the law does not publish the split, so neither is counted here (@sec-sub-bread-programme). 2017 is missing: the law for 2019 does not print article 253. The dashed line marks 2019, when 29 public units enter the general budget.'}
     adjacent_topics:
     - {topic: The National Aid Fund and its cash transfers, volume: cash-transfers}
-    - {topic: Subsidies and transfers among the lines of the general budget, volume: framework}
+    - {topic: Subsidies and transfers among the lines of the general budget, volume: budget}
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: 'Current taxes on income and social contributions: what households and firms pay, and
@@ -122,7 +123,7 @@ parties:
     adjacent_topics:
     - {topic: The social security contributions levied on wages, volume: social-security}
     - {topic: The general sales tax, volume: sales-tax}
-    - {topic: GDP and the tax revenue of the general budget, volume: framework}
+    - {topic: GDP, prices and the national accounts framework, volume: framework}
   - slug: corporate-tax
     titre: Corporate income tax
     resume: 'The income tax on legal persons: the rates by sector of activity, the industrial
@@ -138,7 +139,7 @@ parties:
     adjacent_topics:
     - {topic: The personal income tax, volume: income-tax}
     - {topic: The general sales tax, volume: sales-tax}
-    - {topic: GDP and the tax revenue of the general budget, volume: framework}
+    - {topic: GDP, prices and the national accounts framework, volume: framework}
   - slug: social-security
     titre: Social security
     resume: 'Contributions to the Social Security Corporation and the pensions they finance: rates
