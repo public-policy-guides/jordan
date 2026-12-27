@@ -89,6 +89,25 @@ sections:
     todo:
       - "(documentaliste) instructions UCT postérieures à 2022 non trouvées ; écart terrains 74 880 JD (instructions) / 69 120 JD commun (manuel)"
       - "(documentaliste) rapports annuels du Fonds 2017-2021 (Internet Archive) non capturés ; rapport 2022 p. 25-38 non lues"
+    sous_sections:
+      - id: series
+        titre: Households and amounts since 2015
+        type: autre
+        etablit: >-
+          Households, persons and monthly cost of the monthly financial aid, 2015-2022 (tbl-ct-series-monthly);
+          the average aid per household in constant dinars (fig-ct-monthly-aid); Takaful-1 and the
+          winter aid in the same reports (fig-ct-takaful).
+        todo:
+          - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante ; prose et blocs non détaillés ici (voir le .qmd)"
+      - id: uct-targeting
+        titre: Eligibility and targeting of the Unified Cash Transfer
+        type: autre
+        etablit: >-
+          Asset criteria that exclude a household (instructions No. 3 of 2022, operations manual);
+          absolute poverty line by household size (tbl-ct-uct-poverty-line); income model and
+          management cycle of the programme.
+        todo:
+          - "(lacune GUI-47) section ajoutée au passage, titre et etablit repris de la prose existante ; prose et blocs non détaillés ici (voir le .qmd)"
   - id: amounts
     type: calcul
     titre: Amounts
