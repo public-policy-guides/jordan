@@ -278,6 +278,31 @@ def rapport_semestriel(corpus: Path, annee: int) -> tuple[dict, str]:
     return out, page_citee(int(imprime[-1]) if imprime else None, tr[0] + 1)
 
 
+# Bulletin of January 2022 (vol. 23, no. 12, data to December 2021; corpus file ``-2021-12``),
+# debt summary table: English label -> series. Amounts are printed years descending from 2021.
+JANVIER_2022 = "mof-bulletin-mensuel-2021-12-ar.pdf"
+LIBELLES_JANVIER_2022 = {"total": "Debt outstanding excluding the debt holding by SSIF (million JD)",
+                         "interieure": "Domestic Debt excluding SSIF (Million JD",
+                         "exterieure": "External Debt excluding SSIF s (Million JD"}
+
+
+def recoupe_janvier_2022(corpus: Path) -> list[tuple[str, int, float]]:
+    """(series, year, value) of end-2018 to end-2021 read in the January 2022 bulletin."""
+    toutes = pages(corpus / JANVIER_2022)
+    tr = [i for i, p in enumerate(toutes)
+          if all(any(lib in ln for ln in p) for lib in LIBELLES_JANVIER_2022.values())]
+    if len(tr) != 1:
+        raise ValueError(f"bulletin janvier 2022 : tableau de la dette en pages {tr}")
+    out = []
+    for nom, lib in LIBELLES_JANVIER_2022.items():
+        ln = next(ln for ln in toutes[tr[0]] if lib in ln)
+        nombres = [float(x.replace(",", "")) for x in re.findall(r"\d{1,3}(?:,\d{3})*\.\d", ln)]
+        if len(nombres) < 4:
+            raise ValueError(f"bulletin janvier 2022 : {nom} : {nombres}")
+        out += [(nom, 2021 - k, v) for k, v in enumerate(nombres[:4])]
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--corpus", type=Path, default=CORPUS)
@@ -405,6 +430,12 @@ def main(argv: list[str] | None = None) -> int:
                 if abs(r[nom][1] - v) > 0.1 + 1e-9:
                     erreurs.append(f"rapport semestriel {rapport} : {nom} fin {an} = {r[nom][1]}, "
                                    f"bulletin février 2022 = {v}")
+        # cross-check: the bulletin of January 2022 (data to December 2021) prints the same
+        # end-year balances excluding SSIF in its debt summary (English labels of the table)
+        for nom, an, v in recoupe_janvier_2022(a.corpus):
+            if abs(recent[nom][an] - v) > 0.1 + 1e-9:
+                erreurs.append(f"bulletin janvier 2022 : {nom} fin {an} = {v}, "
+                               f"bulletin février 2022 = {recent[nom][an]}")
     for sid in sortie:
         sortie[sid].sort(key=lambda d: d["periode"])
     if erreurs:
