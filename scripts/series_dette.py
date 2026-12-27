@@ -27,7 +27,7 @@ Sources (corpus ``corpus/jordanie``, not versioned):
   38 = table 36 + table 37, and table 38 = domestic debt of table 34 (the MoF domestic debt
   includes the guaranteed debt). Values of table 37 checked on the page image (PDF p. 49).
 - Ministry of Finance, monthly bulletins of January 2021 (data to December 2020) and February 2022
-  (data to January 2022) (``mof-bulletin-mensuel-2021-01-ar.pdf``, ``-2022-01-ar.pdf``, Wayback copies): « main debt
+  (data to January 2022) (``mof-bulletin-mensuel-2020-12-ar.pdf``, ``-2022-01-ar.pdf``, Wayback copies): « main debt
   indicators » (table 9 / 37) for the total, domestic, external and guaranteed domestic debt
   excluding SSIF, and « domestic debt of the government (budgetary and guaranteed) » (table 13 / 41)
   for the budgetary domestic debt, end of 2016-2017 (January 2021) and 2018-2021 (February 2022,
@@ -162,17 +162,17 @@ def mof_table_34(corpus: Path, erreurs: list[str]) -> tuple[dict, str]:
 # amounts) must be these values, in the printed order (years descending).
 # (file, table, PDF page, series name, Arabic label, occurrence, {year: image value})
 BULLETINS = (
-    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "total", "رصيد دين الحكومة بعد استثناء", 0,
+    ("mof-bulletin-mensuel-2020-12-ar.pdf", 9, 37, "total", "رصيد دين الحكومة بعد استثناء", 0,
      {2019: 23958.6, 2018: 22649.0, 2017: 22306.5, 2016: 21887.5}),
-    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "interieure", "الدين الداخلي بعد استثناء", 0,
+    ("mof-bulletin-mensuel-2020-12-ar.pdf", 9, 37, "interieure", "الدين الداخلي بعد استثناء", 0,
      {2019: 11988.2, 2018: 10792.4, 2017: 10483.4, 2016: 11632.5}),
-    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "exterieure", "الدين الخارجي", 0,
+    ("mof-bulletin-mensuel-2020-12-ar.pdf", 9, 37, "exterieure", "الدين الخارجي", 0,
      {2019: 11970.4, 2018: 11856.5, 2017: 11823.2, 2016: 10255.0}),
-    ("mof-bulletin-mensuel-2021-01-ar.pdf", 9, 37, "garantie", "الدين الداخلي بعد استثناء", 1,
+    ("mof-bulletin-mensuel-2020-12-ar.pdf", 9, 37, "garantie", "الدين الداخلي بعد استثناء", 1,
      {2019: 2423.5, 2018: 2743.5, 2017: 2726.6, 2016: 2542.7}),
-    ("mof-bulletin-mensuel-2021-01-ar.pdf", 13, 42, "interieure13", "الدين الداخلي للحكومة بعد استثناء", 0,
+    ("mof-bulletin-mensuel-2020-12-ar.pdf", 13, 42, "interieure13", "الدين الداخلي للحكومة بعد استثناء", 0,
      {2019: 11988.1, 2018: 10792.4, 2017: 10483.4, 2016: 11632.5}),
-    ("mof-bulletin-mensuel-2021-01-ar.pdf", 13, 42, "budgetaire", "ضمن الموازنة العامة", 0,
+    ("mof-bulletin-mensuel-2020-12-ar.pdf", 13, 42, "budgetaire", "ضمن الموازنة العامة", 0,
      {2019: 9564.6, 2018: 8049.0, 2017: 7756.8, 2016: 9089.8}),
     ("mof-bulletin-mensuel-2022-01-ar.pdf", 37, 60, "total", "رصيد دين الحكومة بعد استثناء", 0,
      {2021: 28763.1, 2020: 26499.3, 2019: 23958.5, 2018: 22883.3}),
@@ -191,10 +191,10 @@ BULLETINS = (
 )
 # Years taken from each bulletin (the most recent publication for each year): 2016-2017 from
 # January 2021, 2018-2021 from February 2022 (2018 revised: SSIF holdings 5,428.3 -> 5,194.0).
-ANNEES_BULLETIN = {"mof-bulletin-mensuel-2021-01-ar.pdf": (2016, 2017),
+ANNEES_BULLETIN = {"mof-bulletin-mensuel-2020-12-ar.pdf": (2016, 2017),
                    "mof-bulletin-mensuel-2022-01-ar.pdf": (2018, 2019, 2020, 2021)}
 # issue dates printed on the covers (the corpus file name of the second gives its data month)
-MOIS = {"mof-bulletin-mensuel-2021-01-ar.pdf": "January 2021 (vol. 22, no. 12, data to December 2020)",
+MOIS = {"mof-bulletin-mensuel-2020-12-ar.pdf": "January 2021 (vol. 22, no. 12, data to December 2020)",
         "mof-bulletin-mensuel-2022-01-ar.pdf": "February 2022 (vol. 24, no. 1, data to January 2022)"}
 _ARABE = re.compile(r"[\u0600-\u06FF]")
 _MARQUES = re.compile("[\u200e\u200f\u202a-\u202e]")

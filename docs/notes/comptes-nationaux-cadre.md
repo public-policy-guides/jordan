@@ -59,7 +59,7 @@ moteur de recherche) ; **introuvable**.
   annoncée au numéro de décembre 2008 (`mof-bulletin-mensuel-2008-12-en.pdf`, avant-propos : « upgraded … to be in
   line with the Government Finance Statistics Manual (GFSM 2001) ») et encore au numéro « كانون الأول 2020 »
   (`mof-bulletin-mensuel-2020-11-ar.pdf`) ; MSFP 2014 dès le numéro « كانون الثاني 2021 »
-  (`mof-bulletin-mensuel-2021-01-ar.pdf` : « Government Finance Statistics Manual (GFSM 2014) »), repris en 2022-01
+  (`mof-bulletin-mensuel-2020-12-ar.pdf` : « Government Finance Statistics Manual (GFSM 2014) »), repris en 2022-01
   et 2026-10 : **vérifié** (26/12, avant-propos, pages non relevées). Passage entre décembre 2020 et janvier 2021
   (numéros 2021-02 à 2021-12 absents du corpus). PIMA 2017 (CR 17/366, p. 34, § 38) cite déjà le MSFP 2014.
 - Champ du bulletin : administrations publiques consolidées depuis avril 2005, incomplètes (ROSC 2006, § 1 et
