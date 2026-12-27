@@ -1,0 +1,46 @@
+# Plan du chapitre « Young workers and the Covid-19 crisis: reduced contributions and temporary
+# benefits » (volume social-security), édition anglaise. Scindé du plan du cœur
+# (social-security-social-security-plan.yml), découpe GUI-47 § 1, validée par l'auteur (Q179 a,
+# S1 : les réductions pour jeunes travailleurs vont ici, pas au cœur). Matériau inchangé :
+# docs/notes/social-security-research-note.md, dispositifs/social-security.yml. Aucun fait ajouté ;
+# `young-workers` déplacée telle quelle ; `crisis-2020` ajoutée (lacune GUI-47, section du .qmd
+# non couverte par l'ancien plan unique). Titre neuf, chapeau au .qmd.
+dispositif: dispositifs/social-security.yml
+chapitre:
+  titre: "Young workers and the Covid-19 crisis: reduced contributions and temporary benefits"
+  ancre: sec-ss-measures
+  prefixe: ss
+qmd: site/en/social-security/_social_security_measures.qmd
+date_etat: "2024-09-01"
+base_legislative: false
+sections:
+  - id: young-workers
+    type: secondaire
+    titre: Reductions for young workers
+    recherche:            # ppg-needs : index du corpus sources-mena
+      - 'تخفيض AND "تأمين الشيخوخة"'
+      - '"الثلاثين"'
+    etablit: >-
+      Three measures reduce or remove the employer's old-age contribution for young workers.
+    prose:
+      - >-
+        Table of three measures: Law 24/2019 art. 2 (art. 4 d): no old-age insurance, employer pays
+        1 % for disability and death, firms of 25 employees or fewer, workers aged 28 or under,
+        five years at most. Law 1/2014 art. 59 (c) as of 2023: up to 50 % of the employer's
+        old-age share, Jordanians under 30 not previously insured. Regulation 45/2024 art. 3: 40 %
+        (25 employees or fewer), 20 % (26 to 50), Jordanian under 30, firm not wholly public, on
+        request. Do not date Regulation 45/2024.
+    todo:
+      - "(architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note"
+      - "(documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu"
+  - id: crisis-2020
+    type: secondaire
+    titre: Social security benefits in the Covid-19 crisis, 2020-2021
+    etablit: >-
+      Temporary wage support paid by the Corporation to insured workers and firms hit by the
+      Covid-19 closures, under defence orders from March 2020 (Tadamon, Musaned, Himaya, Tamkeen
+      Iqtisadi, Istidama); Defence Order No. 1 also suspended ordinary old-age insurance for three
+      months.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage (plan en retard sur le .qmd, signalé au plan GUI-47 § 5) ; prose, tableau tbl-ss-crisis et sources non détaillés ici (voir le .qmd)"
+      - "(juriste) numéros du JO des ordonnances 6, 9, 14 et des communiqués 16-17/2020, 30, 37, 41 : non confirmés sur copie officielle (voir TODO du .qmd)"

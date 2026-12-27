@@ -1,0 +1,37 @@
+# Plan du chapitre « Health insurance and the civil and military pension schemes » (volume
+# social-security), édition anglaise. Scindé du plan du cœur
+# (social-security-social-security-plan.yml), découpe GUI-47 § 1, validée par l'auteur (Q179 a).
+# Matériau inchangé : docs/notes/social-security-research-note.md, dispositifs/social-security.yml.
+# Aucun fait ajouté. Les deux sections (`health`, `civil-military`) sont ajoutées ici (lacune
+# GUI-47, sections du .qmd non couvertes par l'ancien plan unique). Titre neuf, chapeau au .qmd.
+dispositif: dispositifs/social-security.yml
+chapitre:
+  titre: Health insurance and the civil and military pension schemes
+  ancre: sec-ss-outside
+  prefixe: ss
+qmd: site/en/social-security/_social_security_outside.qmd
+date_etat: "2024-09-01"
+base_legislative: false
+sections:
+  - id: health
+    type: secondaire
+    titre: Health insurance
+    etablit: >-
+      The health branch of Law No. 1 of 2014 (art. 3) has not been applied, no decision of the
+      Council of Ministers being identified; civil health insurance (Regulation 83/2004) and
+      budget unit 8113 exist outside the Corporation for civil servants, retirees and other
+      beneficiaries.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage (plan en retard sur le .qmd, signalé au plan GUI-47 § 5) ; prose et sources non détaillées ici (voir le .qmd)"
+      - "RECHERCHE JO-SS-001 : décision du Conseil des ministres ou règlement appliquant l'assurance santé de la loi 1/2014, statut en 2026 (voir docs/notes/introuvables.md)"
+  - id: civil-military
+    type: secondaire
+    titre: Civil and military pension schemes outside the Corporation
+    etablit: >-
+      Civil servants and military personnel under the Civil or Military Retirement Law are outside
+      the Corporation's compulsory insurance and receive their pensions from the government; the
+      pension bill (fig-ss-pension-bill) and the closure dates of both schemes, as read in the
+      texts and as announced by non-Jordanian sources.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage (plan en retard sur le .qmd, signalé au plan GUI-47 § 5) ; prose et sources non détaillées ici (voir le .qmd)"
+      - "RECHERCHE JO-SS-002 : loi de 2003 insérant l'art. 3 و de la loi militaire 33/1959 ; texte civil de 1995 éventuel (voir docs/notes/introuvables.md)"

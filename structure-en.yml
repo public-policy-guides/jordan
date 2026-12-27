@@ -148,9 +148,11 @@ parties:
     chapitres:
     - index.qmd
     - _social_security.qmd
+    - _social_security_measures.qmd
+    - _social_security_outside.qmd
     annexes:
     - _glossaire.qmd
-    policies: [social-security]
+    policies: [{id: social-security, chapter: _social_security.qmd}]
     founding: {social-security: loi-1978}
     adjacent_topics:
     - {topic: The personal income tax on wages, volume: income-tax}
