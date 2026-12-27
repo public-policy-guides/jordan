@@ -1,0 +1,82 @@
+# Plan du chapitre « Development zones, free zones and the Aqaba Special Economic Zone »
+# (volume corporate-tax), édition anglaise. Scindé du plan du cœur (corporate-tax-plan.yml),
+# découpe GUI-47 § 4, validée par l'auteur (Q179 a). Matériau inchangé :
+# docs/notes/corporate-tax-research-note.md, dispositifs/corporate-tax.yml. Aucun fait ajouté ;
+# sections déplacées telles quelles.
+dispositif: dispositifs/corporate-tax.yml
+chapitre:
+  titre: Development zones, free zones and the Aqaba Special Economic Zone
+  ancre: sec-cit-zones-aqaba
+  prefixe: cit
+qmd: site/en/corporate-tax/_corporate_tax_zones.qmd
+date_etat: "2024-01-01"
+base_legislative: false
+sections:
+  - id: zones
+    type: secondaire
+    titre: Development zones, free zones and the least developed areas
+    etablit: >-
+      Reduced rates and exemptions by place of activity: Investment Law No. 30 of 2014 (5 % in
+      development zones, exemptions in free zones, reductions of 40 to 100 % in the least
+      developed areas), reshaped by Law No. 38 of 2018 (5 % / 10 %) and replaced by Investment
+      Environment Law No. 21 of 2022.
+    prose:
+      - >-
+        Antecedent: not read (one sentence). Investment Law No. 30 of 2014 (art. 5, 11, 14, JO
+        p. 6026-6032): development zones at 5 % of the income of registered institutions, with
+        sectors excluded (banks, telecoms, finance, insurance, mining, electricity, pipelines);
+        free zones exempt export, transit and in-zone income and non-Jordanian wages; least
+        developed areas: reduction of at least 30 % of the tax, set by regulation at 100 / 80 /
+        60 / 40 % by category A-D for twenty years from 2016, the tax not below 5 % of taxable
+        income.
+      - >-
+        38/2018 art. 11 I, « notwithstanding » the investment law: 5 % for manufacturing with
+        ≥ 30 % local value added, 10 % for other activities; in free zones, in-zone sales taxed
+        at the sectoral rate, export and transit exemptions untouched. Say the tension with the
+        single 5 % of 30/2014 and that the income tax law prevails by its own words.
+      - >-
+        21/2022 (OG No. 5821, 16 October 2022; in force 90 days later): exemption or reduction
+        of at least 30 % for up to five years (least developed areas or ≥ 250 Jordanians
+        employed); advantages of 30/2014 kept to term or seven years; free-zone exemption
+        repeated (art. 31); excluded sectors repeated (art. 29 B). Read only in the Ministry's
+        English translation: say so.
+      - >-
+        Short table tbl-cit-zones (not folded): place | treatment | text. The categories A-D of
+        the least developed areas in a folded block.
+    blocs:
+      - type: reformes
+        regime: Development and free zones, least developed areas
+      - type: registre
+        titre: "Income tax in development zones, free zones and the least developed areas, 2014-2023: texts and treatment"
+        regime: Development and free zones, least developed areas
+        ancres: true
+    todo:
+      - "(documentaliste) antécédent des zones de développement et franches avant 2014 : non lu"
+      - "(documentaliste) texte arabe officiel de 21/2022 : non versé (traduction du ministère seulement)"
+      - "(documentaliste) n° et année des règlements des zones moins développées et des zones de développement : non lus ; formule de répartition des frais communs à relire"
+      - "(documentaliste) 21/2022 laisse-t-elle intact 38/2018 art. 11 I ? à confirmer par la consolidée de l'IS"
+  - id: aqaba
+    type: secondaire
+    titre: The Aqaba Special Economic Zone
+    etablit: >-
+      Law No. 32 of 2000 taxes registered enterprises in the zone at 5 % of their total income,
+      banks, financial institutions, insurance and land transport remaining under the general
+      law; the income tax law and the 2022 investment law reserve the zone.
+    prose:
+      - >-
+        Born of Law No. 32 of 2000 (OG No. 4453, 31 August 2000, p. 3423), art. 30 (exemption
+        « unless otherwise provided »), 32 A (5 % of total income), 32 B (general law for banks,
+        financial institutions, insurance, land transport), 32 F (capital gains and agricultural
+        income exempt), art. 31 (prior advantages kept).
+      - >-
+        Its place: 34/2014 art. 78 B refers to it for taxation and exemption; 21/2022 art. 50
+        does not apply to it. Text read in a consolidation of the customs portal, date of
+        consolidation not read: say so.
+    blocs:
+      - type: registre
+        titre: "Income tax in the Aqaba Special Economic Zone: Law No. 32 of 2000 and its articles on income tax"
+        regime: Aqaba Special Economic Zone
+        ancres: true
+    todo:
+      - "(documentaliste) JO 4453 (édition officielle) non vu ; amendements de 32/2000 et date de la consolidation non lus"
+      - "(données) coût fiscal de l'ASEZA : absent du rapport MoF"

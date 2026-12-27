@@ -132,9 +132,10 @@ parties:
     chapitres:
     - index.qmd
     - _corporate_tax.qmd
+    - _corporate_tax_zones.qmd
     annexes:
     - _glossaire.qmd
-    policies: [corporate-tax]
+    policies: [{id: corporate-tax, chapter: _corporate_tax.qmd}]
     weight: {ref: corporate-tax, label: fig-corporate-tax-weight, caption: 'What the corporate income tax weighs: actual receipts of article 1112 as a share of GDP, of tax revenue and of general revenue'}
     adjacent_topics:
     - {topic: The personal income tax, volume: income-tax}

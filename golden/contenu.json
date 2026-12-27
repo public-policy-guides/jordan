@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 26,
+ "n_pages": 27,
  "pages": {
   "en/budget/_budget.html": {
    "empreinte": "12dbd9c224ca22553d1ab4f3be37fba22e6f346b",
@@ -166,12 +166,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "282fe754987840e3f4e1ad51bb250b5aabd0413c",
-   "empreinte_cellules": "aceb071dcb84ebe297831613228571417fb4983c",
-   "empreinte_titres": "4f4d8837832dccb5210695a4a2c2b14d8d521bb4",
+   "empreinte": "28c72eca759f4f1101af97859c051d3dcf218f9c",
+   "empreinte_cellules": "ada3a650f8ba265444d02f1de35c7d340cb708d5",
+   "empreinte_titres": "0069cd223e482f83a117e1e509b607f581c0861d",
    "figures": 1,
-   "mots_prose": 10061,
-   "n_cellules": 548,
+   "mots_prose": 6949,
+   "n_cellules": 474,
    "titres": [
     "Table of contents",
     "1 Corporate income tax",
@@ -183,11 +183,23 @@
     "1.4 The major reforms",
     "1.5 The law in force",
     "1.6 The national contribution",
-    "1.7 Development zones, free zones and the least developed areas",
-    "1.8 The Aqaba Special Economic Zone",
-    "1.9 What the tax yields",
-    "1.9.1 Receipts in the budget laws, articles 1112 and 1113, 2007-2024",
-    "1.9.2 What the preferential regimes cost"
+    "1.7 What the tax yields",
+    "1.7.1 Receipts in the budget laws, articles 1112 and 1113, 2007-2024",
+    "1.7.2 What the preferential regimes cost"
+   ]
+  },
+  "en/corporate-tax/_corporate_tax_zones.html": {
+   "empreinte": "8d6c875a51fc297071f6d14d76476401d689665d",
+   "empreinte_cellules": "082389f02dd4cbb4035e6e79d33e1bdc0e2a599b",
+   "empreinte_titres": "94575689cfa87f23f50cc7bcdc27a462a8c0b141",
+   "figures": 0,
+   "mots_prose": 3310,
+   "n_cellules": 74,
+   "titres": [
+    "Table of contents",
+    "2 Development zones, free zones and the Aqaba Special Economic Zone",
+    "2.1 Development zones, free zones and the least developed areas",
+    "2.2 The Aqaba Special Economic Zone"
    ]
   },
   "en/corporate-tax/_glossaire.html": {
@@ -227,7 +239,7 @@
    "empreinte_cellules": "8a0ac254b384ddaddfbe66ef776359aef085cd54",
    "empreinte_titres": "02e25d5dcf718621f07d027cfb996dfa19ad1216",
    "figures": 1,
-   "mots_prose": 604,
+   "mots_prose": 679,
    "n_cellules": 111,
    "titres": [
     "Table of contents",
@@ -350,7 +362,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "157bad0b786ccb6a88110faad7158eeaedf11bfd",
    "figures": 0,
-   "mots_prose": 393,
+   "mots_prose": 398,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Jordan",
