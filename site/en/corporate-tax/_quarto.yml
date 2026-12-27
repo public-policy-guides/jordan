@@ -12,6 +12,7 @@ book:
   chapters:
   - index.qmd
   - _corporate_tax.qmd
+  - _corporate_tax_zones.qmd
   appendices:
   - _glossaire.qmd
 bibliography:
