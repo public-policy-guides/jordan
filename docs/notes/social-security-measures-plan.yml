@@ -32,7 +32,7 @@ sections:
         request. Do not date Regulation 45/2024.
     todo:
       - "(architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note"
-      - "(documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu"
+      - "(documentaliste) règl. 45/2024 : conflit de date d'effet (publication ou 1/8/2024) ; durée de la réduction non fixée"
   - id: crisis-2020
     type: secondaire
     titre: Social security benefits in the Covid-19 crisis, 2020-2021
