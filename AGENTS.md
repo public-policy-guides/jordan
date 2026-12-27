@@ -1,37 +1,32 @@
 # Consignes pour les agents — Jordan tax-benefit guide (repères socio-fiscaux, Jordanie, édition anglaise)
 
-Renvois seulement : le contenu vit dans le README, les notes et le socle.
+Ce fichier ne garde que les renvois et les particularités du pays. Les règles communes sont ailleurs :
+- `~/.pi/agent/AGENTS.md` : suivi, backlog, questions à l'auteur (`roadmap/decisions.yml`), délégation, mémoire,
+  données, mode autonome ;
+- les conventions du socle, sous `../core/docs/conventions/`, dont `rendre-compte.md`,
+  `sources-citations-datation.md`, `socle-et-surcharges.md` et `corpus-jo.md`.
 
 - **Démarrer une session** : `uv run --project ../../socle-socio-fiscal ppg-session start .`
-- **Backlog** : `docs/notes/backlog-2026-12-06.md`. Tout report y va, jamais seulement dans la conversation.
-- **Sources** : le registre et le corpus sont dans `${POLICY_GUIDES_SOURCES}/mena` (section `jordanie` de
-  `sources/registre.yml`, PDF dans `corpus/jordanie/`, index plein texte :
-  `${POLICY_GUIDES_SOURCES}/mena/scripts/session.sh index chercher '<mot>' --pays jordanie`). Rien n'est copié ici.
-- **Langue** : le site est en **anglais** (`structure-en.yml`, `site/en/`). Les textes de loi font
-  foi en **arabe** ; les traductions anglaises de l'ISTD sont non officielles : citer l'arabe,
-  donner l'anglais comme aide.
-- **Agents** : génériques du socle, câblés par `socle.toml` (`ppg-agents --configure .`) ;
-  ne jamais éditer les fichiers générés. Modèles les moins coûteux d'abord ; pas d'agent opus
-  (architecte, rédacteur) sans accord de l'humain.
+- **Backlog** : `docs/notes/backlog-2026-12-06.md`.
+- **Présentation, installation, usage** : `README.md`.
+- **Sources** : le registre et le corpus vivent dans `${POLICY_GUIDES_SOURCES}/mena` :
+  - le registre : section `jordanie` de `sources/registre.yml` ;
+  - les PDF : `corpus/jordanie/` ;
+  - l'index plein texte : `${POLICY_GUIDES_SOURCES}/mena/scripts/session.sh index chercher '<mot>' --pays jordanie`.
 
-## Mode par défaut pour enrichir le guide (consigne de l'humain, 2026-12-23)
+  Rien n'est copié ici. Les registres mena changent par une PR sur le dépôt mena.
+- **Données d'enquêtes** (HEIS/HIES, JLMPS, LFS) : les fiches et les notes d'analyse des lots vont dans le dépôt
+  privé `roadmap/docs/notes/donnees/jordanie/` (décision 3 b, Q134 a), jamais dans ce dépôt public.
+- **Agents** : les agents génériques du socle, câblés par `socle.toml` (`ppg-agents --configure .`). Ne jamais
+  éditer les fichiers générés. Les modèles les moins coûteux passent d'abord. Pas d'agent opus (architecte,
+  rédacteur) sans l'accord de l'auteur.
 
-Quand la session ajoute des éléments au guide (plan d'ajouts, nouvelles sections, sources, figures) :
-**mode handoff et autonomie maximale** (règle « Mode handoff autonome » des consignes utilisateur).
-- Enchaîner sans demander tout ce qui ne requiert pas de décision ; déléguer recherche, extraction et
-  vérification à des **sous-agents** bornés (temps, critère d'arrêt), vérifier leur travail avant de le
-  reprendre.
-- **Rassembler les questions à la fin** : chaque décision (push, classement d'un texte, choix de fond)
-  est notée avec options, avantages, inconvénients et recommandation, sans bloquer le reste.
-- À chaque point d'arrêt : backlog et `.claude/reprise.md` à jour, puis `handoff` pour repartir seul.
-- L'autonomie n'élargit aucune autorisation : push et publication restent soumis à accord explicite ;
-  pas d'agent opus (architecte, rédacteur) sans accord.
+## Particularités du pays
 
-## Invariants
-
-- Toujours `uv run` pour Python.
-- Aucune affirmation sans source vérifiée ; chaque texte rattaché à sa publication au Journal
-  officiel (numéro, date, page). L'archive du JO jordanien n'est pas en ligne : référence au JO
-  telle que citée par le texte lui-même, statut `annonce` tant qu'elle n'est pas vue.
-- Aucune donnée ni PDF versionnés.
-- Ne pas committer sans relecture humaine, sauf consigne explicite.
+- **Langue** : le site est en **anglais** (`structure-en.yml`, `site/en/`). Les textes de loi font foi en
+  **arabe**. Les traductions anglaises de l'ISTD ne sont pas officielles : citer l'arabe et donner l'anglais
+  comme aide.
+- **Journal officiel** : chaque texte est rattaché à sa publication au JO (numéro, date, page). L'archive du JO
+  jordanien n'est pas en ligne. On donne donc la référence au JO telle que le texte la cite lui-même, avec le
+  statut `annonce` tant que le fascicule n'a pas été vu.
+- **Aucune donnée ni aucun PDF versionnés** dans ce dépôt.
