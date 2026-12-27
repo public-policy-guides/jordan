@@ -1,0 +1,72 @@
+# What the subsidies cost, 2003-2026 {#sec-sub-cost}
+
+The cost of the subsidies is given family of sources by family: first the budget laws, in current dinars and as each heading prints it, with headings never linked or summed; then the bulletins of the Ministry of Finance; then the IMF's tables, in a subsection of their own. Shares of GDP and of general expenditure can be computed only from 2008, the first year of GDP in base 2023; they are calculated values, not observed.
+
+## Subsidies on goods and cash compensation in the budget laws, 2007-2024 {#sec-sub-cost-budget-headings}
+
+**The subsidy on goods peaks in 2011-2012, when it still covers fuels, then falls to about a third of that level.** The combined heading of foodstuffs and fuels reaches 778.2 million JD in 2011 and 889.3 million JD in 2012 (@tbl-sub-goods). Once fuels leave it, the staple foodstuffs heading falls from 218.4 million JD in 2014 to 119.2 million JD in 2017, and table 6 prints no foodstuffs heading in 2018, the year of the cut, only a fodder heading of 55.7 million JD. A heading for goods returns with 157.0 million JD in 2023 and 217.6 million JD in 2024. On the side of compensation, the fuel compensation is paid from 2012 to 2014, and the cash support lines of the safety net from 2018 to 2020 (@tbl-sub-compensation). In 2024 the subsidy on goods weighs 1.9 % of general expenditure and 0.5 % of GDP (@sec-sub-overview).
+
+**As a share of general expenditure and of GDP, the peak of 2011-2012 stands out more.** The combined heading of foodstuffs and fuels weighs 12.9 % of general expenditure and 3.6 % of GDP in 2012; the staple foodstuffs heading of 2008, 4.1 % of general expenditure and 1.2 % of GDP. After the cut of 2018 the fodder and wheat headings stay near 0.6 % of general expenditure and 0.2 % of GDP, and the goods heading of 2024 returns to 1.9 % of general expenditure and 0.5 % of GDP (@fig-sub-goods-headings). These are calculated values, and the headings, whose scope differs, are drawn apart.
+
+{{< include _gen/sub-cost-budget-headings-tableau-series.md >}}
+
+{{< include _gen/sub-cost-budget-headings-tableau-series-2.md >}}
+
+```{python}
+#| label: fig-sub-goods-headings
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from figures import goods_headings
+goods_headings.onglets()
+```
+
+Reading note: each line is one heading of table 6 of the budget laws, actual, as printed (@tbl-sub-goods); headings are not linked, and none is printed for 2019 and 2020, when the cash support of articles 255 and 256 replaces the subsidy on goods. The fuel compensation and the cash support lines are not included. Shares of general expenditure (left) use the actual general expenditure printed in the same budget laws; shares of GDP (right), GDP at current prices, base 2023 (2024 provisional). Amounts in current dinars are in the Data tab. A budget aggregate is not converted into constant dinars: its share of expenditure and of GDP measures its weight. Calculated values, not observed. The vertical axes start at zero.
+
+## Foodstuffs and oil in the Ministry of Finance bulletin, 2003-2008 {#sec-sub-cost-mof-2003-2008}
+
+**Before 2009 the bulletin of the Ministry of Finance is the only source that splits the subsidy on goods into foodstuffs and oil.** Its table 4 [@mof-ggf-bulletin-2008-12, table 4, p. 16 of the printed bulletin] gives the actual expenditure of 2003, 2006 and 2007, the preliminary actual of 2004 and 2005 (@tbl-sub-mof-2003-2008) and the budget of 2008. Goods subsidies rise from 88.7 million JD in 2003 to 600.1 million JD in 2005, of which 530.8 million JD for oil, fall to 292.1 million JD in 2006 and reach 506.4 million JD in 2007. Oil is the whole of the subsidy in 2003 and 2004 and the larger part until 2007; foodstuffs grow from 69.3 million JD in 2005 to 200.4 million JD in 2007. Table 4 details expenditure on a commitment basis, the basis of the budget laws, and gives a cash-basis figure only for total expenditure (see the [budget volume](../budget/_budget.html#sec-bud-sources)); for 2007 the foodstuffs figure is the same in both sources, 200.4 million JD in the bulletin and 200.357 million JD in the budget law (@tbl-sub-goods).
+
+{{< include _gen/sub-cost-mof-2003-2008-tableau-series.md >}}
+
+## Article 253 in the economic classification of the budget laws, 2015-2026 {#sec-sub-cost-article-253}
+
+**Behind the changing headings of table 6 stands one article of the economic classification.** The headings « دعم القمح والأعلاف » (wheat and fodder, laws for 2021 to 2023), « دعم السلع الغذائية الاستراتيجية » (strategic food goods, law for 2024) and « دعم السلع » (goods, laws for 2025 and 2026) are all article 253, « إعانات لدعم السلع ». The budget law for 2024 shows that the change is one of name: its table 6 prints, for the actual of 2022, 60 million JD under « wheat and fodder » and zero under « strategic food goods » [@jo-budget-law-2024, table 6, p. 9]. @tbl-sub-article-253 sets, for each year, the estimate voted in the budget law of that year beside the actual, printed in the law of two years later. In actual expenditure, the article falls from 195.4 million JD in 2015 and 131.3 million JD in 2016 to 55.7 million JD in 2018 and 55.0 million JD in 2021, then rises to 157.0 million JD in 2023 and 217.6 million JD in 2024. In estimates, the law for 2023 appropriates 277 million JD for 2023, the law for 2024 288.5 million JD for 2024, and the laws for 2025 and 2026 242.5 and 251 million JD.
+
+{{< include _gen/sub-cost-article-253-tableau-series.md >}}
+
+The actual of 2015 equals the staple foodstuffs heading of table 6 of the law for 2017, and the actual of 2018, 55.7 million JD, the fodder heading of table 6 for that year. For 2019 the law for 2021 prints an actual of zero for article 253; the cash support of that year is paid under article 256 (@sec-sub-bread-programme). In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The printed page of table 15 is 27 in the law for 2023 and 29 in the law for 2026; the other pages carry no printed number in the text layer.
+
+## Monthly payments in the Ministry of Finance bulletin, 2025-2026 {#sec-sub-cost-monthly-2026}
+
+**The subsidy on goods is paid in lumps.** The bulletin of the Ministry of Finance for October 2026 records, under “Goods Subsidies, of which: Strategic food Subsidies”, 99.9 million JD paid from January to September 2026, against 79.0 million JD in the same months of 2025 [@mof-ggf-bulletin-2026-10, table 29, pp. 36-37]. The 2026 amount came in four payments: 10.0 million JD in April, 10.0 in May, 50.0 in June and 29.9 in September, with nothing in the other months (@tbl-sub-monthly-2026). In 2025 the last quarter added 70.0 million JD in November and 93.0 in December, for 242.0 million JD in the year; the budget for 2026 is 251.0 million JD. The bulletin does not name the body to which the subsidy is paid.
+
+{{< include _gen/sub-cost-monthly-2026-tableau-series.md >}}
+
+## The IMF fiscal tables, 2011-2016 {#sec-sub-cost-imf}
+
+**The IMF's tables give fuel and food subsidies separately for the years of the 2012 reform.** In its first review of the Stand-By Arrangement [@imf-cr-13-130-2013, table 2a], the IMF prints the fuel subsidy at 567 million JD in 2011 and, as a preliminary figure, 674 million JD in 2012, then zero from 2013 in its revised programme; the food subsidy stays between 203 and 227 million JD from 2011 to 2016 (@tbl-sub-imf). The sum of the two lines, 784 million JD in 2011 and 884 million JD in 2012, is close to the combined heading of foodstuffs and fuels of the budget laws, 778.2 and 889.3 million JD; the two families are set side by side, and the closeness does not establish that they cover the same expenditure.
+
+{{< include _gen/sub-cost-imf-tableau-series.md >}}
+
+
+## Who gains from fuel subsidies: the IMF assessment of 2012 {#sec-sub-who-gains}
+
+The question of who benefits from a subsidy on a product is the question of its incidence: a uniform price cut helps each household in proportion to what it buys, so that households who consume more receive more. The IMF studied it for Jordan in the first chapter of its selected issues of 2012, “Energy Subsidies: Fiscally Burdensome and Inequitable” [@imf-cr-12-120-2012, chap. I]. Its method is to allocate the subsidy on each fuel to households according to their consumption of that fuel, as recorded by the household expenditure and income survey of 2008, and to compare the amounts received by quintiles of households ranked by income.
+
+On that basis the IMF finds that energy accounts for about 10 % of household consumption, gasoline weighing the most, then electricity and liquefied petroleum gas [@imf-cr-12-120-2012, ¶ 3]. It calls the subsidies “pro-rich” [@imf-cr-12-120-2012, ¶ 4]: the richest fifth of households receives more than 25 % more in subsidies than the poorest fifth, about 6½ times as much for gasoline and about 2½ times as much for diesel. The bottom two quintiles receive about 20 % of the gasoline subsidy, so that, in the IMF's words, “every dinar transferred to the bottom two income quintiles through gasoline subsidies costs the budget about JD 5” [@imf-cr-12-120-2012, ¶ 5]. This is what is meant by [leakage](#g-leakage): the share of a subsidy that goes to households it is not meant for. The same chapter projects that, if world prices kept rising while domestic prices stayed frozen, the subsidies would reach 18 % of GDP in 2014 [@imf-cr-12-120-2012, ¶ 2]; this is a projection made in 2012, not an outcome. These findings are those of the IMF; the chapter cites no other incidence study for Jordan, for fuels, bread or electricity. The IMF's consultation report of the same year refers to this chapter for its recommendation of targeted cash transfers to low-income households (@sec-sub-reform-2012).
+
+For bread, no incidence study has been consulted. The household expenditure and income surveys of the Department of Statistics give only the weight of bread in what households spend. In the survey of 2010, white flour bread accounts for 1.29 % of the total expenditure of households in the Kingdom, 1.77 % in rural areas and 1.21 % in urban areas; cereals and cereal products, the group to which bread belongs, for 4.24 % [@dos-heis-report-2010, table 5.1, p. 227 of the printed report]. The survey of 2013/2014 gives 1.29 % for white flour bread, 1.72 % in rural areas and 1.21 % in urban areas, and 3.67 % for cereals and cereal products [@dos-heis-report-2013-2014, table 5.1, p. 198 of the printed report]. These are shares of the aggregate spending of all households, not an allocation of the subsidy among them. In quantity, each household member consumed on average 119.15 kg of white flour bread a year in 2010, 140.72 kg in rural areas and 114.61 kg in urban areas [@dos-heis-report-2010, table 7.1, p. 269 of the printed report], and 125.65 kg in 2013/2014, 143.07 kg in rural areas and 121.79 kg in urban areas [@dos-heis-report-2013-2014, table 7.1, p. 241 of the printed report].
+
+<!-- TODO (documentaliste) étude d'incidence pour le pain ou l'électricité (Banque mondiale) : non consultée ; HEIS 2017 sans rapport PDF -->
+
+## In the national accounts {#sec-sub-accounts}
+
+In the national accounts, the subsidy on goods is a subsidy on products: a payment by government to a producer or an importer, per unit of a good sold, that lowers its price to the buyer. The cash compensations of 2012 and 2018 are of another nature: they are paid to households, not to producers, and do not depend on the quantity of a product bought, so that they are not subsidies on products. The losses of NEPCO, likewise, are not a subsidy of government in the accounts unless government pays them; while the company borrows to cover them, they stay in its own accounts.
+
+**The cash compensations are [social benefits](#g-social-benefits), not subsidies.** The System of National Accounts 2008 (§ 7.99) and the IMF's Government Finance Statistics Manual 2014 (§ 6.85) both state that subsidies are payable to producers only, not to final consumers; a payment in cash to households under a rule of social assistance is a social benefit. In the national accounts, the fuel transfer of 2012-2014 and the cash support of 2018-2020 are therefore social assistance benefits in cash, and not subsidies. The budget law for 2014 already prints the fuel compensation apart from the article of subsidies on goods.
+
+**The budget laws classify the cash support of 2018-2020 among the subsidies.** Articles 255 and 256 belong to group 25, « الإعانات » (subsidies), of the economic classification [@jo-budget-law-2018, p. 18]. The Ministry of Finance itself defines [subsidies](#g-subsidies) as payments to enterprises and social benefits as transfers to households [@mof-ggf-bulletin-2026-10, glossary, p. 2 of the printed bulletin], and in 2008 it counted the social safety net among social benefits [@mof-ggf-bulletin-2008-12, table 4]. For 2018-2020, the total of the subsidies group of the budget law is therefore not a measure of subsidies in the sense of the national accounts: it includes the cash support, 161.1 million JD in 2018. For 2019 and 2020, article 256 combines this support with the subsidy on fodder, and the law does not publish the split between them.
+
+No series of subsidies on products published by the Department of Statistics is identified here. The only published comparator is the aggregate of net taxes on products, which the national accounts compute as taxes on products less subsidies on products (see the [Framework volume](../framework/_framework.html#sec-fw-national-accounts)): it includes the subsidies, but cannot be read as a measure of them.
+
+<!-- TODO (donnees) subventions sur les produits des comptes nationaux du DoS : série à trouver -->

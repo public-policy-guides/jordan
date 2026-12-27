@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 31,
+ "n_pages": 34,
  "pages": {
   "en/budget/_budget.html": {
    "empreinte": "12dbd9c224ca22553d1ab4f3be37fba22e6f346b",
@@ -585,12 +585,12 @@
    ]
   },
   "en/subsidies/_subsidies.html": {
-   "empreinte": "445721c019708abe16374be980015a1ca061e34d",
-   "empreinte_cellules": "61fdd1d07b38897529bdb32e153e149018f7be03",
-   "empreinte_titres": "5aad7c5ae98420f05b24f7e476bf7e96ef4b1077",
-   "figures": 6,
-   "mots_prose": 13334,
-   "n_cellules": 5368,
+   "empreinte": "44d54dfdd9dddb92cd8cca0c79c88a90bee9174f",
+   "empreinte_cellules": "54c5426166ea981516a6baee6652e563984c6231",
+   "empreinte_titres": "c1e87ed1a3dbfd03fbd2500070d2a43019cf4365",
+   "figures": 3,
+   "mots_prose": 7282,
+   "n_cellules": 2799,
    "titres": [
     "Table of contents",
     "1 Price subsidies",
@@ -602,19 +602,51 @@
     "1.4.2 2005-2008: domestic fuel prices follow world prices",
     "1.4.3 November 2012: the fuel subsidy removed and a cash transfer to households",
     "1.4.4 2018: the goods article cut and a cash support line created",
-    "1.5 Subsidies in force on 1 January 2026",
-    "1.6 Cash compensation for the removal of subsidies",
-    "1.6.1 The fuel cash transfer, 2012-2014",
-    "1.6.2 The bread support programme, 2018-2020",
-    "1.7 Electricity and water: subsidies outside the general budget",
-    "1.8 What the subsidies cost, 2003-2026",
-    "1.8.1 Subsidies on goods and cash compensation in the budget laws, 2007-2024",
-    "1.8.2 Foodstuffs and oil in the Ministry of Finance bulletin, 2003-2008",
-    "1.8.3 Article 253 in the economic classification of the budget laws, 2015-2026",
-    "1.8.4 Monthly payments in the Ministry of Finance bulletin, 2025-2026",
-    "1.8.5 The IMF fiscal tables, 2011-2016",
-    "1.9 Who gains from fuel subsidies: the IMF assessment of 2012",
-    "1.10 In the national accounts"
+    "1.5 Subsidies in force on 1 January 2026"
+   ]
+  },
+  "en/subsidies/_subsidies_compensation.html": {
+   "empreinte": "01d3aee16820b660d33cb2ea0c028bbc17157565",
+   "empreinte_cellules": "9f920b4b603bccb63f2b0853ed4c61e3b5f738dd",
+   "empreinte_titres": "da44dc8395a6b05192e8ed1d3a6b618a0382450c",
+   "figures": 0,
+   "mots_prose": 1057,
+   "n_cellules": 36,
+   "titres": [
+    "Table of contents",
+    "2 Cash compensation for the removal of subsidies",
+    "2.1 The fuel cash transfer, 2012-2014",
+    "2.2 The bread support programme, 2018-2020"
+   ]
+  },
+  "en/subsidies/_subsidies_cost.html": {
+   "empreinte": "c15fcd998693e526404b3a6976746dbd2c558dd1",
+   "empreinte_cellules": "09d90748bbc27cbf862c7b047bc49a8fd298a62f",
+   "empreinte_titres": "322f0c7532037ae0c22b25520a95893e9663ee9a",
+   "figures": 1,
+   "mots_prose": 3505,
+   "n_cellules": 665,
+   "titres": [
+    "Table of contents",
+    "4 What the subsidies cost, 2003-2026",
+    "4.1 Subsidies on goods and cash compensation in the budget laws, 2007-2024",
+    "4.2 Foodstuffs and oil in the Ministry of Finance bulletin, 2003-2008",
+    "4.3 Article 253 in the economic classification of the budget laws, 2015-2026",
+    "4.4 Monthly payments in the Ministry of Finance bulletin, 2025-2026",
+    "4.5 The IMF fiscal tables, 2011-2016",
+    "4.6 Who gains from fuel subsidies: the IMF assessment of 2012",
+    "4.7 In the national accounts"
+   ]
+  },
+  "en/subsidies/_subsidies_electricity_water.html": {
+   "empreinte": "269d8d1679cdbeb334d1c68c2e2c65abbb471659",
+   "empreinte_cellules": "4c3684bbee19e8010add1847c79117f5dd6ac784",
+   "empreinte_titres": "20adf48016c02d607d2e122cb06d57a1988ab4b6",
+   "figures": 2,
+   "mots_prose": 1520,
+   "n_cellules": 1868,
+   "titres": [
+    "3 Electricity and water: subsidies outside the general budget"
    ]
   },
   "en/subsidies/index.html": {
@@ -622,7 +654,7 @@
    "empreinte_cellules": "bac851a66d6fad78f3f3b9d125b47b63ba5839a9",
    "empreinte_titres": "d4149689c981dfa6abef2e15bce8d854e581251e",
    "figures": 1,
-   "mots_prose": 821,
+   "mots_prose": 912,
    "n_cellules": 54,
    "titres": [
     "Table of contents",

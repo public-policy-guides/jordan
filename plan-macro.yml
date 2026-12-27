@@ -134,7 +134,7 @@ rattachements:
     ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
       2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
     volume: subsidies
-    chapitre: _subsidies
+    chapitre: _subsidies_cost
     ancre: sec-sub-cost
 
   - ref: jo-budget-compensation-carburants
@@ -152,7 +152,7 @@ rattachements:
     serie_rendement: jo-budget-compensation-carburants
     denominateurs: [depenses_publiques]
     volume: subsidies
-    chapitre: _subsidies
+    chapitre: _subsidies_compensation
     ancre: sec-sub-fuel-transfer
 
   - ref: jo-budget-filet-social-nominatif
@@ -171,5 +171,5 @@ rattachements:
     serie_rendement: jo-budget-filet-social-nominatif
     denominateurs: [depenses_publiques]
     volume: subsidies
-    chapitre: _subsidies
+    chapitre: _subsidies_compensation
     ancre: sec-sub-bread-programme

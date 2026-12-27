@@ -12,6 +12,9 @@ book:
   chapters:
   - index.qmd
   - _subsidies.qmd
+  - _subsidies_compensation.qmd
+  - _subsidies_electricity_water.qmd
+  - _subsidies_cost.qmd
   appendices:
   - _glossaire.qmd
 bibliography:
