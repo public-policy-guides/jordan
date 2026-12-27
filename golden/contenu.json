@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 29,
+ "n_pages": 31,
  "pages": {
   "en/budget/_budget.html": {
    "empreinte": "12dbd9c224ca22553d1ab4f3be37fba22e6f346b",
@@ -485,12 +485,12 @@
    ]
   },
   "en/social-security/_social_security.html": {
-   "empreinte": "747ad3d0fd8d625f43fd64b536cf29ed7856aaef",
-   "empreinte_cellules": "facb99fcd7a32041dce566b9c208e52c2f25e442",
-   "empreinte_titres": "169768c05e690c4dff32d0271efc212b4dc78214",
-   "figures": 2,
-   "mots_prose": 10657,
-   "n_cellules": 503,
+   "empreinte": "51c3a5de382298400d6cbe8d93539d09da6aab20",
+   "empreinte_cellules": "66a8ee81875b42c0bdac31a81ffdd23c73e0cb73",
+   "empreinte_titres": "776a8ca1225bd3f4b2f961980f7a50833ef60b46",
+   "figures": 1,
+   "mots_prose": 6723,
+   "n_cellules": 329,
    "titres": [
     "Table of contents",
     "1 Social security: contributions, benefits and pensions",
@@ -506,11 +506,35 @@
     "1.5.1 Law No. 1 of 2014",
     "1.5.2 Amendments of 2019, 2023 and 2024",
     "1.6 The law on 1 September 2024",
-    "1.7 Reductions for young workers",
-    "1.8 Social security benefits in the Covid-19 crisis, 2020-2021",
-    "1.9 Health insurance",
-    "1.10 Civil and military pension schemes outside the Corporation",
-    "1.11 What contributions yield"
+    "1.7 What contributions yield"
+   ]
+  },
+  "en/social-security/_social_security_measures.html": {
+   "empreinte": "bae09c14ec45dfdcc3e3cf11cc94ac0e805a500c",
+   "empreinte_cellules": "3cf9d5093bebcf5360aaf563f60710d6a01b2f31",
+   "empreinte_titres": "85c65cee0521dfc0ec6bf0335b2d6187c68933c0",
+   "figures": 0,
+   "mots_prose": 1470,
+   "n_cellules": 60,
+   "titres": [
+    "Table of contents",
+    "2 Young workers and the Covid-19 crisis: reduced contributions and temporary benefits",
+    "2.1 Reductions for young workers",
+    "2.2 Social security benefits in the Covid-19 crisis, 2020-2021"
+   ]
+  },
+  "en/social-security/_social_security_outside.html": {
+   "empreinte": "b696bbc3cfa28cf0a997ffc7b35bc46d8b6d3c23",
+   "empreinte_cellules": "22bf0f2f0b2fe13645fd7c2915b36ed903c969b8",
+   "empreinte_titres": "00914646a609d42f237924672088d96b9fc26e92",
+   "figures": 1,
+   "mots_prose": 2641,
+   "n_cellules": 114,
+   "titres": [
+    "Table of contents",
+    "3 Health insurance and the civil and military pension schemes",
+    "3.1 Health insurance",
+    "3.2 Civil and military pension schemes outside the Corporation"
    ]
   },
   "en/social-security/index.html": {
@@ -518,7 +542,7 @@
    "empreinte_cellules": "f6b55f0af6d096a35ce2ac299862331b2469b077",
    "empreinte_titres": "02cbaa4d838211eaa2c2abd7c6755602d4c389c9",
    "figures": 0,
-   "mots_prose": 258,
+   "mots_prose": 365,
    "n_cellules": 14,
    "titres": [
     "Table of contents",

@@ -12,6 +12,8 @@ book:
   chapters:
   - index.qmd
   - _social_security.qmd
+  - _social_security_measures.qmd
+  - _social_security_outside.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

@@ -1,4 +1,12 @@
-# Plan du chapitre « Social security » (volume social-security), édition anglaise.
+# Plan du chapitre « Social security » (volume social-security), édition anglaise. Cœur,
+# fichier/titre/ancre inchangés. Découpe GUI-47 § 1, validée par l'auteur (Q179 a, S1 : les
+# réductions pour jeunes travailleurs partent au ch. 2 ; pas de S2). `young-workers` part dans
+# social-security-measures-plan.yml ; `branches` ajoutée ici (lacune GUI-47, section du .qmd non
+# couverte par ce plan). Ordre des sections : celui du type de plan (r. 16 : en_bref, calcul,
+# reformes, etat_du_droit, secondaire, rendement), pas celui du .qmd (qui place pensions et
+# branches avant reforms) : `ppg-generate` valide l'ordre par type, pas par position dans le
+# fichier ; `pensions` et `branches`, toutes deux `secondaire`, restent groupées après
+# `state-of-law`, dans l'ordre du .qmd entre elles.
 dispositif: dispositifs/social-security.yml
 # Matériau : docs/notes/social-security-research-note.md (seule source factuelle).
 chapitre:
@@ -141,25 +149,6 @@ sections:
         date: "2024-09-01"
     todo:
       - "(donnees) population couverte (assurés cotisants, employeurs) : source à trouver"
-  - id: young-workers
-    type: secondaire
-    titre: Reductions for young workers
-    recherche:            # ppg-needs : index du corpus sources-mena
-      - 'تخفيض AND "تأمين الشيخوخة"'
-      - '"الثلاثين"'
-    etablit: >-
-      Three measures reduce or remove the employer's old-age contribution for young workers.
-    prose:
-      - >-
-        Table of three measures: Law 24/2019 art. 2 (art. 4 d): no old-age insurance, employer pays
-        1 % for disability and death, firms of 25 employees or fewer, workers aged 28 or under,
-        five years at most. Law 1/2014 art. 59 (c) as of 2023: up to 50 % of the employer's
-        old-age share, Jordanians under 30 not previously insured. Regulation 45/2024 art. 3: 40 %
-        (25 employees or fewer), 20 % (26 to 50), Jordanian under 30, firm not wholly public, on
-        request. Do not date Regulation 45/2024.
-    todo:
-      - "(architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note"
-      - "(documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu"
   - id: pensions
     type: secondaire
     titre: Old-age and early pensions
@@ -182,6 +171,16 @@ sections:
         (ages 52 to 54).
     todo:
       - "(documentaliste) barème des réductions de la retraite anticipée du régime 2014 (art. 64) : non repris dans la note"
+  - id: branches
+    type: secondaire
+    titre: Disability, death, work-injury, maternity and unemployment benefits
+    etablit: >-
+      Besides the old-age pension, the Corporation pays disability, death, work-injury, maternity
+      and unemployment benefits; rates in the computation section, entitlement, amount and
+      duration summarised in a table, with one sub-section per branch.
+    todo:
+      - "(lacune GUI-47) section ajoutée au passage (plan en retard sur le .qmd, signalé au plan GUI-47 § 5) ; prose et blocs non détaillés ici (voir le .qmd)"
+      - "(documentaliste) table 4 des parts des survivants (art. 79-85) : lue en partie, non reproduite ; table 5-7 des pensions anticipées : valeurs intermédiaires non reprises"
   - id: yield
     type: rendement
     titre: What contributions yield
