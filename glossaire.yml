@@ -921,7 +921,7 @@ entries:
     statut: provisoire   # note corporate-tax 2026-12-23 ; 2026-12-26 : 30/2014 art. 5 relu (OCR de l'index), loi 21/2022 art. 10 (traduction MoIn)
     source_definition: {ref: jo-investment-law-30-2014, locator: "art. 5, Official Gazette p. 6026"}
     source_traduction: {ref: jo-investment-environment-law-21-2022, locator: "art. 10, p. 7 (Ministry of Investment translation)"}
-    references: [jo-regulation-income-tax-less-developed-areas-2015, jo-investment-environment-law-21-2022]
+    references: [jo-regulation-income-tax-less-developed-areas-44-2016, jo-investment-environment-law-21-2022]
     voir_aussi: [development-zone, corporate-income-tax]
     en:
       terme: Less developed areas

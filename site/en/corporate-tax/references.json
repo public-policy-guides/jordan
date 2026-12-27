@@ -616,15 +616,22 @@
     "note": "texte lu dans la traduction anglaise du ministère de l'Investissement (moin.gov.jo ; copie Wayback du 2026-08-15, fichier moin-loi-21-2022-environnement-investissement-en.pdf, sha256 2b086e83efaa…) ; « Published in the Official Gazette No. (5821) on 16/10/2022 » lu p. 1 ; traduction non officielle ; JO non vu (statut annonce) ; texte arabe officiel à verser ; JO n° 5821 confirmé à l'index officiel du numéro (pm.gov.jo, lu par le sous-agent le 2026-12-27) ; p. 7073 annoncée (cabinets)"
   },
   {
-    "id": "jo-regulation-income-tax-less-developed-areas-2015",
+    "id": "jo-regulation-income-tax-less-developed-areas-44-2016",
     "type": "legislation",
-    "title": "نظام تخفيض ضريبة الدخل في المناطق الأقل نموا (صادر بمقتضى المادة (5) من قانون الاستثمار رقم (30) لسنة 2014)",
-    "title-short": "Regulation reducing income tax in less developed areas",
+    "title": "نظام رقم (44) لسنة 2016، نظام تخفيض ضريبة الدخل في المناطق الأقل نموا (صادر بمقتضى المادة (5) من قانون الاستثمار رقم (30) لسنة 2014)",
+    "title-short": "Regulation No. 44 of 2016 reducing income tax in less developed areas",
     "authority": "المملكة الأردنية الهاشمية",
     "container-title": "الجريدة الرسمية",
-    "page": "2115-2118",
+    "page": "2114-2118",
     "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
-    "note": "fichier istd-reglement-reduction-ir-zones-moins-developpees-ar.pdf ; n° et année non lus (OCR) ; art. 4-5 : catégories A-D, 100/80/60/40 %, 20 ans dès 1/1/2016, plancher 5 % ; année 2015 probable, à vérifier ; nommé « نظام تخفيض ضريبة الدخل في المناطق الأقل نموا رقم (44) لسنة 2016 » par le règlement 18/2020 (art. 4, copie de cabinet) et les instructions 4/2020 (art. 3) : n° 44 de 2016 probable (2026-12-27), à confirmer au JO"
+    "note": "fichier istd-reglement-reduction-ir-zones-moins-developpees-ar.pdf ; n° 44 de 2016, décision du Conseil des ministres du 27/1/2016, JO pp. 2114-2118, lus à l'image p. 1 (vérifié 2026-12-27) ; n° et date du fascicule du JO non lus (statut annonce) ; art. 4-5 : catégories A-D, 100/80/60/40 %, 20 ans dès 1/1/2016, plancher 5 %",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    }
   },
   {
     "id": "jo-regulation-income-tax-development-zones",
@@ -684,12 +691,16 @@
     "issued": {
       "date-parts": [
         [
-          2020
+          2020,
+          7,
+          1
         ]
       ]
     },
     "URL": "https://web.archive.org/web/20220717105404id_/https://istd.gov.jo/EBV4.0/Root_Storage/AR/eb_list_page/",
-    "note": "fichier istd-instructions-4-2020-incitations-ir-industrie-ar.pdf (ISTD) ; police à encodage ancien : chiffres du n° et de la date du JO illisibles ; art. 3-5 lus ; statut annonce"
+    "note": "fichier istd-instructions-4-2020-incitations-ir-industrie-ar.pdf (ISTD, 2 p.) ; couche texte en police à encodage ancien, lu à l'image (2026-12-27) : note de bas de page de la copie ISTD « نشرت هذه التعليمات في عدد الجريدة الرسمية 5647 تاريخ 01-07-2020 » (JO non vu : statut annonce) ; art. 3 : renvoi au règlement 44/2016 ; art. 3-5 lus",
+    "container-title": "الجريدة الرسمية",
+    "number": "5647"
   },
   {
     "id": "jo-regulation-industrial-activities-incentives-13-2020",
@@ -707,7 +718,7 @@
     "container-title": "الجريدة الرسمية",
     "page": "812-815",
     "URL": "https://web.archive.org/web/20220717101949id_/https://istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/",
-    "note": "fichier istd-reglement-13-2020-incitations-activites-industrielles-ar.pdf (pages du JO 812-815, n° du JO non lu) ; police à encodage ancien : pourcentages et années incertains, seuls l'objet (aide financière aux entreprises exportatrices) et l'art. 6 (paiement sur les crédits de la loi de budget) sont retenus ; statut annonce ; JO n° 5619 vérifié à l'index officiel du numéro (https://www.pm.gov.jo/Ar/Pages/NewsPaperDetails/5619, lu le 2026-12-27), qui contient aussi le règlement 18/2020 et la loi de budget 2020 (n° 4) ; date du 2/2/2020 annoncée (règlement 9/2020 du même numéro, p. 697, d'après mol.gov.jo) ; page non lue",
+    "note": "fichier istd-reglement-13-2020-incitations-activites-industrielles-ar.pdf (pages du JO 812-815) ; couche texte en police à encodage ancien, texte lu à l'image (90 dpi, 2026-12-27, vérifié) : pris en vertu de l'art. 46 de la loi sur l'investissement 30/2014, décision du Conseil des ministres du 30/12/2019, signé le 30/12/2019 par le prince héritier, régent ; art. 5 (taux d'aide) et art. 6 (paiement sur les crédits de la loi de budget) lus ; JO n° 5619 vérifié à l'index officiel du numéro (https://www.pm.gov.jo/Ar/Pages/NewsPaperDetails/5619, lu le 2026-12-27), qui contient aussi le règlement 18/2020 et la loi de budget 2020 ; date du 2/2/2020 annoncée (règlement 9/2020 du même numéro, p. 697, d'après mol.gov.jo)",
     "number": "5619"
   },
   {
