@@ -18,7 +18,7 @@ Sources (corpus of the Jordan sources repository, ``corpus/national-sources``, n
   series_budget_finances.py).
 - DoS national accounts databank (PX-Web, base 2023, ISIC 4), annual tables 1 (GDP and net taxes
   on products at current prices), 6 (GDP at constant 2023 prices) and 13 (implicit GDP deflator, 2023 = 100), 2008-2024 (2024
-  provisional): CSV captured by sources-mena (``dos-pxweb-cn-tableau-<n>-en.csv``).
+  provisional): CSV captured in the Jordan sources repository (``dos-pxweb-cn-tableau-<n>-en.csv``).
 - Statistical Yearbook of Jordan 2025, table 23.1 (GDP at current prices, p. 284 of the PDF)
   and table 23.4 (constant prices, 2023 = 100, p. 287): GDP and net taxes on products, 2017-2025.
   One source per year: the databank for 2008-2024, the Yearbook for 2025 only (the deflator of
