@@ -3,7 +3,7 @@
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_imf_2013.py``. Values are read, never computed; periods are months (AAAA-MM).
 
-Source (corpus of sources-mena, ``corpus/jordanie``, not versioned): Ministry of Energy and Mineral
+Source (corpus of the Jordan sources repository, ``corpus/national-sources``, not versioned): Ministry of Energy and Mineral
 Resources (MEMR), page « أسعار البيع المحلية للمحروقات بأنواعها », one one-page PDF per year,
 ``memr-prix-carburants-YYYY-ar.pdf``, title « أسعار البيع المحلية للمحروقات بأنواعها لعام YYYY »
 (2008: « أسعار بيع المحروقات المحلية… », 2010-2011: « أسعار المنتجات النفطية المحلية لعام… »).
@@ -29,7 +29,7 @@ key row has a value in every column (blank cells are reported, and fatal if they
 starting on the 1st); column starts strictly increasing from 1 January, December reached;
 essence-95 > essence-90 every column; LPG between 1 and 20 JD.
 
-Usage: ``uv run python scripts/series_memr_fuel.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_memr_fuel.py [--corpus ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources]``
 """
 from __future__ import annotations
 

@@ -4,7 +4,7 @@ from the Ministry of Finance report (2019-2020) and from the General Budget Law 
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_memr_fuel.py``. Values are read, never computed.
 
-Source (corpus of sources-mena, ``corpus/jordanie``, not versioned): Ministry of Finance,
+Source (corpus of the Jordan sources repository, ``corpus/national-sources``, not versioned): Ministry of Finance,
 « تقديرات النفقات الضريبية (الضرائب المباشرة وغير المباشرة) للأعوام 2019-2020 », file
 ``mof-depenses-fiscales-ar.pdf`` (5 pages, undated; bibliography key ``mof-tax-expenditures-2022``),
 page 5. The table has a native text layer with English labels in the left column; columns, from
@@ -269,7 +269,7 @@ def _source(sid: str, an: int) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     racine = os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources"
-    defaut = Path(racine).expanduser() / "mena" / "corpus" / "jordanie"
+    defaut = Path(racine).expanduser() / "jordan" / "corpus" / "national-sources"
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--corpus", type=Path, default=defaut)
     ap.add_argument("--sortie", type=Path, default=SORTIE)

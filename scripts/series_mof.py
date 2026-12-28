@@ -3,7 +3,7 @@
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_budget.py``. Values are read, never computed; periods are months (AAAA-MM).
 
-Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned): Ministry of Finance,
+Sources (corpus of the Jordan sources repository, ``corpus/national-sources``, not versioned): Ministry of Finance,
 General Government Finance Bulletin, the files listed in ``BULLETINS`` (named after the month of
 the data, except ``2026-10`` named after its cover; the cover carries the following month).
 In each one, the table « GENERAL EXPENDITURES OF CENTRAL GOVERNMENT / GENERAL BUDGET » is found by
@@ -41,7 +41,7 @@ involved):
 - months common to two bulletins: revisions listed, see above.
 A failed control is printed and the script exits with code 1.
 
-Usage: ``uv run python scripts/series_mof.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_mof.py [--corpus ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources]``
 """
 from __future__ import annotations
 
@@ -55,7 +55,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
+CORPUS = SOURCES / "jordan" / "corpus" / "national-sources"
 SORTIE = RACINE / "data" / "seriescache"
 BULLETINS = [f"mof-bulletin-mensuel-{m}-ar.pdf" for m in (
     "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07",

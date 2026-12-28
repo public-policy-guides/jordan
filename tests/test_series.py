@@ -14,7 +14,7 @@ import pytest
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
 CACHE = RACINE / "data" / "seriescache"
-CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
+CORPUS = SOURCES / "jordan" / "corpus" / "national-sources"
 sys.path.insert(0, str(RACINE / "scripts"))
 
 SCRIPTS = {

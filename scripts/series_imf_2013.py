@@ -3,7 +3,7 @@
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_mof_2008.py``. Values are read, never computed; periods are years.
 
-Source (corpus of sources-mena, ``corpus/jordanie``, not versioned): IMF, « Jordan: First Review
+Source (corpus of the Jordan sources repository, ``corpus/national-sources``, not versioned): IMF, « Jordan: First Review
 Under the Stand-By Arrangement… », Country Report 13/130 (April 2013),
 ``fmi-cr-13-130-sba-premiere-revue-2013-en.pdf``, table 2a « Jordanian Central Government: Summary
 of Fiscal Operations, 2011–18 » (in millions of Jordanian dinars). Columns, as printed:
@@ -18,7 +18,7 @@ Series (million JD), two per line so that no two vintages share a column:
 Controls: the header reads 2011 2012 2012 2013 2013 2014 … 2018 under « Prog. Prel. Prog. 1/ »;
 each line has ten values. A failed control is printed and the script exits with code 1.
 
-Usage: ``uv run python scripts/series_imf_2013.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_imf_2013.py [--corpus ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources]``
 """
 from __future__ import annotations
 

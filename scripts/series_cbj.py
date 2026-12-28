@@ -15,7 +15,7 @@ import openpyxl
 
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-CLASSEUR = SOURCES / "mena" / "corpus" / "jordanie" / "cbj-bulletin-statistique-annuel-en-ar.xlsx"
+CLASSEUR = SOURCES / "jordan" / "corpus" / "national-sources" / "cbj-bulletin-statistique-annuel-en-ar.xlsx"
 SORTIE = RACINE / "data" / "seriescache"
 DIAG = RACINE / "data" / "diagnostics"
 SOURCE = "CBJ annual statistical bulletin, table 17"

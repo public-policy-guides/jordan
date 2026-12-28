@@ -3,7 +3,7 @@
 Writes ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source), like
 ``series_mof.py``. Values are read, never computed; periods are years.
 
-Source (corpus of sources-mena, ``corpus/jordanie``, not versioned): Ministry of Finance,
+Source (corpus of the Jordan sources repository, ``corpus/national-sources``, not versioned): Ministry of Finance,
 General Government Finance Bulletin, December 2008 (``mof-bulletin-mensuel-2008-12-en.pdf``),
 table 4 « BUDGETARY CENTRAL GOVERNMENT EXPENDITURES », the page holding the line
 « Goods Subsidies ». Columns, read from the right: 2003 actual, 2004 and 2005 preliminary actual,
@@ -20,7 +20,7 @@ Controls (tolerance: the rounding of the publication, 0.05 per printed value inv
 - the year header reads 2008, 2007, 2006, 2005, 2004, 2003 after « Budget ».
 A failed control is printed and the script exits with code 1.
 
-Usage: ``uv run python scripts/series_mof_2008.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_mof_2008.py [--corpus ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources]``
 """
 from __future__ import annotations
 

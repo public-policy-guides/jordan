@@ -75,7 +75,7 @@ etapes:
         jo: Official Gazette, p. 5554-5568; issue No. 5599 of 1 October 2019 as given by an SSC text (issue not seen)
 
   # Ordonnances de défense : lues le 2026-12-23 sur les images du JO reproduites par Workers House
-  # (sources-mena corpus/jordanie/workershouse-ordre-defense-NN-2020-ar.pdf, registre mena). N° du JO vu
+  # (sources-jordan corpus/national-sources/workershouse-ordre-defense-NN-2020-ar.pdf, registre mena). N° du JO vu
   # pour les ordonnances 1 et 24 ; 6, 9 et 14 : pages vues, n° d'après les légendes (annonce).
   - periode: 2020-2021
     nature: >
@@ -110,7 +110,7 @@ etapes:
         jo: Official Gazette No. 5683, 15 December 2020, p. 4609-4610
 
   # Texte lu le 2026-12-07 dans la reproduction du centre Adaleh (adaleh.info, Art.aspx?Typ=2&Id=1382 ;
-  # sources-mena corpus/jordanie/adaleh-ssc-loi-11-2023-ar.html), pas dans le JO lui-même.
+  # sources-jordan corpus/national-sources/adaleh-ssc-loi-11-2023-ar.html), pas dans le JO lui-même.
   - periode: 2023 onwards
     date_effet: "2023-01-01"
     nature: >

@@ -9,12 +9,15 @@ Ce fichier ne garde que les renvois et les particularités du pays. Les règles 
 - **Démarrer une session** : `uv run --project ../core ppg-session start .`
 - **Backlog** : `docs/notes/backlog-2026-12-06.md`.
 - **Présentation, installation, usage** : `README.md`.
-- **Sources** : le registre et le corpus vivent dans `${POLICY_GUIDES_SOURCES}/mena` :
-  - le registre : section `jordanie` de `sources/registre.yml` ;
-  - les PDF : `corpus/jordanie/` ;
-  - l'index plein texte : `${POLICY_GUIDES_SOURCES}/mena/scripts/session.sh index chercher '<mot>' --pays jordanie`.
+- **Sources** : depuis le 28/12 (INF-16, Q269 d), le corpus vit dans le dépôt de sources du pays,
+  `${POLICY_GUIDES_SOURCES}/jordan` (benjello/policy-guides-sources-jordan) ; le registre reste pour l'instant
+  dans `${POLICY_GUIDES_SOURCES}/mena` :
+  - le registre : section `jordanie` de `${POLICY_GUIDES_SOURCES}/mena/sources/registre.yml` ;
+  - les PDF : `${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/` (catalogue `provenance.csv`) ;
+    l'ancien chemin `mena/corpus/jordanie` est gelé ;
+  - l'index plein texte : `uv run --project ../core ppg-index --depot ${POLICY_GUIDES_SOURCES}/jordan chercher '<mot>'`.
 
-  Rien n'est copié ici. Les registres mena changent par une PR sur le dépôt mena.
+  Rien n'est copié ici. Les registres changent par une PR sur le dépôt de sources.
 - **Données d'enquêtes** (HEIS/HIES, JLMPS, LFS) : les fiches et les notes d'analyse des lots vont dans le dépôt
   privé `roadmap/docs/notes/donnees/jordanie/` (décision 3 b, Q134 a), jamais dans ce dépôt public.
 - **Agents** : les agents génériques de core, câblés par `socle.toml` (`ppg-agents --configure .`). Ne jamais

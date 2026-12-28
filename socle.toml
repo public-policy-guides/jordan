@@ -7,7 +7,7 @@ socles = ["../core"]
 ecartes = ["modeliste", "analyste-openfisca"]
 
 [session]
-voisins = ["${POLICY_GUIDES_SOURCES}/mena", "../core", "../tunisia"]
+voisins = ["${POLICY_GUIDES_SOURCES}/jordan", "${POLICY_GUIDES_SOURCES}/mena", "../core", "../tunisia", "../../openfisca-jordan"]
 relais = "docs/notes/backlog-*.md"
 nb_relais = 3
 nb_fichiers = 10
@@ -16,11 +16,11 @@ nb_fichiers = 10
 [rendu]
 langue = "en"
 
-# Index du corpus (sources-mena) pour `ppg-needs` et le contrôle « besoins » de
-# ppg-verify-all (non bloquant ; sauté si l'index est absent).
+# Index du corpus (dépôt de sources jordan, INF-16 : ex-mena/corpus/jordanie) pour `ppg-needs` et le
+# contrôle « besoins » de ppg-verify-all (non bloquant ; sauté si l'index est absent).
 [besoins]
-index = "${POLICY_GUIDES_SOURCES}/mena/corpus/index.db"
-pays = "jordanie"
+index = "${POLICY_GUIDES_SOURCES}/jordan/corpus/index.db"
+pays = "national-sources"
 
 # Contrôles éditoriaux bloquants depuis le 2026-12-10 (0 écart : références, jargon, modèle,
 # figures riches, backlog, manifestes, numérotation).
@@ -37,4 +37,4 @@ quarto_version = "1.6.39"   # version locale et des autres guides (décision du 
 manifestes = ["structure-en.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
 
 [sanity]
-country = "jordanie"  # pays du manifeste ~/data (dossier : jordan)
+country = "jordan"  # pays du manifeste ~/data (INF-16, 28/12)
