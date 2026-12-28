@@ -41,7 +41,7 @@ rattachements:
     ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
       2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
     volume: income-tax
-    chapitre: _income_tax
+    chapitre: index   # volume_mono_chapitre: entree (GUI-30) : le chapitre _income_tax est la page d entrée
     ancre: sec-it-yield
 
   - ref: corporate-tax
@@ -77,7 +77,7 @@ rattachements:
     ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
       2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
     volume: sales-tax
-    chapitre: _sales_tax
+    chapitre: index   # volume_mono_chapitre: entree (GUI-30) : le chapitre _sales_tax est la page d entrée
     ancre: sec-gst-yield
 
   - ref: social-security

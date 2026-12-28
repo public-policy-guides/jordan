@@ -3,29 +3,13 @@
  "n_pages": 34,
  "pages": {
   "en/budget/_budget.html": {
-   "empreinte": "12dbd9c224ca22553d1ab4f3be37fba22e6f346b",
-   "empreinte_cellules": "111ec1d58716a3fb6407f16e401cd4dcb0138a87",
-   "empreinte_titres": "37b689084c8d894d39189f1058edc7da9d6f58fd",
-   "figures": 5,
-   "mots_prose": 18333,
-   "n_cellules": 4949,
-   "titres": [
-    "Table of contents",
-    "2 The general budget",
-    "2.1 Overview",
-    "2.2 Sources and dating",
-    "2.3 Revenue and expenditure, 2007-2024",
-    "2.4 Revenue by chapter and by tax",
-    "2.5 The budget balance",
-    "2.5.1 The balance in the budget laws, 2007-2024",
-    "2.5.2 The financing of the deficit, 2007-2024",
-    "2.5.3 The balance over the long period, 1967-2020",
-    "2.6 Current expenditure by economic nature, 2015-2024",
-    "2.7 Capital expenditure by economic nature, 2008-2024",
-    "2.8 Subsidies and transfers in the budget",
-    "2.9 Public expenditure by function, 2015-2024",
-    "2.10 Public debt"
-   ]
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
   },
   "en/budget/_glossaire.html": {
    "empreinte": "1a66095b8ac0189533ae341bf9a75c83b1d95b0c",
@@ -56,18 +40,30 @@
    ]
   },
   "en/budget/index.html": {
-   "empreinte": "d43f6acbb83885d7cd6a5c15afbef7b4013ae04a",
-   "empreinte_cellules": "5106838a9da1a2b63f3808a72939dc6babdcf2e9",
-   "empreinte_titres": "0e1dc930d197e7230815a27331fcda82a695bc3e",
-   "figures": 0,
-   "mots_prose": 323,
-   "n_cellules": 10,
+   "empreinte": "c8cef660d8658ffd9433d30567cbe10c732a0e0e",
+   "empreinte_cellules": "f022ee84a6933394f2d582fe8f17db73fd067194",
+   "empreinte_titres": "5cc260953064e59e0d39c88a2c99f04202f98bc5",
+   "figures": 5,
+   "mots_prose": 18367,
+   "n_cellules": 4959,
    "titres": [
     "Table of contents",
     "The general budget",
-    "1 Overview",
-    "1.1 How this volume is organised",
-    "1.2 Related topics"
+    "1 The general budget",
+    "1.1 Overview",
+    "1.2 Sources and dating",
+    "1.3 Revenue and expenditure, 2007-2024",
+    "1.4 Revenue by chapter and by tax",
+    "1.5 The budget balance",
+    "1.5.1 The balance in the budget laws, 2007-2024",
+    "1.5.2 The financing of the deficit, 2007-2024",
+    "1.5.3 The balance over the long period, 1967-2020",
+    "1.6 Current expenditure by economic nature, 2015-2024",
+    "1.7 Capital expenditure by economic nature, 2008-2024",
+    "1.8 Subsidies and transfers in the budget",
+    "1.9 Public expenditure by function, 2015-2024",
+    "1.10 Public debt",
+    "1.11 Related topics"
    ]
   },
   "en/cash-transfers/_cash_transfers.html": {
@@ -110,7 +106,7 @@
    "empreinte_cellules": "4b52592bd22879fd01a0f2728c8ad6e5394e726c",
    "empreinte_titres": "a2e92fbb89cbefe7c08fb8b1d051f900190305ce",
    "figures": 0,
-   "mots_prose": 2975,
+   "mots_prose": 3005,
    "n_cellules": 30,
    "titres": [
     "Table of contents",
@@ -274,14 +270,24 @@
    ]
   },
   "en/framework/_framework.html": {
-   "empreinte": "68fbf10e2f999895cb3f820346d708defd85cfd1",
-   "empreinte_cellules": "1e424ae9d6824f71118b9252420084651698070a",
-   "empreinte_titres": "9a231306cc27261300a80d051643b36e6cc9183a",
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "figures": 0,
-   "mots_prose": 1990,
-   "n_cellules": 254,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/framework/index.html": {
+   "empreinte": "22f5499189f4fdfedbd8df642c11833c5b877c51",
+   "empreinte_cellules": "a62034c884d7191f96c22ef9c2293affaed863c7",
+   "empreinte_titres": "4888f810718a50849f798ccf2dd057243634ce46",
+   "figures": 0,
+   "mots_prose": 1993,
+   "n_cellules": 266,
    "titres": [
     "Table of contents",
+    "Framework",
     "1 Framework",
     "1.1 Overview",
     "1.2 Population",
@@ -290,22 +296,8 @@
     "1.3.2 Government finance statistics",
     "1.3.3 The schemes in the national accounts",
     "1.4 Consumer prices",
-    "1.5 How to read the other volumes"
-   ]
-  },
-  "en/framework/index.html": {
-   "empreinte": "b9c7ee3903160063c46d85cc5acf07f6ca05e6d2",
-   "empreinte_cellules": "bc5bda5793564cac3a6cf26a34933346cc709eb1",
-   "empreinte_titres": "4308487747c8166a76de394c13a1024457bc71d9",
-   "figures": 0,
-   "mots_prose": 246,
-   "n_cellules": 12,
-   "titres": [
-    "Table of contents",
-    "Framework",
-    "Overview",
-    "How this volume is organised",
-    "Related topics"
+    "1.5 How to read the other volumes",
+    "1.6 Related topics"
    ]
   },
   "en/income-tax/_glossaire.html": {
@@ -336,48 +328,44 @@
    ]
   },
   "en/income-tax/_income_tax.html": {
-   "empreinte": "d9765243340cbd20f3af94d2831baa293267c4c0",
-   "empreinte_cellules": "c3e0127433306b3dff61fbdab39d7d0ca3dd89d4",
-   "empreinte_titres": "9c6df3ee2577a0af61efe8faaa76ecd9c46f3bad",
-   "figures": 2,
-   "mots_prose": 6250,
-   "n_cellules": 1279,
-   "titres": [
-    "Table of contents",
-    "1 Personal income tax",
-    "1.1 Overview",
-    "1.2 Origins of the tax",
-    "1.3 How the tax is computed",
-    "1.4 Withholding from wages and pensions",
-    "1.5 The major reforms",
-    "1.5.1 Law 57/1985: twelve brackets",
-    "1.5.2 Temporary law 28/2009: two rates",
-    "1.5.3 Law 34/2014: three rates",
-    "1.5.4 Law 38/2018: six brackets and lower exemptions",
-    "1.6 The law on 1 January 2020",
-    "1.6.1 Personal and family exemptions (art. 9)",
-    "1.6.2 Exempt pensions and end-of-service benefits",
-    "1.6.3 Three households: tax due under the 2020 law",
-    "1.7 National contribution (national solidarity account)",
-    "1.8 What the tax yields",
-    "1.8.1 Receipts in the budget laws, article 1111, 2007-2024",
-    "1.8.2 What the exemptions cost"
-   ]
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "555975fec138a8030f6733b2e1f90924363705bb",
-   "empreinte_cellules": "f6b89b997a0258b125eb14d02b5201ef07dec785",
-   "empreinte_titres": "25b43c4a3ddbf40cb00bb3525e13d003cfebba74",
-   "figures": 1,
-   "mots_prose": 525,
-   "n_cellules": 111,
+   "empreinte": "2b2e296aa0cc4b2600eb808188b5c56d48ce20bf",
+   "empreinte_cellules": "2c01925d2891379fd79f857358d1f74ee56fe34f",
+   "empreinte_titres": "cf1a06c6762fbffbc509fbf690bbabd9663ca974",
+   "figures": 2,
+   "mots_prose": 6366,
+   "n_cellules": 1287,
    "titres": [
     "Table of contents",
     "Income tax",
-    "Overview",
-    "Policies and their founding texts",
-    "How this volume is organised",
-    "Related topics"
+    "1 Lois de budget 2010-2025 : citées en forme abrégée dans le texte, gardées dans la bibliographie.",
+    "2 Personal income tax",
+    "2.1 Overview",
+    "2.2 Origins of the tax",
+    "2.3 How the tax is computed",
+    "2.4 Withholding from wages and pensions",
+    "2.5 The major reforms",
+    "2.5.1 Law 57/1985: twelve brackets",
+    "2.5.2 Temporary law 28/2009: two rates",
+    "2.5.3 Law 34/2014: three rates",
+    "2.5.4 Law 38/2018: six brackets and lower exemptions",
+    "2.6 The law on 1 January 2020",
+    "2.6.1 Personal and family exemptions (art. 9)",
+    "2.6.2 Exempt pensions and end-of-service benefits",
+    "2.6.3 Three households: tax due under the 2020 law",
+    "2.7 National contribution (national solidarity account)",
+    "2.8 What the tax yields",
+    "2.8.1 Receipts in the budget laws, article 1111, 2007-2024",
+    "2.8.2 What the exemptions cost",
+    "2.9 Related topics"
    ]
   },
   "en/index.html": {
@@ -414,14 +402,24 @@
    ]
   },
   "en/sales-tax/_sales_tax.html": {
-   "empreinte": "27fee0a94d8925e53be00bed204ad8d28de649d8",
-   "empreinte_cellules": "8c2037f41a03eb08b4c1feb6e7df0ccf1765bdf1",
-   "empreinte_titres": "8f1707f62b0be83dd22b04b35e1c641f580b19e6",
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/sales-tax/index.html": {
+   "empreinte": "7aace3e4807832feb56b1d4f69735963fe7bdf18",
+   "empreinte_cellules": "52473221e6407c99ebf68dc7cd88df014b8c6e4a",
+   "empreinte_titres": "313f57c6461e601d0edbfef1d98a7a881a60ab0d",
    "figures": 1,
-   "mots_prose": 3406,
-   "n_cellules": 257,
+   "mots_prose": 3409,
+   "n_cellules": 265,
    "titres": [
     "Table of contents",
+    "General sales tax",
     "1 General sales tax",
     "1.1 Overview",
     "1.2 How the tax works",
@@ -429,23 +427,8 @@
     "1.4 The law in force",
     "1.5 What the tax yields",
     "1.5.1 Receipts in the budget laws, article 1141, 2007-2024",
-    "1.5.2 What the reduced rates and exemptions cost"
-   ]
-  },
-  "en/sales-tax/index.html": {
-   "empreinte": "f28c810a895874011066dfde62e75a37dbf7e87d",
-   "empreinte_cellules": "70a0bf1bb3d1c7f63cad536522736d4b99a1c2d6",
-   "empreinte_titres": "71743155d1095b8b159790b2b43cde449ffe55f9",
-   "figures": 1,
-   "mots_prose": 553,
-   "n_cellules": 130,
-   "titres": [
-    "Table of contents",
-    "General sales tax",
-    "Overview",
-    "Policies and their founding texts",
-    "How this volume is organised",
-    "Related topics"
+    "1.5.2 What the reduced rates and exemptions cost",
+    "1.6 Related topics"
    ]
   },
   "en/social-security/_glossaire.html": {
@@ -528,7 +511,7 @@
    "empreinte_cellules": "22bf0f2f0b2fe13645fd7c2915b36ed903c969b8",
    "empreinte_titres": "00914646a609d42f237924672088d96b9fc26e92",
    "figures": 1,
-   "mots_prose": 2641,
+   "mots_prose": 2648,
    "n_cellules": 114,
    "titres": [
     "Table of contents",
@@ -589,7 +572,7 @@
    "empreinte_cellules": "54c5426166ea981516a6baee6652e563984c6231",
    "empreinte_titres": "c1e87ed1a3dbfd03fbd2500070d2a43019cf4365",
    "figures": 3,
-   "mots_prose": 7282,
+   "mots_prose": 7279,
    "n_cellules": 2799,
    "titres": [
     "Table of contents",
