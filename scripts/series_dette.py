@@ -4,7 +4,7 @@ Writes ``data/seriescache/<id>.csv`` (periode, valeur, base, source), millions o
 Values are read, never computed. No total of public debt is printed in the CBJ bulletin: none is
 written there (domestic and external debt do not have the same scope, see catalog.yml).
 
-Sources (corpus ``corpus/jordanie``, not versioned):
+Sources (corpus ``jordan/corpus/national-sources``, not versioned):
 
 - CBJ annual statistical bulletin (xlsx, source Ministry of Finance), sheet ``si_18`` (table 18,
   outstanding balance of external public debt, budget and guaranteed, 1990-2019) and sheet ``si_19``

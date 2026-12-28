@@ -6,7 +6,7 @@ except: the unit (thousands of JD, then JD, are written in millions of JD; see c
 the GDP deflator of 2025 (current over constant GDP) and articles 1111, 1112, 1113 and 1141 (sums of their sub-lines),
 stated in the source column. 2024 and 2025 GDP are provisional (catalog.yml).
 
-Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
+Sources (corpus of the Jordan sources repository, ``corpus/national-sources``, not versioned):
 
 - budget laws, table 6 « خلاصة الموازنة العامة » (summary of the general budget) and table 7
   « الإيرادات العامة » (revenue by chapter): the column « فعلي » (actual) of the law of year N
@@ -60,7 +60,7 @@ Before the law of 2017 the table « ... للنفقات العامة المقدر
 Break: the actual of 2018 (law of 2020) excludes the 29 public units moved into the general
 budget in 2019 (note of the law of 2020): the series are not linked across 2018-2019.
 
-Usage: ``uv run python scripts/series_budget.py [--corpus ${POLICY_GUIDES_SOURCES}/mena/corpus/jordanie]``
+Usage: ``uv run python scripts/series_budget.py [--corpus ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources]``
 """
 from __future__ import annotations
 
@@ -76,7 +76,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-CORPUS = SOURCES / "mena" / "corpus" / "jordanie"
+CORPUS = SOURCES / "jordan" / "corpus" / "national-sources"
 SORTIE = RACINE / "data" / "seriescache"
 LOIS = set(range(2009, 2027))
 # Main tables of the law: 2.pdf on the GBD site, except 2010-2013 and 2015 where 2.pdf holds the

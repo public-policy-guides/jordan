@@ -1,6 +1,6 @@
 # Catalogue des séries du guide (socle.serie). Les instantanés sont dans data/seriescache/,
 # écrits par scripts/series_budget.py (et scripts/series_mof.py pour le bulletin mensuel du
-# ministère des Finances) depuis le corpus de sources-mena (corpus/jordanie).
+# ministère des Finances) depuis le corpus du dépôt de sources jordan (corpus/national-sources).
 # Budget : colonne « فعلي » (réalisé) des lois de budget, année N-2 de la loi N, lue en milliers de
 # JD (lois 2009-2019) puis en JD (lois 2020-2026), écrite en millions de JD ; lois 2010-2013
 # et 2015 : tableaux lus dans 3.pdf (le 2.pdf de ces années donne les hypothèses du budget). Rupture : le réalisé 2018 (loi 2020)
@@ -686,7 +686,7 @@
       url: https://memr.gov.jo/AR/List/أسعار_البيع_المحلية_للمحروقات_بأنواعها
   caveats:
     - "Prix en vigueur au 1er du mois (période AAAA-MM), lu à la colonne imprimée qui commence au plus tard le 1er ; aucune moyenne. Les changements en cours de mois (nombreux en 2008-2010 : colonnes de 2 à 3 semaines ; puis 2011, 2012, déc. 2015, juin 2016, janv. et juin 2018, juin 2019, janv. 2023) sont listés dans data/diagnostics/memr-fuel-changements-intra-mensuels.csv. Exemple : au 1er juin 2018 le prix est celui d'un seul jour (colonne « 6/1 »)."
-    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus jordanie, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
+    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus national-sources, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
     - "Prix de détail officiels, avant subvention ou taxe : ne mesure pas le coût de la subvention. Essence 98, gazoles de bateaux et d'électricité, GPL de 50 kg non retenus."
 - id: memr-prix-essence-95
   titre: "Prix de détail de l'essence 95, Gasoline 95 (بنزين 95), MEMR, mensuel 2008-2026"
@@ -698,7 +698,7 @@
       url: https://memr.gov.jo/AR/List/أسعار_البيع_المحلية_للمحروقات_بأنواعها
   caveats:
     - "Prix en vigueur au 1er du mois (période AAAA-MM), lu à la colonne imprimée qui commence au plus tard le 1er ; aucune moyenne. Les changements en cours de mois (nombreux en 2008-2010 : colonnes de 2 à 3 semaines ; puis 2011, 2012, déc. 2015, juin 2016, janv. et juin 2018, juin 2019, janv. 2023) sont listés dans data/diagnostics/memr-fuel-changements-intra-mensuels.csv. Exemple : au 1er juin 2018 le prix est celui d'un seul jour (colonne « 6/1 »)."
-    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus jordanie, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
+    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus national-sources, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
     - "Prix de détail officiels, avant subvention ou taxe : ne mesure pas le coût de la subvention. Essence 98, gazoles de bateaux et d'électricité, GPL de 50 kg non retenus."
 - id: memr-prix-diesel
   titre: "Prix de détail du gazole, Diesel (السولار), MEMR, mensuel 2008-2026"
@@ -710,7 +710,7 @@
       url: https://memr.gov.jo/AR/List/أسعار_البيع_المحلية_للمحروقات_بأنواعها
   caveats:
     - "Prix en vigueur au 1er du mois (période AAAA-MM), lu à la colonne imprimée qui commence au plus tard le 1er ; aucune moyenne. Les changements en cours de mois (nombreux en 2008-2010 : colonnes de 2 à 3 semaines ; puis 2011, 2012, déc. 2015, juin 2016, janv. et juin 2018, juin 2019, janv. 2023) sont listés dans data/diagnostics/memr-fuel-changements-intra-mensuels.csv. Exemple : au 1er juin 2018 le prix est celui d'un seul jour (colonne « 6/1 »)."
-    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus jordanie, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
+    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus national-sources, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
     - "Prix de détail officiels, avant subvention ou taxe : ne mesure pas le coût de la subvention. Essence 98, gazoles de bateaux et d'électricité, GPL de 50 kg non retenus."
 - id: memr-prix-kerosene
   titre: "Prix de détail du kérosène, Kerosene (الكاز), MEMR, mensuel 2008-2026"
@@ -722,7 +722,7 @@
       url: https://memr.gov.jo/AR/List/أسعار_البيع_المحلية_للمحروقات_بأنواعها
   caveats:
     - "Prix en vigueur au 1er du mois (période AAAA-MM), lu à la colonne imprimée qui commence au plus tard le 1er ; aucune moyenne. Les changements en cours de mois (nombreux en 2008-2010 : colonnes de 2 à 3 semaines ; puis 2011, 2012, déc. 2015, juin 2016, janv. et juin 2018, juin 2019, janv. 2023) sont listés dans data/diagnostics/memr-fuel-changements-intra-mensuels.csv. Exemple : au 1er juin 2018 le prix est celui d'un seul jour (colonne « 6/1 »)."
-    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus jordanie, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
+    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus national-sources, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
     - "Prix de détail officiels, avant subvention ou taxe : ne mesure pas le coût de la subvention. Essence 98, gazoles de bateaux et d'électricité, GPL de 50 kg non retenus."
 - id: memr-prix-gpl-12kg
   titre: "Prix de détail de la bonbonne de GPL de 12,5 kg, LPG cylinder (الغاز المسال 12.5 كغم), MEMR, mensuel 2008-2026"
@@ -734,7 +734,7 @@
       url: https://memr.gov.jo/AR/List/أسعار_البيع_المحلية_للمحروقات_بأنواعها
   caveats:
     - "Prix en vigueur au 1er du mois (période AAAA-MM), lu à la colonne imprimée qui commence au plus tard le 1er ; aucune moyenne. Les changements en cours de mois (nombreux en 2008-2010 : colonnes de 2 à 3 semaines ; puis 2011, 2012, déc. 2015, juin 2016, janv. et juin 2018, juin 2019, janv. 2023) sont listés dans data/diagnostics/memr-fuel-changements-intra-mensuels.csv. Exemple : au 1er juin 2018 le prix est celui d'un seul jour (colonne « 6/1 »)."
-    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus jordanie, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
+    - "Lu par scripts/series_memr_fuel.py sur 19 PDF d'une page (corpus national-sources, memr-prix-carburants-YYYY-ar.pdf) ; la couche texte arabe est dégradée en 2020-2026 : lignes reconnues par l'unité, les chiffres du libellé et l'ordre, contrôlées à l'image (2008, 2009, 2010, 2011, 2012, 2015, 2016, 2020). Contrôles : 95 > 90 ; GPL entre 1 et 20 JD ; recoupé avec une lecture indépendante 2019-2026."
     - "Prix de détail officiels, avant subvention ou taxe : ne mesure pas le coût de la subvention. Essence 98, gazoles de bateaux et d'électricité, GPL de 50 kg non retenus."
 - id: jo-budget-eco-g21
   titre: "Current expenditure, economic group 21, Compensation of employees (تعويضات العاملين) (actual)"

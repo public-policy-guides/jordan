@@ -1,9 +1,9 @@
 """FMI GFS_SOO, Jordanie, secteur S13 (administrations publiques), annuel, monnaie nationale -> cache + contrôles.
-Entrée : corpus/jordanie/imf-gfs-soo-s13-jor-annuel-xdc-en.csv (dépôt mena). OBS_VALUE en JD, ramené en millions de JD.
+Entrée : jordan/corpus/national-sources/imf-gfs-soo-s13-jor-annuel-xdc-en.csv (dépôt de sources jordan). OBS_VALUE en JD, ramené en millions de JD.
 Valeurs lues, rien d'imputé ; année absente = pas de ligne."""
 import csv, sys
 from pathlib import Path
-RAW = Path.home() / "data/policy-guides-sources/mena/corpus/jordanie/imf-gfs-soo-s13-jor-annuel-xdc-en.csv"
+RAW = Path.home() / "data/policy-guides-sources/jordan/corpus/national-sources/imf-gfs-soo-s13-jor-annuel-xdc-en.csv"
 ICI = Path(__file__).resolve().parent.parent
 # code GFS : (libellé, code SCN 2008 approchant ou "")
 CODES = {"G1_T": ("Revenue", "P.11+D.2+D.4+D.5+D.61+D.7+D.9 (approx.)"), "G11_T": ("Taxes", "D.2+D.5 (approx.)"),

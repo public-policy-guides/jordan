@@ -1,5 +1,5 @@
 """Comptes annuels DoS (PX-Web, tables 1-3 courant, 6-8 constant 2023) -> cache + contrôles.
-Entrées : CSV bruts du dépôt de données mena (corpus/jordanie/dos-pxweb-comptes-annuels-tableN-activites-en.csv).
+Entrées : CSV bruts du dépôt de sources jordan (corpus/national-sources/dos-pxweb-comptes-annuels-tableN-activites-en.csv).
 Sorties : data/seriescache/jo.dos_branches_{courant,constant}.csv ; data/diagnostics/jo-dos-comptes-controles.csv.
 Aucune valeur calculée n'est écrite : P.1, P.2, B.1g, D.21-D.31 et B.1*g sont lus ; les identités sont contrôlées."""
 import csv, sys
@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path.home() / "projets/public-policy-guides/core/src"))
 from ppg_core import cache
 
-RAW = Path.home() / "data/policy-guides-sources/mena/corpus/jordanie"
+RAW = Path.home() / "data/policy-guides-sources/jordan/corpus/national-sources"
 ICI = Path(__file__).resolve().parent.parent
 CODES = "A B C D E F G H I J K L M N O P Q R S T".split()
 TOT = {1: "Gross Domestic Product", 2: "Gross Output at Current Prices", 3: "Intermediate Consumption",
