@@ -3,10 +3,10 @@
 Ce fichier ne garde que les renvois et les particularités du pays. Les règles communes sont ailleurs :
 - `~/.pi/agent/AGENTS.md` : suivi, backlog, questions à l'auteur (`roadmap/decisions.yml`), délégation, mémoire,
   données, mode autonome ;
-- les conventions du socle, sous `../core/docs/conventions/`, dont `rendre-compte.md`,
-  `sources-citations-datation.md`, `socle-et-surcharges.md` et `corpus-jo.md`.
+- les conventions de core, sous `../core/docs/conventions/`, dont `rendre-compte.md`,
+  `sources-citations-datation.md`, `core-et-surcharges.md` et `corpus-jo.md`.
 
-- **Démarrer une session** : `uv run --project ../../socle-socio-fiscal ppg-session start .`
+- **Démarrer une session** : `uv run --project ../core ppg-session start .`
 - **Backlog** : `docs/notes/backlog-2026-12-06.md`.
 - **Présentation, installation, usage** : `README.md`.
 - **Sources** : le registre et le corpus vivent dans `${POLICY_GUIDES_SOURCES}/mena` :
@@ -17,7 +17,7 @@ Ce fichier ne garde que les renvois et les particularités du pays. Les règles 
   Rien n'est copié ici. Les registres mena changent par une PR sur le dépôt mena.
 - **Données d'enquêtes** (HEIS/HIES, JLMPS, LFS) : les fiches et les notes d'analyse des lots vont dans le dépôt
   privé `roadmap/docs/notes/donnees/jordanie/` (décision 3 b, Q134 a), jamais dans ce dépôt public.
-- **Agents** : les agents génériques du socle, câblés par `socle.toml` (`ppg-agents --configure .`). Ne jamais
+- **Agents** : les agents génériques de core, câblés par `socle.toml` (`ppg-agents --configure .`). Ne jamais
   éditer les fichiers générés. Les modèles les moins coûteux passent d'abord. Pas d'agent opus (architecte,
   rédacteur) sans l'accord de l'auteur.
 
