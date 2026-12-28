@@ -1,4 +1,4 @@
-# Le registre des sources jordaniennes est tenu dans ${POLICY_GUIDES_SOURCES}/mena/sources/registre.yml (section
-# `jordanie`), source de vérité unique. Ce fichier ne garde que les entrées propres aux repères,
-# s'il y en a.
-jordanie: []
+# Le registre des sources jordaniennes est tenu dans ${POLICY_GUIDES_SOURCES}/jordan/sources/registre.yml (clé
+# `jordan` ; sorti de mena le 2026-12-28, INF-16), source de vérité unique. Ce fichier ne garde que les entrées
+# propres aux repères, s'il y en a.
+jordan: []

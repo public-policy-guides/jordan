@@ -1,5 +1,5 @@
 """Frozen tests of the extraction scripts: re-run each one into a temporary folder and compare
-with the versioned snapshot ``data/seriescache``. Skipped when the corpus of sources-mena is
+with the versioned snapshot ``data/seriescache``. Skipped when the corpus of the Jordan sources repository is
 absent (PDF not versioned). Spot values read at the image are also frozen."""
 from __future__ import annotations
 
@@ -69,7 +69,7 @@ def lire(chemin: Path) -> dict[str, tuple[str, str]]:
 def test_reextraction_egale_cache(module, tmp_path):
     series = SCRIPTS[module]
     if not CORPUS.is_dir():
-        pytest.skip("corpus sources-mena absent")
+        pytest.skip("corpus of the Jordan sources repository absent")
     # series_mof cross-checks against jo-budget-art-253 in the output folder
     for s in ("jo-budget-art-253",):
         if (CACHE / f"{s}.csv").exists():

@@ -9,10 +9,9 @@ Ce fichier ne garde que les renvois et les particularités du pays. Les règles 
 - **Démarrer une session** : `uv run --project ../core ppg-session start .`
 - **Backlog** : `docs/notes/backlog-2026-12-06.md`.
 - **Présentation, installation, usage** : `README.md`.
-- **Sources** : depuis le 28/12 (INF-16, Q269 d), le corpus vit dans le dépôt de sources du pays,
-  `${POLICY_GUIDES_SOURCES}/jordan` (benjello/policy-guides-sources-jordan) ; le registre reste pour l'instant
-  dans `${POLICY_GUIDES_SOURCES}/mena` :
-  - le registre : section `jordanie` de `${POLICY_GUIDES_SOURCES}/mena/sources/registre.yml` ;
+- **Sources** : depuis le 28/12 (INF-16, Q269 d), registre et corpus vivent dans le dépôt de sources du pays,
+  `${POLICY_GUIDES_SOURCES}/jordan` (benjello/policy-guides-sources-jordan) :
+  - le registre : clé `jordan` de `${POLICY_GUIDES_SOURCES}/jordan/sources/registre.yml` ;
   - les PDF : `${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/` (catalogue `provenance.csv`) ;
     l'ancien chemin `mena/corpus/jordanie` est gelé ;
   - l'index plein texte : `uv run --project ../core ppg-index --depot ${POLICY_GUIDES_SOURCES}/jordan chercher '<mot>'`.
