@@ -15,6 +15,7 @@ site:
   libelle_accueil: Home
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
+  volume_mono_chapitre: entree   # GUI-30 : le chapitre unique est la page d'entrée du volume (A2, B1, C4)
   # Annexe glossaire engendrée depuis glossaire.yml (socle.glossaire), notions ancrées par volume.
   glossaire: ../glossaire.yml
   glossaire_annexe: par_volume
