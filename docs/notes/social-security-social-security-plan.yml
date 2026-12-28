@@ -100,8 +100,8 @@ sections:
       - type: reformes
     todo:
       - "(documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note"
-      - "(documentaliste) texte de la loi 11/2023 : absent du corpus ; seule la mention de l'art. 59 (c) est lue"
-      - "(documentaliste) JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés"
+      - "(documentaliste) loi 11/2023 : texte lu sur la reproduction d'Adaleh (source secondaire, JO n° 5851, p. 1782, 16/4/2023) ; texte officiel (JO, SSC) absent du corpus"
+      - "(documentaliste) JO : 1/2014 n° 5267 (deux sources secondaires, jordan#70) ; 11/2023 n° 5851 (Adaleh) ; règl. 45/2024 n° 5942 (annonce) ; règl. 74/2024 : JO du 17/11/2024, n° non vu ; n° 5947 et 5949 non vérifiés ; aucun fascicule vu"
       - "(juriste) classement : loi 24/2019 comme étape de 1/2014 ; deux lectures possibles ; la revue humaine tranche"
     sous_sections:
       - id: law-2014

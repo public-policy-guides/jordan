@@ -64,8 +64,8 @@ la capture Wayback de 4649 du 2016-08-21).
     incitations). Requêtes du 2026-12-23 : « قانون معدل لقانون ضريبة الدخل 2024/2025 … 34 لسنة 2014 الأشخاص
     الاعتباريين », « Jordan corporate income tax rates 2025 … amendments » : résultats = 34/2014 + 38/2018
     seulement. Couverture : web seulement ; JO 2019-2026 non lu ; consolidée jordanlawyer 2026 non relue.
-  - `JO-IS-002` (fiche `jo-is-reglement-18-2020`) : règlement 18/2020 d'incitations de l'IS au secteur
-    industriel (intitulé : rapport MoF p. 5) et règlement de l'art. 11 D. ISTD : délai dépassé en direct, 404 sur
+  - `JO-IS-002` (fiche `jo-is-reglement-18-2020`) : règlement de l'art. 11 D. (28/12 : le règlement 18/2020
+    d'incitations de l'IS au secteur industriel est trouvé et cité, JO n° 5619, p. 833-847.) ISTD : délai dépassé en direct, 404 sur
     Wayback ; copies de cabinets disparues. Rejouer depuis le poste de l'humain ; lire aussi
     `istd-reglement-incitations-investissement-modif-ar.pdf`.
   - `JO-IS-003` (fiche `jo-57-1985-modif-taux`) : loi(s) ayant fixé 15/25/35 % dans la 57/1985 (consolidée,
