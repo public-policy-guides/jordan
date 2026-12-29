@@ -201,8 +201,9 @@ parametres:
     unite: JD
     etapes: {"2019-01-01": loi-2018}
     valeurs: {"2010-01-01": 12000, "2015-01-01": 12000, "2019-01-01": 10000, "2020-01-01": 9000}
-  # Frais justifiés en 2019 (enfants : 1 000 par enfant, 3 000 au plus ?) : seule la presse (Roya, ISTD,
-  # 2019-12-16) dit « 3 000 avant 2020 » ; le texte de l'art. 9 A.3 pour 2019 n'est pas relu → non saisi.
+  # Frais justifiés des enfants dès 2019 : loi 38/2018, art. 7 (art. 9 A.3 c remplacé), JO p. 7290, lu à l'image
+  # le 2026-12-29 (« ألف دينار لكل ولد وبحد اقصى (ثلاثة آلاف) دينار », sans année de départ, alors que A.3 a et b
+  # disent « تبدأ من سنة (2020) ») ; concorde avec les instructions 2/2019, art. 7 C, et la presse (Roya, 2019-12-16).
   - id: deduction_frais_menage
     libelle: Deduction for expenses (household)
     champ: Law No. 34 of 2014 as enacted, total for the household
@@ -218,7 +219,8 @@ parametres:
     libelle: Deduction for documented expenses (children)
     champ: 1,000 dinars per child, at most
     unite: JD
-    valeurs: {"2020-01-01": 3000}
+    etapes: {"2019-01-01": loi-2018}
+    valeurs: {"2019-01-01": 3000}
   - id: plafond_exonerations
     libelle: Ceiling on total exemptions
     champ: taxpayer and spouse together

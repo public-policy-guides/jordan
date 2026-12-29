@@ -217,10 +217,10 @@ A woman who supports dependants, the [female breadwinner](#g-breadwinner), is en
 
 Persons with disabilities receive a separate relief: 2,000 JD "for each person with continuous or permanent disability" is an exempt income under art. 4 A.20, not an exemption of art. 9 [@istd-income-tax-law-34-2014-consolidated-en, art. 4 A.20, pp. 7-8]. The withholding instructions grant it for the taxpayer, the spouse and dependent children on a letter of the Higher Council for the Rights of Persons with Disabilities [@mof-withholding-instructions-2-2019, art. 9]. According to the ISTD, these 2,000 JD come on top of the other exemptions, whatever the number of persons concerned [@royanews-istd-family-exemptions-2019].
 
-<!-- TODO (documentaliste) texte arabe officiel de l'art. 9 : relire à l'image le PDF ISTD (pp. 14-15) ; montant de 2 000 JD hors plafond de 23 000 : à confirmer par une instruction -->
+<!-- TODO (documentaliste) montant de 2 000 JD hors plafond de 23 000 : à confirmer par une instruction (art. 9 relu à l'image du JO le 29/12 : loi 38/2018, art. 7, p. 7290-7291) -->
 
 ::: {.chronologie-repliable titre="Exemptions of art. 9, 2019 and 2020 onwards"}
-Law No. 38 of 2018 wrote both years into art. 9 [@istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12; @mof-withholding-instructions-2-2019, art. 7 C].
+Law No. 38 of 2018 wrote both years into art. 9 [@jo-income-tax-law-38-2018, art. 7, Official Gazette pp. 7290-7291; @istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12; @mof-withholding-instructions-2-2019, art. 7 C]. The deductions for the taxpayer and the spouse start "from the year 2020"; the deduction for children carries no starting year and applies from 2019.
 
 | Exemption | 2019<br>(JD) | 2020 onwards<br>(JD) |
 |---|---|---|
