@@ -1,7 +1,21 @@
 {
  "format": 2,
- "n_pages": 34,
+ "n_pages": 35,
  "pages": {
+  "en/about.html": {
+   "empreinte": "0d57a19746430dfad7bfea8c0f9b93bd1cc1ea48",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a71ba3eaab5d8da1ae83465d35d76174a6da2a37",
+   "figures": 0,
+   "mots_prose": 179,
+   "n_cellules": 0,
+   "titres": [
+    "How this guide is compiled",
+    "The sources",
+    "The statistical series",
+    "The use of artificial intelligence"
+   ]
+  },
   "en/budget/_budget.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -373,7 +387,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "157bad0b786ccb6a88110faad7158eeaedf11bfd",
    "figures": 0,
-   "mots_prose": 398,
+   "mots_prose": 403,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Jordan",
