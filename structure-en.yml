@@ -29,6 +29,8 @@ site:
   pages_generales:
   - index
   - {id: contribute, menu: true}
+  - id: about
+    titre: How this guide is compiled
   number_depth: 4
   toc_depth: 4
   freeze: true

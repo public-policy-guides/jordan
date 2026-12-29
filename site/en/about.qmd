@@ -1,0 +1,24 @@
+# How this guide is compiled {.unnumbered}
+
+## The sources
+
+Laws are cited by their number, their year and their publication in the *Official Gazette*
+(الجريدة الرسمية). The Arabic text is authoritative; English translations, such as those of the
+Income and Sales Tax Department, are unofficial and are given only as an aid. The archive of the
+*Gazette* is not online: when the issue itself has not been seen, the reference is the one the text
+gives of itself, and the page says so.
+
+Budget figures come from the budget laws of the Ministry of Finance (actual columns) and from its
+monthly bulletins; national accounts and prices from the Department of Statistics.
+
+## The statistical series
+
+Series are not typed into the pages: they are extracted by scripts from documents kept in a source
+repository, frozen and tied to their source. A series is never extended with another source without
+the break being stated.
+
+## The use of artificial intelligence
+
+This guide is written and programmed with the help of artificial intelligence agents, under the
+direction of its author. Figures and legal references point to kept sources. Texts not yet reviewed
+by a person are marked as first drafts.
