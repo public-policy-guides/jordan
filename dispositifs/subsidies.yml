@@ -146,8 +146,12 @@ etapes:
       citation: "دعم القمح والأعلاف"
       texte: "General budget law for 2021, summary tables, article 253"
     textes:
-      - titre: General budget laws for 2021 to 2023, summary tables
-        article: art. 253
+      - fascicule: national-sources/gbd-loi-budget-2021-tableaux-ar
+        titre: General budget law for 2021, summary tables (General Budget Department copy)
+        article: table 6, p. 8 (art. 253)
+      - fascicule: national-sources/gbd-loi-budget-2022-tableaux-ar
+        titre: General budget law for 2022, summary tables (General Budget Department copy)
+        article: table 6, p. 8; economic classification, p. 28 (art. 253)
 
   - id: food-2024
     regime: food
@@ -167,8 +171,15 @@ etapes:
       citation: "دعم السلع الغذائية الاستراتيجية"
       texte: "General budget law for 2024, summary tables, article 253"
     textes:
-      - titre: General budget laws for 2024 to 2026, economic classification of expenditure
-        article: art. 253
+      - fascicule: national-sources/gbd-loi-budget-2024-tableaux-ar
+        titre: General budget law for 2024, summary tables (General Budget Department copy)
+        article: table 6, p. 9 (art. 253)
+      - fascicule: national-sources/gbd-loi-budget-2025-tableaux-ar
+        titre: General budget law for 2025, summary tables (General Budget Department copy)
+        article: table 6, p. 8; economic classification, p. 28 (art. 253)
+      - fascicule: national-sources/gbd-loi-budget-2026-tableaux-ar
+        titre: General budget law for 2026, summary tables (General Budget Department copy)
+        article: table 6, p. 8 (art. 253)
 
   # --- Carburants ----------------------------------------------------------------------------
   - id: fuel-2005
@@ -336,8 +347,12 @@ etapes:
     avant: "Electricity Sector Regulatory Commission, chapter 8132 (2009-2014)."
     apres: "Energy and Minerals Regulatory Commission, chapter 8180."
     textes:
-      - titre: Budget laws of government units for 2014 and 2015
-        article: p. 8
+      - fascicule: national-sources/gbd-loi-budget-unites-2014-tableaux-ar
+        titre: Budget law of government units for 2014, tables (General Budget Department copy)
+        article: chapter 8132, pp. 2-8
+      - fascicule: national-sources/gbd-loi-budget-unites-2015-tableaux-ar
+        titre: Budget law of government units for 2015, tables (General Budget Department copy)
+        article: chapter 8180, pp. 2-5
 
   - id: electricity-2016
     regime: electricity

@@ -188,3 +188,94 @@ citations:
   verifie_le: '2026-12-30'
   note: Brochure du tarif de détail de l'EMRC (arabe et anglais), servie par NEPCO ; la copie conservée diffère
     du fichier servi depuis le 26/12. Copie conservée au dépôt de sources jordan (provenance.csv, sha256).
+- texte_cite: General budget law for 2021, summary tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2021-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2021-tableaux-ar.pdf
+  sha256: 717088dde65f69f0a15f36496eea21b15604150b4c04c857cf80867505a82563
+  statut: verifie
+  page_constatee: '8'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : « دعم القمح والأعلاف » 55,000,000 (art. 253) au tableau 6, p. 8 ; tableau 1, p. 1. Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: General budget law for 2022, summary tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2022/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2022-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2022-tableaux-ar.pdf
+  sha256: 371afb0c2aeab0ec1dc988d42eb3e840103b6a1df8370aa4251afc67718fe079
+  statut: verifie
+  page_constatee: '8 ; 28'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : « دعم القمح والأعلاف » 60,000,000 au tableau 6, p. 8 ; « 253 إعانات لدعم السلع » à la classification économique, p. 28. Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: General budget law for 2024, summary tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2024-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2024-tableaux-ar.pdf
+  sha256: 51229990a9914599239e104f28753e1a991206a2935fa7fc0081e3bff91b483e
+  statut: verifie
+  page_constatee: '9'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : tableau 6, p. 9 : « دعم القمح والأعلاف » 60,000,000 (fait 2022) puis 0, « دعم السلع الغذائية الاستراتيجية » 288,500,000 (2024). Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: General budget law for 2025, summary tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2025/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2025-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2025-tableaux-ar.pdf
+  sha256: 48ee2e1c39611681227c0350fee47c164bbf8cfa3af8d65dbe57fcdb42c6ecbc
+  statut: verifie
+  page_constatee: '8 ; 28'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : « دعم السلع » 242,500,000 au tableau 6, p. 8 ; « 253 إعانات لدعم السلع » (fait 2023 : 157,000,000), p. 28. Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: General budget law for 2026, summary tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2026-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2026-tableaux-ar.pdf
+  sha256: 953f70629969364a2532dd1d9ededca5ecbf6f18f68b5f780ac5146deb306924
+  statut: verifie
+  page_constatee: '8'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : « دعم السلع » 251,000,000 au tableau 6, p. 8 (fait 2024 : 217,600,000). Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: Budget law of government units for 2014, tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-gu/2014/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-unites-2014-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-unites-2014-tableaux-ar.pdf
+  sha256: 0211cb7e04a28d19f5944cdb565d24aec45b2700b2373c972d86d6577b525955
+  statut: verifie
+  page_constatee: '2 ; 8'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : chapitre 8132 « هيئة تنظيم قطاع الكهرباء », pp. 2, 4, 6, 8. Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: Budget law of government units for 2015, tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-gu/2015/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-unites-2015-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-unites-2015-tableaux-ar.pdf
+  sha256: 7b14642c25f12b2626809e05077942fc0cf4757f5fb557493cd140294db11edb
+  statut: verifie
+  page_constatee: '2 ; 5'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : chapitre 8180 « هيئة تنظيم قطاع الطاقة والمعادن », pp. 2-5. Couche texte
+    lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
