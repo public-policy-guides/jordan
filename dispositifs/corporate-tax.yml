@@ -32,7 +32,8 @@ etapes:
       citation: "شرائح الضريبة وفئاتها"
       texte: "Law No. 57 of 1985, heading of art. 17 (Official Gazette p. 1411)"
     textes:
-      - titre: Income Tax Law No. 57 of 1985
+      - fascicule: national-sources/istd-loi-57-1985-originale-ar
+        titre: Income Tax Law No. 57 of 1985
         article: art. 17 A and C
         jo: Official Gazette No. 3343, 1 October 1985, p. 1411
 
@@ -50,7 +51,8 @@ etapes:
     avant: "Progression of the schedule of natural persons stopping at a ceiling by category of company: 35, 38, 40, 50 or 55 per cent (art. 17 C as enacted)."
     apres: "Flat rates of art. 16 B (ISTD consolidated text): 15 per cent (mining, industry, hotels, hospitals, transport, construction), 25 per cent (insurance, exchange and brokerage, telecommunications, services, trade and others), 35 per cent (banks and financial companies); amending law not identified."
     textes:
-      - titre: Income Tax Law No. 57 of 1985 (consolidated text)
+      - fascicule: national-sources/istd-loi-57-1985-originale-ar
+        titre: Income Tax Law No. 57 of 1985 (consolidated text)
         article: art. 16 B
         jo: Official Gazette No. 3343, 1 October 1985 (original law, as printed in the note of the ISTD consolidated text)
 
@@ -88,7 +90,8 @@ etapes:
       consolidated text of Law No. 57 of 1985, by an amendment not dated.
     apres: Three flat rates by sector, 30, 24 and 14 per cent.
     textes:
-      - titre: Temporary Income Tax Law No. 28 of 2009
+      - fascicule: national-sources/istd-loi-temporaire-28-2009-ir-ar
+        titre: Temporary Income Tax Law No. 28 of 2009
         article: art. 11 B
 
   - id: loi-investissement-2014
@@ -131,7 +134,8 @@ etapes:
       35, 24, 14 and 20 per cent; electricity and basic mining move to 24 per cent; the general
       rate (other companies) is 20 per cent.
     textes:
-      - titre: Income Tax Law No. 34 of 2014
+      - fascicule: national-sources/istd-loi-34-2014-originale-ar
+        titre: Income Tax Law No. 34 of 2014
         article: art. 11 B
         jo: Official Gazette No. 5320, 31 December 2014, p. 7403 (as given by matoukh.com, alabbadilawfirm.com and a Springer chapter; issue not seen)
 
@@ -157,7 +161,8 @@ etapes:
       2023); national contribution of 1 to 7 per cent of taxable income; 5 or 10 per cent in
       development zones.
     textes:
-      - titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
+      - fascicule: national-sources/istd-loi-38-2018-modificative-ir-ar
+        titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
         article: art. 8 (replacing art. 11 B, C, F, I of the law)
         jo: Official Gazette No. 5547, 2 December 2018, p. 7291-7295 (as given by eastlaws.com and a Springer chapter; issue not seen)
 

@@ -1,0 +1,190 @@
+# Registre des citations du guide (core/docs/conventions/verification.md, niveau 2, Q164 a).
+# Une entrée par texte conservé : copie au dépôt de sources jordan (fichier_local, sha256 de provenance.csv),
+# vue à la page indiquée. Le renvoi des étapes (dispositifs/*.yml) se fait par `fascicule` (identifiant de la
+# copie au corpus), les titres anglais n'ayant pas de numéro reconnu par core. Textes laissés de côté (30/12) :
+# copies consolidées ou traduites seules (loi 6/1994 sur la TVA, loi 1/2014 de sécurité sociale), textes ressaisis
+# par un tiers (lois 15/1995, 24/1999, 18/2000, 36/2000 : MOLEG ; loi 11/2023 : Adaleh), renvois groupés à
+# plusieurs lois de budget.
+citations:
+- texte_cite: Income Tax Law No. 57 of 1985
+  url: https://www.istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_57_%D9%84%D8%B3%D9%86%D8%A9_1985_%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A.pdf
+  fascicule: national-sources/istd-loi-57-1985-originale-ar
+  fichiers:
+  - dispositifs/corporate-tax.yml
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/istd-loi-57-1985-originale-ar.pdf
+  sha256: 1d43d65b1b1c23a5819ee671a9b2c0ad1ccc1ba8675d255569adc9c545d96f20
+  statut: verifie
+  page_constatee: 1 (JO p. 1403)
+  verifie_le: '2026-12-30'
+  note: 'Fac-similé du Journal officiel n° 3343 (p. 1403 et suiv.) servi par l''ISTD : titre « قانون رقم ٥٧ لسنة
+    ١٩٨٥ قانون ضريبة الدخل » p. 1. Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Temporary Income Tax Law No. 28 of 2009
+  url: https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%85%D8%A4%D9%82%D8%AA_%D8%B1%D9%82%D9%85_%2828%29_%D9%84%D8%B3%D9%86%D8%A9_2009_%28%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA_2010_%D9%84%D8%BA%D8%A7%D9%8A%D8%A9_2014%29.pdf
+  fascicule: national-sources/istd-loi-temporaire-28-2009-ir-ar
+  fichiers:
+  - dispositifs/corporate-tax.yml
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/istd-loi-temporaire-28-2009-ir-ar.pdf
+  sha256: 391e969f84b0de9e9a6cfa589178400206f36ad6d7272a831af91a6a6f920da3
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: 'Texte arabe ressaisi servi par l''ISTD (pas le fac-similé du JO) : titre « قانون مؤقت رقم (28) لسنة 2009
+    قانون ضريبة الدخل » p. 1. Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Income Tax Law No. 34 of 2014
+  url: https://www.istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A_%D8%B1%D9%82%D9%85_34_%D9%84%D8%B3%D9%86%D8%A9_2014-0.pdf
+  fascicule: national-sources/istd-loi-34-2014-originale-ar
+  fichiers:
+  - dispositifs/corporate-tax.yml
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/istd-loi-34-2014-originale-ar.pdf
+  sha256: ba0e2ad4ea3d8ed0affd79b11cecbeb2c3e2b19d9219560772898b7858416a06
+  statut: verifie
+  page_constatee: 1 (JO p. 7390)
+  verifie_le: '2026-12-30'
+  note: 'Fac-similé du Journal officiel servi par l''ISTD : titre « قانون رقم (٣٤) لسنة ٢٠١٤ قانون ضريبة الدخل »
+    p. 1 (pagination du JO 7390). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Law No. 38 of 2018 amending
+  url: https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%84_%D8%B1%D9%82%D9%85_38_%D9%84%D8%B3%D9%86%D8%A9_2018.pdf
+  fascicule: national-sources/istd-loi-38-2018-modificative-ir-ar
+  fichiers:
+  - dispositifs/corporate-tax.yml
+  - dispositifs/income-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/istd-loi-38-2018-modificative-ir-ar.pdf
+  sha256: c9032d204fc757aada0d5af05b3b338abed3186c54fcc6efcd569c4539733e53
+  statut: verifie
+  page_constatee: 1 (JO p. 7285)
+  verifie_le: '2026-12-30'
+  note: 'Fac-similé du Journal officiel servi par l''ISTD : titre « قانون رقم (٣٨) لسنة ٢٠١٨ قانون معدل لقانون ضريبة
+    الدخل » p. 1 (pagination du JO 7285). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Complementary support instructions No. 8 of 2019
+  url: https://naf.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/14-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%AF%D8%B9%D9%85_%D8%A7%D9%84%D8%AA%D9%83%D9%85%D9%8A%D9%84%D9%8A_-%D8%AA%D9%83%D8%A7%D9%81%D9%841.pdf
+  fascicule: national-sources/naf-instructions-takaful1-2019-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-instructions-takaful1-2019-ar.pdf
+  sha256: 45c126ab436b65e19f1c829175a6ccffb56ca8380faab5490c124de21551e609
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: 'Texte du Fonds national d''aide : « تعليمات برنامج الدعم التكميلي للاسر المحتاجة رقم ( 8 ) لسنة 2019 »,
+    en vigueur le 1/1/2019 (art. 1, p. 1). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Instructions on financial aid for the protection of needy families of 2019
+  url: https://naf.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/03_03_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D9%88%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%D8%A9_%D8%B1%D9%82%D9%85_)(%D9%84%D8%B3%D9%86%D8%A9_2020.pdf
+  fascicule: national-sources/naf-instructions-aides-financieres-2020-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-instructions-aides-financieres-2020-ar.pdf
+  sha256: 122f34c078d940f216bc34f0dd22f099762bd968c974757b004078e0a702dc51
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: 'Texte du Fonds national d''aide : « تعليمات المعونات المالية لحماية الاسر المحتاجة رقم ( ) لسنة 2019 »
+    (numéro laissé en blanc), art. 1 p. 1. Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: National Aid Fund, Annual report 2020
+  url: https://web.archive.org/web/20220602155013id_/https://naf.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-2020.pdf
+  fascicule: national-sources/naf-rapport-annuel-2020-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-rapport-annuel-2020-ar.pdf
+  sha256: 3cbb7d4cbdcefa094c2207b046f713446fb58bdbcac19c10c71c5846cd751830
+  statut: verifie
+  verifie_le: '2026-12-30'
+  note: Rapport annuel 2020 du Fonds national d'aide (copie Internet Archive). Copie conservée au dépôt de sources
+    jordan (provenance.csv, sha256).
+- texte_cite: National Aid Fund, Annual report 2021
+  url: https://web.archive.org/web/20250413224651id_/https://naf.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A_%D9%84%D8%B3%D9%86%D8%A9_2021PDF.pdf
+  fascicule: national-sources/naf-rapport-annuel-2021-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-rapport-annuel-2021-ar.pdf
+  sha256: b90eab7f7aac431d3be952ca2301beb7d4741db9ab92af05698ad4d8cda2e122
+  statut: verifie
+  verifie_le: '2026-12-30'
+  note: Rapport annuel 2021 du Fonds national d'aide (copie Internet Archive). Copie conservée au dépôt de sources
+    jordan (provenance.csv, sha256).
+- texte_cite: National Aid Fund, annual report 2022
+  url: https://web.archive.org/web/20250413225219id_/https://naf.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A_2022.pdf
+  fascicule: national-sources/naf-rapport-annuel-2022-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-rapport-annuel-2022-ar.pdf
+  sha256: a7b007e186af730af7d498f0914ee5605cd6936e956effa228a31064e07c4c3a
+  statut: verifie
+  verifie_le: '2026-12-30'
+  note: Rapport annuel 2022 du Fonds national d'aide (copie Internet Archive). Copie conservée au dépôt de sources
+    jordan (provenance.csv, sha256).
+- texte_cite: Ministry of Planning and International Cooperation, Rapid Social Assessment
+  url: https://www.mop.gov.jo/EBV4.0/Root_Storage/EN/EB_HomePage/Jordan_ECT_Additional_Financing_-_RSA_-_Arabic_July2021.pdf
+  fascicule: national-sources/mop-ect-rsa-additional-financing-ar-2021
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/mop-ect-rsa-additional-financing-ar-2021.pdf
+  sha256: f5c52d6bb2548d615ffbd406f81d1d1665f751f6435b3997383d4ad041de2463
+  statut: verifie
+  verifie_le: '2026-12-30'
+  note: Ministère de la Planification, évaluation sociale rapide du financement additionnel des transferts d'urgence,
+    juillet 2021 (arabe). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).
+- texte_cite: Amended instructions No. 3 of 2022
+  url: https://web.archive.org/web/20250414021255id_/https://naf.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AF%D8%B9%D9%85_%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF2023_.pdf
+  fascicule: national-sources/naf-instructions-uct-2023-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-instructions-uct-2023-ar.pdf
+  sha256: 4c20e62f0a668766dba2b7bc0b7698566f69b1032f3d331bca5daef11b541f94
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: 'Texte du Fonds national d''aide : « التعليمات المعدلة لتعليمات برنامج الدعم النقدي الموحد للاسر المحتاجة
+    رقم ( 3 ) لسنة 2022 », en vigueur le 1/4/2022 (art. 1, p. 1) ; copie Internet Archive. Copie conservée au dépôt
+    de sources jordan (provenance.csv, sha256).'
+- texte_cite: World Bank, implementation support mission, project P173974
+  url: https://documents1.worldbank.org/curated/en/099081025214010357/pdf/P173974-26d3ca08-671e-44a4-aac2-54c08b64eb60.pdf
+  fascicule: national-sources/wb-uct-p173974-2025-en
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/wb-uct-p173974-2025-en.pdf
+  sha256: 8af805dc14f935b2a37e6c9fca336e56a197b4ce41b7e87dc5a199d84af4a593
+  statut: verifie
+  verifie_le: '2026-12-30'
+  note: Banque mondiale, projet P173974, document de 2025. Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).
+- texte_cite: Amended instructions No. 5 of 2023
+  url: https://www.naf.gov.jo/EBV4.0/Root_Storage/AR/EB_RelatedItems/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%84%D8%A9_%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D9%88%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%D8%A9_%D8%B1%D9%82%D9%85_5-_2023.pdf
+  fascicule: national-sources/naf-instructions-aides-financieres-2023-modifiees-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-instructions-aides-financieres-2023-modifiees-ar.pdf
+  sha256: cf5af961d6c2e571bb115df388c6bb7a230bf82131300d3a004472febb1239c7
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: 'Texte du Fonds national d''aide : « التعليمات المعدلة لتعليمات المعونات المالية لحماية الأسر المحتاجة رقم
+    (5) لسنة 2023 », en vigueur le 1/11/2023 (art. 1, p. 1). Copie conservée au dépôt de sources jordan (provenance.csv,
+    sha256).'
+- texte_cite: Instructions on the monthly cash aid to households and persons in special cases of 2026
+  url: https://www.naf.gov.jo/EBV4.0/Root_Storage/AR/EB_RelatedItems/%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D9%85%D8%B9%D9%88%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D8%AF%D8%B9%D9%85_%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A_%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A_%D9%84%D8%A3%D8%B3%D8%B1_%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2026.pdf
+  fascicule: national-sources/naf-instructions-cas-speciaux-2026-ar
+  fichiers:
+  - dispositifs/national-aid-fund.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/naf-instructions-cas-speciaux-2026-ar.pdf
+  sha256: 502bc8478ce71e5622bb56bfad1f8c2f936ccab9896c018230cee39e25103e0a
+  statut: verifie
+  page_constatee: 1 (JO p. 1361)
+  verifie_le: '2026-12-30'
+  note: 'Fac-similé du Journal officiel n° 6043, p. 1361 : « تعليمات معونات الدعم النقدي الشهري لأسر وأفراد الحالات
+    الخاصة المحتاجة لسنة ٢٠٢٦ ». Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff)
+  url: https://www.nepco.com.jo/assets/doc/tariff.pdf
+  fascicule: national-sources/emrc-tarif-detail-2022-ar-en
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/emrc-tarif-detail-2022-ar-en.pdf
+  sha256: ea59129c61d3550008876c6d17aa6a455a787685b0fdeb27cfc3ccb03881db62
+  statut: verifie
+  verifie_le: '2026-12-30'
+  note: Brochure du tarif de détail de l'EMRC (arabe et anglais), servie par NEPCO ; la copie conservée diffère
+    du fichier servi depuis le 26/12. Copie conservée au dépôt de sources jordan (provenance.csv, sha256).
