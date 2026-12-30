@@ -3,8 +3,12 @@
 # générés (.pi/agents/<hérité>.md, .claude/agents/, opencode.json).
 [agents]
 socles = ["../core"]
-# Pas de modèle OpenFisca de la Jordanie.
-ecartes = ["modeliste", "analyste-openfisca"]
+
+# Modèle OpenFisca de la Jordanie (openfisca-jordan, MOD-04 ; déclaré le 30/12, lot B des critères de palier).
+[modele]
+systeme = "openfisca_jordan:CountryTaxBenefitSystem"
+distribution = "openfisca-jordan"
+depot = "../../openfisca-jordan"
 
 [session]
 voisins = ["${POLICY_GUIDES_SOURCES}/jordan", "${POLICY_GUIDES_SOURCES}/mena", "../core", "../tunisia", "../../openfisca-jordan"]
