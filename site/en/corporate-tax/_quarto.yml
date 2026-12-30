@@ -3,6 +3,8 @@ project:
   type: book
   output-dir: _site
 lang: en
+filters:
+- _socle_verification.lua
 book:
   title: Corporate income tax
   author: Mahdi Ben Jelloul

@@ -26,9 +26,11 @@ site:
     the *Official Gazette* (al-Jarida al-Rasmiya) — and the figures where schedules or series exist.
     Laws are authoritative in Arabic; English translations, where cited, are unofficial. Every
     statement refers to the text or source on which it rests, so that the reader can check it.'
+  verification: true   # bandeau de vérification (Q385 a, 30/12 ; core/docs/conventions/verification.md)
   pages_generales:
   - index
   - {id: contribute, menu: true}
+  - {id: verification, menu: true}
   - id: about
     titre: How this guide is compiled
   number_depth: 4
