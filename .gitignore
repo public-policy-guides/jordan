@@ -65,6 +65,8 @@ site/*/contribute.html
 site/*/contribute_files/
 site/*/about.html
 site/*/about_files/
+site/*/verification.html
+site/*/verification_files/
 
 # cache d'exécution Quarto et images des figures (régénérés au rendu ; figdata/ est versionné, comme en Tunisie)
 **/_freeze/

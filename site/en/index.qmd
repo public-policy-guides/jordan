@@ -71,6 +71,7 @@ Current taxes on income and social contributions: what households and firms pay,
 ::: {.pages-generales}
 
 - [Contribute](contribute.html)
+- [How this guide is verified](verification.html)
 - [How this guide is compiled](about.html)
 
 :::

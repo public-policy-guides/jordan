@@ -1,0 +1,18 @@
+{
+ "_subsidies.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ },
+ "_subsidies_compensation.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ },
+ "_subsidies_cost.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ },
+ "_subsidies_electricity_water.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ }
+}

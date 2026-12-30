@@ -1,0 +1,14 @@
+{
+ "_social_security.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ },
+ "_social_security_measures.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ },
+ "_social_security_outside.qmd": {
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "level": 1
+ }
+}

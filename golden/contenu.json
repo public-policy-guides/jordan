@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 35,
+ "n_pages": 36,
  "pages": {
   "en/about.html": {
    "empreinte": "0d57a19746430dfad7bfea8c0f9b93bd1cc1ea48",
@@ -58,7 +58,7 @@
    "empreinte_cellules": "f022ee84a6933394f2d582fe8f17db73fd067194",
    "empreinte_titres": "5cc260953064e59e0d39c88a2c99f04202f98bc5",
    "figures": 5,
-   "mots_prose": 18367,
+   "mots_prose": 18391,
    "n_cellules": 4959,
    "titres": [
     "Table of contents",
@@ -85,7 +85,7 @@
    "empreinte_cellules": "eed21636809c832cde401ca496e0245222ac7762",
    "empreinte_titres": "53fe6f9bed6f00ae18af63a00d766ba6639c5043",
    "figures": 3,
-   "mots_prose": 5198,
+   "mots_prose": 5222,
    "n_cellules": 360,
    "titres": [
     "Table of contents",
@@ -104,7 +104,7 @@
    "empreinte_cellules": "446d34d2b083659d4c47f6ddf12e8f010acbcb11",
    "empreinte_titres": "135d2dc4e206e9139173b587a1b7cfb28d79b8d9",
    "figures": 1,
-   "mots_prose": 1973,
+   "mots_prose": 1997,
    "n_cellules": 190,
    "titres": [
     "Table of contents",
@@ -120,7 +120,7 @@
    "empreinte_cellules": "4b52592bd22879fd01a0f2728c8ad6e5394e726c",
    "empreinte_titres": "a2e92fbb89cbefe7c08fb8b1d051f900190305ce",
    "figures": 0,
-   "mots_prose": 3005,
+   "mots_prose": 3029,
    "n_cellules": 30,
    "titres": [
     "Table of contents",
@@ -203,7 +203,7 @@
    "empreinte_cellules": "52a46342a9564a4c34000ad7e66d697fd6c17596",
    "empreinte_titres": "0069cd223e482f83a117e1e509b607f581c0861d",
    "figures": 1,
-   "mots_prose": 6982,
+   "mots_prose": 7044,
    "n_cellules": 474,
    "titres": [
     "Table of contents",
@@ -226,7 +226,7 @@
    "empreinte_cellules": "43ae3d9cc1e0782c9bf719281a68e5d4bf416f36",
    "empreinte_titres": "94575689cfa87f23f50cc7bcdc27a462a8c0b141",
    "figures": 0,
-   "mots_prose": 3310,
+   "mots_prose": 3334,
    "n_cellules": 74,
    "titres": [
     "Table of contents",
@@ -297,7 +297,7 @@
    "empreinte_cellules": "a62034c884d7191f96c22ef9c2293affaed863c7",
    "empreinte_titres": "4888f810718a50849f798ccf2dd057243634ce46",
    "figures": 0,
-   "mots_prose": 1993,
+   "mots_prose": 2017,
    "n_cellules": 266,
    "titres": [
     "Table of contents",
@@ -355,7 +355,7 @@
    "empreinte_cellules": "2c01925d2891379fd79f857358d1f74ee56fe34f",
    "empreinte_titres": "cf1a06c6762fbffbc509fbf690bbabd9663ca974",
    "figures": 2,
-   "mots_prose": 6366,
+   "mots_prose": 6430,
    "n_cellules": 1287,
    "titres": [
     "Table of contents",
@@ -387,7 +387,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "157bad0b786ccb6a88110faad7158eeaedf11bfd",
    "figures": 0,
-   "mots_prose": 403,
+   "mots_prose": 408,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Jordan",
@@ -429,7 +429,7 @@
    "empreinte_cellules": "52473221e6407c99ebf68dc7cd88df014b8c6e4a",
    "empreinte_titres": "313f57c6461e601d0edbfef1d98a7a881a60ab0d",
    "figures": 1,
-   "mots_prose": 3409,
+   "mots_prose": 3433,
    "n_cellules": 265,
    "titres": [
     "Table of contents",
@@ -486,7 +486,7 @@
    "empreinte_cellules": "5957129c0cdd9f548ad846253a311d20298a61da",
    "empreinte_titres": "776a8ca1225bd3f4b2f961980f7a50833ef60b46",
    "figures": 1,
-   "mots_prose": 6723,
+   "mots_prose": 6747,
    "n_cellules": 329,
    "titres": [
     "Table of contents",
@@ -511,7 +511,7 @@
    "empreinte_cellules": "3cf9d5093bebcf5360aaf563f60710d6a01b2f31",
    "empreinte_titres": "85c65cee0521dfc0ec6bf0335b2d6187c68933c0",
    "figures": 0,
-   "mots_prose": 1470,
+   "mots_prose": 1494,
    "n_cellules": 60,
    "titres": [
     "Table of contents",
@@ -525,7 +525,7 @@
    "empreinte_cellules": "22bf0f2f0b2fe13645fd7c2915b36ed903c969b8",
    "empreinte_titres": "00914646a609d42f237924672088d96b9fc26e92",
    "figures": 1,
-   "mots_prose": 2648,
+   "mots_prose": 2672,
    "n_cellules": 114,
    "titres": [
     "Table of contents",
@@ -586,7 +586,7 @@
    "empreinte_cellules": "54c5426166ea981516a6baee6652e563984c6231",
    "empreinte_titres": "c1e87ed1a3dbfd03fbd2500070d2a43019cf4365",
    "figures": 3,
-   "mots_prose": 7279,
+   "mots_prose": 7303,
    "n_cellules": 2799,
    "titres": [
     "Table of contents",
@@ -607,7 +607,7 @@
    "empreinte_cellules": "9f920b4b603bccb63f2b0853ed4c61e3b5f738dd",
    "empreinte_titres": "da44dc8395a6b05192e8ed1d3a6b618a0382450c",
    "figures": 0,
-   "mots_prose": 1057,
+   "mots_prose": 1081,
    "n_cellules": 36,
    "titres": [
     "Table of contents",
@@ -621,7 +621,7 @@
    "empreinte_cellules": "09d90748bbc27cbf862c7b047bc49a8fd298a62f",
    "empreinte_titres": "322f0c7532037ae0c22b25520a95893e9663ee9a",
    "figures": 1,
-   "mots_prose": 3505,
+   "mots_prose": 3529,
    "n_cellules": 665,
    "titres": [
     "Table of contents",
@@ -640,7 +640,7 @@
    "empreinte_cellules": "4c3684bbee19e8010add1847c79117f5dd6ac784",
    "empreinte_titres": "20adf48016c02d607d2e122cb06d57a1988ab4b6",
    "figures": 2,
-   "mots_prose": 1520,
+   "mots_prose": 1544,
    "n_cellules": 1868,
    "titres": [
     "3 Electricity and water: subsidies outside the general budget"
@@ -660,6 +660,17 @@
     "Policies and their founding texts",
     "How this volume is organised",
     "Related topics"
+   ]
+  },
+  "en/verification.html": {
+   "empreinte": "432b331ae810638cd2eeb4a1de13de5924dd5012",
+   "empreinte_cellules": "4bb0d99b2d8d0abe16c41873fdb72b7d327ada67",
+   "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 51,
+   "titres": [
+    "How this guide is verified"
    ]
   },
   "index.html": {
