@@ -15,6 +15,21 @@
       },
       "prompt": "{file:../core/.pi/agents/adaptateur-pays.md}"
     },
+    "analyste-openfisca": {
+      "description": "Cartographie variables, paramètres et barèmes d'un modèle OpenFisca pays, pour sourcer les pages du site. Cartographie les variables, les paramètres et les barèmes (barème progressif, abattements, parts, réductions) et vérifie par le calcul. Sert à alimenter les pages du site en PARAMÈTRES et RÉFÉRENCES (pas à recalculer l'impôt dans le build). Lecture seule, économe. Surchargeable par le dépôt-pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../core/.pi/agents/analyste-openfisca.md}"
+    },
     "analyste-sources": {
       "description": "Audite le registre des sources d'un dépôt « repères » (statuts, piliers, incohérences), avant un nettoyage. Cartographie le registre (sources/registre.yml), vérifie les statuts et les piliers, repère les incohérences entre le registre, le catalogue et les documents. Lecture seule, économe en tokens. Surchargeable : un dépôt-pays peut fournir sa propre version dans son .pi/agents/analyste-sources.md.",
       "mode": "subagent",
@@ -240,6 +255,20 @@
         "edit": false
       },
       "prompt": "{file:../core/.pi/agents/juriste.md}"
+    },
+    "modeliste": {
+      "description": "Prépare les corrections datées et sourcées du modèle OpenFisca d'un pays (paramètres, formules, tests, PR). Prépare les corrections du modèle OpenFisca d'un pays (`openfisca-<pays>`) : paramètres datés et sourcés sur le Journal officiel, formules, tests YAML, PR ciblées. CONDITIONNEL : n'agit que si un modèle OpenFisca existe pour le pays ; sinon il le signale. Générique, surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../core/.pi/agents/modeliste.md}"
     },
     "monteur-versions": {
       "description": "Monte une dépendance Python (modèle OpenFisca, openfisca-ceq…) d'une version à une autre, garde-fous inchangés. Monte une dépendance Python (modèle OpenFisca, openfisca-ceq, survey-manager…) d'une version à une autre : écart publié (ppg-diff-packages), imports cassés, dépendances retirées, adaptations minimales, preuve par les garde-fous inchangés. Surchargeable.",
