@@ -123,9 +123,11 @@ etapes:
       on the Fund's platform to 2019.
     statut: verifie
     textes:
-      - titre: National Aid Fund, annual report 2020
+      - fascicule: national-sources/naf-rapport-annuel-2020-ar
+        titre: National Aid Fund, annual report 2020
         article: pp. 38-41 (printed)
-      - titre: Ministry of Planning and International Cooperation, Rapid Social Assessment (2021)
+      - fascicule: national-sources/mop-ect-rsa-additional-financing-ar-2021
+        titre: Ministry of Planning and International Cooperation, Rapid Social Assessment (2021)
         article: p. 28
 
   - id: food-2021
@@ -366,7 +368,8 @@ etapes:
     # décision de 2016-2017 elle-même n'est pas vue.
     avant: "Tariff adjustment mechanism adopted in November 2016."
     textes:
-      - titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), 2022
+      - fascicule: national-sources/emrc-tarif-detail-2022-ar-en
+        titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), 2022
         article: II. Fuel Clause Tariff, p. 13 (English)
 
   - id: electricity-2022
@@ -399,7 +402,8 @@ etapes:
       unsubsidised schedule (120/150 fils per kWh) for the others; in force “until the council
       of commissioners decides otherwise” (its application in 2026 not verified)
     textes:
-      - titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), decision
+      - fascicule: national-sources/emrc-tarif-detail-2022-ar-en
+        titre: Energy and Minerals Regulatory Commission, Electricity tariff (retail tariff), decision
           of the council of commissioners under arts. 7 (b), 9 (b) and 47 of the General
           Electricity Law 64/2002 (Gazette number not given)
         article: § 6 and 13; table p. 16
