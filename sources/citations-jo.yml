@@ -279,3 +279,17 @@ citations:
   note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : chapitre 8180 « هيئة تنظيم قطاع الطاقة والمعادن », pp. 2-5. Couche texte
     lue (formes de présentation arabes normalisées NFKC). Copie conservée au dépôt de sources jordan (provenance.csv,
     sha256).'
+- texte_cite: General budget law for 2023, summary tables
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2023-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2023-tableaux-ar.pdf
+  sha256: 32bb6e6d510a4ed25ce8352385e16cb4cfdcbf23fd982ac662af6016cd216a0a
+  statut: verifie
+  page_constatee: '9 ; 28'
+  verifie_le: '2026-12-30'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : tableau 6, p. 9,
+    « دعم القمح والأعلاف » 55,000,000 (fait 2021), 60,000,000 (2022), 0 (2023) et « دعم السلع الغذائية الاستراتيجية »
+    277,000,000 (2023) ; « 253 إعانات لدعم السلع », p. 28. Couche texte lue (formes de présentation arabes normalisées
+    NFKC). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
