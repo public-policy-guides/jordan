@@ -7,6 +7,7 @@ langue_origine: en
 titre: Cash transfers of the National Aid Fund
 etapes:
   - id: loi-1986
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     periode: 1986 onwards
     date_effet: "1986"
     nature: >

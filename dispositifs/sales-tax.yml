@@ -88,7 +88,7 @@ etapes:
       rates unchanged. Law No. 26 of 2012 is the last amendment listed in the consolidated text,
       whose general rate is 16 per cent.
     portee: etape
-    statut: annonce
+    statut: verifie   # 31/12 : art. 2 de la loi 5/2004 lu dans la base officielle LOB (Q403 a)
     avant: General rate 13 %
     apres: General rate 16 %
     contexte: >
@@ -101,6 +101,8 @@ etapes:
       - titre: Law No. 5 of 2004 amending the General Sales Tax Law
         article: art. 2
         jo: Official Gazette No. 4651, 1 April 2004
+        # Art. 2 de la loi 5/2004 (13 % → 16 % à l'art. 6 a) lu dans la base LOB (lob.gov.jo, Wayback 2007).
+        fascicule: national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar
       - titre: Temporary Law No. 23 of 2003 amending the General Sales Tax Law
         article: art. 2-8
         jo: Official Gazette No. 4592, 16 April 2003

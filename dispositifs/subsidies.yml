@@ -15,6 +15,7 @@ titre: Price subsidies (foodstuffs, fuels, electricity)
 etapes:
   # --- Denrées -------------------------------------------------------------------------------
   - id: food-1988
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: food
     periode: 1988-1989
     date_effet: "1988"
@@ -32,6 +33,7 @@ etapes:
         article: pp. 61-62
 
   - id: food-1990
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: food
     periode: late 1990
     date_effet: "1990"
@@ -47,6 +49,7 @@ etapes:
         article: pp. 61-62
 
   - id: food-1994
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: food
     periode: "1994"
     date_effet: "1994"
@@ -60,6 +63,7 @@ etapes:
         article: pp. 61-62
 
   - id: food-1996
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: food
     periode: "1996"
     date_effet: "1996"
@@ -76,6 +80,9 @@ etapes:
         article: pp. 61-62
 
   - id: food-2018
+    gap:   # Q442 b : lacune en milieu de série (31/12)
+      reason: "introuvable (décision sur le pain non vue ; loi de budget 2018 non conservée)"
+      search: "corpus jordan (copies GBD 2014-2015, 2021-2026 seulement), gbd.gov.jo et pm.gov.jo, 2026-12-31"
     regime: food
     periode: 2018 onwards
     date_effet: "2018"
@@ -189,6 +196,7 @@ etapes:
 
   # --- Carburants ----------------------------------------------------------------------------
   - id: fuel-2005
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: fuel
     periode: 2005-2008
     date_effet: "2005"
@@ -201,6 +209,7 @@ etapes:
         article: note 5, p. 11
 
   - id: fuel-2008
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: fuel
     periode: February 2008
     date_effet: "2008-02"
@@ -217,6 +226,7 @@ etapes:
         article: note 5, p. 11
 
   - id: fuel-2011
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: fuel
     periode: January 2011
     date_effet: "2011-01"
@@ -233,6 +243,7 @@ etapes:
         article: note 5, p. 11
 
   - id: fuel-2012
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: fuel
     periode: November 2012
     date_effet: "2012-11-14"
@@ -259,6 +270,7 @@ etapes:
         article: Box 2; MEFP ¶ 8-9
 
   - id: fuel-2012-transfer
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: fuel
     periode: November 2012 - 2014
     date_effet: "2012-11-14"
@@ -283,6 +295,7 @@ etapes:
         article: Box 2; MEFP ¶ 8-9
 
   - id: fuel-2013
+    before_series: true   # Q438 a : avant la première étape prouvée (31/12)
     regime: fuel
     periode: January 2013
     date_effet: "2013-01-01"
@@ -299,6 +312,9 @@ etapes:
         article: ¶ 9
 
   - id: fuel-2019-tax
+    gap:   # Q442 b : lacune en milieu de série (31/12)
+      reason: "copie privée seulement (règlement modifiant le règlement 80/2000, JO du 2/6/2019 non vu)"
+      search: "pm.gov.jo (JO de juin 2019 sans sommaire consulté), istd.gov.jo injoignable, presse Jo24 et Ammon, 2026-12-31"
     regime: fuel
     periode: June 2019
     date_effet: "2019-06-02"
@@ -318,6 +334,9 @@ etapes:
       - titre: Ministry of Energy and Mineral Resources, communiqué « الحكومة تثبت الضريبة على المحروقات »
 
   - id: fuel-2019-pricing
+    gap:   # Q442 b : lacune en milieu de série (31/12)
+      reason: "copie privée seulement (règlement du comité de tarification, date de publication non vue)"
+      search: "site du ministère de l'Énergie, pm.gov.jo, corpus jordan, 2026-12-31"
     regime: fuel
     periode: "2019"
     date_effet: "2019"
@@ -361,6 +380,9 @@ etapes:
         article: chapter 8180, pp. 2-5
 
   - id: electricity-2016
+    gap:   # Q442 b : lacune en milieu de série (31/12)
+      reason: "introuvable (décision tarifaire non vue)"
+      search: "site de l'EMRC et de NEPCO, corpus jordan ; seule la déclaration de fin de mission du FMI la date, 2026-12-31"
     regime: electricity
     periode: November 2016
     date_effet: "2016-11"

@@ -1,14 +1,14 @@
 {
  "_cash_transfers.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Before 2019, not verified — Cash transfers of the National Aid Fund</summary>\n\n| Period | Scheme | Text(s) |\n|---|---|---|\n| 1986 onwards | The National Aid Fund Law creates the National Aid Fund, financed mainly by appropriations of the budget law (art. 6). Its board of directors sets by instructions the categories entitled to aid, their conditions and the amount or nature of the aid (art. 8). | National Aid Fund Law No. 36 of 1986, art. 6 (resources), art. 8 (instructions on categories, conditions and amounts) |\n\n</details>",
+  "level": 2
  },
  "_cash_transfers_other_aid.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Before 2019, not verified — Cash transfers of the National Aid Fund</summary>\n\n| Period | Scheme | Text(s) |\n|---|---|---|\n| 1986 onwards | The National Aid Fund Law creates the National Aid Fund, financed mainly by appropriations of the budget law (art. 6). Its board of directors sets by instructions the categories entitled to aid, their conditions and the amount or nature of the aid (art. 8). | National Aid Fund Law No. 36 of 1986, art. 6 (resources), art. 8 (instructions on categories, conditions and amounts) |\n\n</details>",
+  "level": 2
  },
  "_cash_transfers_takaful.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Before 2019, not verified — Cash transfers of the National Aid Fund</summary>\n\n| Period | Scheme | Text(s) |\n|---|---|---|\n| 1986 onwards | The National Aid Fund Law creates the National Aid Fund, financed mainly by appropriations of the budget law (art. 6). Its board of directors sets by instructions the categories entitled to aid, their conditions and the amount or nature of the aid (art. 8). | National Aid Fund Law No. 36 of 1986, art. 6 (resources), art. 8 (instructions on categories, conditions and amounts) |\n\n</details>",
+  "level": 2
  }
 }
