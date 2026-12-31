@@ -29,6 +29,7 @@ if "ipykernel" not in sys.modules:  # inline display in a Quarto cell
     matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
+from ppg_core import style  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI.parents[3] / "scripts"))
@@ -146,7 +147,7 @@ def _tracer(df: pd.DataFrame):
     ax2.set_ylabel("Per household, JD a month")
     for ax in (ax1, ax2):
         for annee, texte in MARQUES:
-            ax.axvline(annee, color="grey", linewidth=0.8, linestyle=":")
+            ax.axvline(annee, color=style.GRIS_REPERE, linewidth=0.8, linestyle=":")
             # the two marks are three years apart: the first at the top, the second at the bottom
             haut = annee == min(a for a, _ in MARQUES)
             ax.text(annee - 0.08, ax.get_ylim()[1] * (0.97 if haut else 0.03), texte,

@@ -30,6 +30,7 @@ if "ipykernel" not in sys.modules:  # inline display in a Quarto cell
     matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
+from ppg_core import style  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 RACINE = ICI.parents[3]
@@ -193,10 +194,10 @@ def _tracer(df: pd.DataFrame):
     # turning points: ruptures (solid) and candidate ruptures (dashed)
     for _i, r in df[df["kind"].isin(["rupture", "candidate rupture"])].iterrows():
         x = _annee(r["start"])
-        ax.axvline(x, color="0.55", lw=0.9, ls="-" if r["kind"] == "rupture" else "--",
+        ax.axvline(x, color=style.GRIS_REPERE, lw=0.9, ls="-" if r["kind"] == "rupture" else "--",
                    zorder=0)
         ax.text(x - 0.15, -0.62, f"{r['start'][:7]}", rotation=90, fontsize=7,
-                ha="right", va="bottom", color="0.35")
+                ha="right", va="bottom", color=style.GRIS_TEXTE)
     # steps
     for couloir in COULEUR:
         d = df[(df["lane"] == couloir) & (df["kind"] != "budget heading")].reset_index(drop=True)
