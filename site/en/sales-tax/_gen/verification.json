@@ -1,10 +1,10 @@
 {
  "_sales_tax.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (3/3). [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (3/3) · 1 figure matching an official source (Central Bank of Jordan). [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (3/3). [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (3/3) · 1 figure matching an official source (Central Bank of Jordan). [How this guide is verified](../verification.html)",
+  "level": 3
  }
 }
