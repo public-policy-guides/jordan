@@ -81,12 +81,12 @@
    ]
   },
   "en/cash-transfers/_cash_transfers.html": {
-   "empreinte": "2bfdedb33aded9337e993849e13c5dd428b6e7f7",
-   "empreinte_cellules": "eed21636809c832cde401ca496e0245222ac7762",
+   "empreinte": "5e133476f19cd4f771924f7aa7ddf6456e0b1ed6",
+   "empreinte_cellules": "60ede357d87a02eec6bf0d2de9e6b3004ac32b60",
    "empreinte_titres": "53fe6f9bed6f00ae18af63a00d766ba6639c5043",
    "figures": 3,
-   "mots_prose": 5222,
-   "n_cellules": 360,
+   "mots_prose": 5214,
+   "n_cellules": 366,
    "titres": [
     "Table of contents",
     "1 Cash transfers",
@@ -100,12 +100,12 @@
    ]
   },
   "en/cash-transfers/_cash_transfers_other_aid.html": {
-   "empreinte": "706494439690d956a96d1037b8a762fc51723b78",
-   "empreinte_cellules": "446d34d2b083659d4c47f6ddf12e8f010acbcb11",
+   "empreinte": "f7fd6a1822ea09f17d6264f776cce11d6a77090a",
+   "empreinte_cellules": "b851f177dbf686f6dc7872dfbe3a07ef79da2ce1",
    "empreinte_titres": "135d2dc4e206e9139173b587a1b7cfb28d79b8d9",
    "figures": 1,
-   "mots_prose": 1997,
-   "n_cellules": 190,
+   "mots_prose": 1989,
+   "n_cellules": 196,
    "titres": [
     "Table of contents",
     "3 Targeted aid and additional services",
@@ -116,12 +116,12 @@
    ]
   },
   "en/cash-transfers/_cash_transfers_takaful.html": {
-   "empreinte": "892fe3ce51ceca346e97036390dd2f260170df94",
-   "empreinte_cellules": "4b52592bd22879fd01a0f2728c8ad6e5394e726c",
+   "empreinte": "e8ffca54d9d5fbe462d33e57a7151c1806e0c028",
+   "empreinte_cellules": "5009188ce097f25784494cac32deafdaafa7a471",
    "empreinte_titres": "a2e92fbb89cbefe7c08fb8b1d051f900190305ce",
    "figures": 0,
-   "mots_prose": 3029,
-   "n_cellules": 30,
+   "mots_prose": 3021,
+   "n_cellules": 36,
    "titres": [
     "Table of contents",
     "2 Takaful, the emergency transfers and the World Bank project, 2019-2021",
@@ -582,12 +582,12 @@
    ]
   },
   "en/subsidies/_subsidies.html": {
-   "empreinte": "7ec964aaefe8644f966435f5e3ccdc7fdd92edfa",
-   "empreinte_cellules": "7a39ec2b7d33bddbf21546113e8c391b9c0e9369",
+   "empreinte": "f671554c2a508eaf47b46c6ceed32376884d371b",
+   "empreinte_cellules": "4cb3cb07ec50918da659709a8f95ffc7eaec2e5d",
    "empreinte_titres": "c1e87ed1a3dbfd03fbd2500070d2a43019cf4365",
    "figures": 3,
-   "mots_prose": 7330,
-   "n_cellules": 2799,
+   "mots_prose": 7326,
+   "n_cellules": 2832,
    "titres": [
     "Table of contents",
     "1 Price subsidies",
@@ -617,12 +617,12 @@
    ]
   },
   "en/subsidies/_subsidies_cost.html": {
-   "empreinte": "c15fcd998693e526404b3a6976746dbd2c558dd1",
-   "empreinte_cellules": "09d90748bbc27cbf862c7b047bc49a8fd298a62f",
+   "empreinte": "4493b536df23590a1cb7372f3f3d90df97384494",
+   "empreinte_cellules": "77908839d58b41d2cf2b34e7eb87ee48d6978a39",
    "empreinte_titres": "322f0c7532037ae0c22b25520a95893e9663ee9a",
    "figures": 1,
-   "mots_prose": 3529,
-   "n_cellules": 665,
+   "mots_prose": 3580,
+   "n_cellules": 698,
    "titres": [
     "Table of contents",
     "4 What the subsidies cost, 2003-2026",
@@ -636,12 +636,12 @@
    ]
   },
   "en/subsidies/_subsidies_electricity_water.html": {
-   "empreinte": "d4ecdeedd257a69e07af4942d5e37fa00858332e",
-   "empreinte_cellules": "0c3faf46ce9274c6cca01f428b2887d4c170e184",
+   "empreinte": "9d4d048c7e966b8840c5a932d21db98da62ebf07",
+   "empreinte_cellules": "5ed7079ffc940452e34d98f45e8bd21fb8abd1b9",
    "empreinte_titres": "20adf48016c02d607d2e122cb06d57a1988ab4b6",
    "figures": 2,
-   "mots_prose": 1544,
-   "n_cellules": 1868,
+   "mots_prose": 1540,
+   "n_cellules": 1901,
    "titres": [
     "3 Electricity and water: subsidies outside the general budget"
    ]
@@ -663,8 +663,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "569fa5a82c35693bfea3c4b7620745660acbc2c8",
-   "empreinte_cellules": "44e76de387cd6e5a36dc3fe8491b37c693ffa52a",
+   "empreinte": "c9f998a3bc8a7a4b9b4d1fdc03106eaed9dbcd15",
+   "empreinte_cellules": "eb02d709182ea72fd3b637ac33c4800b2e30b5de",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
