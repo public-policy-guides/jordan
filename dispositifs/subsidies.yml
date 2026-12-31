@@ -80,9 +80,6 @@ etapes:
         article: pp. 61-62
 
   - id: food-2018
-    gap:   # Q442 b : lacune en milieu de série (31/12)
-      reason: "introuvable (décision sur le pain non vue ; loi de budget 2018 non conservée)"
-      search: "corpus jordan (copies GBD 2014-2015, 2021-2026 seulement), gbd.gov.jo et pm.gov.jo, 2026-12-31"
     regime: food
     periode: 2018 onwards
     date_effet: "2018"
@@ -95,7 +92,7 @@ etapes:
       rose from 16 to 32 piastres a kilogram on 27 January 2018, and according to an IMF
       technical assistance report the compensation paid 27 JD per person (33 JD for National Aid
       Fund beneficiaries) to families with an income up to 12,000 JD a year.
-    statut: annonce
+    statut: verifie   # 31/12 : loi de budget 2018 (copie GBD, tableaux p. 1, 6, 18) ; décision sur le pain non vue
     ce_que_cherche:
       citation: شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه
       texte: General budget law for 2018, rubric of article 255
@@ -107,6 +104,7 @@ etapes:
     textes:
       - titre: General budget law for 2018, economic classification of expenditure
         article: art. 253 and 255
+        fascicule: national-sources/gbd-loi-budget-2018-tableaux-ar
       - titre: General budget laws for 2020 to 2022, economic classification of expenditure
         article: art. 256
       - titre: Government decision on bread (text not seen; reference forthcoming)
@@ -334,29 +332,28 @@ etapes:
       - titre: Ministry of Energy and Mineral Resources, communiqué « الحكومة تثبت الضريبة على المحروقات »
 
   - id: fuel-2019-pricing
-    gap:   # Q442 b : lacune en milieu de série (31/12)
-      reason: "copie privée seulement (règlement du comité de tarification, date de publication non vue)"
-      search: "site du ministère de l'Énergie, pm.gov.jo, corpus jordan, 2026-12-31"
     regime: fuel
     periode: "2019"
     date_effet: "2019"
     portee: etape
     rupture_de: fuel-2012
-    # Date de publication non vue (en vigueur à la publication, art. 1) ; texte lu sur copie privée.
+    # Règlement n° 122 de 2019 (Conseil des ministres du 12/6/2019, JO p. 3727 ; en vigueur à la publication,
+    # art. 1), fac-similé servi par le ministère de l'Énergie, lu le 31/12 (art. 3 d, art. 5).
     nature: >
       A regulation sets up the Fuel Pricing Committee in the Ministry of Energy and Mineral
       Resources, meeting on the last day of each month, and writes the formula: average Platts
       price of each product over the 30 days before the announcement, plus the costs of supply
       and the special tax.
-    statut: annonce
+    statut: verifie
     apres: >-
       monthly prices set by the Fuel Pricing Committee under the regulation of 2019; cylinder of
       liquefied petroleum gas at 7 JD on the first of every month since January 2016
     avant: "Monthly price adjustment resumed on 1 January 2013."
     textes:
-      - titre: Regulation on the pricing of petroleum products, licensee commissions and tariff,
-          2019 (Gazette issue not seen)
+      - titre: Regulation No. 122 of 2019 on the pricing of petroleum products, licensee commissions
+          and tariff (Official Gazette, p. 3727)
         article: art. 3, 5-7, 10-11
+        fascicule: national-sources/memr-reglement-122-2019-tarification-carburants-jo-ar
 
   # --- Électricité (hors budget général) -----------------------------------------------------
   - id: electricity-2015

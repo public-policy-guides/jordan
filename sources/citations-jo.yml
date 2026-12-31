@@ -341,3 +341,25 @@ citations:
     et son numéro : 15/1995 art. 5 (« تفرض ضريبة عامة بنسبة 10% »), 24/1999 art. 2 (13 %), 18/2000 art. 3, 36/2000
     art. 2 (nouvel art. 6 a, « بنسبة (13%) »), 5/2004 art. 2. Entrée pour la loi 5/2004, art. 2 (« بنسبة (16%) » au lieu de « (13%) », étape loi-5-2004). Ne donne pas le texte original de la loi 6/1994. Copie
     conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: General budget law for 2018, economic classification of expenditure
+  url: https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2018/ar/2.pdf
+  fascicule: national-sources/gbd-loi-budget-2018-tableaux-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/gbd-loi-budget-2018-tableaux-ar.pdf
+  sha256: 841c1b9c3b3c2b9ee058ffdd541c4df08eaab8afbe75ff032309634874909eaf
+  statut: verifie
+  page_constatee: '1 ; 6 ; 18'
+  verifie_le: '2026-12-31'
+  note: 'Tableaux annexés à la loi, servis par le Département du budget général (gbd.gov.jo) : « 253 إعانات لدعم السلع » 20,000 milliers de JD estimés pour 2018 (177,500 au budget 2017) et « 255 شبكة الامان الاجتماعي /الدعم النقدي » 171,000, p. 18 ; tableau 1, p. 1 ; tableau 6, p. 6. Couche texte lue (NFKC). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Regulation No. 122 of 2019 on the pricing of petroleum products, licensee commissions and tariff
+  url: https://www.memr.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%86%D8%B8%D8%A7%D9%85_%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D9%82%D8%A7%D8%AA_%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%D8%A9_%D9%88%D8%B9%D9%85%D9%88%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B1%D8%AE%D8%B5_%D9%84%D9%87_%D9%88%D8%AA%D8%B9%D8%B1%D9%81%D8%AA%D9%87.pdf
+  fascicule: national-sources/memr-reglement-122-2019-tarification-carburants-jo-ar
+  fichiers:
+  - dispositifs/subsidies.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/memr-reglement-122-2019-tarification-carburants-jo-ar.pdf
+  sha256: 97451510ece8c2b75342d1fe2463d1d30c602730b42d3ea23e09e76a6c886246
+  statut: verifie
+  page_constatee: '1 (JO p. 3727) ; 3'
+  verifie_le: '2026-12-31'
+  note: 'Fac-similé du Journal officiel (p. 3727 et suiv.) servi par le ministère de l''Énergie (memr.gov.jo, rubrique الانظمة) : titre « نظام رقم (١٢٢) لسنة ٢٠١٩ نظام تسعير المشتقات البترولية وعمولات المرخص له وتعرفته », Conseil des ministres du 12/6/2019, p. 1 ; art. 3 d (réunion le dernier jour du mois) et art. 5 a (moyenne Platts des 30 jours précédant l''annonce), p. 3. Couche texte brouillée (police) : lu à l''image le 31/12. Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
