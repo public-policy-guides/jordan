@@ -42,3 +42,22 @@ manifestes = ["structure-en.yml"]   # assembly order (command-line order since s
 
 [sanity]
 country = "jordan"  # pays du manifeste ~/data (INF-16, 28/12)
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, retraites provisoirement Q439) :
+# impôts directs sur les ménages, cotisations et retraites, transferts monétaires, TVA et taxe spéciale,
+# subventions de prix. Hors noyau (« en préparation ») : impôt sur les sociétés, budget, cadre.
+[redistribution_core]
+chapters = [
+  "income-tax/_income_tax.qmd",
+  "social-security/_social_security.qmd",
+  "social-security/_social_security_measures.qmd",
+  "social-security/_social_security_outside.qmd",
+  "cash-transfers/_cash_transfers.qmd",
+  "cash-transfers/_cash_transfers_takaful.qmd",
+  "cash-transfers/_cash_transfers_other_aid.qmd",
+  "sales-tax/_sales_tax.qmd",
+  "subsidies/_subsidies.qmd",
+  "subsidies/_subsidies_compensation.qmd",
+  "subsidies/_subsidies_electricity_water.qmd",
+  "subsidies/_subsidies_cost.qmd",
+]
