@@ -28,6 +28,9 @@ etapes:
         jo: Official Gazette No. 3970, p. 1037, 31 May 1994
       - titre: Laws No. 15 of 1995, No. 24 of 1999 and No. 18 of 2000 (amending)
         jo: Official Gazette No. 4072, 4364 and 4423
+        # Texte des articles modificatifs de l'art. 6 lu dans la base du Bureau de législation et d'avis
+        # (lob.gov.jo, instantané Wayback de mai 2007) : 15/1995 art. 5 (10 %), 24/1999 art. 2 (13 %).
+        fascicule: national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar
 
   - id: loi-2000
     periode: 2001-2002
@@ -41,6 +44,9 @@ etapes:
     textes:
       - titre: Law No. 36 of 2000 amending the General Sales Tax Law
         article: art. 6 a
+        # Art. 2 de la loi 36/2000 (nouvel art. 6 a, 13 %) lu dans la base du Bureau de législation et d'avis
+        # (lob.gov.jo, instantané Wayback de mai 2007).
+        fascicule: national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar
         jo: Official Gazette No. 4457, p. 3942 and 3945, 1 October 2000
 
   - periode: 2002-2004

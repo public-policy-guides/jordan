@@ -293,3 +293,35 @@ citations:
     « دعم القمح والأعلاف » 55,000,000 (fait 2021), 60,000,000 (2022), 0 (2023) et « دعم السلع الغذائية الاستراتيجية »
     277,000,000 (2023) ; « 253 إعانات لدعم السلع », p. 28. Couche texte lue (formes de présentation arabes normalisées
     NFKC). Copie conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Law No. 15 of 1995 amending the General Sales Tax Law (Legislation and Opinion Bureau, article 6 history)
+  url: https://web.archive.org/web/2007id_/http://www.lob.gov.jo/ui/laws/modifyarticle_descr.jsp?no=6&year=1994&article_no=6&article_no_s=0
+  fascicule: national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar
+  fichiers:
+  - dispositifs/sales-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar.html
+  sha256: 9b79c3746b3bda7eee57347bf4b0758d237202b9b2cdb463104034c7adc5ae8c
+  statut: verifie
+  page_constatee: page web
+  verifie_le: '2026-12-31'
+  note: 'Base des textes du Bureau de législation et d''avis (ديوان التشريع والرأي, lob.gov.jo, site officiel de l''État,
+    Q403 a), page « تعديلات المادة : رقم- 6 من قانون- 6 لعام- 1994 », instantané Wayback de mai 2007 de l''adresse
+    officielle : texte des articles modificatifs, chacun sous le titre « قانون معدل لقانون الضريبة العامة على المبيعات »
+    et son numéro : 15/1995 art. 5 (« تفرض ضريبة عامة بنسبة 10% »), 24/1999 art. 2 (13 %), 18/2000 art. 3, 36/2000
+    art. 2 (nouvel art. 6 a, « بنسبة (13%) »), 5/2004 art. 2. Entrée pour les lois 15/1995 et 24/1999 (étape loi-1994). Ne donne pas le texte original de la loi 6/1994. Copie
+    conservée au dépôt de sources jordan (provenance.csv, sha256).'
+- texte_cite: Law No. 36 of 2000 amending the General Sales Tax Law (Legislation and Opinion Bureau, article 6 history)
+  url: https://web.archive.org/web/2007id_/http://www.lob.gov.jo/ui/laws/modifyarticle_descr.jsp?no=6&year=1994&article_no=6&article_no_s=0
+  fascicule: national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar
+  fichiers:
+  - dispositifs/sales-tax.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/lob-wayback-2007-gst-6-1994-art6-modifications-ar.html
+  sha256: 9b79c3746b3bda7eee57347bf4b0758d237202b9b2cdb463104034c7adc5ae8c
+  statut: verifie
+  page_constatee: page web
+  verifie_le: '2026-12-31'
+  note: 'Base des textes du Bureau de législation et d''avis (ديوان التشريع والرأي, lob.gov.jo, site officiel de l''État,
+    Q403 a), page « تعديلات المادة : رقم- 6 من قانون- 6 لعام- 1994 », instantané Wayback de mai 2007 de l''adresse
+    officielle : texte des articles modificatifs, chacun sous le titre « قانون معدل لقانون الضريبة العامة على المبيعات »
+    et son numéro : 15/1995 art. 5 (« تفرض ضريبة عامة بنسبة 10% »), 24/1999 art. 2 (13 %), 18/2000 art. 3, 36/2000
+    art. 2 (nouvel art. 6 a, « بنسبة (13%) »), 5/2004 art. 2. Entrée pour la loi 36/2000 (étape loi-2000). Ne donne pas le texte original de la loi 6/1994. Copie
+    conservée au dépôt de sources jordan (provenance.csv, sha256).'
