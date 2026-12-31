@@ -1,10 +1,17 @@
 {
  "_corporate_tax.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (4/4). [How this guide is verified](../verification.html)",
+  "banner": "**In preparation**: this chapter is outside the core of the guide (tax-benefit redistribution); it stays online but is not kept up to date as a priority.\n\n**Verification status**: first draft, automatically compared with the texts (4/4). [How this guide is verified](../verification.html)",
   "level": 2
  },
  "_corporate_tax_zones.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (4/4). [How this guide is verified](../verification.html)",
+  "banner": "**In preparation**: this chapter is outside the core of the guide (tax-benefit redistribution); it stays online but is not kept up to date as a priority.\n\n**Verification status**: first draft, automatically compared with the texts (4/4). [How this guide is verified](../verification.html)",
   "level": 2
+ },
+ "_preparation": {
+  "label": "In preparation",
+  "pages": [
+   "_corporate_tax.html",
+   "_corporate_tax_zones.html"
+  ]
  }
 }

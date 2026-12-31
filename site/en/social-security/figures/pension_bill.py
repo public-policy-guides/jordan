@@ -25,6 +25,7 @@ if "ipykernel" not in sys.modules:
     matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
+from ppg_core import style  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 CACHE = ICI.parents[3] / "data" / "seriescache"
@@ -64,7 +65,7 @@ def _tracer(df: pd.DataFrame):
         l2 += ax3.plot(seg["year"], seg["pct_current_exp"], marker="s", ls="--", color="#c55a11",
                        label=("Share of current expenditure (right)"
                               if seg["year"].min() < RUPTURE else None))
-    ax2.axvline(RUPTURE + 0.5, color="#999999", lw=0.8, ls=":")
+    ax2.axvline(RUPTURE + 0.5, color=style.GRIS_REPERE, lw=0.8, ls=":")
     ax2.set_ylim(0, None)
     ax3.set_ylim(0, None)
     ax2.set_ylabel("Share of GDP (%)", color="#1f4e79")

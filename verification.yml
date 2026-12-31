@@ -1,2 +1,24 @@
 version: 1
-chapters: {}
+chapters:
+  sales-tax/_sales_tax.qmd:
+    source_checks:
+      - id: gst-recettes-2024
+        claim: "4.24 billion JD of general sales tax receipts in 2024 (article 1141, actual in the budget law for 2026)"
+        value: "4,238.2 million JD of taxes on goods and services in 2024 (sum of the monthly cash data)"
+        source: "Central Bank of Jordan, statistical database, node 103 (domestic revenue, monthly), series D_103_V_9"
+        issuer: Central Bank of Jordan
+        copy: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/cbj-statisticaldb-recettes-domestiques-mensuel-2009-2026-ar.json.gz
+        sha256: b449ac029e6368e9f8a06f125be0e329a0c449d42321565eca20353bcc0675a7
+        date: 2026-12-31
+        anchor: sec-gst-yield-budget
+  subsidies/_subsidies_cost.qmd:
+    source_checks:
+      - id: sub-denrees-2007
+        claim: "200.357 million JD of foodstuffs subsidy in 2007 (actual, budget law)"
+        value: "200.4 million JD of « Foods Subsidies » in 2007 (table 4)"
+        source: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4 (p. 18 of the PDF file)"
+        issuer: Ministry of Finance
+        copy: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/mof-bulletin-mensuel-2008-12-en.pdf
+        sha256: 3e85f759dde0f7c7e4a2734895c55de19578f668781d1ca1446c3fece47e6551
+        date: 2026-12-31
+        anchor: sec-sub-cost-mof-2003-2008

@@ -123,6 +123,9 @@ etapes:
         jo: Official Gazette No. 5547, 2 December 2018, p. 7285 (as given by eastlaws.com and a Springer chapter; issue not seen)
 
   - id: instructions-2-2019
+    gap:   # Q442 b : lacune en milieu de série (31/12)
+      reason: "introuvable sur copie officielle (JO 5558 non vu ; texte connu par Adaleh et Sarhint)"
+      search: "istd.gov.jo injoignable depuis le poste, pm.gov.jo (JO 5558 sans sommaire détaillé), CDX Wayback en 429, corpus jordan, 2026-12-31"
     periode: 2019 onwards
     date_effet: "2019-01-01"
     nature: >

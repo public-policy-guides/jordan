@@ -25,8 +25,13 @@ csl: _socle_guide-en.csl
 format:
   html:
     theme:
-    - cosmo
-    - _socle_theme.scss
+      light:
+      - cosmo
+      - _socle_theme.scss
+      dark:
+      - darkly
+      - _socle_theme.scss
+    respect-user-color-scheme: true
     include-after-body:
     - _socle_infobulles.html
     include-before-body:

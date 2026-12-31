@@ -7,7 +7,6 @@ For each policy, the steps whose text has not been found yet, then those not yet
 ### General sales tax
 
 - *Official text to be found* — **2002-2004**: Temporary Law No. 25 of 2002, made permanent by Law No. 32 of 2008, reduces exemptions and extends the tax to essential consumer goods at a lower rate of 2 per cent. ([send a document](https://github.com/public-policy-guides/jordan/issues/new?template=document.yml&title=Document%3A+General+sales+tax+%E2%80%94+2002-2004&interet=Text+sought+for+%22General+sales+tax%22%2C+2002-2004.))
-- *Official text to be found* — **2004-2012**: Law No. 5 of 2004 raises the general rate from 13 to 16 per cent (art. 2, amending art. 6 a), from its publication. ([send a document](https://github.com/public-policy-guides/jordan/issues/new?template=document.yml&title=Document%3A+General+sales+tax+%E2%80%94+2004-2012&interet=Text+sought+for+%22General+sales+tax%22%2C+2004-2012.))
 
 ### Price subsidies (foodstuffs, fuels, electricity)
 
