@@ -1,0 +1,25 @@
+# Figure data — generated on 2026-12-24
+# series : jo-budget-interets, jo-pib-courant, jo-budget-depenses-publiques
+# sources (citation) : Budget law 2009-2026, table 6, column “actual” (2007-2024); DoS national accounts databank (PX-Web), annual table 1 (base 2023); Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)
+# source notes : 
+# method/assumptions : 
+# note : Interest on the public debt, general budget, actual, budget laws 2009-2026, 2007-2024 (millions of current JD)
+Year,Interest on the public debt (فوائد الدين العام),Interest on the public debt (فوائد الدين العام) — % of GDP,Interest on the public debt (فوائد الدين العام) — % of general expenditure
+2007,367.406,,8.0104
+2008,377.816,2.0754,6.9555
+2009,391.596,2.0084,6.4935
+2010,397.586,1.8541,6.9654
+2011,429.574,1.8536,6.3204
+2012,582.995,2.3559,8.4758
+2013,736.473,2.7388,10.4063
+2014,925.99,3.2175,11.7943
+2015,914.568,3.0385,11.8422
+2016,835.297,2.6929,10.5087
+2017,856.161,2.6482,10.4752
+2018,1004.419227,2.9823,11.7239
+2019,1113.383153,3.224,12.6339
+2020,1243.360605,3.6536,13.4982
+2021,1403.413427,3.8985,14.2351
+2022,1427.67117,3.7573,13.6403
+2023,1702.848682,4.2734,15.4747
+2024,2078.134706,4.9932,18.012

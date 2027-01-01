@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Mahdi Ben Jelloul">
+
+<title>Framework</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d166b450ba5a8e9f7a0ab969bf6592c1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-2371e60c70e44dce21c4540bd1b42058.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-aba1e6c8d8d569830388d77d7655e37b.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<style id="socle-optimise-css">.tab-pane:not(.active){content-visibility:auto;contain-intrinsic-size:auto 600px}</style><link rel="preconnect" href="https://cdn.jsdelivr.net"></head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Framework</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Framework</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Framework</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#sec-framework" id="toc-sec-framework" class="nav-link active" data-scroll-target="#sec-framework"><span class="header-section-number">1</span> Framework</a>
+  <ul>
+  <li><a href="#sec-fw-overview" id="toc-sec-fw-overview" class="nav-link" data-scroll-target="#sec-fw-overview"><span class="header-section-number">1.1</span> Overview</a></li>
+  <li><a href="#sec-fw-population" id="toc-sec-fw-population" class="nav-link" data-scroll-target="#sec-fw-population"><span class="header-section-number">1.2</span> Population</a></li>
+  <li><a href="#sec-fw-national-accounts" id="toc-sec-fw-national-accounts" class="nav-link" data-scroll-target="#sec-fw-national-accounts"><span class="header-section-number">1.3</span> National accounts</a>
+  <ul class="collapse">
+  <li><a href="#sec-fw-na-system" id="toc-sec-fw-na-system" class="nav-link" data-scroll-target="#sec-fw-na-system"><span class="header-section-number">1.3.1</span> The system of accounts</a></li>
+  <li><a href="#sec-fw-gfs" id="toc-sec-fw-gfs" class="nav-link" data-scroll-target="#sec-fw-gfs"><span class="header-section-number">1.3.2</span> Government finance statistics</a></li>
+  <li><a href="#sec-fw-na-operations" id="toc-sec-fw-na-operations" class="nav-link" data-scroll-target="#sec-fw-na-operations"><span class="header-section-number">1.3.3</span> The schemes in the national accounts</a></li>
+  </ul></li>
+  <li><a href="#sec-fw-prices" id="toc-sec-fw-prices" class="nav-link" data-scroll-target="#sec-fw-prices"><span class="header-section-number">1.4</span> Consumer prices</a></li>
+  <li><a href="#sec-fw-reading-other-volumes" id="toc-sec-fw-reading-other-volumes" class="nav-link" data-scroll-target="#sec-fw-reading-other-volumes"><span class="header-section-number">1.5</span> How to read the other volumes</a></li>
+  <li><a href="#sec-framework-adjacent" id="toc-sec-framework-adjacent" class="nav-link" data-scroll-target="#sec-framework-adjacent"><span class="header-section-number">1.6</span> Related topics</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="You are here"><ol><li><a href="../index.html" data-socle-href="../index.html">Home</a></li><li><a href="../index.html#partie-1" data-socle-href="../index.html#partie-1">I. The framework</a></li><li><a href="index.html" data-socle-href="index.html">Framework</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Framework</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Mahdi Ben Jelloul </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>.sidebar-item a[href$="_framework.html"] .menu-text::after,
+.sidebar-item a[href$="index.html"] .menu-text::after { content: " · In preparation"; font-size: .8em; opacity: .75; }</style>
+<div class="socle-verification socle-verification-1">
+<p><strong>In preparation</strong>: this chapter is outside the core of the guide (tax-benefit redistribution); it stays online but is not kept up to date as a priority.</p>
+<p><strong>Verification status</strong>: first draft — written from the sources, not yet checked point by point against the texts. <a href="../verification.html">How this guide is verified</a></p>
+</div>
+<!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _framework.qmd. -->
+<section id="sec-framework" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Framework</h1>
+<section id="sec-fw-overview" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-fw-overview"><span class="header-section-number">1.1</span> Overview</h2>
+<p>Jordan had a population of 11,937,000 at the end of 2025 <span class="citation" data-cites="dos-statistical-yearbook-2025">(<a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025</a>, table 2.1)</span>. Gross domestic product (GDP) in 2025 was 43,743 million JD in current prices (provisional), a growth of 5.1 % in value and 2.8 % in volume over 2024 <span class="citation" data-cites="dos-statistical-yearbook-2025">(<a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025</a>, tables 23.1 and 23.4)</span>.</p>
+<p>Three points frame the chapter.</p>
+<ul>
+<li>Consumer prices rose by about 10 % between 2021 and 2025.</li>
+<li>The implicit GDP deflator, published by the Department of Statistics for 2008-2024, converts amounts into constant dinars; it is not the consumer price index.</li>
+<li>The guide reads the schemes in the sequence of accounts of the 2008 System of National Accounts, which Jordan does not publish by sector.</li>
+</ul>
+</section>
+<section id="sec-fw-population" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-fw-population"><span class="header-section-number">1.2</span> Population</h2>
+<p><a href="#tbl-fw-population" class="quarto-xref">table&nbsp;<span>1.1</span></a> gives the population at the end of the year, from the Department of Statistics <span class="citation" data-cites="dos-statistical-yearbook-2025">(<a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025</a>, table 2.1)</span>. The series has breaks in 2004 and 2015. The figure for 2015 is the census result; the population of that year has been re-estimated at 9,559,000.</p>
+<div id="tbl-fw-population" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fw-population-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.1&nbsp;— Population at the end of the year, 1995-2025 (persons)
+</figcaption>
+<div aria-describedby="tbl-fw-population-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">📊 Data</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<p><a href="_gen/figdata/fw-population.csv" download="">⬇️ Download the data (with sources)</a></p>
+<!--| quarto-html-table-processing: none -->
+<table id="itables_fw_population" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"><g style="fill:var(--itables-logo-paper,#d9d7fc)"><path d="M100,400H500V357H100Z"></path><path d="M100,300H400V257H100Z"></path><path d="M0,200H400V157H0Z"></path><path d="M100,100H500V57H100Z"></path><path d="M100,350H500V307H100Z"></path><path d="M100,250H400V207H100Z"></path><path d="M0,150H400V107H0Z"></path><path d="M100,50H500V7H100Z"></path></g><g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"><rect x="100" y="7" width="400" height="43"><animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate></rect><rect x="0" y="107" width="400" height="43"><animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate><animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate></rect><rect x="100" y="207" width="300" height="43"><animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate></rect><rect x="100" y="307" width="400" height="43"><animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate></rect><g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"><g transform="translate(45 50) rotate(-45)"><circle r="33" cx="0" cy="0"></circle><rect x="-8" y="32" width="16" height="30"></rect></g><g transform="translate(450 152)"><polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline><rect x="-15" y="-40" width="60" height="60"></rect></g><g transform="translate(50 352)"><polygon points="-35,-5 0,-40 35,-5"></polygon><polygon points="-35,10 0,45 35,10"></polygon></g><g transform="translate(75 250)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g><g transform="translate(425 250) rotate(180)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g></g></g></svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="itables_fw_population_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
+      <th style="border:1px solid #ddd;padding:8px">Population</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">1995</td><td style="border:1px solid #ddd;padding:8px">4264000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">4857000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">5758000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">6698000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">8804000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">9531700.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">9798000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">10806000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">11516000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">11734000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">11937000.0</td></tr>
+</tbody></table></div><script>document.getElementById("itables_fw_population")?.removeAttribute("hidden");document.getElementById("itables_fw_population_fallback")?.setAttribute("hidden", "hidden");</script>
+<link href="../site_libs/dt_for_itables/dt_bundle.css" rel="stylesheet">
+<script type="module">
+    import { ITable, jQuery as $ } from '../site_libs/dt_for_itables/dt_bundle.js';
+
+    document.querySelectorAll("#itables_fw_population:not(.dataTable)").forEach(table => {
+        if (!(table instanceof HTMLTableElement))
+            return;
+
+        let dt_args = {
+          "buttons": ["csvHtml5", "excelHtml5"],
+          "classes": ["display", "compact", "nowrap"],
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1]}],
+          "data_json": "[[\"1995\", [\"4264000.0\", 4264000.0]], [\"2000\", [\"4857000.0\", 4857000.0]], [\"2005\", [\"5758000.0\", 5758000.0]], [\"2010\", [\"6698000.0\", 6698000.0]], [\"2014\", [\"8804000.0\", 8804000.0]], [\"2015\", [\"9531700.0\", 9531700.0]], [\"2016\", [\"9798000.0\", 9798000.0]], [\"2020\", [\"10806000.0\", 10806000.0]], [\"2023\", [\"11516000.0\", 11516000.0]], [\"2024\", [\"11734000.0\", 11734000.0]], [\"2025\", [\"11937000.0\", 11937000.0]]]",
+          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
+          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
+          "order": [],
+          "paging": false,
+          "scrollCollapse": true,
+          "scrollX": true,
+          "scrollY": "420px",
+          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Year</th>\n      <th>Population</th>\n    </tr>\n  </thead></table>",
+          "text_in_header_can_be_selected": true
+        };
+        new ITable(table, dt_args);
+    });
+</script>
+
+<div class="callout callout-style-simple callout-note callout-titled" title="How to read this figure">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+How to read this figure
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Department of Statistics, Statistical Yearbook of Jordan 2025, table 2.1, year-end; only the years printed in the table. The series has breaks in 2004 and 2015; the 2015 figure is the census result (population re-estimated at 9,559,000).</p>
+</div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="figure-sources-detail">
+<ul>
+<li>Department of Statistics, Statistical Yearbook of Jordan 2025, table 2.1 (year-end population) (years 1995, 2000, 2005, 2010, 2014-2016, 2020, 2023-2025)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<!-- TODO (documentaliste) notes 5 et 7 du tableau 2.1 (ruptures de 2004 et 2015) : non lues -->
+</section>
+<section id="sec-fw-national-accounts" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="sec-fw-national-accounts"><span class="header-section-number">1.3</span> National accounts</h2>
+<p><a href="#tbl-fw-gdp" class="quarto-xref">table&nbsp;<span>1.2</span></a> gives GDP at current prices and at constant prices with 2023 as the base year, in millions of JD, and the implicit GDP deflator. For 2008-2024 the three series come from the national accounts databank of the Department of Statistics (base 2023), which publishes the deflator <span class="citation" data-cites="dos-national-accounts-databank-2024">(<a href="#ref-dos-national-accounts-databank-2024" role="doc-biblioref">DoS national accounts databank</a>)</span>; for 2025 they come from the statistical yearbook of the Department of Statistics <span class="citation" data-cites="dos-statistical-yearbook-2025">(<a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025</a>, tables 23.1 and 23.4)</span>, and the deflator of 2025 is calculated as GDP at current prices divided by GDP at constant prices. The two sources give the same figures, to the rounding, for 2017-2024. The figures for 2024 and 2025 are provisional. Growth in 2025 was 5.1 % in value and 2.8 % in volume. An older series, in base 1994, covers 1976-2009 (<a href="#tbl-fw-gdp-base1994" class="quarto-xref">table&nbsp;<span>1.3</span></a>) <span class="citation" data-cites="dos-national-accounts-base-1994">(<a href="#ref-dos-national-accounts-base-1994" role="doc-biblioref">Department of Statistics, Jordan</a>, table 1)</span>; it is not linked to the base 2023 series. The annual statistical bulletin of the Central Bank of Jordan <span class="citation" data-cites="cbj-annual-statistical-bulletin">(<a href="#ref-cbj-annual-statistical-bulletin" role="doc-biblioref">Central Bank of Jordan</a>, table 35)</span> extends GDP at current prices in base 1994 to 2017; the figures after 2009 are not taken up here, as the Department of Statistics, the primary source, stops in 2009. In 2008, a year covered by both bases, GDP at current prices is 15,593 million JD in base 1994 and 18,204 million JD in base 2023: the two series cannot be read as one.</p>
+<p>The implicit GDP deflator is the ratio of GDP at current prices to GDP at constant prices: it measures the prices of everything produced in Jordan, whether consumed by households, invested, exported or used by government. It is not the consumer price index (<a href="#sec-fw-prices" class="quarto-xref"><span>Section 1.4</span></a>).</p>
+<div id="tbl-fw-gdp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fw-gdp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.2&nbsp;— GDP at current and constant prices and implicit GDP deflator, 2008-2025 (million JD; deflator 2023 = 100)
+</figcaption>
+<div aria-describedby="tbl-fw-gdp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true">📊 Data</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<p><a href="_gen/figdata/fw-gdp.csv" download="">⬇️ Download the data (with sources)</a></p>
+<!--| quarto-html-table-processing: none -->
+<table id="itables_fw_gdp" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"><g style="fill:var(--itables-logo-paper,#d9d7fc)"><path d="M100,400H500V357H100Z"></path><path d="M100,300H400V257H100Z"></path><path d="M0,200H400V157H0Z"></path><path d="M100,100H500V57H100Z"></path><path d="M100,350H500V307H100Z"></path><path d="M100,250H400V207H100Z"></path><path d="M0,150H400V107H0Z"></path><path d="M100,50H500V7H100Z"></path></g><g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"><rect x="100" y="7" width="400" height="43"><animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate></rect><rect x="0" y="107" width="400" height="43"><animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate><animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate></rect><rect x="100" y="207" width="300" height="43"><animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate></rect><rect x="100" y="307" width="400" height="43"><animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate></rect><g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"><g transform="translate(45 50) rotate(-45)"><circle r="33" cx="0" cy="0"></circle><rect x="-8" y="32" width="16" height="30"></rect></g><g transform="translate(450 152)"><polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline><rect x="-15" y="-40" width="60" height="60"></rect></g><g transform="translate(50 352)"><polygon points="-35,-5 0,-40 35,-5"></polygon><polygon points="-35,10 0,45 35,10"></polygon></g><g transform="translate(75 250)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g><g transform="translate(425 250) rotate(180)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g></g></g></svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="itables_fw_gdp_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
+      <th style="border:1px solid #ddd;padding:8px">GDP at current prices</th>
+      <th style="border:1px solid #ddd;padding:8px">GDP at constant 2023 prices</th>
+      <th style="border:1px solid #ddd;padding:8px">Implicit GDP deflator (2023 = 100)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">18204.11</td><td style="border:1px solid #ddd;padding:8px">27293.90</td><td style="border:1px solid #ddd;padding:8px">66.700</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">19498.37</td><td style="border:1px solid #ddd;padding:8px">28690.44</td><td style="border:1px solid #ddd;padding:8px">67.960</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">21443.97</td><td style="border:1px solid #ddd;padding:8px">29447.21</td><td style="border:1px solid #ddd;padding:8px">72.820</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">23174.61</td><td style="border:1px solid #ddd;padding:8px">30303.33</td><td style="border:1px solid #ddd;padding:8px">76.480</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">24746.35</td><td style="border:1px solid #ddd;padding:8px">31032.02</td><td style="border:1px solid #ddd;padding:8px">79.740</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">26890.09</td><td style="border:1px solid #ddd;padding:8px">31877.05</td><td style="border:1px solid #ddd;padding:8px">84.360</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">28779.92</td><td style="border:1px solid #ddd;padding:8px">32936.29</td><td style="border:1px solid #ddd;padding:8px">87.380</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">30099.77</td><td style="border:1px solid #ddd;padding:8px">33767.14</td><td style="border:1px solid #ddd;padding:8px">89.140</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">31018.83</td><td style="border:1px solid #ddd;padding:8px">34480.19</td><td style="border:1px solid #ddd;padding:8px">89.960</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">32330.29</td><td style="border:1px solid #ddd;padding:8px">35344.86</td><td style="border:1px solid #ddd;padding:8px">91.470</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">33679.45</td><td style="border:1px solid #ddd;padding:8px">36000.09</td><td style="border:1px solid #ddd;padding:8px">93.550</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">34534.59</td><td style="border:1px solid #ddd;padding:8px">36668.37</td><td style="border:1px solid #ddd;padding:8px">94.180</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">34031.56</td><td style="border:1px solid #ddd;padding:8px">36245.74</td><td style="border:1px solid #ddd;padding:8px">93.890</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">35999.09</td><td style="border:1px solid #ddd;padding:8px">37605.69</td><td style="border:1px solid #ddd;padding:8px">95.730</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">37997.02</td><td style="border:1px solid #ddd;padding:8px">38638.66</td><td style="border:1px solid #ddd;padding:8px">98.340</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">39847.67</td><td style="border:1px solid #ddd;padding:8px">39847.67</td><td style="border:1px solid #ddd;padding:8px">100.000</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">41619.05</td><td style="border:1px solid #ddd;padding:8px">40866.20</td><td style="border:1px solid #ddd;padding:8px">101.840</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">43743.00</td><td style="border:1px solid #ddd;padding:8px">42021.00</td><td style="border:1px solid #ddd;padding:8px">104.098</td></tr>
+</tbody></table></div><script>document.getElementById("itables_fw_gdp")?.removeAttribute("hidden");document.getElementById("itables_fw_gdp_fallback")?.setAttribute("hidden", "hidden");</script>
+<script type="module">
+    import { ITable, jQuery as $ } from '../site_libs/dt_for_itables/dt_bundle.js';
+
+    document.querySelectorAll("#itables_fw_gdp:not(.dataTable)").forEach(table => {
+        if (!(table instanceof HTMLTableElement))
+            return;
+
+        let dt_args = {
+          "buttons": ["csvHtml5", "excelHtml5"],
+          "classes": ["display", "compact", "nowrap"],
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2, 3]}],
+          "data_json": "[[\"2008\", [\"18204.11\", 18204.11], [\"27293.90\", 27293.9], [\"66.700\", 66.7]], [\"2009\", [\"19498.37\", 19498.37], [\"28690.44\", 28690.44], [\"67.960\", 67.96]], [\"2010\", [\"21443.97\", 21443.97], [\"29447.21\", 29447.21], [\"72.820\", 72.82]], [\"2011\", [\"23174.61\", 23174.61], [\"30303.33\", 30303.33], [\"76.480\", 76.48]], [\"2012\", [\"24746.35\", 24746.35], [\"31032.02\", 31032.02], [\"79.740\", 79.74]], [\"2013\", [\"26890.09\", 26890.09], [\"31877.05\", 31877.05], [\"84.360\", 84.36]], [\"2014\", [\"28779.92\", 28779.92], [\"32936.29\", 32936.29], [\"87.380\", 87.38]], [\"2015\", [\"30099.77\", 30099.77], [\"33767.14\", 33767.14], [\"89.140\", 89.14]], [\"2016\", [\"31018.83\", 31018.83], [\"34480.19\", 34480.19], [\"89.960\", 89.96]], [\"2017\", [\"32330.29\", 32330.29], [\"35344.86\", 35344.86], [\"91.470\", 91.47]], [\"2018\", [\"33679.45\", 33679.45], [\"36000.09\", 36000.09], [\"93.550\", 93.55]], [\"2019\", [\"34534.59\", 34534.59], [\"36668.37\", 36668.37], [\"94.180\", 94.18]], [\"2020\", [\"34031.56\", 34031.56], [\"36245.74\", 36245.74], [\"93.890\", 93.89]], [\"2021\", [\"35999.09\", 35999.09], [\"37605.69\", 37605.69], [\"95.730\", 95.73]], [\"2022\", [\"37997.02\", 37997.02], [\"38638.66\", 38638.66], [\"98.340\", 98.34]], [\"2023\", [\"39847.67\", 39847.67], [\"39847.67\", 39847.67], [\"100.000\", 100.0]], [\"2024\", [\"41619.05\", 41619.05], [\"40866.20\", 40866.2], [\"101.840\", 101.84]], [\"2025\", [\"43743.00\", 43743.0], [\"42021.00\", 42021.0], [\"104.098\", 104.098]]]",
+          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
+          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
+          "order": [],
+          "paging": false,
+          "scrollCollapse": true,
+          "scrollX": true,
+          "scrollY": "420px",
+          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Year</th>\n      <th>GDP at current prices</th>\n      <th>GDP at constant 2023 prices</th>\n      <th>Implicit GDP deflator (2023 = 100)</th>\n    </tr>\n  </thead></table>",
+          "text_in_header_can_be_selected": true
+        };
+        new ITable(table, dt_args);
+    });
+</script>
+
+<div class="callout callout-style-simple callout-note callout-titled" title="How to read this figure">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+How to read this figure
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>2008-2024: Department of Statistics, national accounts databank (PX-Web), tables 1, 6 and 13 (deflator published). 2025: Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; the deflator of 2025 is calculated as current over constant GDP. 2024 and 2025 are provisional.</p>
+</div>
+</div>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<div class="figure-sources-detail">
+<ul>
+<li>DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)</li>
+<li>Statistical Yearbook of Jordan 2025, table 23.1 (p.&nbsp;284) (years 2025)</li>
+<li>DoS national accounts databank (PX-Web), annual table 6 (base 2023) (years 2008-2024)</li>
+<li>Statistical Yearbook of Jordan 2025, table 23.4 (p.&nbsp;287) (years 2025)</li>
+<li>DoS national accounts databank (PX-Web), annual table 13 (base 2023) (years 2008-2024)</li>
+<li>calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4 (GDP at current over constant 2023 prices) (years 2025)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<div id="tbl-fw-gdp-base1994" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fw-gdp-base1994-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.3&nbsp;— GDP at current market prices, former base 1994, 1976-2009 (million JD)
+</figcaption>
+<div aria-describedby="tbl-fw-gdp-base1994-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true">📊 Data</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<p><a href="_gen/figdata/fw-gdp-base1994.csv" download="">⬇️ Download the data (with sources)</a></p>
+<!--| quarto-html-table-processing: none -->
+<table id="itables_fw_gdp_base1994" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"><g style="fill:var(--itables-logo-paper,#d9d7fc)"><path d="M100,400H500V357H100Z"></path><path d="M100,300H400V257H100Z"></path><path d="M0,200H400V157H0Z"></path><path d="M100,100H500V57H100Z"></path><path d="M100,350H500V307H100Z"></path><path d="M100,250H400V207H100Z"></path><path d="M0,150H400V107H0Z"></path><path d="M100,50H500V7H100Z"></path></g><g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"><rect x="100" y="7" width="400" height="43"><animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate></rect><rect x="0" y="107" width="400" height="43"><animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate><animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate></rect><rect x="100" y="207" width="300" height="43"><animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate></rect><rect x="100" y="307" width="400" height="43"><animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate></rect><g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"><g transform="translate(45 50) rotate(-45)"><circle r="33" cx="0" cy="0"></circle><rect x="-8" y="32" width="16" height="30"></rect></g><g transform="translate(450 152)"><polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline><rect x="-15" y="-40" width="60" height="60"></rect></g><g transform="translate(50 352)"><polygon points="-35,-5 0,-40 35,-5"></polygon><polygon points="-35,10 0,45 35,10"></polygon></g><g transform="translate(75 250)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g><g transform="translate(425 250) rotate(180)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g></g></g></svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="itables_fw_gdp_base1994_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
+      <th style="border:1px solid #ddd;padding:8px">GDP at current market prices (base 1994)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">1976</td><td style="border:1px solid #ddd;padding:8px">567.252317</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1977</td><td style="border:1px solid #ddd;padding:8px">690.382050</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1978</td><td style="border:1px solid #ddd;padding:8px">795.392168</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1979</td><td style="border:1px solid #ddd;padding:8px">982.495190</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1980</td><td style="border:1px solid #ddd;padding:8px">1164.768919</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1981</td><td style="border:1px solid #ddd;padding:8px">1448.704053</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1982</td><td style="border:1px solid #ddd;padding:8px">1649.945787</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1983</td><td style="border:1px solid #ddd;padding:8px">1786.649477</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">1909.664983</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1985</td><td style="border:1px solid #ddd;padding:8px">1970.523208</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1986</td><td style="border:1px solid #ddd;padding:8px">2240.507937</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1987</td><td style="border:1px solid #ddd;padding:8px">2286.728512</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1988</td><td style="border:1px solid #ddd;padding:8px">2349.522937</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1989</td><td style="border:1px solid #ddd;padding:8px">2425.367169</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1990</td><td style="border:1px solid #ddd;padding:8px">2760.914657</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1991</td><td style="border:1px solid #ddd;padding:8px">2957.964012</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1992</td><td style="border:1px solid #ddd;padding:8px">3610.495460</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1993</td><td style="border:1px solid #ddd;padding:8px">3884.186938</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1994</td><td style="border:1px solid #ddd;padding:8px">4357.449459</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1995</td><td style="border:1px solid #ddd;padding:8px">4714.698343</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">4911.331191</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1997</td><td style="border:1px solid #ddd;padding:8px">5137.384649</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1998</td><td style="border:1px solid #ddd;padding:8px">5609.858024</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1999</td><td style="border:1px solid #ddd;padding:8px">5778.110685</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">5998.624096</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">6363.742750</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">6793.964120</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">7228.769259</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">8090.670458</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">8925.363971</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">10675.365445</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">12131.403017</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">15593.409464</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">16912.208511</td></tr>
+</tbody></table></div><script>document.getElementById("itables_fw_gdp_base1994")?.removeAttribute("hidden");document.getElementById("itables_fw_gdp_base1994_fallback")?.setAttribute("hidden", "hidden");</script>
+<script type="module">
+    import { ITable, jQuery as $ } from '../site_libs/dt_for_itables/dt_bundle.js';
+
+    document.querySelectorAll("#itables_fw_gdp_base1994:not(.dataTable)").forEach(table => {
+        if (!(table instanceof HTMLTableElement))
+            return;
+
+        let dt_args = {
+          "buttons": ["csvHtml5", "excelHtml5"],
+          "classes": ["display", "compact", "nowrap"],
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1]}],
+          "data_json": "[[\"1976\", [\"567.252317\", 567.252317]], [\"1977\", [\"690.382050\", 690.38205]], [\"1978\", [\"795.392168\", 795.392168]], [\"1979\", [\"982.495190\", 982.49519]], [\"1980\", [\"1164.768919\", 1164.768919]], [\"1981\", [\"1448.704053\", 1448.704053]], [\"1982\", [\"1649.945787\", 1649.945787]], [\"1983\", [\"1786.649477\", 1786.649477]], [\"1984\", [\"1909.664983\", 1909.664983]], [\"1985\", [\"1970.523208\", 1970.523208]], [\"1986\", [\"2240.507937\", 2240.507937]], [\"1987\", [\"2286.728512\", 2286.728512]], [\"1988\", [\"2349.522937\", 2349.522937]], [\"1989\", [\"2425.367169\", 2425.367169]], [\"1990\", [\"2760.914657\", 2760.914657]], [\"1991\", [\"2957.964012\", 2957.964012]], [\"1992\", [\"3610.495460\", 3610.49546]], [\"1993\", [\"3884.186938\", 3884.186938]], [\"1994\", [\"4357.449459\", 4357.449459]], [\"1995\", [\"4714.698343\", 4714.698343]], [\"1996\", [\"4911.331191\", 4911.331191]], [\"1997\", [\"5137.384649\", 5137.384649]], [\"1998\", [\"5609.858024\", 5609.858024]], [\"1999\", [\"5778.110685\", 5778.110685]], [\"2000\", [\"5998.624096\", 5998.624096]], [\"2001\", [\"6363.742750\", 6363.74275]], [\"2002\", [\"6793.964120\", 6793.96412]], [\"2003\", [\"7228.769259\", 7228.769259]], [\"2004\", [\"8090.670458\", 8090.670458]], [\"2005\", [\"8925.363971\", 8925.363971]], [\"2006\", [\"10675.365445\", 10675.365445]], [\"2007\", [\"12131.403017\", 12131.403017]], [\"2008\", [\"15593.409464\", 15593.409464]], [\"2009\", [\"16912.208511\", 16912.208511]]]",
+          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
+          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
+          "order": [],
+          "paging": false,
+          "scrollCollapse": true,
+          "scrollX": true,
+          "scrollY": "420px",
+          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Year</th>\n      <th>GDP at current market prices (base 1994)</th>\n    </tr>\n  </thead></table>",
+          "text_in_header_can_be_selected": true
+        };
+        new ITable(table, dt_args);
+    });
+</script>
+
+<div class="callout callout-style-simple callout-note callout-titled" title="How to read this figure">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+How to read this figure
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Department of Statistics, former national accounts series (base 1994, ISIC 3), table 1. Not linked to the base 2023 series of the table above: the levels differ in the years both bases cover (2008-2009).</p>
+</div>
+</div>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<div class="figure-sources-detail">
+<ul>
+<li>DoS national accounts, former series base 1994 (ISIC 3), table 1, Gross Domestic Product at Market Prices (years 1976-2009)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<section id="sec-fw-na-system" class="level3" data-number="1.3.1">
+<h3 data-number="1.3.1" class="anchored" data-anchor-id="sec-fw-na-system"><span class="header-section-number">1.3.1</span> The system of accounts</h3>
+<p>The Department of Statistics compiles the national accounts under the 2008 System of National Accounts (SNA) of the United Nations <span class="citation" data-cites="dos-national-accounts-metadata dos-statistical-yearbook-2025">(<a href="#ref-dos-national-accounts-metadata" role="doc-biblioref">DoS national accounts metadata</a>, items 5.1 and 6.2&nbsp;; <a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025, p. 265</a>)</span>. The current series covers 2008-2024, with 2023 as the base year; the former series covers 1976-2009, with 1994 as the base year <span class="citation" data-cites="dos-national-accounts-metadata">(<a href="#ref-dos-national-accounts-metadata" role="doc-biblioref">DoS national accounts metadata</a>, items 4.2 and 4.3)</span>. The former series followed the 1968 SNA, with some principles of the 1993 SNA <span class="citation" data-cites="cbj-annual-statistical-data-1964-2013">(<a href="#ref-cbj-annual-statistical-data-1964-2013" role="doc-biblioref">Central Bank of Jordan 2014, p. 109</a>)</span>. Between the two, the annual statistical bulletin of the Central Bank of Jordan prints GDP at constant prices of 2016 <span class="citation" data-cites="cbj-annual-statistical-bulletin">(<a href="#ref-cbj-annual-statistical-bulletin" role="doc-biblioref">Central Bank of Jordan</a>, table 35)</span>. The accounts are revised when new sources appear or the base year changes, with no fixed calendar <span class="citation" data-cites="dos-national-accounts-metadata">(<a href="#ref-dos-national-accounts-metadata" role="doc-biblioref">DoS national accounts metadata</a>, item 6.4)</span>.</p>
+<p>The metadata list, among the tables of the current series, GDP at current prices by expenditure and by income <span class="citation" data-cites="dos-national-accounts-metadata">(<a href="#ref-dos-national-accounts-metadata" role="doc-biblioref">DoS national accounts metadata</a>, item 3.3)</span>. The databank and the yearbook give GDP by economic activity only (tables 1 to 10 and 13 of the databank, tables 23.1 to 23.7 of the yearbook, checked in December 2026), so that neither the final consumption of government nor the compensation of employees can be read in them. No account by institutional sector is published: general government and households have no account of their own. The only tax line of the accounts is net taxes on products, that is taxes on products less subsidies on products <span class="citation" data-cites="dos-national-accounts-databank-2024">(<a href="#ref-dos-national-accounts-databank-2024" role="doc-biblioref">DoS national accounts databank</a>, table 1)</span>; the volume on the general sales tax uses it as a comparator.</p>
+</section>
+<section id="sec-fw-gfs" class="level3" data-number="1.3.2">
+<h3 data-number="1.3.2" class="anchored" data-anchor-id="sec-fw-gfs"><span class="header-section-number">1.3.2</span> Government finance statistics</h3>
+<p>The Ministry of Finance publishes its fiscal statistics in a monthly General Government Finance Bulletin. In December 2008 it announced that the bulletin followed the Government Finance Statistics Manual 2001 of the International Monetary Fund (GFSM 2001) <span class="citation" data-cites="mof-ggf-bulletin-2008-12">(<a href="#ref-mof-ggf-bulletin-2008-12" role="doc-biblioref">Ministry of Finance, Jordan 2008, p. 5</a> of the PDF)</span>; the issue of January 2021 follows the 2014 edition of the manual <span class="citation" data-cites="mof-ggf-bulletin-2021-01">(<a href="#ref-mof-ggf-bulletin-2021-01" role="doc-biblioref">وزارة المالية، مديرية الدراسات والسياسات الاقتصادية 2021</a>, foreword)</span>. The bulletin defines general government as four groups of units, whose accounts it consolidates: the budgetary central government, that is the ministries and departments whose budgets are in the general budget law; the own-budget agencies, public entities with budgets of their own, among them the Water Authority and the National Aid Fund; the municipalities; and the Social Security Corporation <span class="citation" data-cites="mof-ggf-bulletin-2008-12">(<a href="#ref-mof-ggf-bulletin-2008-12" role="doc-biblioref">Ministry of Finance, Jordan 2008, pp. 7–8</a> of the PDF)</span>.</p>
+<p>The general budget, from which the volumes take most of their series, covers the budgetary central government only. Social security contributions, collected by the Social Security Corporation, are outside it. The guide has found no table, from the Ministry of Finance or from the Department of Statistics, that links the general budget, the government finance statistics and the national accounts.</p>
+</section>
+<section id="sec-fw-na-operations" class="level3" data-number="1.3.3">
+<h3 data-number="1.3.3" class="anchored" data-anchor-id="sec-fw-na-operations"><span class="header-section-number">1.3.3</span> The schemes in the national accounts</h3>
+<p><a href="#tbl-fw-operations" class="quarto-xref">table&nbsp;<span>1.4</span></a> places each scheme of the guide in the sequence of accounts of the 2008 SNA: the transaction it belongs to, the account where it is recorded, the sector that pays and the sector that receives. The classification is the guide’s own. Since Jordan publishes no account by sector, none of these transactions can be read in the national accounts, except taxes less subsidies on products taken together. The weight of each scheme is measured instead with budget series (the actual column of the budget laws), set against GDP.</p>
+<p>Two choices follow the 2008 SNA rather than the budget law. Cash paid to households is a social benefit, not a subsidy, even where the budget law classes it among subsidies, as it does for the cash support of 2018 (article 255). Employers’ social contributions are recorded as paid by households, as part of the compensation of their employees. The parts of the guide follow the same sequence of accounts: taxes on products and subsidies in part III (allocation of primary income), taxes on income, social contributions and cash benefits in part IV (secondary distribution of income).</p>
+<!-- Engendré par scripts/vue_operations.py depuis plan-macro.yml : ne pas éditer. -->
+<div id="tbl-fw-operations" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fw-operations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.4&nbsp;— The schemes of the guide by national accounts transaction: classification by the guide under the 2008 SNA, not published by the Department of Statistics
+</figcaption>
+<div aria-describedby="tbl-fw-operations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Transaction</th>
+<th>Scheme</th>
+<th>Account</th>
+<th>Paid by</th>
+<th>Received by</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Value added type taxes</td>
+<td><a href="../sales-tax/#sec-gst-yield">General sales tax (article 1141)</a></td>
+<td>allocation of primary income</td>
+<td>not allocated to sectors</td>
+<td>general government</td>
+</tr>
+<tr class="even">
+<td>Subsidies on products</td>
+<td><a href="../subsidies/_subsidies_cost.html#sec-sub-cost">Subsidies on goods (article 253)</a></td>
+<td>allocation of primary income</td>
+<td>general government</td>
+<td>non-financial corporations</td>
+</tr>
+<tr class="odd">
+<td>Taxes on income</td>
+<td><a href="../income-tax/#sec-it-yield">Personal income tax (article 1111)</a></td>
+<td>secondary distribution of income</td>
+<td>households</td>
+<td>general government</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><a href="../corporate-tax/_corporate_tax.html#sec-cit-yield">Corporate income tax (article 1112)</a></td>
+<td>secondary distribution of income</td>
+<td>non-financial corporations, financial corporations</td>
+<td>general government</td>
+</tr>
+<tr class="odd">
+<td>Social contributions</td>
+<td><a href="../social-security/_social_security.html#sec-ss-calculation">Social security contributions</a></td>
+<td>secondary distribution of income</td>
+<td>households</td>
+<td>general government</td>
+</tr>
+<tr class="even">
+<td>Social benefits other than social transfers in kind</td>
+<td><a href="../cash-transfers/_cash_transfers.html#sec-ct-cost">Recurrent cash aid of the National Aid Fund (table 6)</a></td>
+<td>secondary distribution of income</td>
+<td>general government</td>
+<td>households</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><a href="../subsidies/_subsidies_compensation.html#sec-sub-fuel-transfer">Fuel cash compensation to households, 2012-2014 (table 6)</a></td>
+<td>secondary distribution of income</td>
+<td>general government</td>
+<td>households</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><a href="../subsidies/_subsidies_compensation.html#sec-sub-bread-programme">Cash support to eligible households, article 255 (2018)</a></td>
+<td>secondary distribution of income</td>
+<td>general government</td>
+<td>households</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-fw-prices" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-fw-prices"><span class="header-section-number">1.4</span> Consumer prices</h2>
+<p><a href="#tbl-fw-cpi" class="quarto-xref">table&nbsp;<span>1.5</span></a> gives the consumer price index, all items, with 2018 = 100. For 2006-2020 it comes from the annual statistical bulletin of the Central Bank of Jordan, with the Department of Statistics as source <span class="citation" data-cites="cbj-annual-statistical-bulletin">(<a href="#ref-cbj-annual-statistical-bulletin" role="doc-biblioref">Central Bank of Jordan</a>, table 45)</span>, which rebases the years before 2018 to 2018 = 100; for 2021-2025 from the statistical yearbook of the Department of Statistics <span class="citation" data-cites="dos-statistical-yearbook-2025">(<a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025</a>, table 22.1.4)</span>. The yearly inflation rates printed in the yearbook for 2019-2021 <span class="citation" data-cites="dos-statistical-yearbook-2025">(<a href="#ref-dos-statistical-yearbook-2025" role="doc-biblioref">Department of Statistics, Jordan 2025</a>, table 22.1.5)</span> agree with the series. The index rose from 102.5 in 2021 to 112.7 in 2025, an increase of about 10 % (calculated).</p>
+<div id="tbl-fw-cpi" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fw-cpi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.5&nbsp;— Consumer price index, all items, 2006-2025 (2018 = 100)
+</figcaption>
+<div aria-describedby="tbl-fw-cpi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true">📊 Data</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<p><a href="_gen/figdata/fw-cpi.csv" download="">⬇️ Download the data (with sources)</a></p>
+<!--| quarto-html-table-processing: none -->
+<table id="itables_fw_cpi" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"><g style="fill:var(--itables-logo-paper,#d9d7fc)"><path d="M100,400H500V357H100Z"></path><path d="M100,300H400V257H100Z"></path><path d="M0,200H400V157H0Z"></path><path d="M100,100H500V57H100Z"></path><path d="M100,350H500V307H100Z"></path><path d="M100,250H400V207H100Z"></path><path d="M0,150H400V107H0Z"></path><path d="M100,50H500V7H100Z"></path></g><g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"><rect x="100" y="7" width="400" height="43"><animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate></rect><rect x="0" y="107" width="400" height="43"><animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate><animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate></rect><rect x="100" y="207" width="300" height="43"><animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate></rect><rect x="100" y="307" width="400" height="43"><animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate><animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate></rect><g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"><g transform="translate(45 50) rotate(-45)"><circle r="33" cx="0" cy="0"></circle><rect x="-8" y="32" width="16" height="30"></rect></g><g transform="translate(450 152)"><polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline><rect x="-15" y="-40" width="60" height="60"></rect></g><g transform="translate(50 352)"><polygon points="-35,-5 0,-40 35,-5"></polygon><polygon points="-35,10 0,45 35,10"></polygon></g><g transform="translate(75 250)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g><g transform="translate(425 250) rotate(180)"><polyline points="-30,30 -60,0 -30,-30"></polyline><polyline points="0,30 -30,0 0,-30"></polyline></g></g></g></svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="itables_fw_cpi_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Year</th>
+      <th style="border:1px solid #ddd;padding:8px">Consumer price index (2018 = 100)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">64.57</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">67.63</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">77.08</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">76.51</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">80.22</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">83.56</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">87.33</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">91.55</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">94.20</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">93.38</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">92.65</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">95.73</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">100.00</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">100.76</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">101.10</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">102.46</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">106.79</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">109.02</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">110.71</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">112.67</td></tr>
+</tbody></table></div><script>document.getElementById("itables_fw_cpi")?.removeAttribute("hidden");document.getElementById("itables_fw_cpi_fallback")?.setAttribute("hidden", "hidden");</script>
+<script type="module">
+    import { ITable, jQuery as $ } from '../site_libs/dt_for_itables/dt_bundle.js';
+
+    document.querySelectorAll("#itables_fw_cpi:not(.dataTable)").forEach(table => {
+        if (!(table instanceof HTMLTableElement))
+            return;
+
+        let dt_args = {
+          "buttons": ["csvHtml5", "excelHtml5"],
+          "classes": ["display", "compact", "nowrap"],
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1]}],
+          "data_json": "[[\"2006\", [\"64.57\", 64.57]], [\"2007\", [\"67.63\", 67.63]], [\"2008\", [\"77.08\", 77.08]], [\"2009\", [\"76.51\", 76.51]], [\"2010\", [\"80.22\", 80.22]], [\"2011\", [\"83.56\", 83.56]], [\"2012\", [\"87.33\", 87.33]], [\"2013\", [\"91.55\", 91.55]], [\"2014\", [\"94.20\", 94.2]], [\"2015\", [\"93.38\", 93.38]], [\"2016\", [\"92.65\", 92.65]], [\"2017\", [\"95.73\", 95.73]], [\"2018\", [\"100.00\", 100.0]], [\"2019\", [\"100.76\", 100.76]], [\"2020\", [\"101.10\", 101.1]], [\"2021\", [\"102.46\", 102.46]], [\"2022\", [\"106.79\", 106.79]], [\"2023\", [\"109.02\", 109.02]], [\"2024\", [\"110.71\", 110.71]], [\"2025\", [\"112.67\", 112.67]]]",
+          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
+          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
+          "order": [],
+          "paging": false,
+          "scrollCollapse": true,
+          "scrollX": true,
+          "scrollY": "420px",
+          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Year</th>\n      <th>Consumer price index (2018 = 100)</th>\n    </tr>\n  </thead></table>",
+          "text_in_header_can_be_selected": true
+        };
+        new ITable(table, dt_args);
+    });
+</script>
+
+<div class="callout callout-style-simple callout-note callout-titled" title="How to read this figure">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+How to read this figure
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>2006-2020: Central Bank of Jordan, annual statistical bulletin, table 45 (source: Department of Statistics; years before 2018 rebased to 2018 = 100 by the bulletin). 2021-2025: Statistical Yearbook of Jordan 2025, table 22.1.4.</p>
+</div>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<div class="figure-sources-detail">
+<ul>
+<li>Central Bank of Jordan, annual statistical bulletin, table 45 (2018 = 100) (years 2006-2020)</li>
+<li>Statistical Yearbook of Jordan 2025, table 22.1.4 (p.&nbsp;267) (years 2021-2025)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<p>The consumer price index and the GDP deflator measure different prices. Their base years differ (2018 and 2023), and so does their scope: the consumer price index follows a basket of household consumption, imported goods included; the GDP deflator follows the prices of domestic production, imports excluded and exports included. They can move apart, for instance when the price of imported energy changes. Between 2008 and 2025 the GDP deflator rose by 56 % and the consumer price index by 46 %; between 2017 and 2025 the deflator rose by 14 % and the consumer price index by 18 % (calculated from <a href="#tbl-fw-gdp" class="quarto-xref">table&nbsp;<span>1.2</span></a> and <a href="#tbl-fw-cpi" class="quarto-xref">table&nbsp;<span>1.5</span></a>). The choice of index therefore changes a comparison in constant dinars.</p>
+</section>
+<section id="sec-fw-reading-other-volumes" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="sec-fw-reading-other-volumes"><span class="header-section-number">1.5</span> How to read the other volumes</h2>
+<p>The revenue of the general budget, by chapter and by tax, and the subsidy and transfer lines of its table 6 are in the <a href="../budget/index.html#sec-bud-revenue">budget volume</a>, with the long series of the final accounts since 1967.</p>
+<p>The volumes express amounts in current dinars. A budget aggregate (a revenue, a line of expenditure, a subsidy) is never converted into constant dinars: its weight is read as a share of GDP or of general expenditure. Only individual amounts (an aid per household, a benefit, a threshold) are also given in dinars of 2025, the last year of the deflator: the volume on cash transfers does so for the monthly financial aid per household. The conversion uses the implicit GDP deflator <span class="math inline">\(P_t\)</span> of <a href="#tbl-fw-gdp" class="quarto-xref">table&nbsp;<span>1.2</span></a> (2023 = 100):</p>
+<p><span class="math display">\[X_t^{2025} = X_t \times \frac{P_{2025}}{P_t}\]</span></p>
+<p>where <span class="math inline">\(X_t\)</span> is the amount in current dinars of year <span class="math inline">\(t\)</span>. For 2021, <span class="math inline">\(P_{2021} = 95.7\)</span> and <span class="math inline">\(P_{2025} = 104.1\)</span>, so 100 JD of 2021 equal <span class="math inline">\(100 \times 104.1 / 95.7 \approx 108.7\)</span> JD of 2025. The deflator covers 2008 to 2025; the value of 2025 is calculated and the accounts of 2024 and 2025 are provisional; amounts for earlier years are not converted. Constant amounts are calculated values, not observed.</p>
+<p>The same index, the GDP deflator, is used for every amount in constant dinars in the guide. It measures the general level of prices of domestic production, not the purchasing power of households. When a volume speaks of purchasing power (a benefit, a wage), it says that the conversion uses the GDP deflator, or it quotes the consumer price index of <a href="#tbl-fw-cpi" class="quarto-xref">table&nbsp;<span>1.5</span></a>; the consumer price index is not used for conversions.</p>
+</section>
+<section id="sec-framework-adjacent" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="sec-framework-adjacent"><span class="header-section-number">1.6</span> Related topics</h2>
+<div id="tbl-framework-adjacent" class="tableau-prose quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-framework-adjacent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1.6&nbsp;— Neighbouring topics and the volume that covers them
+</figcaption>
+<div aria-describedby="tbl-framework-adjacent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="tableau-prose caption-top table">
+<thead>
+<tr class="header">
+<th>Related topic</th>
+<th>Volume where it is covered</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The general sales tax and its yield</td>
+<td><a href="../sales-tax/index.html">“General sales tax”</a></td>
+</tr>
+<tr class="even">
+<td>The personal income tax and its yield</td>
+<td><a href="../income-tax/index.html">“Income tax”</a></td>
+</tr>
+<tr class="odd">
+<td>The subsidies on goods and the fuel compensation in the budget</td>
+<td><a href="../subsidies/index.html">“Price subsidies”</a></td>
+</tr>
+<tr class="even">
+<td>The recurrent cash aid of the National Aid Fund</td>
+<td><a href="../cash-transfers/index.html">“Cash transfers”</a></td>
+</tr>
+<tr class="odd">
+<td>Revenue</td>
+<td><a href="../budget/index.html">“The general budget”</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<style>#title-block-header { display: none; }</style>
+
+
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-cbj-annual-statistical-bulletin" class="csl-entry" role="listitem">
+Central Bank of Jordan, Annual Statistical Bulletin (tables 17, 35, 45) <a href="https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin">https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin</a>.
+</div>
+<div id="ref-cbj-annual-statistical-data-1964-2013" class="csl-entry" role="listitem">
+Central Bank of Jordan (2014), Annual Statistical Data 1964-2013.
+</div>
+<div id="ref-dos-national-accounts-metadata" class="csl-entry" role="listitem">
+Department of Statistics, Jordan, Metadata of the annual national accounts (Annual Accounts) <a href="https://dosweb.dos.gov.jo/Databank/Metadata/Annual_Accounts.xlsx">https://dosweb.dos.gov.jo/Databank/Metadata/Annual_Accounts.xlsx</a>.
+</div>
+<div id="ref-dos-national-accounts-base-1994" class="csl-entry" role="listitem">
+Department of Statistics, Jordan, National Accounts 1976-2009, base 1994 (table 1: consolidated account of the nation, GDP by income and expenditure) <a href="https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/">https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/</a>.
+</div>
+<div id="ref-dos-national-accounts-databank-2024" class="csl-entry" role="listitem">
+Department of Statistics, Jordan (2025), National Accounts, annual series 2008-2024, base 2023 (PX-Web, tables 1-10 and 13: GDP at current and constant prices, deflator) <a href="https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly">https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly</a>.
+</div>
+<div id="ref-dos-statistical-yearbook-2025" class="csl-entry" role="listitem">
+Department of Statistics, Jordan (2025), Statistical Yearbook of Jordan 2025 <a href="https://dosweb.dos.gov.jo/databank/yearbook/YearBook_2025.pdf">https://dosweb.dos.gov.jo/databank/yearbook/YearBook_2025.pdf</a>.
+</div>
+<div id="ref-mof-ggf-bulletin-2008-12" class="csl-entry" role="listitem">
+Ministry of Finance, Jordan (2008), General Government Finance Bulletin, December 2008 (Table 4).
+</div>
+<div id="ref-mof-ggf-bulletin-2021-01" class="csl-entry" role="listitem">
+وزارة المالية، مديرية الدراسات والسياسات الاقتصادية (2021), نشرة مالية الحكومة العامة، المجلد 22، العدد 12 (كانون الثاني 2021) <a href="https://www.mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/arabic_jan2021_final_compressed.pdf">https://www.mof.gov.jo/ebv4.0/root_storage/ar/eb_list_page/arabic_jan2021_final_compressed.pdf</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Langue de la page, pour les libellés posés par ces scripts : « ar », « en » ou « fr » (défaut).
+// Une langue nouvelle s'ajoute en complétant chaque dictionnaire de libellés ci-dessous.
+function socleLangue() {
+  const h = document.documentElement;
+  if (h.dir === "rtl" || h.lang.startsWith("ar")) return "ar";
+  if (h.lang.startsWith("en")) return "en";
+  return "fr";
+}
+
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
+// (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
+    const m = cap.innerHTML.match(/^\s*([^\s<]+(?:&nbsp;|\s)[\d.]+)/);
+    if (m) cap.innerHTML = cap.innerHTML.replace(m[1], `<span class="legende-num">${m[1]}</span>`);
+  });
+});
+</script>
+
+<script>
+// Références bibliographiques repliables, repliées par défaut. La liste (#refs) est placée
+// dans un <details> ; un appel de citation ou une adresse en #ref-… la déplie avant de
+// défiler jusqu'à l'entrée. Les infobulles des citations lisent les entrées dans le DOM :
+// elles fonctionnent liste repliée.
+document.addEventListener("DOMContentLoaded", () => {
+  const refs = document.getElementById("refs");
+  if (!refs || refs.closest("details")) return;
+  // Un livre qui regroupe sa bibliographie dans une annexe « Références » (rémunérations
+  // publiques) voit Quarto masquer la liste de fin de chapitre : ne rien replier, sans quoi le
+  // bloc s'ouvrirait sur une liste invisible.
+  if (getComputedStyle(refs).display === "none") return;
+  const n = refs.querySelectorAll(".csl-entry").length;
+  if (!n) return;
+  // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
+  const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
+  if (texte < 2) return;
+  const langue = socleLangue();
+  const details = document.createElement("details");
+  details.className = "references-repliables";
+  const summary = document.createElement("summary");
+  summary.textContent = { ar: `المراجع (${n})`, en: `References (${n})` }[langue] || `Références (${n})`;
+  details.appendChild(summary);
+  refs.parentNode.insertBefore(details, refs);
+  details.appendChild(refs);
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    if (cible && details.contains(cible)) {
+      details.open = true;
+      cible.scrollIntoView();
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#ref-"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+});
+</script>
+
+<script>
+// Chronologies repliables. Un bloc `.chronologie-repliable` (attribut `titre`) — la longue
+// liste des textes d'un dispositif, date par date — est placé dans un <details> replié ; les
+// ruptures qu'il détaille restent au premier plan, au-dessus. Un renvoi ou une adresse vers un
+// élément du bloc (#tbl-…) le déplie avant de défiler ; l'impression le déplie aussi. Sans
+// script, et en PDF, le bloc reste simplement visible.
+document.addEventListener("DOMContentLoaded", () => {
+  const blocs = [...document.querySelectorAll("div.chronologie-repliable")].map(div => {
+    const details = document.createElement("details");
+    details.className = "chronologie-repliable";
+    const summary = document.createElement("summary");
+    summary.textContent = div.dataset.titre || div.getAttribute("titre") || "…";
+    details.appendChild(summary);
+    div.parentNode.insertBefore(details, div);
+    details.appendChild(div);
+    return details;
+  });
+  if (!blocs.length) return;
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    const details = cible && blocs.find(d => d.contains(cible));
+    if (details) {
+      details.open = true;
+      // Une ligne de registre visée (#r-…) est centrée et surlignée, pour qu'on la retrouve
+      // dans un tableau de vingt lignes.
+      const ligne = cible.closest("tr");
+      document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+      if (ligne) {
+        ligne.classList.add("ligne-visee");
+        ligne.scrollIntoView({ block: "center" });
+      } else {
+        cible.scrollIntoView();
+      }
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+  window.addEventListener("beforeprint", () => blocs.forEach(d => { d.open = true; }));
+});
+</script>
+
+<script>
+// Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
+// ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
+// section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
+//   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
+//   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
+//      mène au même endroit ;
+//   4. tout saut DANS la page fait paraître un bouton « Revenir au texte » ; Échap et le
+//      bouton « précédent » du navigateur ramènent au même point.
+// Les infobulles des lois et des notions sont construites ici, avec la configuration que
+// Quarto donne aux siennes (thème « quarto ») ; celles des renvois et des citations restent
+// celles de Quarto, complétées d'une étiquette et d'un pied. Sans tippy, le mot reçoit un
+// attribut `title` ; sans la ligne de registre ou sans les données du glossaire
+// (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
+document.addEventListener("DOMContentLoaded", () => {
+  const principal = document.querySelector("main") || document.body;
+  const langue = socleLangue();
+  const ar = langue === "ar";
+  const L = ar ? {
+    loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
+    voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
+    voirFig: "انظر الشكل", voirSec: "انظر القسم", voirRef: "انظر المرجع", voir: "انظر",
+    source: "المصدر", retour: "↪ العودة إلى النص", fleche: " ←", deux: " : ",
+  } : {
+    loi: "Texte de loi", notion: "Glossaire", tbl: "Tableau", fig: "Figure", sec: "Section",
+    ref: "Référence", voirLoi: "Voir dans la chronologie", voirNotion: "Voir au glossaire",
+    voirTbl: "Voir le tableau", voirFig: "Voir la figure", voirSec: "Voir la section",
+    voirRef: "Voir la référence", voir: "Voir", source: "Source",
+    retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
+  };
+  if (langue === "en") Object.assign(L, {
+    loi: "Legal text", notion: "Glossary", tbl: "Table", fig: "Figure", sec: "Section",
+    ref: "Reference", voirLoi: "See in the timeline", voirNotion: "See in the glossary",
+    voirTbl: "See the table", voirFig: "See the figure", voirSec: "See the section",
+    voirRef: "See the reference", voir: "See", source: "Source",
+    retour: "↩ Back to the text", deux: ": ",
+  });
+
+  // ── Petits outils ─────────────────────────────────────────────────────────────────
+  const el = (balise, classe, texte) => {
+    const e = document.createElement(balise);
+    if (classe) e.className = classe;
+    if (texte) e.textContent = texte;
+    return e;
+  };
+  // Coupe à la fin d'un mot, sans jamais rendre plus de `n` caractères.
+  const abreger = (texte, n) => {
+    const t = (texte || "").replace(/\s+/g, " ").trim();
+    if (t.length <= n) return t;
+    const coupe = t.slice(0, n);
+    return coupe.slice(0, Math.max(coupe.lastIndexOf(" "), n - 40)).replace(/[\s,;:(«—–-]+$/, "") + "…";
+  };
+  // Un contenu cloné ne doit garder aucun `id` : l'infobulle est insérée près du mot, donc
+  // AVANT la cible dans la page, et `getElementById` rendrait la copie au lieu de l'original.
+  const sansIds = (noeud) => {
+    noeud.querySelectorAll("[id]").forEach(e => e.removeAttribute("id"));
+    noeud.querySelectorAll(".renvoi-infobulle").forEach(e => e.classList.remove("renvoi-infobulle"));
+    return noeud;
+  };
+  const pied = (href, libelle) => {
+    const p = el("div", "infobulle-pied");
+    const a = el("a", "", libelle + L.fleche);
+    a.setAttribute("href", href);
+    p.appendChild(a);
+    return p;
+  };
+  const cibleDe = (a) => {
+    const href = a.getAttribute("href") || "";
+    if (!href.startsWith("#") || href.length < 2) return null;
+    try { return document.getElementById(decodeURIComponent(href.slice(1))); } catch { return null; }
+  };
+
+  // ── Contenu des infobulles ────────────────────────────────────────────────────────
+  // Texte de loi : la ligne du registre visée — sa date (cellule de l'ancre), sa référence
+  // complète telle que rendue (première cellule qui porte une citation), et le changement
+  // (dernière cellule), abrégé.
+  const contenuLoi = (a) => {
+    const cible = cibleDe(a);
+    const ligne = cible && cible.closest("tr");
+    if (!ligne) return null;
+    const cellules = [...ligne.children];
+    const cDate = cible.closest("td, th");
+    const cRef = cellules.find(c => c.querySelector(".citation")) || null;
+    const cFin = cellules[cellules.length - 1];
+    const entetes = [...(ligne.closest("table")?.querySelectorAll("thead th") || [])];
+    const boite = el("div", "infobulle infobulle-loi");
+    boite.appendChild(el("div", "infobulle-famille", L.loi));
+    if (cRef) {
+      const titre = el("div", "infobulle-titre");
+      titre.innerHTML = cRef.innerHTML;
+      boite.appendChild(sansIds(titre));
+    }
+    if (cDate && cDate !== cRef) {
+      const entete = entetes[cellules.indexOf(cDate)]?.textContent.trim();
+      boite.appendChild(el("div", "infobulle-meta",
+        (entete ? entete + L.deux : "") + cDate.textContent.trim()));
+    }
+    if (cFin && cFin !== cRef && cFin !== cDate) {
+      boite.appendChild(el("div", "infobulle-corps", abreger(cFin.textContent, 260)));
+    }
+    boite.appendChild(pied(a.getAttribute("href"), L.voirLoi));
+    return boite;
+  };
+
+  // Notion du glossaire : terme, équivalent dans l'autre langue, définition abrégée, source.
+  let notions = {};
+  try {
+    const bloc = document.getElementById("glossaire-infobulles");
+    if (bloc) notions = JSON.parse(bloc.textContent) || {};
+  } catch { notions = {}; }
+  const notionDe = (a) => {
+    const m = (a.getAttribute("href") || "").match(/#g-([a-z0-9-]+)$/);
+    return m ? notions[m[1]] : undefined;
+  };
+  const contenuNotion = (a) => {
+    const n = notionDe(a);
+    if (!n) return null;
+    const boite = el("div", "infobulle infobulle-notion");
+    boite.appendChild(el("div", "infobulle-famille", L.notion));
+    const titre = el("div", "infobulle-titre", n.acronyme ? `${n.terme} (${n.acronyme})` : n.terme);
+    boite.appendChild(titre);
+    if (n.autre) {
+      const autre = el("div", "infobulle-meta infobulle-autre", n.autre);
+      autre.setAttribute("lang", ar ? "fr" : "ar");
+      autre.setAttribute("dir", ar ? "ltr" : "rtl");
+      boite.appendChild(autre);
+    }
+    if (n.definition) boite.appendChild(el("div", "infobulle-corps", abreger(n.definition, 340)));
+    if (n.source) boite.appendChild(el("div", "infobulle-source", L.source + L.deux + n.source));
+    boite.appendChild(pied(a.getAttribute("href"), L.voirNotion));
+    return boite;
+  };
+
+  // ── Pose des infobulles ───────────────────────────────────────────────────────────
+  // Même configuration que les infobulles de Quarto (fonction `tippyHover` de la page), au
+  // placement près : popper lit « start » comme « gauche », d'où « end » en arabe.
+  const placement = ar ? "bottom-end" : "bottom-start";
+  const armes = new WeakSet();  // écrans tactiles : liens dont l'infobulle vient d'être ouverte
+  const marquer = (a, famille) => {
+    a.classList.add("renvoi-infobulle");
+    a.dataset.famille = famille;
+  };
+  const poser = (a, famille, construire) => {
+    if (a._tippy) return;
+    marquer(a, famille);
+    if (!window.tippy) {
+      // Repli sans tippy : l'essentiel en infobulle native du navigateur.
+      const c = construire(a);
+      if (c) {
+        c.querySelector(".infobulle-pied")?.remove();
+        a.setAttribute("title", [...c.children].map(e => e.textContent.trim()).filter(Boolean).join(" — "));
+      }
+      return;
+    }
+    window.tippy(a, {
+      allowHTML: true, maxWidth: 500, delay: 100, arrow: false, interactive: true,
+      interactiveBorder: 10, theme: "quarto", placement,
+      appendTo: (r) => r.parentElement,
+      content: "",
+      onCreate: (i) => { i.popper.dataset.famille = famille; },
+      // Le contenu n'est construit qu'à la première ouverture : une page porte des centaines
+      // de liens de glossaire.
+      onShow: (i) => {
+        if (i._construit) return;
+        const c = construire(a);
+        if (!c) return false;
+        i.setContent(c);
+        i._construit = true;
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  const dansLeTexte = (a) => !a.classList.contains("anchorjs-link") && !a.closest("nav, .tippy-box");
+  principal.querySelectorAll('a[href^="#r-"]').forEach(a => {
+    if (dansLeTexte(a) && cibleDe(a)?.closest("tr")) poser(a, "loi", contenuLoi);
+  });
+  principal.querySelectorAll('a[href*="#g-"]').forEach(a => {
+    // Le lien de bascule vers l'autre langue (« ../../ar/… ») n'est pas un renvoi de notion.
+    if (dansLeTexte(a) && !a.getAttribute("href").startsWith("../") && notionDe(a)) {
+      poser(a, "notion", contenuNotion);
+    }
+  });
+
+  // Colonne de textes des tableaux ENGENDRÉS (bloc `.tableau-engendre`, posé par
+  // le script de tableaux du pays) : la colonne dont l'en-tête est exactement « Texte » ou
+  // « النصّ » est masquée, et son contenu rendu — citations résolues, liens compris — passe
+  // dans une infobulle « Texte de loi » portée par la première cellule non vide de la ligne,
+  // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
+  // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
+  // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
+  const ENTETES_TEXTES = ["Texte", "النصّ", "Text"];
+  const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
+  document.querySelectorAll(".tableau-engendre table").forEach(table => {
+    const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
+    const k = entetes.findIndex(th => ENTETES_TEXTES.includes(propre(th)));
+    // Rien à faire sans colonne de textes, ni si elle est la seule ou la première utile.
+    if (k < 0 || entetes.length < 2) return;
+    // Une cellule fusionnée décalerait les colonnes : on laisse alors le tableau tel quel.
+    const lignes = [...table.querySelectorAll("tbody > tr")];
+    if ([...table.querySelectorAll("th, td")].some(c => c.colSpan > 1 || c.rowSpan > 1)) return;
+    if (lignes.some(tr => tr.cells.length !== entetes.length)) return;
+    const libelle = propre(entetes[k]);
+    lignes.forEach(tr => {
+      const source = tr.cells[k];
+      const texte = propre(source);
+      if (!texte || /^[—–-]$/.test(texte)) return;
+      const porteuse = [...tr.cells].find((c, i) => i !== k && propre(c) && !/^[—–-]$/.test(propre(c)));
+      if (!porteuse) return;
+      // Le contenu de la cellule porteuse est enveloppé (hors bascule d'arborescence) : le
+      // soulignement et l'infobulle s'attachent au texte, non à toute la case.
+      const mot = el("span");
+      mot.tabIndex = 0;
+      [...porteuse.childNodes].filter(n => !(n.classList && n.classList.contains("bascule")))
+        .forEach(n => mot.appendChild(n));
+      porteuse.appendChild(mot);
+      const lu = el("span", "visually-hidden", ` (${libelle}${L.deux}${texte})`);
+      porteuse.appendChild(lu);
+      poser(mot, "loi", () => {
+        const boite = el("div", "infobulle infobulle-loi");
+        boite.appendChild(el("div", "infobulle-famille", L.loi));
+        const titre = el("div", "infobulle-titre");
+        titre.innerHTML = source.innerHTML;
+        boite.appendChild(sansIds(titre));
+        return boite;
+      });
+    });
+    table.classList.add("colonne-textes-reportee");
+    [entetes[k], ...lignes.map(tr => tr.cells[k])].forEach(c => c.classList.add("colonne-textes"));
+    const cols = table.querySelectorAll("colgroup > col");
+    if (cols.length === entetes.length) cols[k].classList.add("colonne-textes");
+  });
+
+  // Infobulles de Quarto (renvois et citations) : posées par un script qui s'exécute APRÈS
+  // celui-ci, d'où le report. On ne touche ni à leur contenu ni à leur déclenchement : à
+  // l'ouverture, on leur ajoute l'étiquette de famille et le pied « Voir… », et l'on retire
+  // les `id` du contenu cloné. Un renvoi vers un AUTRE chapitre est lu par `fetch()`, refusé
+  // en `file://` : son infobulle se réduit alors à l'étiquette et au pied.
+  const habiller = (a, famille, etiquette, voir) => {
+    marquer(a, famille);
+    const i = a._tippy;
+    if (!i) return;
+    i.popper.dataset.famille = famille;
+    i.setProps({
+      placement,
+      onMount: (inst) => {
+        const contenu = inst.popper.querySelector(".tippy-content");
+        if (!contenu || contenu.querySelector(":scope > .infobulle-pied")) return;
+        // Renvoi vers un élément d'un AUTRE chapitre : Quarto ne sait pas en extraire la
+        // cible (il rend le début du chapitre, ou rien en `file://`). On s'en tient au nom
+        // du renvoi et au lien.
+        const href = a.getAttribute("href") || "";
+        if (!href.startsWith("#") && href.includes("#")) {
+          contenu.replaceChildren(el("div", "infobulle-titre", a.textContent.trim()));
+        }
+        sansIds(contenu);
+        contenu.classList.add("infobulle", "infobulle-native");
+        contenu.prepend(el("div", "infobulle-famille", etiquette));
+        contenu.appendChild(pied(a.getAttribute("href"), voir));
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  setTimeout(() => {
+    principal.querySelectorAll("a.quarto-xref").forEach(a => {
+      if (!dansLeTexte(a)) return;
+      const m = (a.getAttribute("href") || "").match(/#(tbl|fig|sec)-/);
+      const sorte = m ? m[1] : "sec";
+      habiller(a, "renvoi", L[sorte], L["voir" + sorte[0].toUpperCase() + sorte.slice(1)]);
+    });
+    principal.querySelectorAll('a[role="doc-biblioref"]').forEach(a => {
+      if (dansLeTexte(a)) habiller(a, "reference", L.ref, L.voirRef);
+    });
+  }, 0);
+
+  // ── Écrans tactiles ───────────────────────────────────────────────────────────────
+  // Le premier toucher ouvre l'infobulle sans suivre le lien ; le lien du pied, ou un second
+  // toucher sur le mot, mène à la cible. En phase de capture, pour précéder les autres écoutes.
+  let tactile = false;
+  document.addEventListener("pointerdown", (e) => { tactile = e.pointerType === "touch"; }, true);
+  document.addEventListener("click", (e) => {
+    if (!tactile || !e.target.closest) return;
+    const a = e.target.closest("a.renvoi-infobulle");
+    if (!a || !a._tippy || armes.has(a)) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    armes.add(a);
+    a._tippy.show();
+  }, true);
+
+  // ── Aller et revenir ──────────────────────────────────────────────────────────────
+  // Un clic sur un lien qui mène ailleurs DANS la page (ligne de registre, tableau, figure,
+  // section, référence, note) mémorise le mot d'où l'on part et sa hauteur à l'écran. Le
+  // retour passe toujours par l'historique : le bouton et Échap appellent `history.back()`,
+  // de sorte que le bouton « précédent » du navigateur fait exactement la même chose.
+  const pile = [];
+  const bouton = el("button", "retour-au-texte", L.retour);
+  bouton.type = "button";
+  bouton.hidden = true;
+  document.body.appendChild(bouton);
+  const revenir = () => { if (pile.length) history.back(); };
+  bouton.addEventListener("click", revenir);
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    // Échap dans un champ de saisie (la recherche du livre) garde son sens habituel.
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable], #quarto-search, .aa-Panel")) return;
+    if (window.tippy?.hideAll) window.tippy.hideAll({ duration: 0 });
+    if (!bouton.hidden) revenir();
+  });
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || !principal.contains(a) || a.closest("nav")) return;
+    if (a.classList.contains("anchorjs-link") || a.getAttribute("role") === "doc-backlink") return;
+    if (!cibleDe(a)) return;
+    // Un lien cliqué dans une infobulle : on part du mot qui la porte.
+    const racine = a.closest("[data-tippy-root]");
+    const origine = (racine && racine._tippy && racine._tippy.reference) || a;
+    if (racine && racine._tippy) racine._tippy.hide();
+    history.replaceState({ ...(history.state || {}), precisRetour: pile.length }, "");
+    pile.push({ el: origine, haut: origine.getBoundingClientRect().top });
+    // Même adresse qu'à l'instant (second clic sur le même lien) : le navigateur n'empilerait
+    // rien, et « précédent » quitterait la page.
+    if (location.hash === a.getAttribute("href")) history.pushState(null, "", location.hash);
+    bouton.hidden = false;
+  }, true);  // en capture : la hauteur se mesure AVANT que les autres écoutes ne fassent défiler
+  window.addEventListener("popstate", (e) => {
+    const n = e.state && e.state.precisRetour;
+    if (!Number.isInteger(n) || !pile[n]) return;
+    const depart = pile[n];
+    pile.length = n;
+    bouton.hidden = pile.length === 0;
+    document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+    // Deux passes : le navigateur restaure lui-même un défilement, avant ou après l'événement
+    // selon les moteurs, et le dépliage d'une chronologie a pu déplacer le texte.
+    const recaler = () => {
+      window.scrollTo(window.scrollX, window.scrollY + depart.el.getBoundingClientRect().top - depart.haut);
+    };
+    recaler();
+    requestAnimationFrame(recaler);
+    setTimeout(() => {
+      recaler();
+      // Le focus revient au mot sans rouvrir son infobulle.
+      const bulle = depart.el._tippy;
+      if (bulle) bulle.disable();
+      depart.el.focus({ preventScroll: true });
+      if (bulle) setTimeout(() => bulle.enable(), 0);
+      depart.el.classList.add("retour-origine");
+      setTimeout(() => depart.el.classList.remove("retour-origine"), 1800);
+    }, 60);
+  });
+});
+</script>
+
+<script>
+// Retrouver ce qu'on cherche dans les blocs repliés. Un paramètre de la législation rangé dans
+// un détail replié doit rester trouvable sans savoir où il est :
+//  1. un bouton « Tout déplier » en tête de page ouvre d'un geste tous les blocs repliés — la
+//     recherche du navigateur (Ctrl+F) ne voit pas, selon le navigateur, un bloc fermé ;
+//  2. en arrivant par la recherche du livre (adresse en ?q=…), les blocs qui contiennent le mot
+//     cherché s'ouvrent d'eux-mêmes ;
+//  3. la recherche du navigateur elle-même ouvre les blocs là où elle le sait (événement
+//     `beforematch`), et Ctrl+F déplie tout là où elle ne le sait pas.
+// L'adresse est lue tout de suite : la recherche du livre retire `?q=…` au chargement.
+const motCherche = (new URLSearchParams(location.search).get("q") || "").trim().toLocaleLowerCase();
+document.addEventListener("DOMContentLoaded", () => {
+  // Les <details> sont créés par les scripts précédents sur ce même événement : on passe après.
+  setTimeout(() => {
+    const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
+    if (!blocs.length) return;
+    const libelles = {
+      ar: { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" },
+      en: { ouvrir: `Expand all (${blocs.length} detail blocks)`, fermer: "Collapse all" },
+    }[socleLangue()] || { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "tout-deplier";
+    const etat = () => blocs.every(d => d.open);
+    const peindre = () => { bouton.textContent = etat() ? libelles.fermer : libelles.ouvrir; };
+    bouton.addEventListener("click", () => {
+      const ouvrir = !etat();
+      blocs.forEach(d => { d.open = ouvrir; });
+      peindre();
+    });
+    blocs.forEach(d => d.addEventListener("toggle", peindre));
+    peindre();
+    const titre = document.querySelector("main header, main h1");
+    if (titre) titre.insertAdjacentElement("afterend", bouton);
+
+    // 2. Arrivée par la recherche du livre : Quarto surligne les occurrences dans des <mark>.
+    // Le mot cherché est aussi lu dans l'adresse : hors ligne, la recherche du livre ne
+    // surligne rien, et le bloc doit s'ouvrir quand même.
+    const cherche = motCherche;
+    const parRecherche = () => {
+      blocs.forEach(d => {
+        if (d.querySelector("mark") || (cherche && d.textContent.toLocaleLowerCase().includes(cherche))) d.open = true;
+      });
+      peindre();
+    };
+    if (cherche) {
+      parRecherche();
+      setTimeout(parRecherche, 600);
+    }
+
+    // 3. Recherche du navigateur.
+    blocs.forEach(d => d.addEventListener("beforematch", () => { d.open = true; }));
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && !etat()) {
+        blocs.forEach(d => { d.open = true; });
+        peindre();
+      }
+    });
+  }, 0);
+});
+</script>
+
+<script>
+// Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
+// Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
+// de Quarto n'y produit rien pour un livre). Quarto ne crée `.sidebar-tools-main` que si le livre
+// a des outils (téléchargements, dépôt) : sinon le bouton se range dans l'en-tête de la barre
+// latérale. Inutile quand le fil d'Ariane du socle (`.socle-fil`) est déjà là.
+document.addEventListener("DOMContentLoaded", () => {
+  if (document.querySelector(".socle-fil, .lien-accueil-precis")) return;
+  const outils = document.querySelector(".sidebar-tools-main")
+    || document.querySelector("#quarto-sidebar .sidebar-header");
+  if (!outils) return;
+  const titre = { ar: "الصفحة الرئيسية", en: "Home" }[socleLangue()] || "Accueil du précis";
+  const decalage = document.querySelector('meta[name="quarto:offset"]');
+  const lien = document.createElement("a");
+  lien.href = (decalage ? decalage.getAttribute("content") : "./") + "../index.html";
+  lien.title = titre;
+  lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
+  lien.setAttribute("aria-label", titre);
+  lien.innerHTML = '<i class="bi bi-house"></i>';
+  outils.insertBefore(lien, outils.firstChild);
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="../index.html">Home</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">All countries</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<!-- socle-optimise v1 etapes=css,glossaire,itables,polices,polyfill,styles_itables,svg,svg_externe -->
+</body></html>

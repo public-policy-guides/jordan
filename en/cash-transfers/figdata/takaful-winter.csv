@@ -1,0 +1,13 @@
+# Figure data, generated on 2026-12-19
+# series : naf-takaful-winter
+# sources (citation) : 
+# source notes : 
+# method/assumptions : Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, table 13, 2008-2024; 2025 calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; 2024, 2025 provisional). The GDP deflator is not the consumer price index. No conversion before 2008. Calculated values, not observed.
+# note : Takaful-1, then Unified Cash Transfer, and winter aid of the National Aid Fund, 2017-2022: households paid, and winter aid per household paid in JD (current and of 2025)
+year,takaful_households,takaful_persons,takaful_paid_instalment_jd,takaful_instalment,takaful_per_household_instalment_jd,winter_households,winter_households_approximate,winter_paid_jd,winter_per_household_jd,winter_per_household_jd_2025,source
+2017,,,,,,90000.0,True,2309910.0,25.7,29.2,
+2018,,,,,,95853.0,False,2936731.0,30.6,34.1,
+2019,,,,,,,,,,,no annual report for 2019
+2020,55217.0,333600.0,12060558.0,quarterly,218.4,101496.0,False,3007595.0,29.6,32.9,
+2021,88438.0,504894.0,17892711.0,quarterly,202.3,104169.0,False,3055365.0,29.3,31.9,
+2022,120266.0,711915.0,11629145.0,monthly,96.7,219473.0,False,3290521.0,15.0,15.9,
