@@ -1,10 +1,10 @@
 {
  "_income_tax.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (5/5) · 1 gap reported. [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (5/5) · 1 figure matching an official source (Central Bank of Jordan) · 1 gap reported. [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (5/5) · 1 gap reported. [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (5/5) · 1 figure matching an official source (Central Bank of Jordan) · 1 gap reported. [How this guide is verified](../verification.html)",
+  "level": 3
  }
 }

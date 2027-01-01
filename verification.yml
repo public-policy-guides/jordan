@@ -11,6 +11,28 @@ chapters:
         sha256: b449ac029e6368e9f8a06f125be0e329a0c449d42321565eca20353bcc0675a7
         date: 2026-12-31
         anchor: sec-gst-yield-budget
+  cash-transfers/_cash_transfers.qmd:
+    source_checks:
+      - id: naf-aide-recurrente-2024
+        claim: "255.6 million JD of recurrent cash aid of the National Aid Fund in 2024 (table 6, actual in the budget law for 2026)"
+        value: "255.6 million JD to the National Aid Fund in January-December 2024 (social benefits)"
+        source: "Ministry of Finance, General Government Finance Bulletin, December 2024, table 32 (p. 62 of the PDF file)"
+        issuer: Ministry of Finance
+        copy: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/mof-bulletin-mensuel-2024-12-ar.pdf
+        sha256: 7877af43c0ee2f88d2df45442618330878cdf6ee21b5f031f729972db27d6454
+        date: 2027-01-01
+        anchor: sec-ct-cost
+  income-tax/_income_tax.qmd:
+    source_checks:
+      - id: ir-personnes-2024
+        claim: "396 million JD of income tax paid by natural persons in 2024 (article 1111, actual in the budget law for 2026)"
+        value: "396.2 million JD of income taxes from individuals in 2024 (sum of the monthly cash data)"
+        source: "Central Bank of Jordan, statistical database, node 103 (domestic revenue, monthly), series D_103_V_4"
+        issuer: Central Bank of Jordan
+        copy: ${POLICY_GUIDES_SOURCES}/jordan/corpus/national-sources/cbj-statisticaldb-recettes-domestiques-mensuel-2009-2026-ar.json.gz
+        sha256: b449ac029e6368e9f8a06f125be0e329a0c449d42321565eca20353bcc0675a7
+        date: 2027-01-01
+        anchor: sec-it-yield-budget
   subsidies/_subsidies_cost.qmd:
     source_checks:
       - id: sub-denrees-2007
