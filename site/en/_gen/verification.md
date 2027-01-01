@@ -9,7 +9,7 @@
 | Corporate income tax | [Corporate income tax](corporate-tax/_corporate_tax.html) | *In preparation* — first draft, automatically compared with the texts (4/4) — agreement not measured |
 | Corporate income tax | [Development zones, free zones and the Aqaba Special Economic Zone](corporate-tax/_corporate_tax_zones.html) | *In preparation* — first draft, automatically compared with the texts (4/4) — agreement not measured |
 | Framework | [Framework](framework/_framework.html) | *In preparation* — first draft |
-| Income tax | [Personal income tax](income-tax/_income_tax.html) | first draft, automatically compared with the texts (5/5) · 1 gap reported — agreement not measured |
+| Income tax | [Personal income tax](income-tax/_income_tax.html) | first draft, automatically compared with the texts (5/5) · 1 figure matching an official source (Central Bank of Jordan) · 1 gap reported — agreement not measured |
 | General sales tax | [General sales tax](sales-tax/_sales_tax.html) | first draft, automatically compared with the texts (3/3) · 1 figure matching an official source (Central Bank of Jordan) — agreement not measured |
 | Social security | [Social security: contributions, benefits and pensions](social-security/_social_security.html) | first draft — 0/2 dated provisions proven by a kept text |
 | Social security | [Young workers and the Covid-19 crisis: reduced contributions and temporary benefits](social-security/_social_security_measures.html) | first draft — 0/2 dated provisions proven by a kept text |
