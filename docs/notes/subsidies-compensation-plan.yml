@@ -7,6 +7,9 @@ chapitre:
   titre: Cash compensation for the removal of subsidies
   ancre: sec-sub-cash-compensation
   prefixe: sub
+# Dispositif rattaché (1/1/2027) : les étapes racontées ici (fuel-2012-transfer, food-2018, food-2020) sont
+# celles de dispositifs/subsidies.yml, comme pour subsidies-cost-plan.yml ; aucun bloc engendré.
+dispositif: dispositifs/subsidies.yml
 qmd: site/en/subsidies/_subsidies_compensation.qmd
 date_etat: "2026-01-01"
 base_legislative: false
