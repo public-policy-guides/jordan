@@ -3,7 +3,7 @@
 | Volume | Chapter | Status |
 |---|---|---|
 | The general budget | [The general budget](budget/_budget.html) | *In preparation* — first draft |
-| Cash transfers | [Cash transfers](cash-transfers/_cash_transfers.html) | first draft, automatically compared with the texts (7/7) — agreement not measured |
+| Cash transfers | [Cash transfers](cash-transfers/_cash_transfers.html) | first draft, automatically compared with the texts (7/7) · 1 figure matching an official source (Ministry of Finance) — agreement not measured |
 | Cash transfers | [Takaful, the emergency transfers and the World Bank project, 2019-2021](cash-transfers/_cash_transfers_takaful.html) | first draft, automatically compared with the texts (7/7) — agreement not measured |
 | Cash transfers | [Targeted aid and additional services](cash-transfers/_cash_transfers_other_aid.html) | first draft, automatically compared with the texts (7/7) — agreement not measured |
 | Corporate income tax | [Corporate income tax](corporate-tax/_corporate_tax.html) | *In preparation* — first draft, automatically compared with the texts (4/4) — agreement not measured |
