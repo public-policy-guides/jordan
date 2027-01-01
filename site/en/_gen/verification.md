@@ -15,6 +15,6 @@
 | Social security | [Young workers and the Covid-19 crisis: reduced contributions and temporary benefits](social-security/_social_security_measures.html) | first draft — 0/2 dated provisions proven by a kept text |
 | Social security | [Health insurance and the civil and military pension schemes](social-security/_social_security_outside.html) | first draft — 0/2 dated provisions proven by a kept text |
 | Price subsidies | [Price subsidies](subsidies/_subsidies.html) | first draft, automatically compared with the texts (8/8) · 2 gaps reported — agreement not measured |
-| Price subsidies | [Cash compensation for the removal of subsidies](subsidies/_subsidies_compensation.html) | first draft |
+| Price subsidies | [Cash compensation for the removal of subsidies](subsidies/_subsidies_compensation.html) | first draft, automatically compared with the texts (8/8) · 2 gaps reported — agreement not measured |
 | Price subsidies | [Electricity and water: subsidies outside the general budget](subsidies/_subsidies_electricity_water.html) | first draft, automatically compared with the texts (8/8) · 2 gaps reported — agreement not measured |
 | Price subsidies | [What the subsidies cost, 2003-2026](subsidies/_subsidies_cost.html) | first draft, automatically compared with the texts (8/8) · 1 figure matching an official source (Ministry of Finance) · 2 gaps reported — agreement not measured |

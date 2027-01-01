@@ -1,4 +1,4 @@
-# Généré par ppg-deploy (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
+# Généré par ppg-deploy (ppg_core.deployment). Idempotent : réexécuter la commande pour régénérer.
 name: Déployer le site (GitHub Pages)
 
 on:
@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0  # full history: « modified since » of ppg-verification (D3), history checks
 
       - name: Clé de lecture du socle (dépôt privé)
         uses: webfactory/ssh-agent@v0.10.0
